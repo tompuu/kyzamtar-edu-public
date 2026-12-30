@@ -104,9 +104,10 @@ CRON_SECRET="isi-64-hex-acak-dari-openssl"
 
 NINEROUTER_BASE_URL="http://127.0.0.1:20128/v1"
 NINEROUTER_API_KEY="isi-api-key-9router"
-NINEROUTER_MODEL_FAST="gemini-2.5-flash"
-NINEROUTER_MODEL_REASONING="gemini-2.5-pro"
-NINEROUTER_MODEL_VISION="gemini-2.5-flash"
+# Opsional: override nama model sesuai provider OpenAI-compatible / 9Router Anda
+# NINEROUTER_MODEL_FAST="model-cepat"
+# NINEROUTER_MODEL_REASONING="model-reasoning"
+# NINEROUTER_MODEL_VISION="model-vision"
 
 NEXT_PUBLIC_APP_URL="https://edu.example.com"
 ```
