@@ -1,7 +1,7 @@
 # Panduan Deploy Production VPS - `edu.example.com`
 
 Target server: VPS Ubuntu low-RAM (`~1.9-2 GB RAM`, Node.js v22 LTS, PM2, Nginx, tanpa Docker).
-Port aplikasi: **`3140`** (mengikat ke `127.0.0.1`, tidak bentrok dengan `3000`, `3001`, `3002`, `4000`, `4001`, `5432`, `42727`).
+Port aplikasi: **`3140`** (mengikat ke `127.0.0.1`; sesuaikan jika bentrok dengan service lain di VPS).
 
 > [!IMPORTANT]
 > Jangan menjalankan `npm run build` langsung di VPS 2 GB karena berisiko OOM. Selalu build `.next/standalone` di Mac lokal lalu `rsync` ke VPS.
