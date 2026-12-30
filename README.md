@@ -4,6 +4,16 @@ Cross-device AI learning platform for Indonesian elementary and high school stud
 
 > **Note:** This public repository contains anonymized sample student profiles (`Farid`, `Lutfi`, and `Satria`) and placeholder environment configuration.
 
+## Screenshots
+
+| Profile Picker | Junior Mode (Grade 3 SD) |
+| :---: | :---: |
+| ![Profile Picker](docs/screenshots/01-home-profiles.png) | ![Junior Mode](docs/screenshots/02-junior-mode.png) |
+
+| Scholar Mode (Grade 11 SMA IPS) | Parent Dashboard (PIN-protected) |
+| :---: | :---: |
+| ![Scholar Mode](docs/screenshots/03-scholar-mode.png) | ![Parent Dashboard](docs/screenshots/04-parent-dashboard.png) |
+
 ## Features
 
 - **Adaptive Age-Based UI (`JUNIOR` vs `SCHOLAR`):**
