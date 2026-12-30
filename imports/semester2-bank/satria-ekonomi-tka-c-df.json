@@ -1,0 +1,68 @@
+[
+  {
+    "prompt": "Banyak perusahaan tekstil di Indonesia mulai beralih dari penggunaan mesin jahit manual ke mesin jahit otomatis berbasis komputer untuk meningkatkan efisiensi dan kualitas produksi. Peralihan teknologi ini menyebabkan banyak penjahit dengan keterampilan manual kehilangan pekerjaan karena keahlian mereka tidak lagi relevan dengan kebutuhan industri. Jenis pengangguran yang dialami oleh para penjahit tersebut adalah...",
+    "options": [
+      "Pengangguran struktural",
+      "Pengangguran friksional",
+      "Pengangguran siklikal",
+      "Pengangguran musiman"
+    ],
+    "correctAnswer": "Pengangguran struktural",
+    "sourceLabel": "Defantri.com TKA Ekonomi SMA Model C"
+  },
+  {
+    "prompt": "Dalam upaya mengatasi inflasi yang tinggi, pemerintah memutuskan untuk mengurangi belanja negara, terutama untuk proyek-proyek infrastruktur yang belum mendesak, dan pada saat yang sama menaikkan tarif pajak penghasilan (PPh) untuk kelompok berpendapatan tinggi. Kebijakan yang ditempuh oleh pemerintah ini disebut...",
+    "options": [
+      "Kebijakan moneter ekspansif",
+      "Kebijakan fiskal ekspansif",
+      "Kebijakan anggaran berimbang",
+      "Kebijakan fiskal kontraktif"
+    ],
+    "correctAnswer": "Kebijakan fiskal kontraktif",
+    "sourceLabel": "Defantri.com TKA Ekonomi SMA Model C"
+  },
+  {
+    "prompt": "Neraca Pembayaran suatu negara mencatat seluruh transaksi ekonomi antara penduduk negara tersebut dengan penduduk negara lain. Transaksi ini dikelompokkan ke dalam beberapa pos utama. Manakah dari transaksi berikut yang dicatat sebagai transaksi kredit (+) pada pos Neraca Modal....",
+    "options": [
+      "Seorang turis asing dari Australia berbelanja souvenir di Bali.",
+      "Seorang TKI di Arab Saudi mengirimkan uang ke keluarganya di Indonesia.",
+      "Pemerintah Indonesia menerima pinjaman dari Bank Dunia untuk pembangunan infrastruktur.",
+      "Perusahaan Indonesia mengekspor kelapa sawit ke Malaysia."
+    ],
+    "correctAnswer": "Pemerintah Indonesia menerima pinjaman dari Bank Dunia untuk pembangunan infrastruktur.",
+    "sourceLabel": "Defantri.com TKA Ekonomi SMA Model C"
+  },
+  {
+    "prompt": "Tingkat inflasi yang tinggi dan tidak terduga dapat memberikan dampak yang berbeda bagi berbagai kelompok masyarakat. Manakah dari pernyataan berikut yang paling akurat menjelaskan dampak tersebut....",
+    "options": [
+      "Pihak yang memiliki utang (debitur) dengan suku bunga tetap akan diuntungkan karena nilai riil utangnya menurun.",
+      "Pihak yang menabung di bank dengan suku bunga tetap akan diuntungkan karena nilai riil uangnya meningkat.",
+      "Pensiunan yang menerima pendapatan tetap setiap bulan akan mengalami peningkatan daya beli.",
+      "Pemerintah akan dirugikan karena penerimaan dari pajak pertambahan nilai (PPN) akan menurun drastis."
+    ],
+    "correctAnswer": "Pihak yang memiliki utang (debitur) dengan suku bunga tetap akan diuntungkan karena nilai riil utangnya menurun.",
+    "sourceLabel": "Defantri.com TKA Ekonomi SMA Model C"
+  },
+  {
+    "prompt": "Perekonomian suatu negara sedang menghadapi kondisi stagflasi, yaitu kondisi di mana pertumbuhan ekonomi melambat (stagnasi) sementara tingkat inflasi tetap tinggi. Kondisi ini menjadi dilema bagi pemerintah dan bank sentral. Jika bank sentral menaikkan suku bunga untuk menekan inflasi, hal itu berisiko memperlambat ekonomi lebih jauh. Sebaliknya, jika pemerintah menerapkan kebijakan fiskal ekspansif untuk mendorong pertumbuhan, hal itu berisiko memperburuk inflasi. Manakah kombinasi kebijakan yang paling mungkin ditempuh untuk mengatasi stagflasi secara hati-hati....",
+    "options": [
+      "Menurunkan pajak penghasilan untuk semua kalangan dan menjual surat berharga negara.",
+      "Menurunkan Giro Wajib Minimum (GWM) dan memberikan subsidi langsung tunai (BLT) kepada masyarakat.",
+      "Menerapkan kebijakan sisi penawaran (supply-side policy) seperti deregulasi dan insentif investasi, dikombinasikan dengan kebijakan moneter yang ketat secara terukur.",
+      "Menaikkan suku bunga secara agresif dan meningkatkan belanja pemerintah secara besarbesaran."
+    ],
+    "correctAnswer": "Menerapkan kebijakan sisi penawaran (supply-side policy) seperti deregulasi dan insentif investasi, dikombinasikan dengan kebijakan moneter yang ketat secara terukur.",
+    "sourceLabel": "Defantri.com TKA Ekonomi SMA Model C"
+  },
+  {
+    "prompt": "Sebuah perusahaan konstruksi membayar para tukang bangunannya berdasarkan jumlah meter persegi dinding yang berhasil mereka plester setiap hari. Semakin luas area yang diselesaikan, semakin besar upah yang mereka terima. Sistem pengupahan yang diterapkan oleh perusahaan tersebut adalah...",
+    "options": [
+      "Sistem upah menurut waktu",
+      "Sistem upah borongan",
+      "Sistem upah partisipasi",
+      "Sistem upah menurut satuan hasil"
+    ],
+    "correctAnswer": "Sistem upah menurut satuan hasil",
+    "sourceLabel": "Defantri.com TKA Ekonomi SMA Model C"
+  }
+]

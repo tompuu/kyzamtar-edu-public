@@ -1,0 +1,3242 @@
+[
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Bilangan dan Lambang Bilangan Cacah sampai 1.000",
+    "prompt": "Lambang bilangan dari 'lima ratus dua puluh tujuh' adalah ....",
+    "options": [
+      "527",
+      "572",
+      "507",
+      "257"
+    ],
+    "correctAnswer": "527",
+    "hintLevel1": "Dengarkan urutannya dari depan: ratusan, puluhan, lalu satuan.",
+    "hintLevel2": "Lima ratus artinya 5 di depan, dua puluh artinya 2 di tengah, tujuh artinya 7 di belakang. Contoh lain: tiga ratus empat puluh satu ditulis 341.",
+    "explanation": "Lima ratus (500) + dua puluh (20) + tujuh (7) ditulis 527.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Bilangan dan Lambang Bilangan Cacah sampai 1.000",
+    "prompt": "Bilangan 608 dibaca ....",
+    "options": [
+      "enam ratus delapan puluh",
+      "enam ratus delapan",
+      "enam puluh delapan",
+      "delapan ratus enam"
+    ],
+    "correctAnswer": "enam ratus delapan",
+    "hintLevel1": "Perhatikan angka 0 di tengah, itu artinya tidak ada puluhan.",
+    "hintLevel2": "Angka 6 bernilai enam ratus, angka 0 tidak dibaca, dan angka 8 bernilai delapan. Contoh lain: 405 dibaca empat ratus lima.",
+    "explanation": "Pada 608, angka puluhannya nol sehingga dibaca 'enam ratus delapan'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Bilangan dan Lambang Bilangan Cacah sampai 1.000",
+    "prompt": "Nomor rumah Nenek adalah 'tujuh ratus lima puluh'. Lambang bilangannya adalah ....",
+    "options": [
+      "705",
+      "570",
+      "750",
+      "755"
+    ],
+    "correctAnswer": "750",
+    "hintLevel1": "Tujuh ratus berarti ada angka 7 di ratusan, dan lima puluh berarti ada 5 di puluhan.",
+    "hintLevel2": "Karena tidak ada angka satuan disebut, tempat satuan diisi angka 0. Contoh: dua ratus tiga puluh ditulis 230.",
+    "explanation": "Tujuh ratus (700) ditambah lima puluh (50) ditulis 750.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Bilangan dan Lambang Bilangan Cacah sampai 1.000",
+    "prompt": "Farid melihat nomor tiket antrean 394. Cara membaca bilangan itu adalah ....",
+    "options": [
+      "tiga ratus empat puluh sembilan",
+      "sembilan ratus tiga puluh empat",
+      "tiga ratus sembilan puluh",
+      "tiga ratus sembilan puluh empat"
+    ],
+    "correctAnswer": "tiga ratus sembilan puluh empat",
+    "hintLevel1": "Baca angka ratusan dulu, lalu puluhan, terakhir satuan.",
+    "hintLevel2": "3 adalah tiga ratus, 9 adalah sembilan puluh, dan 4 adalah empat. Contoh: 281 dibaca dua ratus delapan puluh satu.",
+    "explanation": "Bilangan 394 dibaca 'tiga ratus sembilan puluh empat'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Bilangan dan Lambang Bilangan Cacah sampai 1.000",
+    "prompt": "Lanjutkan hitungan melompat 100 berikut: 400, 500, 600, ....",
+    "options": [
+      "700",
+      "610",
+      "650",
+      "800"
+    ],
+    "correctAnswer": "700",
+    "hintLevel1": "Lihat angka paling depan saja: 4, 5, 6, lalu angka berapa?",
+    "hintLevel2": "Setiap langkah bertambah 100, jadi 600 ditambah 100. Contoh: 100, 200, 300.",
+    "explanation": "Karena bertambah 100 setiap langkah, setelah 600 adalah 700.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Bilangan dan Lambang Bilangan Cacah sampai 1.000",
+    "prompt": "Lambang bilangan dari 'sembilan ratus tiga' adalah ....",
+    "options": [
+      "930",
+      "903",
+      "309",
+      "933"
+    ],
+    "correctAnswer": "903",
+    "hintLevel1": "Apakah ada kata 'puluh' pada bilangan itu? Jika tidak, angka tengahnya 0.",
+    "hintLevel2": "Sembilan ratus punya 9 di depan, tidak ada puluhan (0), dan tiga di belakang. Contoh: delapan ratus dua ditulis 802.",
+    "explanation": "Sembilan ratus (900) ditambah tiga (3) ditulis 903.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Bilangan dan Lambang Bilangan Cacah sampai 1.000",
+    "prompt": "Perpustakaan sekolah punya seribu buku cerita. Lambang bilangan seribu adalah ....",
+    "options": [
+      "100",
+      "10.000",
+      "1.000",
+      "101"
+    ],
+    "correctAnswer": "1.000",
+    "hintLevel1": "Hitung berapa banyak angka nol pada bilangan seribu.",
+    "hintLevel2": "Seratus punya 2 nol (100), sedangkan seribu punya 3 nol setelah angka 1.",
+    "explanation": "Seribu ditulis dengan angka 1 diikuti tiga angka nol, yaitu 1.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Bilangan dan Lambang Bilangan Cacah sampai 1.000",
+    "prompt": "Bilangan tepat sesudah 499 adalah ....",
+    "options": [
+      "498",
+      "400",
+      "410",
+      "500"
+    ],
+    "correctAnswer": "500",
+    "hintLevel1": "Tambahkan 1 ke bilangan 499.",
+    "hintLevel2": "Seperti sesudah 99 adalah 100, sesudah 199 adalah 200.",
+    "explanation": "Bilangan 499 ditambah 1 menghasilkan 500.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Bilangan dan Lambang Bilangan Cacah sampai 1.000",
+    "prompt": "Bilangan tepat sebelum 300 adalah ....",
+    "options": [
+      "299",
+      "301",
+      "290",
+      "209"
+    ],
+    "correctAnswer": "299",
+    "hintLevel1": "Kurangi 1 dari bilangan 300.",
+    "hintLevel2": "Sebelum 100 adalah 99, sebelum 200 adalah 199.",
+    "explanation": "Bilangan 300 dikurangi 1 adalah 299.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Bilangan dan Lambang Bilangan Cacah sampai 1.000",
+    "prompt": "Ibu membuat 215 kue bolu. Bilangan 215 dibaca ....",
+    "options": [
+      "dua ratus lima puluh satu",
+      "dua ratus lima belas",
+      "dua ratus sepuluh lima",
+      "seratus dua puluh lima"
+    ],
+    "correctAnswer": "dua ratus lima belas",
+    "hintLevel1": "Perhatikan dua angka terakhirnya: 1 dan 5 dibaca apa?",
+    "hintLevel2": "Angka 15 dibaca lima belas, bukan sepuluh lima. Contoh: 314 dibaca tiga ratus empat belas.",
+    "explanation": "Bilangan 215 terdiri dari 200 dan 15, jadi dibaca 'dua ratus lima belas'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Nilai Tempat Bilangan Cacah sampai 1.000",
+    "prompt": "Pada bilangan 482, angka 8 menempati nilai tempat ....",
+    "options": [
+      "ratusan",
+      "satuan",
+      "puluhan",
+      "ribuan"
+    ],
+    "correctAnswer": "puluhan",
+    "hintLevel1": "Lihat posisi angka 8: ada di depan, tengah, atau belakang?",
+    "hintLevel2": "Pada bilangan tiga angka, depan adalah ratusan, tengah adalah puluhan, belakang adalah satuan.",
+    "explanation": "Pada 482, angka 4 di ratusan, angka 8 di puluhan, dan angka 2 di satuan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Nilai Tempat Bilangan Cacah sampai 1.000",
+    "prompt": "Nilai angka 6 pada bilangan 639 adalah ....",
+    "options": [
+      "6",
+      "60",
+      "69",
+      "600"
+    ],
+    "correctAnswer": "600",
+    "hintLevel1": "Angka 6 ada di paling depan (ratusan).",
+    "hintLevel2": "Jika angka di ratusan, kalikan dengan 100. Contoh: pada 521, nilai angka 5 adalah 500.",
+    "explanation": "Karena angka 6 menempati tempat ratusan, nilainya adalah 600.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Nilai Tempat Bilangan Cacah sampai 1.000",
+    "prompt": "Bentuk panjang dari bilangan 754 adalah ....",
+    "options": [
+      "700 + 50 + 4",
+      "700 + 40 + 5",
+      "70 + 50 + 4",
+      "700 + 5 + 4"
+    ],
+    "correctAnswer": "700 + 50 + 4",
+    "hintLevel1": "Pecah bilangan menjadi ratusan + puluhan + satuan.",
+    "hintLevel2": "Contoh: bentuk panjang dari 328 adalah 300 + 20 + 8.",
+    "explanation": "Bilangan 754 terdiri dari 7 ratusan (700), 5 puluhan (50), dan 4 satuan (4), jadi 700 + 50 + 4.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Nilai Tempat Bilangan Cacah sampai 1.000",
+    "prompt": "3 ratusan + 0 puluhan + 9 satuan sama dengan ....",
+    "options": [
+      "390",
+      "309",
+      "39",
+      "903"
+    ],
+    "correctAnswer": "309",
+    "hintLevel1": "Susun angkanya sesuai urutan ratusan, puluhan, satuan.",
+    "hintLevel2": "Ratusan 3, puluhan 0, satuan 9. Contoh: 4 ratusan + 0 puluhan + 2 satuan = 402.",
+    "explanation": "300 + 0 + 9 menghasilkan bilangan 309.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Nilai Tempat Bilangan Cacah sampai 1.000",
+    "prompt": "Pada bilangan 517, angka yang menempati nilai tempat satuan adalah ....",
+    "options": [
+      "5",
+      "1",
+      "7",
+      "51"
+    ],
+    "correctAnswer": "7",
+    "hintLevel1": "Satuan adalah angka yang terletak paling kanan.",
+    "hintLevel2": "Contoh: pada bilangan 843, angka satuannya adalah 3.",
+    "explanation": "Pada bilangan 517, angka paling kanan adalah 7 sehingga menempati tempat satuan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Nilai Tempat Bilangan Cacah sampai 1.000",
+    "prompt": "Bilangan yang terbentuk dari 800 + 40 + 6 adalah ....",
+    "options": [
+      "864",
+      "486",
+      "648",
+      "846"
+    ],
+    "correctAnswer": "846",
+    "hintLevel1": "Ambil angka depan dari ratusan, puluhan, lalu satuan.",
+    "hintLevel2": "Contoh: 500 + 20 + 3 = 523.",
+    "explanation": "800 + 40 + 6 sama dengan 846.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Nilai Tempat Bilangan Cacah sampai 1.000",
+    "prompt": "Selisih nilai angka 5 dan angka 2 pada bilangan 520 adalah ....",
+    "options": [
+      "480",
+      "300",
+      "500",
+      "420"
+    ],
+    "correctAnswer": "480",
+    "hintLevel1": "Cari nilai masing-masing angka dulu, lalu kurangkan.",
+    "hintLevel2": "Angka 5 bernilai 500 dan angka 2 bernilai 20. Kurangkan 500 dengan 20.",
+    "explanation": "Nilai angka 5 adalah 500 dan nilai angka 2 adalah 20. Selisihnya 500 - 20 = 480.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Nilai Tempat Bilangan Cacah sampai 1.000",
+    "prompt": "Sebuah bilangan punya angka 9 di ratusan, 1 di puluhan, dan 5 di satuan. Bilangan itu adalah ....",
+    "options": [
+      "195",
+      "915",
+      "951",
+      "519"
+    ],
+    "correctAnswer": "915",
+    "hintLevel1": "Tulis urut: ratusan dulu, lalu puluhan, lalu satuan.",
+    "hintLevel2": "Contoh: 4 ratusan, 2 puluhan, 7 satuan ditulis 427.",
+    "explanation": "9 ratusan (900) + 1 puluhan (10) + 5 satuan (5) membentuk bilangan 915.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Nilai Tempat Bilangan Cacah sampai 1.000",
+    "prompt": "Jumlah nilai angka 4 dan angka 3 pada bilangan 473 adalah ....",
+    "options": [
+      "7",
+      "43",
+      "403",
+      "430"
+    ],
+    "correctAnswer": "403",
+    "hintLevel1": "Angka 4 di ratusan dan angka 3 di satuan.",
+    "hintLevel2": "Jumlahkan 400 dengan 3. Jangan terkecoh menjumlahkan 4 + 3 saja.",
+    "explanation": "Nilai angka 4 adalah 400 dan nilai angka 3 adalah 3. Jumlahnya 400 + 3 = 403.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Nilai Tempat Bilangan Cacah sampai 1.000",
+    "prompt": "Dari bilangan berikut, mana yang angka puluhannya paling besar?",
+    "options": [
+      "519",
+      "428",
+      "805",
+      "274"
+    ],
+    "correctAnswer": "274",
+    "hintLevel1": "Bandingkan angka yang ada di tengah setiap pilihan.",
+    "hintLevel2": "Puluhan pada 519 adalah 1, pada 428 adalah 2, pada 805 adalah 0, dan pada 274 adalah 7.",
+    "explanation": "Angka puluhan tertinggi adalah 7, yaitu pada bilangan 274.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Membandingkan dan Mengurutkan Bilangan Cacah sampai 1.000",
+    "prompt": "Tanda yang tepat untuk membandingkan 345 ... 354 adalah ....",
+    "options": [
+      "<",
+      ">",
+      "=",
+      "tidak sama"
+    ],
+    "correctAnswer": "<",
+    "hintLevel1": "Ratusannya sama (sama-sama 3). Sekarang bandingkan puluhannya.",
+    "hintLevel2": "Pada 345 puluhannya 4, sedangkan pada 354 puluhannya 5. Bilangan yang lebih kecil ada di kiri, pakai tanda '<'.",
+    "explanation": "Karena 4 puluhan lebih kecil dari 5 puluhan, maka 345 < 354.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Membandingkan dan Mengurutkan Bilangan Cacah sampai 1.000",
+    "prompt": "Manakah bilangan yang paling besar di bawah ini?",
+    "options": [
+      "678",
+      "687",
+      "599",
+      "609"
+    ],
+    "correctAnswer": "687",
+    "hintLevel1": "Bandingkan ratusan dulu, lalu puluhan jika ratusannya sama.",
+    "hintLevel2": "599 langsung gugur karena ratusannya 5. Tinggal bandingkan 678, 687, dan 609 pada angka puluhannya.",
+    "explanation": "Antara bilangan beratusan 6, angka puluhan terbesar adalah 8 pada 687.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Membandingkan dan Mengurutkan Bilangan Cacah sampai 1.000",
+    "prompt": "Urutan bilangan 425, 452, 419, 430 dari yang terkecil ke terbesar adalah ....",
+    "options": [
+      "452, 430, 425, 419",
+      "425, 419, 430, 452",
+      "419, 425, 430, 452",
+      "419, 430, 425, 452"
+    ],
+    "correctAnswer": "419, 425, 430, 452",
+    "hintLevel1": "Semua ratusannya 4, jadi urutkan berdasarkan angka puluhan: 1, 2, 3, 5.",
+    "hintLevel2": "Cari pilihan yang dimulai dari 419 lalu 425.",
+    "explanation": "Urutan puluhannya adalah 1 (419), 2 (425), 3 (430), dan 5 (452).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Membandingkan dan Mengurutkan Bilangan Cacah sampai 1.000",
+    "prompt": "Tanda perbandingan yang tepat untuk 801 ... 799 adalah ....",
+    "options": [
+      "<",
+      "=",
+      "sama dengan",
+      ">"
+    ],
+    "correctAnswer": ">",
+    "hintLevel1": "Lihat angka paling depan (ratusan) kedua bilangan.",
+    "hintLevel2": "Ratusan 8 lebih besar daripada ratusan 7. Tanda mulut terbuka mengarah ke bilangan yang lebih besar.",
+    "explanation": "Karena 8 ratusan lebih besar dari 7 ratusan, maka 801 > 799.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Membandingkan dan Mengurutkan Bilangan Cacah sampai 1.000",
+    "prompt": "Koleksi kelereng Dika 234 butir, Budi 243 butir, dan Rani 219 butir. Siapa yang kelerengnya paling sedikit?",
+    "options": [
+      "Rani",
+      "Dika",
+      "Budi",
+      "Dika dan Budi"
+    ],
+    "correctAnswer": "Rani",
+    "hintLevel1": "Cari bilangan terkecil di antara 234, 243, dan 219.",
+    "hintLevel2": "Semua punya ratusan 2. Bandingkan puluhannya: 3, 4, dan 1.",
+    "explanation": "Puluhan terkecil adalah 1 pada 219, jadi kelereng Rani paling sedikit.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Membandingkan dan Mengurutkan Bilangan Cacah sampai 1.000",
+    "prompt": "Bilangan yang terletak di antara 568 dan 570 adalah ....",
+    "options": [
+      "567",
+      "569",
+      "571",
+      "560"
+    ],
+    "correctAnswer": "569",
+    "hintLevel1": "Hitung satu langkah setelah 568.",
+    "hintLevel2": "568, ..., 570. Angka di tengah harus lebih besar dari 568 dan lebih kecil dari 570.",
+    "explanation": "Bilangan di antara 568 dan 570 adalah 569.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Membandingkan dan Mengurutkan Bilangan Cacah sampai 1.000",
+    "prompt": "Urutan bilangan 710, 695, 725, 680 dari yang terbesar ke terkecil adalah ....",
+    "options": [
+      "680, 695, 710, 725",
+      "725, 695, 710, 680",
+      "725, 710, 695, 680",
+      "710, 725, 695, 680"
+    ],
+    "correctAnswer": "725, 710, 695, 680",
+    "hintLevel1": "Mulai dari bilangan paling besar (ratusan 7), lalu turun ke ratusan 6.",
+    "hintLevel2": "Di antara 725 dan 710, yang lebih besar adalah 725. Di antara 695 dan 680, yang lebih besar adalah 695.",
+    "explanation": "Urutan dari terbesar ke terkecil adalah 725, 710, 695, 680.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Membandingkan dan Mengurutkan Bilangan Cacah sampai 1.000",
+    "prompt": "Dari kartu angka 3, 7, dan 1, bilangan tiga angka terbesar yang bisa dibuat adalah ....",
+    "options": [
+      "371",
+      "173",
+      "713",
+      "731"
+    ],
+    "correctAnswer": "731",
+    "hintLevel1": "Taruh angka paling besar di tempat ratusan.",
+    "hintLevel2": "Urutkan kartu dari terbesar ke terkecil: 7 di depan, lalu 3, lalu 1.",
+    "explanation": "Dengan menyusun angka terbesar ke terkecil, didapat bilangan 731.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Membandingkan dan Mengurutkan Bilangan Cacah sampai 1.000",
+    "prompt": "Dari pernyataan berikut, perbandingan mana yang BENAR?",
+    "options": [
+      "450 < 455",
+      "612 > 621",
+      "900 < 899",
+      "307 = 370"
+    ],
+    "correctAnswer": "450 < 455",
+    "hintLevel1": "Periksa setiap pilihan satu per satu dari ratusan, puluhan, lalu satuan.",
+    "hintLevel2": "Pada 450 dan 455, ratusan dan puluhannya sama, sedangkan satuan 0 lebih kecil dari 5.",
+    "explanation": "450 memang lebih kecil dari 455 (450 < 455). Pilihan lain semuanya keliru.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Membandingkan dan Mengurutkan Bilangan Cacah sampai 1.000",
+    "prompt": "Dari kartu angka 2, 5, dan 8, bilangan tiga angka terkecil yang bisa dibuat adalah ....",
+    "options": [
+      "285",
+      "258",
+      "528",
+      "852"
+    ],
+    "correctAnswer": "258",
+    "hintLevel1": "Untuk hasil terkecil, taruh angka terkecil di paling depan.",
+    "hintLevel2": "Urutkan kartu dari terkecil ke terbesar: 2, 5, lalu 8.",
+    "explanation": "Susunan dari angka terkecil ke terbesar membentuk bilangan 258.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Penjumlahan Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 34 + 25 adalah ....",
+    "options": [
+      "58",
+      "69",
+      "59",
+      "49"
+    ],
+    "correctAnswer": "59",
+    "hintLevel1": "Jumlahkan satuannya dulu, lalu puluhannya.",
+    "hintLevel2": "Satuannya: 4 + 5 = 9. Puluhannya: 30 + 20 = 50. Gabungkan keduanya.",
+    "explanation": "34 + 25 = (30 + 20) + (4 + 5) = 50 + 9 = 59.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Penjumlahan Bilangan Cacah sampai 100",
+    "prompt": "Farid punya 28 stiker. Ayah memberi 17 stiker lagi. Berapa jumlah stiker Farid sekarang?",
+    "options": [
+      "35",
+      "44",
+      "55",
+      "45"
+    ],
+    "correctAnswer": "45",
+    "hintLevel1": "Tambahkan 28 dengan 17. Hati-hati, 8 + 7 lebih dari 10!",
+    "hintLevel2": "8 + 7 = 15 (tulis 5, simpan 1 puluhan). Lalu 2 + 1 + 1 simpanan = 4.",
+    "explanation": "28 + 17 = 45. Jadi Farid memiliki 45 stiker.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Penjumlahan Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 46 + 38 adalah ....",
+    "options": [
+      "84",
+      "74",
+      "82",
+      "78"
+    ],
+    "correctAnswer": "84",
+    "hintLevel1": "Jumlahkan satuan 6 + 8 dulu, jangan lupa menyimpan 1 ke puluhan.",
+    "hintLevel2": "6 + 8 = 14 (tulis 4, simpan 1). Puluhannya: 4 + 3 + 1 = 8.",
+    "explanation": "46 + 38 = 84.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Penjumlahan Bilangan Cacah sampai 100",
+    "prompt": "Di keranjang ada 19 apel merah dan 26 apel hijau. Total apel di keranjang adalah ....",
+    "options": [
+      "35",
+      "45",
+      "44",
+      "55"
+    ],
+    "correctAnswer": "45",
+    "hintLevel1": "Jumlahkan 19 dan 26.",
+    "hintLevel2": "Supaya mudah, pinjam 1 dari 26 agar 19 menjadi 20. Lalu 20 + 25 = ....",
+    "explanation": "19 + 26 = 45. Jadi ada 45 apel di keranjang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Penjumlahan Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 53 + 29 adalah ....",
+    "options": [
+      "72",
+      "81",
+      "82",
+      "92"
+    ],
+    "correctAnswer": "82",
+    "hintLevel1": "Tambahkan 53 dengan 30, lalu kurangi 1 karena 29 dekat ke 30.",
+    "hintLevel2": "53 + 30 = 83. Karena tadi ditambah kelebihan 1, kurangi 1 dari 83.",
+    "explanation": "53 + 29 = 53 + 30 - 1 = 82.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Penjumlahan Bilangan Cacah sampai 100",
+    "prompt": "Pada rak atas ada 42 buku dan di rak bawah ada 50 buku. Berapa jumlah buku semuanya?",
+    "options": [
+      "82",
+      "90",
+      "94",
+      "92"
+    ],
+    "correctAnswer": "92",
+    "hintLevel1": "Menambah 50 cukup menambah angka puluhannya dengan 5.",
+    "hintLevel2": "4 puluhan + 5 puluhan = 9 puluhan, satuannya tetap 2.",
+    "explanation": "42 + 50 = 92 buku.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Penjumlahan Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 67 + 28 adalah ....",
+    "options": [
+      "95",
+      "85",
+      "94",
+      "96"
+    ],
+    "correctAnswer": "95",
+    "hintLevel1": "Hitung 7 + 8 dulu, lalu simpan 1 puluhan.",
+    "hintLevel2": "7 + 8 = 15 (tulis 5, simpan 1). Puluhan: 6 + 2 + 1 = 9.",
+    "explanation": "67 + 28 = 95.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Penjumlahan Bilangan Cacah sampai 100",
+    "prompt": "Kelas 3A terdiri dari 15 siswa laki-laki dan 18 siswa perempuan. Jumlah seluruh siswa kelas 3A adalah ....",
+    "options": [
+      "23",
+      "33",
+      "32",
+      "34"
+    ],
+    "correctAnswer": "33",
+    "hintLevel1": "Jumlahkan banyak siswa laki-laki dan perempuan.",
+    "hintLevel2": "15 + 15 = 30. Karena 18 lebih 3 dari 15, tambahkan 3 ke 30.",
+    "explanation": "15 + 18 = 33 siswa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Penjumlahan Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 39 + 47 adalah ....",
+    "options": [
+      "76",
+      "85",
+      "86",
+      "87"
+    ],
+    "correctAnswer": "86",
+    "hintLevel1": "9 + 7 = 16. Tulis 6, simpan 1 ke puluhan.",
+    "hintLevel2": "Puluhannya: 3 + 4 + 1 simpanan = 8.",
+    "explanation": "39 + 47 = 86.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Penjumlahan Bilangan Cacah sampai 100",
+    "prompt": "Dua karung beras kecil beratnya 35 kg dan 45 kg. Berat keduanya jika digabung adalah ....",
+    "options": [
+      "70 kg",
+      "75 kg",
+      "85 kg",
+      "80 kg"
+    ],
+    "correctAnswer": "80 kg",
+    "hintLevel1": "5 + 5 = 10, jangan lupa menyimpan 1 puluhan!",
+    "hintLevel2": "30 + 40 = 70, lalu ditambah 10 dari 5 + 5.",
+    "explanation": "35 + 45 = 80 kg.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Pengurangan Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 78 - 34 adalah ....",
+    "options": [
+      "44",
+      "42",
+      "34",
+      "54"
+    ],
+    "correctAnswer": "44",
+    "hintLevel1": "Kurangkan satuannya dulu, lalu puluhannya.",
+    "hintLevel2": "8 - 4 = 4, dan 70 - 30 = 40. Gabungkan keduanya.",
+    "explanation": "78 - 34 = (70 - 30) + (8 - 4) = 44.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Pengurangan Bilangan Cacah sampai 100",
+    "prompt": "Ibu membeli 52 telur. Sebanyak 18 telur dipakai membuat kue. Sisa telur Ibu adalah ....",
+    "options": [
+      "44",
+      "34",
+      "36",
+      "46"
+    ],
+    "correctAnswer": "34",
+    "hintLevel1": "Karena 2 tidak cukup dikurangi 8, pinjam 1 puluhan dari 5.",
+    "hintLevel2": "12 - 8 = 4. Puluhannya sisa 4, lalu 4 - 1 = 3.",
+    "explanation": "52 - 18 = 34 butir telur.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Pengurangan Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 65 - 29 adalah ....",
+    "options": [
+      "44",
+      "34",
+      "36",
+      "46"
+    ],
+    "correctAnswer": "36",
+    "hintLevel1": "Kurangkan 65 dengan 30 dulu, lalu tambahkan kembali 1.",
+    "hintLevel2": "65 - 30 = 35. Karena yang dikurangi hanya 29, tambah 1 ke 35.",
+    "explanation": "65 - 29 = 36.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Pengurangan Bilangan Cacah sampai 100",
+    "prompt": "Di sebuah bus ada 40 penumpang. Di halte, 16 penumpang turun. Berapa penumpang yang masih di dalam bus?",
+    "options": [
+      "26",
+      "34",
+      "36",
+      "24"
+    ],
+    "correctAnswer": "24",
+    "hintLevel1": "Hitung 40 - 16 dengan meminjam 1 puluhan dari 4.",
+    "hintLevel2": "10 - 6 = 4, lalu sisa 3 puluhan dikurangi 1 puluhan.",
+    "explanation": "40 - 16 = 24 penumpang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Pengurangan Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 91 - 47 adalah ....",
+    "options": [
+      "44",
+      "54",
+      "46",
+      "42"
+    ],
+    "correctAnswer": "44",
+    "hintLevel1": "Pinjam 1 puluhan dari 9 agar satuan menjadi 11.",
+    "hintLevel2": "11 - 7 = 4. Puluhan tersisa 8, lalu 8 - 4 = 4.",
+    "explanation": "91 - 47 = 44.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Pengurangan Bilangan Cacah sampai 100",
+    "prompt": "Paman memanen 83 buah mangga dan menjual 35 buah di pasar. Mangga Paman yang belum terjual ada ....",
+    "options": [
+      "52",
+      "48",
+      "58",
+      "42"
+    ],
+    "correctAnswer": "48",
+    "hintLevel1": "Kurangkan 83 dengan 35 dengan teknik meminjam.",
+    "hintLevel2": "13 - 5 = 8. Puluhannya sisa 7, lalu 7 - 3 = 4.",
+    "explanation": "83 - 35 = 48 buah mangga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Pengurangan Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 100 - 37 adalah ....",
+    "options": [
+      "73",
+      "67",
+      "63",
+      "53"
+    ],
+    "correctAnswer": "63",
+    "hintLevel1": "Dari 37 menuju 40 butuh 3. Dari 40 menuju 100 butuh 60.",
+    "hintLevel2": "Gabungkan 60 + 3 untuk mendapatkan hasil 100 - 37.",
+    "explanation": "100 - 37 = 63.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Pengurangan Bilangan Cacah sampai 100",
+    "prompt": "Selisih antara 74 dan 28 adalah ....",
+    "options": [
+      "54",
+      "44",
+      "56",
+      "46"
+    ],
+    "correctAnswer": "46",
+    "hintLevel1": "Selisih artinya bilangan besar dikurangi bilangan kecil.",
+    "hintLevel2": "Hitung 74 - 28: pinjam 1 puluhan sehingga 14 - 8 = 6, lalu 6 - 2 = 4.",
+    "explanation": "Selisih 74 dan 28 adalah 74 - 28 = 46.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Pengurangan Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 60 - 25 adalah ....",
+    "options": [
+      "35",
+      "45",
+      "30",
+      "25"
+    ],
+    "correctAnswer": "35",
+    "hintLevel1": "60 - 20 = 40. Lalu kurangkan lagi dengan 5.",
+    "hintLevel2": "Dari 40 mundur 5 langkah ke belakang.",
+    "explanation": "60 - 25 = 35.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Pengurangan Bilangan Cacah sampai 100",
+    "prompt": "Sebuah buku memiliki 86 halaman. Farid sudah membaca 49 halaman. Berapa halaman lagi yang belum dibaca?",
+    "options": [
+      "47",
+      "37",
+      "35",
+      "43"
+    ],
+    "correctAnswer": "37",
+    "hintLevel1": "Kurangkan 86 dengan 50 dulu, lalu tambah 1.",
+    "hintLevel2": "86 - 50 = 36. Karena yang dibaca 49 (kurang 1 dari 50), tambah 1.",
+    "explanation": "86 - 49 = 37 halaman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "F. Perkalian Bilangan Cacah sampai 100",
+    "prompt": "Bentuk perkalian dari penjumlahan berulang 6 + 6 + 6 + 6 adalah ....",
+    "options": [
+      "6 x 6",
+      "4 + 6",
+      "4 x 6",
+      "6 x 3"
+    ],
+    "correctAnswer": "4 x 6",
+    "hintLevel1": "Hitung ada berapa kali angka 6 dijumlahkan.",
+    "hintLevel2": "Bentuk perkaliannya: (banyak kelompok) x (isi tiap kelompok). Ada 4 buah angka 6.",
+    "explanation": "Ada 4 kali penjumlahan angka 6, sehingga ditulis 4 x 6 = 24.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "F. Perkalian Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 7 x 5 adalah ....",
+    "options": [
+      "30",
+      "40",
+      "25",
+      "35"
+    ],
+    "correctAnswer": "35",
+    "hintLevel1": "Hitung melompat 5 sebanyak 7 kali: 5, 10, 15, ....",
+    "hintLevel2": "6 x 5 = 30, tambahkan 5 satu kali lagi.",
+    "explanation": "7 x 5 = 5 + 5 + 5 + 5 + 5 + 5 + 5 = 35.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "F. Perkalian Bilangan Cacah sampai 100",
+    "prompt": "Ibu menaruh 8 kue di setiap piring. Jika ada 4 piring, berapa jumlah semua kue Ibu?",
+    "options": [
+      "32",
+      "24",
+      "28",
+      "36"
+    ],
+    "correctAnswer": "32",
+    "hintLevel1": "Kalikan banyak piring (4) dengan isi tiap piring (8).",
+    "hintLevel2": "4 x 8 sama dengan 8 + 8 + 8 + 8. Kamu juga bisa menghitung 16 + 16.",
+    "explanation": "4 x 8 = 32 kue.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "F. Perkalian Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 9 x 6 adalah ....",
+    "options": [
+      "45",
+      "54",
+      "56",
+      "63"
+    ],
+    "correctAnswer": "54",
+    "hintLevel1": "Gunakan trik perkalian 10: hitung 10 x 6 dulu, lalu kurangi 6.",
+    "hintLevel2": "10 x 6 = 60. Kurangkan 6 dari 60.",
+    "explanation": "9 x 6 = 60 - 6 = 54.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "F. Perkalian Bilangan Cacah sampai 100",
+    "prompt": "Sebuah kandang memiliki 6 ekor ayam. Setiap ayam punya 2 kaki. Berapa jumlah seluruh kaki ayam di kandang itu?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "correctAnswer": "12",
+    "hintLevel1": "Kalikan banyak ayam (6) dengan banyak kaki tiap ayam (2).",
+    "hintLevel2": "6 x 2 sama dengan 6 + 6.",
+    "explanation": "6 x 2 = 12 kaki ayam.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "F. Perkalian Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 8 x 8 adalah ....",
+    "options": [
+      "56",
+      "72",
+      "48",
+      "64"
+    ],
+    "correctAnswer": "64",
+    "hintLevel1": "Ingat 8 x 7 = 56. Tambahkan 8 lagi.",
+    "hintLevel2": "56 + 4 = 60, lalu tambah 4 lagi.",
+    "explanation": "8 x 8 = 64.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "F. Perkalian Bilangan Cacah sampai 100",
+    "prompt": "Dalam 1 kotak ada 12 pensil warna. Jika Sinta membeli 3 kotak, berapa jumlah pensil warna Sinta?",
+    "options": [
+      "36",
+      "24",
+      "32",
+      "48"
+    ],
+    "correctAnswer": "36",
+    "hintLevel1": "Pecah 12 menjadi 10 + 2, lalu masing-masing kalikan 3.",
+    "hintLevel2": "3 x 10 = 30 dan 3 x 2 = 6. Jumlahkan keduanya.",
+    "explanation": "3 x 12 = (3 x 10) + (3 x 2) = 30 + 6 = 36 pensil warna.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "F. Perkalian Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 9 x 9 adalah ....",
+    "options": [
+      "72",
+      "81",
+      "89",
+      "90"
+    ],
+    "correctAnswer": "81",
+    "hintLevel1": "Gunakan 10 x 9 = 90, lalu kurangi 9.",
+    "hintLevel2": "90 dikurangi 9 menghasilkan bilangan yang angka puluhannya 8.",
+    "explanation": "9 x 9 = 81.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "F. Perkalian Bilangan Cacah sampai 100",
+    "prompt": "Berapa hasil dari 15 x 4?",
+    "options": [
+      "45",
+      "50",
+      "60",
+      "64"
+    ],
+    "correctAnswer": "60",
+    "hintLevel1": "15 + 15 = 30. Karena dikali 4, jumlahkan 30 + 30.",
+    "hintLevel2": "Atau hitung (10 x 4) + (5 x 4) = 40 + 20.",
+    "explanation": "15 x 4 = 60.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "F. Perkalian Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 12 x 0 ditambah 7 adalah ....",
+    "options": [
+      "19",
+      "12",
+      "0",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "hintLevel1": "Ingat, setiap bilangan yang dikali 0 hasilnya selalu 0.",
+    "hintLevel2": "Hitung 12 x 0 dulu (= 0), baru tambahkan 7.",
+    "explanation": "12 x 0 = 0, lalu 0 + 7 = 7.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "G. Pembagian Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 24 : 4 adalah ....",
+    "options": [
+      "6",
+      "5",
+      "8",
+      "4"
+    ],
+    "correctAnswer": "6",
+    "hintLevel1": "Pikirkan: 4 dikali berapa yang hasilnya 24?",
+    "hintLevel2": "Kamu juga bisa mengurangi 24 dengan 4 berulang kali sampai habis (0).",
+    "explanation": "Karena 4 x 6 = 24, maka 24 : 4 = 6.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "G. Pembagian Bilangan Cacah sampai 100",
+    "prompt": "Farid punya 30 kelereng dan ingin membaginya sama rata ke dalam 5 kantong. Setiap kantong berisi ....",
+    "options": [
+      "5 kelereng",
+      "6 kelereng",
+      "7 kelereng",
+      "8 kelereng"
+    ],
+    "correctAnswer": "6 kelereng",
+    "hintLevel1": "Bagi 30 dengan 5.",
+    "hintLevel2": "Cari perkalian 5 yang hasilnya 30: 5 x ... = 30.",
+    "explanation": "30 : 5 = 6. Jadi setiap kantong berisi 6 kelereng.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "G. Pembagian Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 48 : 6 adalah ....",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "hintLevel1": "6 dikali berapa supaya menjadi 48?",
+    "hintLevel2": "Ingat 6 x 7 = 42. Tambah 6 satu kali lagi jadi 48.",
+    "explanation": "Karena 6 x 8 = 48, maka 48 : 6 = 8.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "G. Pembagian Bilangan Cacah sampai 100",
+    "prompt": "Ibu membuat 36 donat. Donat itu dimasukkan ke dalam kotak berisi 9 donat per kotak. Berapa kotak yang dibutuhkan?",
+    "options": [
+      "3 kotak",
+      "5 kotak",
+      "6 kotak",
+      "4 kotak"
+    ],
+    "correctAnswer": "4 kotak",
+    "hintLevel1": "Hitung 36 dibagi 9.",
+    "hintLevel2": "9 + 9 = 18, lalu 18 + 18 = 36. Ada berapa angka 9?",
+    "explanation": "36 : 9 = 4 kotak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "G. Pembagian Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 56 : 7 adalah ....",
+    "options": [
+      "8",
+      "7",
+      "9",
+      "6"
+    ],
+    "correctAnswer": "8",
+    "hintLevel1": "Ingat perkalian 7: tujuh kali berapa yang sama dengan 56?",
+    "hintLevel2": "7 x 7 = 49, lalu 49 + 7 = 56.",
+    "explanation": "56 : 7 = 8 karena 7 x 8 = 56.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "G. Pembagian Bilangan Cacah sampai 100",
+    "prompt": "Bentuk pembagian dari pengurangan berulang 20 - 5 - 5 - 5 - 5 = 0 adalah ....",
+    "options": [
+      "20 : 2 = 10",
+      "20 : 5 = 4",
+      "20 : 10 = 2",
+      "5 : 20 = 4"
+    ],
+    "correctAnswer": "20 : 5 = 4",
+    "hintLevel1": "Hitung ada berapa kali angka 5 dikurangkan dari 20.",
+    "hintLevel2": "Angka awal adalah 20, pengurangnya adalah 5, dan muncul sebanyak 4 kali.",
+    "explanation": "20 dikurangi 5 sebanyak 4 kali hingga 0 berarti 20 : 5 = 4.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "G. Pembagian Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 63 : 9 adalah ....",
+    "options": [
+      "6",
+      "8",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "7",
+    "hintLevel1": "Tanya dirimu: 9 x ... = 63?",
+    "hintLevel2": "6 + 3 = 9. Ingat 9 x 6 = 54, tambah 9 lagi.",
+    "explanation": "63 : 9 = 7.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "G. Pembagian Bilangan Cacah sampai 100",
+    "prompt": "Ada 42 siswa yang dibagi menjadi 6 kelompok sama banyak. Setiap kelompok berisi ... siswa.",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "hintLevel1": "Bagi jumlah siswa (42) dengan jumlah kelompok (6).",
+    "hintLevel2": "6 x 7 = 42.",
+    "explanation": "42 : 6 = 7 siswa per kelompok.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "G. Pembagian Bilangan Cacah sampai 100",
+    "prompt": "Hasil dari 72 : 8 adalah ....",
+    "options": [
+      "9",
+      "8",
+      "7",
+      "6"
+    ],
+    "correctAnswer": "9",
+    "hintLevel1": "Ingat 8 x 8 = 64. Tambah 8 lagi hasilnya 72.",
+    "hintLevel2": "8 kali 8 sudah 64, maka satu langkah di atasnya adalah 9.",
+    "explanation": "72 : 8 = 9 karena 8 x 9 = 72.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "G. Pembagian Bilangan Cacah sampai 100",
+    "prompt": "Pak Guru membagikan 45 buku gambar kepada 5 anak sama rata. Setiap anak menerima ....",
+    "options": [
+      "8 buku",
+      "9 buku",
+      "7 buku",
+      "10 buku"
+    ],
+    "correctAnswer": "9 buku",
+    "hintLevel1": "Hitung 45 dibagi 5.",
+    "hintLevel2": "5 x 10 = 50. Karena 45 kurang 5 dari 50, hasilnya pasti 1 kurang dari 10.",
+    "explanation": "45 : 5 = 9 buku gambar per anak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Matematika Berkaitan dengan Penjumlahan Bilangan Cacah",
+    "prompt": "Bilangan yang tepat untuk mengisi titik-titik pada 25 + ... = 60 adalah ....",
+    "options": [
+      "25",
+      "45",
+      "35",
+      "40"
+    ],
+    "correctAnswer": "35",
+    "hintLevel1": "Untuk mencari angka yang hilang pada penjumlahan, kurangkan hasil dengan angka yang diketahui.",
+    "hintLevel2": "Hitung 60 - 25. Contoh: jika 10 + ... = 30, maka 30 - 10 = 20.",
+    "explanation": "60 - 25 = 35. Cek kembali: 25 + 35 = 60.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Matematika Berkaitan dengan Penjumlahan Bilangan Cacah",
+    "prompt": "Bilangan yang tepat untuk mengisi ... + 18 = 50 adalah ....",
+    "options": [
+      "28",
+      "42",
+      "38",
+      "32"
+    ],
+    "correctAnswer": "32",
+    "hintLevel1": "Kurangkan 50 dengan 18.",
+    "hintLevel2": "50 - 20 = 30, lalu tambah 2 karena yang dikurangi 18.",
+    "explanation": "50 - 18 = 32. Jadi 32 + 18 = 50.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Matematika Berkaitan dengan Penjumlahan Bilangan Cacah",
+    "prompt": "Farid punya beberapa kelereng. Kakak memberi 14 kelereng lagi, sehingga kelerengnya menjadi 40. Berapa kelereng Farid mula-mula?",
+    "options": [
+      "26",
+      "24",
+      "36",
+      "54"
+    ],
+    "correctAnswer": "26",
+    "hintLevel1": "Tuliskan kalimat matematikanya dulu: ... + 14 = 40.",
+    "hintLevel2": "Untuk mencari bilangan awal, kurangkan 40 dengan 14.",
+    "explanation": "Kalimat matematika: □ + 14 = 40, maka □ = 40 - 14 = 26 kelereng.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Matematika Berkaitan dengan Penjumlahan Bilangan Cacah",
+    "prompt": "Tentukan nilai □ jika 37 + □ = 85.",
+    "options": [
+      "58",
+      "48",
+      "42",
+      "52"
+    ],
+    "correctAnswer": "48",
+    "hintLevel1": "Nilai □ dapat dicari dengan menghitung 85 - 37.",
+    "hintLevel2": "Pinjam 1 puluhan: 15 - 7 = 8, lalu 7 - 3 = 4.",
+    "explanation": "□ = 85 - 37 = 48. Cek: 37 + 48 = 85.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Matematika Berkaitan dengan Penjumlahan Bilangan Cacah",
+    "prompt": "Di sebuah kolam ada 29 ikan mas dan beberapa ikan koi. Total semua ikan ada 72 ekor. Berapa banyak ikan koi?",
+    "options": [
+      "53",
+      "41",
+      "43",
+      "47"
+    ],
+    "correctAnswer": "43",
+    "hintLevel1": "Buat kalimat matematika: 29 + □ = 72.",
+    "hintLevel2": "Hitung 72 - 29 dengan cara 72 - 30 + 1.",
+    "explanation": "Ikan koi = 72 - 29 = 43 ekor.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Matematika Berkaitan dengan Penjumlahan Bilangan Cacah",
+    "prompt": "Pasangan bilangan yang benar untuk mengisi □ + △ = 75 adalah ....",
+    "options": [
+      "40 dan 45",
+      "30 dan 35",
+      "50 dan 35",
+      "42 dan 33"
+    ],
+    "correctAnswer": "42 dan 33",
+    "hintLevel1": "Coba jumlahkan setiap pasangan dan cari yang tepat bernilai 75.",
+    "hintLevel2": "42 + 33 = (40 + 30) + (2 + 3).",
+    "explanation": "42 + 33 = 75, sedangkan pasangan lain hasilnya 85, 65, dan 85.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Matematika Berkaitan dengan Penjumlahan Bilangan Cacah",
+    "prompt": "Manakah kalimat matematika penjumlahan yang BENAR?",
+    "options": [
+      "46 + 24 = 70",
+      "35 + 19 = 52",
+      "28 + 37 = 64",
+      "52 + 18 = 60"
+    ],
+    "correctAnswer": "46 + 24 = 70",
+    "hintLevel1": "Hitung penjumlahan pada tiap pilihan dengan teliti.",
+    "hintLevel2": "Lihat satuannya dulu: 6 + 4 = 10, berakhiran 0.",
+    "explanation": "46 + 24 = 70 benar. Pilihan lain: 35+19=54, 28+37=65, 52+18=70.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Matematika Berkaitan dengan Penjumlahan Bilangan Cacah",
+    "prompt": "Rina menabung beberapa rupiah pada Senin dan Rp25.000 pada Selasa. Jika tabungannya menjadi Rp65.000, berapa yang ditabung pada Senin?",
+    "options": [
+      "Rp35.000",
+      "Rp40.000",
+      "Rp45.000",
+      "Rp50.000"
+    ],
+    "correctAnswer": "Rp40.000",
+    "hintLevel1": "Tuliskan: □ + 25.000 = 65.000.",
+    "hintLevel2": "Kurangkan 65 dengan 25, lalu tambahkan ribuannya.",
+    "explanation": "65.000 - 25.000 = Rp40.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Matematika Berkaitan dengan Penjumlahan Bilangan Cacah",
+    "prompt": "Nilai □ pada kalimat □ + 49 = 90 adalah ....",
+    "options": [
+      "51",
+      "49",
+      "41",
+      "39"
+    ],
+    "correctAnswer": "41",
+    "hintLevel1": "Cari selisih antara 90 dan 49.",
+    "hintLevel2": "90 - 50 = 40. Karena dikurangi 49 (lebih kecil 1), tambah 1 ke 40.",
+    "explanation": "□ = 90 - 49 = 41. Cek: 41 + 49 = 90.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Matematika Berkaitan dengan Penjumlahan Bilangan Cacah",
+    "prompt": "Jumlah dua bilangan adalah 100. Jika salah satu bilangannya 64, maka bilangan lainnya adalah ....",
+    "options": [
+      "46",
+      "34",
+      "44",
+      "36"
+    ],
+    "correctAnswer": "36",
+    "hintLevel1": "Kalimat matematikanya: 64 + □ = 100.",
+    "hintLevel2": "Dari 64 ke 70 butuh 6, dari 70 ke 100 butuh 30.",
+    "explanation": "100 - 64 = 36. Jadi bilangan lainnya adalah 36.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kalimat Matematika Berkaitan dengan Pengurangan Bilangan Cacah",
+    "prompt": "Bilangan yang tepat untuk mengisi 75 - ... = 40 adalah ....",
+    "options": [
+      "35",
+      "25",
+      "45",
+      "30"
+    ],
+    "correctAnswer": "35",
+    "hintLevel1": "Kurangkan bilangan awal (75) dengan hasilnya (40).",
+    "hintLevel2": "75 - 40 = .... Contoh: jika 20 - ... = 8, maka 20 - 8 = 12.",
+    "explanation": "75 - 40 = 35. Cek: 75 - 35 = 40.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kalimat Matematika Berkaitan dengan Pengurangan Bilangan Cacah",
+    "prompt": "Bilangan yang tepat untuk mengisi ... - 24 = 36 adalah ....",
+    "options": [
+      "12",
+      "60",
+      "50",
+      "62"
+    ],
+    "correctAnswer": "60",
+    "hintLevel1": "Jika angka di depan hilang pada pengurangan, justru JUMLAHKAN kedua angka yang ada!",
+    "hintLevel2": "Hitung 36 + 24. Contoh: ... - 5 = 10, maka 10 + 5 = 15.",
+    "explanation": "□ = 36 + 24 = 60. Cek: 60 - 24 = 36.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kalimat Matematika Berkaitan dengan Pengurangan Bilangan Cacah",
+    "prompt": "Budi punya sejumlah permen. Ia memberi 15 permen kepada adiknya dan sekarang tersisa 28 permen. Berapa permen Budi semula?",
+    "options": [
+      "13",
+      "33",
+      "43",
+      "53"
+    ],
+    "correctAnswer": "43",
+    "hintLevel1": "Kalimat matematikanya: □ - 15 = 28.",
+    "hintLevel2": "Untuk mencari jumlah awal, jumlahkan sisa permen dengan permen yang diberikan.",
+    "explanation": "□ = 28 + 15 = 43 permen.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kalimat Matematika Berkaitan dengan Pengurangan Bilangan Cacah",
+    "prompt": "Nilai □ pada kalimat matematika 90 - □ = 53 adalah ....",
+    "options": [
+      "47",
+      "43",
+      "33",
+      "37"
+    ],
+    "correctAnswer": "37",
+    "hintLevel1": "Kurangkan 90 dengan 53.",
+    "hintLevel2": "90 - 50 = 40, lalu kurangi 3 lagi.",
+    "explanation": "□ = 90 - 53 = 37. Cek: 90 - 37 = 53.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kalimat Matematika Berkaitan dengan Pengurangan Bilangan Cacah",
+    "prompt": "Di pohon ada 64 buah jambu. Setelah beberapa jambu dipetik, tersisa 39 buah. Berapa jambu yang dipetik?",
+    "options": [
+      "25",
+      "35",
+      "27",
+      "23"
+    ],
+    "correctAnswer": "25",
+    "hintLevel1": "Kalimat matematikanya: 64 - □ = 39.",
+    "hintLevel2": "Hitung 64 - 39. Boleh dihitung 64 - 40 + 1.",
+    "explanation": "Jambu yang dipetik = 64 - 39 = 25 buah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kalimat Matematika Berkaitan dengan Pengurangan Bilangan Cacah",
+    "prompt": "Tentukan nilai △ jika △ - 38 = 47.",
+    "options": [
+      "75",
+      "85",
+      "95",
+      "9"
+    ],
+    "correctAnswer": "85",
+    "hintLevel1": "Angka di depan tanda kurang adalah bilangan paling besar.",
+    "hintLevel2": "Jumlahkan 47 + 38.",
+    "explanation": "△ = 47 + 38 = 85. Cek: 85 - 38 = 47.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kalimat Matematika Berkaitan dengan Pengurangan Bilangan Cacah",
+    "prompt": "Pasangan bilangan yang tepat untuk □ - △ = 25 adalah ....",
+    "options": [
+      "60 dan 45",
+      "50 dan 30",
+      "72 dan 47",
+      "80 dan 45"
+    ],
+    "correctAnswer": "72 dan 47",
+    "hintLevel1": "Kurangkan angka pertama dengan angka kedua di setiap pilihan.",
+    "hintLevel2": "Cek 72 - 47: 72 - 40 = 32, lalu 32 - 7 = ....",
+    "explanation": "72 - 47 = 25 benar. Pilihan lain: 15, 20, dan 35.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kalimat Matematika Berkaitan dengan Pengurangan Bilangan Cacah",
+    "prompt": "Ayah membawa beberapa lembar kertas. Setelah dipakai mencetak 27 lembar, tersisa 43 lembar. Kalimat matematika yang tepat adalah ....",
+    "options": [
+      "43 - 27 = □",
+      "27 - □ = 43",
+      "43 - □ = 27",
+      "□ - 27 = 43"
+    ],
+    "correctAnswer": "□ - 27 = 43",
+    "hintLevel1": "Jumlah kertas awal belum diketahui, jadi gunakan kotak □ di depan.",
+    "hintLevel2": "Awalnya (□), dikurangi yang dipakai (27), sama dengan sisanya (43).",
+    "explanation": "Kalimat matematikanya adalah □ - 27 = 43 (yang hasilnya □ = 70).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kalimat Matematika Berkaitan dengan Pengurangan Bilangan Cacah",
+    "prompt": "Manakah kalimat matematika pengurangan yang BENAR?",
+    "options": [
+      "82 - 35 = 47",
+      "70 - 28 = 48",
+      "63 - 29 = 44",
+      "95 - 46 = 59"
+    ],
+    "correctAnswer": "82 - 35 = 47",
+    "hintLevel1": "Cek dengan penjumlahan balik: hasil + pengurang = bilangan awal.",
+    "hintLevel2": "Cek 47 + 35: 40 + 30 = 70, 7 + 5 = 12, total 82.",
+    "explanation": "82 - 35 = 47 benar. Pilihan lain: 70-28=42, 63-29=34, 95-46=49.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kalimat Matematika Berkaitan dengan Pengurangan Bilangan Cacah",
+    "prompt": "Nilai □ yang memenuhi □ - 19 = 61 adalah ....",
+    "options": [
+      "70",
+      "80",
+      "42",
+      "90"
+    ],
+    "correctAnswer": "80",
+    "hintLevel1": "Tambahkan 61 dan 19 untuk mendapatkan bilangan di depan.",
+    "hintLevel2": "1 + 9 = 10 (tulis 0, simpan 1). Puluhannya: 6 + 1 + 1 = 8.",
+    "explanation": "□ = 61 + 19 = 80. Cek: 80 - 19 = 61.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pengukuran Panjang dengan Satuan Baku",
+    "prompt": "Alat ukur yang paling tepat untuk mengukur panjang pensil adalah ....",
+    "options": [
+      "penggaris",
+      "timbangan",
+      "termometer",
+      "jam dinding"
+    ],
+    "correctAnswer": "penggaris",
+    "hintLevel1": "Pilih alat yang biasanya ada di kotak pensil dan memiliki angka sentimeter.",
+    "hintLevel2": "Timbangan mengukur berat, jam mengukur waktu, jadi untuk pensil kita pakai alat berangka cm.",
+    "explanation": "Penggaris adalah alat ukur panjang baku yang cocok untuk benda kecil seperti pensil.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pengukuran Panjang dengan Satuan Baku",
+    "prompt": "Satuan baku yang biasanya tertulis pada penggaris sekolah adalah ....",
+    "options": [
+      "kg",
+      "cm",
+      "liter",
+      "gram"
+    ],
+    "correctAnswer": "cm",
+    "hintLevel1": "Satuan panjang yang kecil disingkat dua huruf dan diawali huruf c.",
+    "hintLevel2": "kg dan gram adalah satuan berat, liter adalah satuan volume.",
+    "explanation": "Penggaris sekolah umumnya menggunakan satuan sentimeter (cm) dan milimeter (mm).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pengukuran Panjang dengan Satuan Baku",
+    "prompt": "Saat mengukur panjang buku dengan penggaris, ujung kiri buku sebaiknya diletakkan tepat pada angka ....",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "10"
+    ],
+    "correctAnswer": "0",
+    "hintLevel1": "Mulai mengukur selalu dari titik awal penggaris.",
+    "hintLevel2": "Titik awal sebelum angka 1 pada penggaris adalah angka nol.",
+    "explanation": "Pengukuran dimulai dari angka 0 agar hasil bacaan di ujung kanan tepat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pengukuran Panjang dengan Satuan Baku",
+    "prompt": "Farid mengukur panjang penghapus. Ujung kiri di angka 2 cm dan ujung kanan di angka 7 cm. Panjang penghapus itu adalah ....",
+    "options": [
+      "7 cm",
+      "9 cm",
+      "2 cm",
+      "5 cm"
+    ],
+    "correctAnswer": "5 cm",
+    "hintLevel1": "Karena tidak mulai dari 0, kurangkan angka ujung kanan dengan ujung kiri.",
+    "hintLevel2": "Hitung 7 - 2.",
+    "explanation": "Panjang penghapus = 7 cm - 2 cm = 5 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pengukuran Panjang dengan Satuan Baku",
+    "prompt": "Alat ukur panjang yang paling cocok digunakan tukang jahit untuk mengukur lingkar pinggang adalah ....",
+    "options": [
+      "meteran pita",
+      "penggaris kayu",
+      "timbangan duduk",
+      "gelas ukur"
+    ],
+    "correctAnswer": "meteran pita",
+    "hintLevel1": "Pilih meteran yang lentur sehingga bisa melingkari tubuh.",
+    "hintLevel2": "Penggaris kayu kaku, sedangkan meteran pita lentur dan panjang.",
+    "explanation": "Meteran pita lentur sehingga mudah digunakan untuk mengukur lingkar badan atau kain.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pengukuran Panjang dengan Satuan Baku",
+    "prompt": "Panjang sebatang pensil 14 cm dan panjang sebatang pulpen 16 cm. Benda mana yang lebih panjang dan berapa selisihnya?",
+    "options": [
+      "pensil, selisih 2 cm",
+      "pulpen, selisih 2 cm",
+      "pulpen, selisih 4 cm",
+      "pensil, selisih 3 cm"
+    ],
+    "correctAnswer": "pulpen, selisih 2 cm",
+    "hintLevel1": "Bandingkan angka 14 dan 16, lalu kurangkan yang besar dengan yang kecil.",
+    "hintLevel2": "16 lebih besar dari 14, dan 16 - 14 = 2.",
+    "explanation": "Pulpen (16 cm) lebih panjang dari pensil (14 cm) dengan selisih 2 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pengukuran Panjang dengan Satuan Baku",
+    "prompt": "Satuan panjang baku yang paling tepat untuk mengukur tinggi pintu rumah adalah ....",
+    "options": [
+      "milimeter (mm)",
+      "kilogram (kg)",
+      "meter (m)",
+      "gram (g)"
+    ],
+    "correctAnswer": "meter (m)",
+    "hintLevel1": "Pintu rumah jauh lebih panjang dari penggaris 30 cm.",
+    "hintLevel2": "Benda tinggi seperti pintu, pohon, atau ruang kelas biasanya diukur dengan meter (m).",
+    "explanation": "Tinggi pintu rumah biasanya sekitar 2 meter, sehingga satuan yang tepat adalah meter (m).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pengukuran Panjang dengan Satuan Baku",
+    "prompt": "Dua pita disambung menjadi satu. Pita merah panjangnya 35 cm dan pita biru 45 cm. Panjang seluruh pita adalah ....",
+    "options": [
+      "70 cm",
+      "75 cm",
+      "85 cm",
+      "80 cm"
+    ],
+    "correctAnswer": "80 cm",
+    "hintLevel1": "Jumlahkan panjang kedua pita tersebut.",
+    "hintLevel2": "35 + 45: (30 + 40) + (5 + 5).",
+    "explanation": "35 cm + 45 cm = 80 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pengukuran Panjang dengan Satuan Baku",
+    "prompt": "Manakah di antara pilihan berikut yang termasuk satuan baku untuk mengukur panjang?",
+    "options": [
+      "sentimeter",
+      "jengkal",
+      "hasta",
+      "langkah kaki"
+    ],
+    "correctAnswer": "sentimeter",
+    "hintLevel1": "Satuan baku hasilnya selalu sama meski diukur oleh orang berbeda.",
+    "hintLevel2": "Jengkal, hasta, dan langkah kaki berbeda-beda tiap orang (satuan tidak baku).",
+    "explanation": "Sentimeter (cm) adalah satuan baku karena ukurannya selalu tetap di mana pun.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pengukuran Panjang dengan Satuan Baku",
+    "prompt": "Sebuah tali panjangnya 90 cm. Ayah memotong tali itu sepanjang 35 cm. Sisa tali yang dimiliki Ayah adalah ....",
+    "options": [
+      "65 cm",
+      "55 cm",
+      "45 cm",
+      "50 cm"
+    ],
+    "correctAnswer": "55 cm",
+    "hintLevel1": "Jika dipotong, artinya panjang tali berkurang.",
+    "hintLevel2": "Hitung 90 - 35: kurangkan 30 dulu (60), lalu kurangi 5.",
+    "explanation": "90 cm - 35 cm = 55 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Hubungan Antarsatuan Baku Panjang",
+    "prompt": "1 meter (m) sama dengan ... sentimeter (cm).",
+    "options": [
+      "10 cm",
+      "50 cm",
+      "100 cm",
+      "1.000 cm"
+    ],
+    "correctAnswer": "100 cm",
+    "hintLevel1": "Satu meter kira-kira sama dengan tiga lebih penggaris 30 cm.",
+    "hintLevel2": "Kata 'senti' berarti seperseratus, jadi 1 m berisi 100 bagian cm.",
+    "explanation": "1 meter (m) = 100 sentimeter (cm).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Hubungan Antarsatuan Baku Panjang",
+    "prompt": "Panjang meja belajar 3 m. Panjang meja tersebut dalam sentimeter adalah ....",
+    "options": [
+      "30 cm",
+      "305 cm",
+      "3.000 cm",
+      "300 cm"
+    ],
+    "correctAnswer": "300 cm",
+    "hintLevel1": "Setiap 1 m sama dengan 100 cm.",
+    "hintLevel2": "Kalikan 3 dengan 100.",
+    "explanation": "3 m = 3 x 100 cm = 300 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Hubungan Antarsatuan Baku Panjang",
+    "prompt": "Tali pramuka panjangnya 500 cm. Jika diubah ke meter, panjangnya menjadi ....",
+    "options": [
+      "5 m",
+      "50 m",
+      "15 m",
+      "55 m"
+    ],
+    "correctAnswer": "5 m",
+    "hintLevel1": "Dari cm ke m, bagi dengan 100 (hilangkan dua angka nol).",
+    "hintLevel2": "500 : 100 = ....",
+    "explanation": "500 cm = 500 : 100 = 5 m.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Hubungan Antarsatuan Baku Panjang",
+    "prompt": "2 m + 40 cm sama dengan ... cm.",
+    "options": [
+      "42 cm",
+      "240 cm",
+      "60 cm",
+      "204 cm"
+    ],
+    "correctAnswer": "240 cm",
+    "hintLevel1": "Ubah 2 m ke cm terlebih dahulu, baru tambahkan 40 cm.",
+    "hintLevel2": "2 m = 200 cm. Sekarang hitung 200 + 40.",
+    "explanation": "2 m + 40 cm = 200 cm + 40 cm = 240 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Hubungan Antarsatuan Baku Panjang",
+    "prompt": "Tinggi badan Dika adalah 135 cm. Tinggi badan Dika dapat ditulis sebagai ....",
+    "options": [
+      "13 m 5 cm",
+      "1 m 5 cm",
+      "1 m 35 cm",
+      "10 m 35 cm"
+    ],
+    "correctAnswer": "1 m 35 cm",
+    "hintLevel1": "Pisahkan ratusannya (100 cm = 1 m) dari sisa cm.",
+    "hintLevel2": "135 cm = 100 cm + 35 cm.",
+    "explanation": "135 cm = 100 cm + 35 cm = 1 m 35 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Hubungan Antarsatuan Baku Panjang",
+    "prompt": "1 sentimeter (cm) sama dengan ... milimeter (mm).",
+    "options": [
+      "100 mm",
+      "1 mm",
+      "5 mm",
+      "10 mm"
+    ],
+    "correctAnswer": "10 mm",
+    "hintLevel1": "Lihat garis-garis kecil di antara angka 0 dan angka 1 pada penggaris.",
+    "hintLevel2": "Ada 10 garis kecil dalam 1 sentimeter.",
+    "explanation": "1 cm = 10 mm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Hubungan Antarsatuan Baku Panjang",
+    "prompt": "Panjang sebuah paku adalah 4 cm. Panjang paku dalam milimeter (mm) adalah ....",
+    "options": [
+      "40 mm",
+      "400 mm",
+      "14 mm",
+      "4 mm"
+    ],
+    "correctAnswer": "40 mm",
+    "hintLevel1": "Dari cm ke mm, kalikan dengan 10.",
+    "hintLevel2": "4 x 10 = ....",
+    "explanation": "4 cm = 4 x 10 mm = 40 mm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Hubungan Antarsatuan Baku Panjang",
+    "prompt": "Panjang selang air 3 m 25 cm. Jika diubah seluruhnya ke sentimeter menjadi ....",
+    "options": [
+      "55 cm",
+      "325 cm",
+      "352 cm",
+      "3025 cm"
+    ],
+    "correctAnswer": "325 cm",
+    "hintLevel1": "Ubah 3 m menjadi 300 cm, lalu tambahkan 25 cm.",
+    "hintLevel2": "300 + 25 = ....",
+    "explanation": "3 m 25 cm = 300 cm + 25 cm = 325 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Hubungan Antarsatuan Baku Panjang",
+    "prompt": "Mana ukuran yang paling panjang di antara pilihan berikut?",
+    "options": [
+      "180 cm",
+      "1 m 90 cm",
+      "2 m 10 cm",
+      "205 cm"
+    ],
+    "correctAnswer": "2 m 10 cm",
+    "hintLevel1": "Ubah semuanya ke satuan cm agar mudah dibandingkan.",
+    "hintLevel2": "1 m 90 cm = 190 cm, dan 2 m 10 cm = 210 cm.",
+    "explanation": "2 m 10 cm = 210 cm, yang lebih panjang dari 205 cm, 190 cm, dan 180 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Hubungan Antarsatuan Baku Panjang",
+    "prompt": "Ibu membeli kain 4 m, lalu dipakai membuat baju sepanjang 150 cm. Sisa kain Ibu adalah ....",
+    "options": [
+      "350 cm",
+      "150 cm",
+      "200 cm",
+      "250 cm"
+    ],
+    "correctAnswer": "250 cm",
+    "hintLevel1": "Ubah 4 m ke cm dulu agar satuannya sama.",
+    "hintLevel2": "4 m = 400 cm. Sekarang hitung 400 - 150.",
+    "explanation": "400 cm - 150 cm = 250 cm (atau 2 m 50 cm).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Pengukuran Berat dengan Satuan Baku",
+    "prompt": "Alat yang digunakan untuk mengukur berat badan siswa di sekolah adalah ....",
+    "options": [
+      "timbangan badan",
+      "penggaris",
+      "meteran gulung",
+      "jam tangan"
+    ],
+    "correctAnswer": "timbangan badan",
+    "hintLevel1": "Alat ini diinjak saat mengukur berat tubuh.",
+    "hintLevel2": "Penggaris untuk panjang, sedangkan berat badan diukur memakai timbangan badan.",
+    "explanation": "Timbangan badan adalah alat ukur berat baku untuk mengetahui berat tubuh.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Pengukuran Berat dengan Satuan Baku",
+    "prompt": "Satuan baku untuk mengukur berat sekarung beras di toko adalah ....",
+    "options": [
+      "meter (m)",
+      "kilogram (kg)",
+      "sentimeter (cm)",
+      "menit"
+    ],
+    "correctAnswer": "kilogram (kg)",
+    "hintLevel1": "Kita sering mendengar Ibu berkata membeli beras 5 ... di warung.",
+    "hintLevel2": "Meter dan sentimeter adalah satuan panjang, bukan berat.",
+    "explanation": "Berat beras biasanya dinyatakan dalam satuan kilogram (kg).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Pengukuran Berat dengan Satuan Baku",
+    "prompt": "Ibu menggunakan timbangan kue untuk menimbang 250 gram gula. Timbangan yang cocok untuk bahan ringan di dapur adalah ....",
+    "options": [
+      "timbangan jembatan",
+      "meteran pita",
+      "timbangan dapur digital",
+      "stopwatch"
+    ],
+    "correctAnswer": "timbangan dapur digital",
+    "hintLevel1": "Pilih timbangan berukuran kecil yang bisa menimbang dalam gram.",
+    "hintLevel2": "Timbangan jembatan untuk truk besar, bukan untuk gula kue.",
+    "explanation": "Timbangan dapur digital (atau timbangan kue) akurat untuk menimbang bahan ringan dalam satuan gram.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Pengukuran Berat dengan Satuan Baku",
+    "prompt": "Berat sebuah semangka 3 kg dan berat sebuah melon 2 kg. Berapa berat kedua buah tersebut jika ditimbang bersama?",
+    "options": [
+      "1 kg",
+      "6 kg",
+      "4 kg",
+      "5 kg"
+    ],
+    "correctAnswer": "5 kg",
+    "hintLevel1": "Jumlahkan berat semangka dan berat melon.",
+    "hintLevel2": "3 + 2 = ....",
+    "explanation": "3 kg + 2 kg = 5 kg.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Pengukuran Berat dengan Satuan Baku",
+    "prompt": "Sebuah bungkus garam tertulis 500 gram. Jika Ibu membeli 2 bungkus garam, berapa berat seluruhnya?",
+    "options": [
+      "1.000 gram",
+      "700 gram",
+      "502 gram",
+      "250 gram"
+    ],
+    "correctAnswer": "1.000 gram",
+    "hintLevel1": "Tambahkan 500 gram dengan 500 gram.",
+    "hintLevel2": "500 + 500 = ....",
+    "explanation": "500 gram + 500 gram = 1.000 gram (sama dengan 1 kg).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Pengukuran Berat dengan Satuan Baku",
+    "prompt": "Berat tas sekolah Budi 4 kg. Berat tas sekolah Siti 3 kg. Pernyataan yang benar adalah ....",
+    "options": [
+      "Tas Siti lebih berat dari tas Budi",
+      "Tas Budi lebih berat dari tas Siti",
+      "Berat kedua tas sama",
+      "Tas Budi 2 kg lebih berat"
+    ],
+    "correctAnswer": "Tas Budi lebih berat dari tas Siti",
+    "hintLevel1": "Bandingkan 4 kg dan 3 kg.",
+    "hintLevel2": "4 lebih besar dari 3 dengan selisih 1 kg.",
+    "explanation": "Karena 4 kg > 3 kg, maka tas Budi lebih berat 1 kg dari tas Siti.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Pengukuran Berat dengan Satuan Baku",
+    "prompt": "Di pasar, Bibi membeli 2 kg ayam, 1 kg wortel, dan 3 kg kentang. Total berat belanjaan Bibi adalah ....",
+    "options": [
+      "4 kg",
+      "5 kg",
+      "6 kg",
+      "7 kg"
+    ],
+    "correctAnswer": "6 kg",
+    "hintLevel1": "Jumlahkan ketiga angka berat belanjaan Bibi.",
+    "hintLevel2": "2 + 1 + 3 = ....",
+    "explanation": "2 kg + 1 kg + 3 kg = 6 kg.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Pengukuran Berat dengan Satuan Baku",
+    "prompt": "Ayah membeli 8 kg jeruk. Sebanyak 3 kg diberikan kepada paman. Sisa jeruk Ayah sekarang beratnya ....",
+    "options": [
+      "11 kg",
+      "4 kg",
+      "6 kg",
+      "5 kg"
+    ],
+    "correctAnswer": "5 kg",
+    "hintLevel1": "Jika diberikan kepada orang lain, jumlah jeruk berkurang.",
+    "hintLevel2": "8 - 3 = ....",
+    "explanation": "8 kg - 3 kg = 5 kg.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Pengukuran Berat dengan Satuan Baku",
+    "prompt": "Berat 1 buah apel kira-kira paling cocok diukur dengan satuan ....",
+    "options": [
+      "gram (g)",
+      "kilometer (km)",
+      "liter (L)",
+      "meter (m)"
+    ],
+    "correctAnswer": "gram (g)",
+    "hintLevel1": "Satu buah apel cukup ringan sehingga di bawah 1 kg.",
+    "hintLevel2": "Satuan berat yang lebih kecil dari kilogram adalah gram.",
+    "explanation": "Satu buah apel beratnya sekitar 150-200 gram, jadi paling tepat memakai gram (g).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Pengukuran Berat dengan Satuan Baku",
+    "prompt": "Tiga bungkus tepung memiliki berat sama. Jika jumlah berat ketiganya 6 kg, maka berat 1 bungkus tepung adalah ....",
+    "options": [
+      "3 kg",
+      "2 kg",
+      "4 kg",
+      "1 kg"
+    ],
+    "correctAnswer": "2 kg",
+    "hintLevel1": "Bagi total berat (6 kg) dengan banyak bungkus (3).",
+    "hintLevel2": "3 dikali berapa yang hasilnya 6?",
+    "explanation": "6 kg : 3 = 2 kg per bungkus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Antarsatuan Baku Berat",
+    "prompt": "1 kilogram (kg) sama dengan ... gram (g).",
+    "options": [
+      "10 g",
+      "100 g",
+      "1.000 g",
+      "500 g"
+    ],
+    "correctAnswer": "1.000 g",
+    "hintLevel1": "Kata 'kilo' berarti seribu.",
+    "hintLevel2": "Sama seperti 1 kilometer = 1.000 meter.",
+    "explanation": "1 kg = 1.000 gram.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Antarsatuan Baku Berat",
+    "prompt": "Berat 4 kg gula pasir sama dengan ... gram.",
+    "options": [
+      "40 g",
+      "400 g",
+      "1.400 g",
+      "4.000 g"
+    ],
+    "correctAnswer": "4.000 g",
+    "hintLevel1": "Kalikan 4 dengan 1.000.",
+    "hintLevel2": "Karena 1 kg = 1.000 g, maka 4 kg = 4 x 1.000 g.",
+    "explanation": "4 kg = 4 x 1.000 g = 4.000 g.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Antarsatuan Baku Berat",
+    "prompt": "Sebuah karung berisi 3.000 gram tepung. Berat tepung itu dalam kilogram adalah ....",
+    "options": [
+      "3 kg",
+      "30 kg",
+      "300 kg",
+      "3000 kg"
+    ],
+    "correctAnswer": "3 kg",
+    "hintLevel1": "Dari gram ke kg, bagi dengan 1.000 (hapus tiga nol).",
+    "hintLevel2": "3.000 : 1.000 = ....",
+    "explanation": "3.000 g = 3.000 : 1.000 = 3 kg.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Antarsatuan Baku Berat",
+    "prompt": "2 kg + 350 gram sama dengan ... gram.",
+    "options": [
+      "550 g",
+      "2.350 g",
+      "2.035 g",
+      "352 g"
+    ],
+    "correctAnswer": "2.350 g",
+    "hintLevel1": "Ubah 2 kg menjadi gram dulu (2.000 g).",
+    "hintLevel2": "Jumlahkan 2.000 g + 350 g.",
+    "explanation": "2 kg + 350 g = 2.000 g + 350 g = 2.350 g.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Antarsatuan Baku Berat",
+    "prompt": "Ibu membeli 1.500 gram daging sapi. Berat itu sama dengan ....",
+    "options": [
+      "15 kg",
+      "1 kg 50 g",
+      "1 kg 500 g",
+      "10 kg 500 g"
+    ],
+    "correctAnswer": "1 kg 500 g",
+    "hintLevel1": "Pisahkan ribuan (1.000 g = 1 kg) dari sisanya.",
+    "hintLevel2": "1.500 g = 1.000 g + 500 g.",
+    "explanation": "1.500 g = 1 kg 500 g.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Antarsatuan Baku Berat",
+    "prompt": "Manakah yang paling berat di antara berat benda berikut?",
+    "options": [
+      "1.200 g",
+      "1 kg 800 g",
+      "2.100 g",
+      "2 kg 300 g"
+    ],
+    "correctAnswer": "2 kg 300 g",
+    "hintLevel1": "Ubah semua pilihan menjadi gram.",
+    "hintLevel2": "1 kg 800 g = 1.800 g, dan 2 kg 300 g = 2.300 g.",
+    "explanation": "2 kg 300 g = 2.300 g adalah yang paling berat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Antarsatuan Baku Berat",
+    "prompt": "Kakak memiliki 2 kg telur. Sebanyak 500 gram telur dimasak. Sisa telur Kakak adalah ....",
+    "options": [
+      "1.500 g",
+      "500 g",
+      "2.500 g",
+      "1.000 g"
+    ],
+    "correctAnswer": "1.500 g",
+    "hintLevel1": "Ubah 2 kg ke gram dulu agar satuannya sama.",
+    "hintLevel2": "2.000 g - 500 g = ....",
+    "explanation": "2.000 g - 500 g = 1.500 g (atau 1 kg 500 g).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Antarsatuan Baku Berat",
+    "prompt": "1 kg sama dengan berapa bungkus mentega seberat 250 gram?",
+    "options": [
+      "2 bungkus",
+      "4 bungkus",
+      "3 bungkus",
+      "5 bungkus"
+    ],
+    "correctAnswer": "4 bungkus",
+    "hintLevel1": "Tambahkan 250 berulang kali sampai mencapai 1.000 gram.",
+    "hintLevel2": "250 + 250 = 500. Lalu 500 + 500 = 1.000.",
+    "explanation": "4 x 250 g = 1.000 g = 1 kg. Jadi butuh 4 bungkus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Antarsatuan Baku Berat",
+    "prompt": "Tanda perbandingan yang tepat untuk 1 kg 400 g ... 1.400 g adalah ....",
+    "options": [
+      ">",
+      "<",
+      "=",
+      "tidak sama"
+    ],
+    "correctAnswer": "=",
+    "hintLevel1": "Ubah 1 kg 400 g menjadi gram.",
+    "hintLevel2": "1.000 + 400 = 1.400 g. Bandingkan dengan sebelah kanan!",
+    "explanation": "1 kg 400 g tepat sama dengan 1.400 g, jadi tandanya '='.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Antarsatuan Baku Berat",
+    "prompt": "Berat seekor kucing 3 kg 200 g. Jika ditambah berat keranjangnya 800 g, berapa berat seluruhnya?",
+    "options": [
+      "3 kg",
+      "3.800 g",
+      "4.200 g",
+      "4 kg"
+    ],
+    "correctAnswer": "4 kg",
+    "hintLevel1": "Ubah semua ke gram: 3.200 g + 800 g.",
+    "hintLevel2": "200 + 800 = 1.000 g (1 kg). Tambahkan ke 3 kg.",
+    "explanation": "3.200 g + 800 g = 4.000 g = 4 kg.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sisi Pada Bangun Datar",
+    "prompt": "Bangun datar segitiga memiliki ... sisi.",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "hintLevel1": "Lihat namanya: segi-tiga.",
+    "hintLevel2": "Sisi adalah garis lurus yang membatasi bangun datar.",
+    "explanation": "Segitiga dibatasi oleh 3 ruas garis lurus, jadi memiliki 3 sisi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sisi Pada Bangun Datar",
+    "prompt": "Persegi memiliki 4 sisi yang ....",
+    "options": [
+      "semuanya berbeda panjang",
+      "semuanya sama panjang",
+      "hanya 2 yang sama",
+      "melengkung"
+    ],
+    "correctAnswer": "semuanya sama panjang",
+    "hintLevel1": "Bayangkan bentuk papan catur atau ubin lantai berbentuk persegi.",
+    "hintLevel2": "Berbeda dengan persegi panjang, semua sisi persegi ukurannya persis sama.",
+    "explanation": "Ciri utama persegi adalah memiliki 4 sisi lurus yang sama panjang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sisi Pada Bangun Datar",
+    "prompt": "Bangun datar yang memiliki 4 sisi dengan sisi-sisi berhadapan sama panjang adalah ....",
+    "options": [
+      "segitiga",
+      "lingkaran",
+      "persegi panjang",
+      "segilima"
+    ],
+    "correctAnswer": "persegi panjang",
+    "hintLevel1": "Bayangkan bentuk pintu atau papan tulis di kelas.",
+    "hintLevel2": "Sisi atas dan bawah sama panjang; sisi kiri dan kanan sama panjang.",
+    "explanation": "Persegi panjang memiliki 4 sisi, di mana sepasang sisi yang berhadapan sama panjang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sisi Pada Bangun Datar",
+    "prompt": "Segilima (pentagon) adalah bangun datar yang memiliki banyak sisi sebanyak ....",
+    "options": [
+      "3 sisi",
+      "4 sisi",
+      "6 sisi",
+      "5 sisi"
+    ],
+    "correctAnswer": "5 sisi",
+    "hintLevel1": "Perhatikan angka pada kata 'segi-lima'.",
+    "hintLevel2": "Segitiga punya 3 sisi, segiempat punya 4 sisi, maka segilima punya ....",
+    "explanation": "Segilima memiliki tepat 5 sisi lurus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sisi Pada Bangun Datar",
+    "prompt": "Rambu lalu lintas 'STOP' sering berbentuk segienam. Banyak sisinya adalah ....",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "hintLevel1": "Kata 'segienam' menunjukkan jumlah sisinya.",
+    "hintLevel2": "Hitung jumlah sisi bangun yang namanya segienam.",
+    "explanation": "Segienam (heksagon) memiliki 6 sisi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sisi Pada Bangun Datar",
+    "prompt": "Berapa banyak sisi lurus yang dimiliki oleh sebuah lingkaran?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "4"
+    ],
+    "correctAnswer": "0",
+    "hintLevel1": "Perhatikan tepi sebuah koin atau roda sepeda.",
+    "hintLevel2": "Lingkaran dibatasi oleh 1 sisi lengkung, tidak punya garis lurus.",
+    "explanation": "Lingkaran memiliki 0 sisi lurus karena bentuk tepinya melengkung tertutup.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sisi Pada Bangun Datar",
+    "prompt": "Sebuah segitiga sama sisi memiliki panjang setiap sisinya 6 cm. Berapa jumlah panjang ketiga sisinya?",
+    "options": [
+      "12 cm",
+      "16 cm",
+      "18 cm",
+      "24 cm"
+    ],
+    "correctAnswer": "18 cm",
+    "hintLevel1": "Segitiga sama sisi punya 3 sisi yang semuanya 6 cm.",
+    "hintLevel2": "Hitung 6 + 6 + 6.",
+    "explanation": "Jumlah panjang ketiga sisinya adalah 3 x 6 cm = 18 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sisi Pada Bangun Datar",
+    "prompt": "Manakah benda berikut yang permukaannya berbentuk persegi panjang?",
+    "options": [
+      "uang koin Rp500",
+      "potongan pizza",
+      "dadu",
+      "papan tulis kelas"
+    ],
+    "correctAnswer": "papan tulis kelas",
+    "hintLevel1": "Pilih benda yang punya 2 sisi panjang dan 2 sisi pendek.",
+    "hintLevel2": "Koin berbentuk lingkaran, potongan pizza seperti segitiga, sisi dadu berbentuk persegi.",
+    "explanation": "Papan tulis kelas umumnya berbentuk persegi panjang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sisi Pada Bangun Datar",
+    "prompt": "Sebuah persegi memiliki sisi 5 cm. Jumlah panjang keempat sisinya adalah ....",
+    "options": [
+      "20 cm",
+      "10 cm",
+      "15 cm",
+      "25 cm"
+    ],
+    "correctAnswer": "20 cm",
+    "hintLevel1": "Ada 4 sisi yang masing-masing panjangnya 5 cm.",
+    "hintLevel2": "Hitung 5 + 5 + 5 + 5 atau 4 x 5.",
+    "explanation": "4 x 5 cm = 20 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sisi Pada Bangun Datar",
+    "prompt": "Bangun datar trapesium termasuk kelompok bangun ....",
+    "options": [
+      "segitiga",
+      "segiempat",
+      "segilima",
+      "lingkaran"
+    ],
+    "correctAnswer": "segiempat",
+    "hintLevel1": "Hitung jumlah sisi pada trapesium (atas, bawah, miring kiri, miring kanan).",
+    "hintLevel2": "Trapesium memiliki 4 sisi.",
+    "explanation": "Karena memiliki 4 sisi, trapesium termasuk bangun segiempat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Sudut Pada Bidang Datar",
+    "prompt": "Sudut yang besarnya tepat seperti pojok buku tulis atau pojok penggaris segitiga siku-siku disebut ....",
+    "options": [
+      "sudut lancip",
+      "sudut tumpul",
+      "sudut siku-siku",
+      "sudut lurus"
+    ],
+    "correctAnswer": "sudut siku-siku",
+    "hintLevel1": "Bentuknya tegak seperti huruf L.",
+    "hintLevel2": "Sudut ini besarnya tepat 90 derajat.",
+    "explanation": "Sudut seperti huruf L atau pojok buku tulis disebut sudut siku-siku.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Sudut Pada Bidang Datar",
+    "prompt": "Sudut yang lebih kecil daripada sudut siku-siku disebut ....",
+    "options": [
+      "sudut tumpul",
+      "sudut siku-siku",
+      "sudut lurus",
+      "sudut lancip"
+    ],
+    "correctAnswer": "sudut lancip",
+    "hintLevel1": "Ujungnya terlihat tajam dan sempit seperti ujung pensil.",
+    "hintLevel2": "Sesuatu yang tajam disebut lancip.",
+    "explanation": "Sudut yang bukaannya lebih kecil dari sudut siku-siku disebut sudut lancip.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Sudut Pada Bidang Datar",
+    "prompt": "Sudut yang bukaannya lebih lebar daripada sudut siku-siku disebut ....",
+    "options": [
+      "sudut tumpul",
+      "sudut lancip",
+      "sudut siku-siku",
+      "sudut sempit"
+    ],
+    "correctAnswer": "sudut tumpul",
+    "hintLevel1": "Lawan kata dari lancip adalah ....",
+    "hintLevel2": "Sudut ini lebih terbuka dari huruf L.",
+    "explanation": "Sudut yang lebih besar dari sudut siku-siku disebut sudut tumpul.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Sudut Pada Bidang Datar",
+    "prompt": "Persegi memiliki ... sudut siku-siku.",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "hintLevel1": "Hitung jumlah pojok pada sebuah persegi.",
+    "hintLevel2": "Setiap pojok persegi berbentuk tegak seperti huruf L.",
+    "explanation": "Persegi memiliki 4 pojok, dan keempatnya adalah sudut siku-siku.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Sudut Pada Bidang Datar",
+    "prompt": "Saat jam dinding menunjukkan pukul 03.00, jarum pendek dan jarum panjang membentuk sudut ....",
+    "options": [
+      "lancip",
+      "tumpul",
+      "siku-siku",
+      "lurus"
+    ],
+    "correctAnswer": "siku-siku",
+    "hintLevel1": "Jarum panjang menunjuk angka 12 dan jarum pendek menunjuk angka 3.",
+    "hintLevel2": "Bayangkan bentuknya: persis seperti huruf L!",
+    "explanation": "Pada pukul 03.00, kedua jarum jam membentuk sudut siku-siku.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Sudut Pada Bidang Datar",
+    "prompt": "Saat jam dinding menunjukkan pukul 01.00, kedua jarum jam membentuk sudut ....",
+    "options": [
+      "siku-siku",
+      "tumpul",
+      "lurus",
+      "lancip"
+    ],
+    "correctAnswer": "lancip",
+    "hintLevel1": "Bandingkan bukaan pukul 01.00 dengan bukaan pukul 03.00 (siku-siku).",
+    "hintLevel2": "Bukaan antara angka 12 dan 1 lebih kecil dari 12 ke 3.",
+    "explanation": "Sudut pada pukul 01.00 lebih kecil dari sudut siku-siku, jadi disebut sudut lancip.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Sudut Pada Bidang Datar",
+    "prompt": "Saat jam dinding menunjukkan pukul 04.00, kedua jarum jam membentuk sudut ....",
+    "options": [
+      "tumpul",
+      "lancip",
+      "siku-siku",
+      "nihil"
+    ],
+    "correctAnswer": "tumpul",
+    "hintLevel1": "Bandingkan dengan pukul 03.00 yang merupakan sudut siku-siku.",
+    "hintLevel2": "Angka 4 melewati angka 3, sehingga bukaannya lebih lebar dari siku-siku.",
+    "explanation": "Pada pukul 04.00, sudutnya lebih lebar dari siku-siku, sehingga disebut sudut tumpul.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Sudut Pada Bidang Datar",
+    "prompt": "Titik pertemuan dua garis lurus yang membentuk sudut disebut ....",
+    "options": [
+      "sisi",
+      "titik sudut",
+      "garis sejajar",
+      "diagonal"
+    ],
+    "correctAnswer": "titik sudut",
+    "hintLevel1": "Bagian lancip di pojok tempat dua garis bertemu.",
+    "hintLevel2": "Namanya memakai kata 'titik' dan 'sudut'.",
+    "explanation": "Pertemuan dua sinar garis atau sisi disebut titik sudut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Sudut Pada Bidang Datar",
+    "prompt": "Berapa banyak sudut yang dimiliki oleh bangun segitiga?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "hintLevel1": "Pada bangun datar bersisi lurus, banyak sudut sama dengan banyak sisi.",
+    "hintLevel2": "Hitung pojok pada potongan pizza berbentuk segitiga.",
+    "explanation": "Segitiga memiliki 3 sisi dan 3 sudut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Sudut Pada Bidang Datar",
+    "prompt": "Sebuah kipas tangan dibuka lebar melebihi bentuk huruf L. Sudut bukaan kipas itu adalah ....",
+    "options": [
+      "sudut siku-siku",
+      "sudut lancip",
+      "sudut nol",
+      "sudut tumpul"
+    ],
+    "correctAnswer": "sudut tumpul",
+    "hintLevel1": "Huruf L adalah sudut siku-siku.",
+    "hintLevel2": "Karena melebihi huruf L, bukaannya lebih besar dari siku-siku.",
+    "explanation": "Sudut yang lebih besar daripada sudut siku-siku disebut sudut tumpul.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Garis-Garis Tegak Lurus dan Garis-Garis Sejajar",
+    "prompt": "Dua garis lurus yang tidak akan pernah berpotongan meskipun diperpanjang terus disebut garis ....",
+    "options": [
+      "sejajar",
+      "tegak lurus",
+      "lengkung",
+      "silang"
+    ],
+    "correctAnswer": "sejajar",
+    "hintLevel1": "Bayangkan dua batang rel kereta api yang lurus.",
+    "hintLevel2": "Jarak antara kedua garis tersebut selalu sama di setiap tempat.",
+    "explanation": "Dua garis dengan jarak tetap dan tidak pernah bertemu disebut garis sejajar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Garis-Garis Tegak Lurus dan Garis-Garis Sejajar",
+    "prompt": "Contoh benda di sekitar kita yang menggambarkan dua garis sejajar adalah ....",
+    "options": [
+      "jarum jam pukul 03.00",
+      "rel kereta api lurus",
+      "tanda tambah (+)",
+      "ujung gunting terbuka"
+    ],
+    "correctAnswer": "rel kereta api lurus",
+    "hintLevel1": "Pilih yang dua garisnya selalu berdampingan dan tidak bertemu.",
+    "hintLevel2": "Tanda tambah dan jarum jam pukul 03.00 saling berpotongan tegak lurus.",
+    "explanation": "Kedua batang rel kereta api lurus selalu berjarak sama sehingga merupakan garis sejajar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Garis-Garis Tegak Lurus dan Garis-Garis Sejajar",
+    "prompt": "Dua garis yang berpotongan dan membentuk sudut siku-siku disebut garis ....",
+    "options": [
+      "sejajar",
+      "berimpit",
+      "tegak lurus",
+      "miring"
+    ],
+    "correctAnswer": "tegak lurus",
+    "hintLevel1": "Bayangkan bentuk tanda tambah (+) atau huruf T.",
+    "hintLevel2": "Salah satu garis berdiri tegak, satu lagi mendatar.",
+    "explanation": "Garis yang berpotongan membentuk sudut siku-siku disebut garis tegak lurus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Garis-Garis Tegak Lurus dan Garis-Garis Sejajar",
+    "prompt": "Contoh simbol matematika yang terbentuk dari dua garis tegak lurus adalah ....",
+    "options": [
+      "=",
+      "//",
+      "-",
+      "+"
+    ],
+    "correctAnswer": "+",
+    "hintLevel1": "Cari tanda yang punya garis mendatar dan garis tegak berpotongan.",
+    "hintLevel2": "Tanda '=' justru terdiri dari dua garis sejajar.",
+    "explanation": "Tanda tambah (+) dibentuk oleh garis tegak dan garis mendatar yang saling tegak lurus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Garis-Garis Tegak Lurus dan Garis-Garis Sejajar",
+    "prompt": "Pada bangun persegi panjang, sisi atas dan sisi bawah merupakan pasangan garis ....",
+    "options": [
+      "sejajar",
+      "tegak lurus",
+      "berpotongan",
+      "melingkar"
+    ],
+    "correctAnswer": "sejajar",
+    "hintLevel1": "Lihat arah sisi atas dan sisi bawah pada pintu atau buku tulismu.",
+    "hintLevel2": "Keduanya sama-sama mendatar dan tidak pernah bertemu.",
+    "explanation": "Sisi atas dan sisi bawah persegi panjang selalu berjarak sama, jadi keduanya sejajar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Garis-Garis Tegak Lurus dan Garis-Garis Sejajar",
+    "prompt": "Pada bangun persegi, sisi atas dan sisi kanan saling ....",
+    "options": [
+      "sejajar",
+      "tegak lurus",
+      "melengkung",
+      "terpisah"
+    ],
+    "correctAnswer": "tegak lurus",
+    "hintLevel1": "Lihat sudut pertemuan antara sisi atas dan sisi kanan persegi.",
+    "hintLevel2": "Keduanya bertemu di pojok membentuk sudut siku-siku.",
+    "explanation": "Sisi atas dan sisi kanan persegi berpotongan membentuk sudut siku-siku, jadi tegak lurus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Garis-Garis Tegak Lurus dan Garis-Garis Sejajar",
+    "prompt": "Tanda sama dengan (=) adalah contoh dua garis yang ....",
+    "options": [
+      "berpotongan",
+      "tegak lurus",
+      "sejajar",
+      "bersilangan"
+    ],
+    "correctAnswer": "sejajar",
+    "hintLevel1": "Apakah kedua garis pada tanda '=' saling menyentuh?",
+    "hintLevel2": "Keduanya mendatar, panjang sama, dan jaraknya selalu sama.",
+    "explanation": "Dua garis pada tanda '=' tidak pernah berpotongan, jadi keduanya sejajar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Garis-Garis Tegak Lurus dan Garis-Garis Sejajar",
+    "prompt": "Tiang bendera berdiri lurus di atas lapangan datar. Hubungan tiang bendera dan tanah datar adalah ....",
+    "options": [
+      "sejajar",
+      "melengkung",
+      "berimpit",
+      "tegak lurus"
+    ],
+    "correctAnswer": "tegak lurus",
+    "hintLevel1": "Sudut yang terbentuk antara tiang bendera dan tanah adalah siku-siku.",
+    "hintLevel2": "Satu garis lurus ke atas, satu garis mendatar.",
+    "explanation": "Tiang bendera membentuk sudut siku-siku dengan tanah datar, jadi keduanya tegak lurus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Garis-Garis Tegak Lurus dan Garis-Garis Sejajar",
+    "prompt": "Berapa pasang sisi sejajar yang dimiliki oleh sebuah persegi panjang?",
+    "options": [
+      "2 pasang",
+      "1 pasang",
+      "3 pasang",
+      "4 pasang"
+    ],
+    "correctAnswer": "2 pasang",
+    "hintLevel1": "Hitung sisi atas-bawah sebagai 1 pasang, lalu sisi kiri-kanan sebagai pasang lainnya.",
+    "hintLevel2": "Ada sepasang garis mendatar dan sepasang garis tegak.",
+    "explanation": "Persegi panjang punya 2 pasang sisi sejajar (atas-bawah dan kiri-kanan).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Garis-Garis Tegak Lurus dan Garis-Garis Sejajar",
+    "prompt": "Sebuah huruf kapital yang memiliki dua garis tegak lurus membentuk sudut siku-siku di bawah adalah huruf ....",
+    "options": [
+      "V",
+      "L",
+      "O",
+      "C"
+    ],
+    "correctAnswer": "L",
+    "hintLevel1": "Pilih huruf yang satu garisnya tegak dan satu garisnya mendatar.",
+    "hintLevel2": "Huruf V miring (sudut lancip), huruf O dan C melengkung.",
+    "explanation": "Huruf L dibentuk dari satu garis tegak dan satu garis mendatar yang saling tegak lurus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengurutkan dan Membandingkan Data",
+    "prompt": "Data jumlah buku yang dibaca 4 siswa: Ani 5, Budi 3, Citra 8, Dika 4. Siapa yang membaca buku paling banyak?",
+    "options": [
+      "Ani",
+      "Budi",
+      "Citra",
+      "Dika"
+    ],
+    "correctAnswer": "Citra",
+    "hintLevel1": "Cari angka paling besar di antara 5, 3, 8, dan 4.",
+    "hintLevel2": "8 adalah angka tertinggi.",
+    "explanation": "Citra membaca 8 buku, yang merupakan jumlah terbanyak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengurutkan dan Membandingkan Data",
+    "prompt": "Data nilai ulangan Matematika: 70, 90, 65, 85. Urutan nilai dari yang terkecil ke terbesar adalah ....",
+    "options": [
+      "90, 85, 70, 65",
+      "65, 85, 70, 90",
+      "70, 65, 85, 90",
+      "65, 70, 85, 90"
+    ],
+    "correctAnswer": "65, 70, 85, 90",
+    "hintLevel1": "Mulai dari nilai yang paling rendah (65).",
+    "hintLevel2": "Setelah 65, urutannya adalah 70, lalu 85, dan terakhir 90.",
+    "explanation": "Urutan nilai dari terkecil ke terbesar adalah 65, 70, 85, 90.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengurutkan dan Membandingkan Data",
+    "prompt": "Data buah kesukaan kelas 3: Mangga 9 anak, Jeruk 6 anak, Apel 12 anak. Berapa selisih penyuka Apel dan Jeruk?",
+    "options": [
+      "6 anak",
+      "3 anak",
+      "18 anak",
+      "5 anak"
+    ],
+    "correctAnswer": "6 anak",
+    "hintLevel1": "Selisih artinya banyak penyuka Apel dikurangi penyuka Jeruk.",
+    "hintLevel2": "Hitung 12 - 6.",
+    "explanation": "Selisih = 12 - 6 = 6 anak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengurutkan dan Membandingkan Data",
+    "prompt": "Tinggi badan 3 anak: Farid 132 cm, Rina 128 cm, Danu 135 cm. Urutan dari yang paling tinggi ke paling pendek adalah ....",
+    "options": [
+      "Rina, Farid, Danu",
+      "Danu, Farid, Rina",
+      "Farid, Danu, Rina",
+      "Danu, Rina, Farid"
+    ],
+    "correctAnswer": "Danu, Farid, Rina",
+    "hintLevel1": "Mulai dari angka tinggi badan paling besar.",
+    "hintLevel2": "135 cm > 132 cm > 128 cm.",
+    "explanation": "Urutan dari tertinggi ke terpendek: Danu (135 cm), Farid (132 cm), Rina (128 cm).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengurutkan dan Membandingkan Data",
+    "prompt": "Hasil panen cabai Paman selama 4 hari (kg): 4, 6, 5, 7. Jumlah seluruh hasil panen cabai Paman adalah ....",
+    "options": [
+      "20 kg",
+      "21 kg",
+      "22 kg",
+      "23 kg"
+    ],
+    "correctAnswer": "22 kg",
+    "hintLevel1": "Jumlahkan keempat angka hasil panen itu.",
+    "hintLevel2": "4 + 6 = 10, lalu 5 + 7 = 12. Jumlahkan 10 + 12.",
+    "explanation": "4 + 6 + 5 + 7 = 22 kg.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengurutkan dan Membandingkan Data",
+    "prompt": "Data warna tas siswa: Merah 7, Biru 10, Hijau 4, Kuning 7. Dua warna yang jumlahnya sama banyak adalah ....",
+    "options": [
+      "Merah dan Biru",
+      "Biru dan Hijau",
+      "Hijau dan Kuning",
+      "Merah dan Kuning"
+    ],
+    "correctAnswer": "Merah dan Kuning",
+    "hintLevel1": "Cari dua warna yang angkanya kembar.",
+    "hintLevel2": "Angka 7 muncul pada dua warna.",
+    "explanation": "Merah (7) dan Kuning (7) memiliki jumlah yang sama banyak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengurutkan dan Membandingkan Data",
+    "prompt": "Banyak mainan di kotak: mobil-mobilan 11, bola 8, balok 14, boneka 6. Mainan yang jumlahnya paling sedikit adalah ....",
+    "options": [
+      "boneka",
+      "bola",
+      "mobil-mobilan",
+      "balok"
+    ],
+    "correctAnswer": "boneka",
+    "hintLevel1": "Cari angka terkecil di antara 11, 8, 14, dan 6.",
+    "hintLevel2": "6 adalah bilangan paling kecil.",
+    "explanation": "Boneka berjumlah 6 buah, paling sedikit dibanding mainan lainnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengurutkan dan Membandingkan Data",
+    "prompt": "Skor lempar bola 4 tim: Tim A = 15, Tim B = 18, Tim C = 12, Tim D = 20. Berapa selisih skor tertinggi dan terendah?",
+    "options": [
+      "5",
+      "8",
+      "6",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "hintLevel1": "Cari skor terbesar (20) dan skor terkecil (12), lalu kurangkan.",
+    "hintLevel2": "20 - 12 = ....",
+    "explanation": "Selisih skor tertinggi dan terendah adalah 20 - 12 = 8.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengurutkan dan Membandingkan Data",
+    "prompt": "Data banyak kue terjual: Senin 12, Selasa 15, Rabu 9. Berapa banyak kue terjual pada Senin dan Selasa?",
+    "options": [
+      "24 kue",
+      "21 kue",
+      "27 kue",
+      "36 kue"
+    ],
+    "correctAnswer": "27 kue",
+    "hintLevel1": "Tambahkan kue yang terjual pada Senin dan Selasa saja.",
+    "hintLevel2": "12 + 15 = ....",
+    "explanation": "12 + 15 = 27 kue.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengurutkan dan Membandingkan Data",
+    "prompt": "Dari data: 10, 7, 13, 7, 10, 7, 13, angka yang paling sering muncul adalah ....",
+    "options": [
+      "10",
+      "13",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "hintLevel1": "Hitung satu per satu berapa kali setiap angka muncul.",
+    "hintLevel2": "Angka 10 muncul 2 kali, angka 13 muncul 2 kali, angka 7 muncul 3 kali.",
+    "explanation": "Angka 7 muncul sebanyak 3 kali, jadi paling sering muncul.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Menyajikan Data dalam Bentuk Tabel",
+    "prompt": "Tanda garis tegak untuk menghitung data satu per satu pada tabel sebelum ditulis angka disebut ....",
+    "options": [
+      "turus",
+      "judul",
+      "garis tepi",
+      "sudut"
+    ],
+    "correctAnswer": "turus",
+    "hintLevel1": "Biasanya setiap 4 garis tegak lalu diberi 1 garis miring mencoret.",
+    "hintLevel2": "Contoh: |||| dicoret menjadi satu ikat lima.",
+    "explanation": "Turus adalah tanda garis-garis hitungan untuk memudahkan pencatatan data dalam tabel.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Menyajikan Data dalam Bentuk Tabel",
+    "prompt": "Jika data apel memiliki 1 ikat turus (lima) dan 2 garis lagi di sampingnya, berapa banyak apel?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "8"
+    ],
+    "correctAnswer": "7",
+    "hintLevel1": "Satu ikat turus bernilai 5.",
+    "hintLevel2": "Hitung 5 + 2.",
+    "explanation": "Satu ikat turus (5) ditambah 2 garis sama dengan 7.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Menyajikan Data dalam Bentuk Tabel",
+    "prompt": "Manfaat utama menyajikan data ke dalam bentuk tabel adalah ....",
+    "options": [
+      "membuat data sulit dibaca",
+      "menghilangkan sebagian data",
+      "membuat data rapi dan mudah dibandingkan",
+      "mengubah angka menjadi gambar hewan"
+    ],
+    "correctAnswer": "membuat data rapi dan mudah dibandingkan",
+    "hintLevel1": "Bandingkan melihat daftar acak panjang dengan melihat tabel baris-kolom.",
+    "hintLevel2": "Tabel mengelompokkan data per jenis sehingga cepat dibaca.",
+    "explanation": "Tabel membantu data tersusun rapi, teratur, dan mudah dibaca serta dibandingkan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Menyajikan Data dalam Bentuk Tabel",
+    "prompt": "Data minuman kesukaan: Susu, Teh, Susu, Jus, Teh, Susu, Jus, Susu. Jika dimasukkan ke tabel, banyak siswa penyuka Susu adalah ....",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "hintLevel1": "Hitung berapa kali kata 'Susu' muncul dalam daftar.",
+    "hintLevel2": "Tandai setiap kata Susu dari kiri ke kanan.",
+    "explanation": "Kata 'Susu' muncul 4 kali, jadi di kolom banyak siswa ditulis 4.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Menyajikan Data dalam Bentuk Tabel",
+    "prompt": "Dalam tabel hobi kelas 3: Membaca = 6, Melukis = 8, Berolahraga = 10. Berapa jumlah seluruh siswa yang didata?",
+    "options": [
+      "24 siswa",
+      "18 siswa",
+      "20 siswa",
+      "26 siswa"
+    ],
+    "correctAnswer": "24 siswa",
+    "hintLevel1": "Jumlahkan semua angka pada kolom banyak siswa.",
+    "hintLevel2": "6 + 8 = 14. Lalu 14 + 10 = ....",
+    "explanation": "6 + 8 + 10 = 24 siswa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Menyajikan Data dalam Bentuk Tabel",
+    "prompt": "Untuk mencatat 9 siswa dengan turus, bentuk yang benar adalah ....",
+    "options": [
+      "1 ikat lima dan 3 garis",
+      "1 ikat lima dan 4 garis",
+      "2 ikat lima",
+      "9 ikat lima"
+    ],
+    "correctAnswer": "1 ikat lima dan 4 garis",
+    "hintLevel1": "9 sama dengan 5 ditambah berapa?",
+    "hintLevel2": "5 + 4 = 9.",
+    "explanation": "1 ikat lima (5) ditambah 4 garis tegak (4) menunjukkan angka 9.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Menyajikan Data dalam Bentuk Tabel",
+    "prompt": "Pada tabel hewan peliharaan: Kucing 8, Ikan 12, Burung 5. Jika ingin mengetahui total Kucing dan Burung, berapa jumlahnya?",
+    "options": [
+      "17",
+      "20",
+      "13",
+      "25"
+    ],
+    "correctAnswer": "13",
+    "hintLevel1": "Lihat baris Kucing (8) dan baris Burung (5).",
+    "hintLevel2": "Jumlahkan 8 + 5.",
+    "explanation": "8 + 5 = 13 hewan peliharaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Menyajikan Data dalam Bentuk Tabel",
+    "prompt": "Daftar buah: Jeruk, Apel, Jeruk, Mangga, Apel, Jeruk, Pisang. Berapa banyak baris jenis buah yang harus dibuat pada tabel?",
+    "options": [
+      "7 baris",
+      "3 baris",
+      "5 baris",
+      "4 baris"
+    ],
+    "correctAnswer": "4 baris",
+    "hintLevel1": "Hitung ada berapa JENIS buah yang berbeda, bukan total kata.",
+    "hintLevel2": "Jenisnya adalah: Jeruk, Apel, Mangga, dan Pisang.",
+    "explanation": "Ada 4 jenis buah berbeda (Jeruk, Apel, Mangga, Pisang), sehingga butuh 4 baris data.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Menyajikan Data dalam Bentuk Tabel",
+    "prompt": "Pada tabel alat tulis toko: Pensil 15, Penghapus 9, Penggaris 6. Berapa selisih jumlah Pensil dan Penggaris?",
+    "options": [
+      "9",
+      "6",
+      "3",
+      "11"
+    ],
+    "correctAnswer": "9",
+    "hintLevel1": "Ambil angka Pensil (15) dan Penggaris (6), lalu kurangkan.",
+    "hintLevel2": "15 - 6 = ....",
+    "explanation": "15 - 6 = 9 buah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Menyajikan Data dalam Bentuk Tabel",
+    "prompt": "Total siswa di sebuah tabel adalah 20 anak. Jika baris Kucing ada 7 anak dan baris Kelinci ada 8 anak, maka baris sisanya (Burung) adalah ....",
+    "options": [
+      "6 anak",
+      "5 anak",
+      "4 anak",
+      "7 anak"
+    ],
+    "correctAnswer": "5 anak",
+    "hintLevel1": "Jumlahkan Kucing dan Kelinci dulu, lalu kurangkan dari 20.",
+    "hintLevel2": "7 + 8 = 15. Sekarang hitung 20 - 15.",
+    "explanation": "Burung = 20 - (7 + 8) = 20 - 15 = 5 anak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+]

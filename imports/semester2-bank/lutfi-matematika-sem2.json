@@ -1,0 +1,68 @@
+[
+  {
+    "prompt": "Data dapat dibedakan menjadi 2 macam, yaitu: data kuantitatif dan data kulitatif. Salah satu contoh kuatitatif adalah....",
+    "options": [
+      "Jumlah siswa",
+      "Pekerjaan orang tua siswa",
+      "Mata pelajaran",
+      "Jenis Ekstrakurikuler"
+    ],
+    "correctAnswer": "Jumlah siswa",
+    "sourceLabel": "Defantri.com Matematika Kelas 5 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Data dapat diperoleh melaui beberapa hal, kecuali....",
+    "options": [
+      "Perkiraan",
+      "Pengamatan langsung",
+      "Wawancara",
+      "Formulir"
+    ],
+    "correctAnswer": "Perkiraan",
+    "sourceLabel": "Defantri.com Matematika Kelas 5 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Data yang tidak dapat kita kumpulkan di lingkungan sekolah adalah....",
+    "options": [
+      "Pekerjaan siswa",
+      "Golongan darah siswa",
+      "Makanan kesukaan siswa",
+      "Macam-macam pakaian siswa"
+    ],
+    "correctAnswer": "Pekerjaan siswa",
+    "sourceLabel": "Defantri.com Matematika Kelas 5 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Data yang tidak tepat untuk dikumpulkan di lingkungan keluarga adalah....",
+    "options": [
+      "Hasil ulangan siswa",
+      "Umur anggota keluarga",
+      "Tinggi badan anggota keluarga",
+      "Makanan dan warna kesukaan anggota keluarga"
+    ],
+    "correctAnswer": "Hasil ulangan siswa",
+    "sourceLabel": "Defantri.com Matematika Kelas 5 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Kubus merupakan bangun ruang yang semua sisinya berbentuk....",
+    "options": [
+      "Belahketupat",
+      "Persegi",
+      "Segitiga",
+      "Persegipanjang"
+    ],
+    "correctAnswer": "Persegi",
+    "sourceLabel": "Defantri.com Matematika Kelas 5 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Data yang berupa kata-kata yang dapat dikumpulkan melalui lembar isian disebut data....",
+    "options": [
+      "Kuantitatif",
+      "Kualitatif",
+      "Formulir",
+      "Isian"
+    ],
+    "correctAnswer": "Kualitatif",
+    "sourceLabel": "Defantri.com Matematika Kelas 5 Sem 2 (KM)"
+  }
+]

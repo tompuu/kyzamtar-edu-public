@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kyzamtar Edu</string>
+    <string name="title_activity_main">Kyzamtar Edu</string>
+    <string name="package_name">id.kyzamtartech.edu</string>
+    <string name="custom_url_scheme">id.kyzamtartech.edu</string>
+</resources>

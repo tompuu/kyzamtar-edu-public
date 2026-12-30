@@ -1,0 +1,2162 @@
+[
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Kedatangan Bangsa Eropa dan Perdagangan Rempah",
+    "prompt": "Sebelum kedatangan bangsa Eropa pada abad ke-16, Nusantara telah menjadi simpul penting dalam jaringan perdagangan rempah global yang menghubungkan Tiongkok, India, Timur Tengah, dan Afrika Timur. Apabila fakta ini dianalisis terhadap narasi tradisional bahwa 'bangsa Eropa menemukan Nusantara', kesimpulan historis yang paling tepat adalah ...",
+    "options": [
+      "Bangsa Nusantara hanya berperan sebagai pemasok bahan mentah tanpa memahami sistem navigasi maupun diplomasi perdagangan",
+      "Narasi itu mengandung bias Eurosentris karena mengabaikan jaringan maritim masyarakat Nusantara yang sudah mapan",
+      "Kedatangan bangsa Eropa merupakan faktor tunggal yang memicu munculnya kota-kota pelabuhan besar di pesisir Sumatra dan Jawa",
+      "Jaringan perdagangan Asia sebelum abad ke-16 bersifat tertutup sehingga tidak memengaruhi permintaan rempah di kawasan Mediterania"
+    ],
+    "correctAnswer": "Narasi itu mengandung bias Eurosentris karena mengabaikan jaringan maritim masyarakat Nusantara yang sudah mapan",
+    "hintLevel1": "Perhatikan sudut pandang yang dipakai dalam kalimat 'bangsa Eropa menemukan Nusantara'.",
+    "hintLevel2": "Dalam historiografi modern, jika suatu wilayah sudah ramai berdagang dengan banyak bangsa lain, apakah wilayah itu benar-benar 'baru ditemukan'?",
+    "explanation": "Jaringan Jalur Rempah Nusantara telah aktif berabad-abad sebelum Eropa tiba. Istilah 'menemukan' merupakan bias Eurosentris karena hanya memandang sejarah dari kacamata bangsa Eropa dan mengabaikan peran pelaut, pedagang, serta kesultanan lokal.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Kedatangan Bangsa Eropa dan Perdagangan Rempah",
+    "prompt": "Jatuhnya Konstantinopel ke tangan Kesultanan Utsmaniyah pada tahun 1453 sering disebut sebagai pemicu penjelajahan samudra bangsa Eropa. Analisis hubungan sebab-akibat yang paling akurat dari peristiwa tersebut terhadap kedatangan Eropa ke Asia adalah ...",
+    "options": [
+      "Meningkatnya biaya jalur darat mendorong Eropa mencari rute laut langsung menuju pusat sumber rempah Asia",
+      "Runtuhnya seluruh sistem feodal di Eropa Barat yang membuat petani bermigrasi ke kepulauan rempah untuk membuka lahan baru",
+      "Keinginan Paus untuk memindahkan pusat pemerintahan Gereja Katolik dari Roma menuju wilayah Maluku dan Goa",
+      "Penutupan total seluruh aktivitas perdagangan di Laut Tengah sehingga bangsa Eropa kehabisan emas untuk membeli tekstil"
+    ],
+    "correctAnswer": "Meningkatnya biaya jalur darat mendorong Eropa mencari rute laut langsung menuju pusat sumber rempah Asia",
+    "hintLevel1": "Konstantinopel adalah gerbang transit perdagangan antara Asia dan Eropa, bukan tempat asal rempah.",
+    "hintLevel2": "Ketika jalur perantara dikenai pajak tinggi atau dibatasi secara politik, langkah rasional apa yang diambil pedagang untuk tetap memperoleh untung?",
+    "explanation": "Penguasaan Konstantinopel oleh Utsmaniyah memperketat kontrol dan menaikkan harga komoditas rempah yang melintasi jalur darat serta Laut Tengah. Kondisi ini mendorong kerajaan-kerajaan Eropa mencari rute laut langsung menuju pusat produksi rempah di Asia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Kedatangan Bangsa Eropa dan Perdagangan Rempah",
+    "prompt": "Perhatikan perbandingan arah pelayaran Portugis dan Spanyol pada akhir abad ke-15 hingga awal abad ke-16. Portugis berlayar ke timur menyusuri pesisir Afrika menuju Malaka (1511), sedangkan Spanyol berlayar ke barat melewati Atlantik dan Pasifik hingga tiba di Tidore (1521). Perbedaan rute tersebut terutama dipengaruhi oleh ...",
+    "options": [
+      "Kesepakatan Perjanjian Tordesillas (1494) yang membagi wilayah penjelajahan Spanyol dan Portugis",
+      "Instruksi langsung dari Kesultanan Ternate yang hanya mengizinkan kapal Portugis berlayar dari arah barat",
+      "Ketidakmampuan navigator Spanyol menggunakan kompas magnetik ketika memasuki perairan Samudra Hindia",
+      "Larangan VOC kepada kapal-kapal Spanyol agar tidak berlabuh di bandar-bandar dagang di pesisir barat India"
+    ],
+    "correctAnswer": "Kesepakatan Perjanjian Tordesillas (1494) yang membagi wilayah penjelajahan Spanyol dan Portugis",
+    "hintLevel1": "Ingat perjanjian yang dimediasi Paus pada akhir abad ke-15 untuk mencegah bentrokan Spanyol dan Portugis.",
+    "hintLevel2": "VOC baru berdiri pada 1602, sehingga tidak mungkin memengaruhi rute pelayaran tahun 1490-an hingga 1520-an.",
+    "explanation": "Perjanjian Tordesillas (1494) membagi dunia luar Eropa menjadi dua wilayah penjelajahan di sisi barat (Spanyol) dan timur (Portugis). Itulah sebabnya keduanya menempuh arah berbeda namun akhirnya tetap bertemu di Maluku pada 1521.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Kedatangan Bangsa Eropa dan Perdagangan Rempah",
+    "prompt": "Ketika Spanyol dan Portugis bertemu di Maluku dan terlibat persaingan dengan bersekutu bersama Tidore serta Ternate, keduanya menandatangani Perjanjian Saragosa (1529). Dampak geopolitik utama dari perjanjian tersebut adalah ...",
+    "options": [
+      "Kemerdekaan penuh bagi Ternate dan Tidore dari seluruh pengaruh perdagangan asing di kawasan timur Nusantara",
+      "Pengakuan kedaulatan Spanyol atas wilayah Maluku dan pemindahan seluruh benteng Portugis ke Filipina",
+      "Malaka dan Maluku masuk pengaruh Portugis, sementara Spanyol mengalihkan fokus kekuasaannya ke Filipina",
+      "Pembentukan kongsi dagang bersama antara Spanyol dan Portugis untuk memonopoli lada di Banten dan Aceh"
+    ],
+    "correctAnswer": "Malaka dan Maluku masuk pengaruh Portugis, sementara Spanyol mengalihkan fokus kekuasaannya ke Filipina",
+    "hintLevel1": "Perjanjian Saragosa adalah kelanjutan dari Tordesillas karena kedua negara akhirnya bertemu di sisi lain bumi.",
+    "hintLevel2": "Ingat negara Eropa mana yang kemudian menguasai Filipina dalam waktu lama dan negara mana yang bertahan lebih dulu di Maluku.",
+    "explanation": "Perjanjian Saragosa (1529) menetapkan garis batas di belahan timur. Spanyol harus meninggalkan Maluku (dan mengarahkan fokus ke Filipina), sedangkan Portugis memperoleh pengakuan untuk menguasai perdagangan di Maluku.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Kedatangan Bangsa Eropa dan Perdagangan Rempah",
+    "prompt": "Pada tahun 1602, pemerintah Belanda membentuk VOC (Vereenigde Oostindische Compagnie) dengan memberikan hak oktroi yang mencakup wewenang mencetak uang, memiliki angkatan perang, dan membuat perjanjian dengan penguasa lokal. Rasionalitas strategis di balik pemberian hak istimewa ini adalah ...",
+    "options": [
+      "Mencegah pedagang Belanda membeli rempah langsung dari Maluku agar pasokan rempah di Eropa tetap langka",
+      "Mengalihkan seluruh kekuasaan Raja Belanda ke tangan gubernur jenderal yang berkedudukan di Batavia",
+      "Mempersiapkan kemerdekaan daerah-daerah di Nusantara melalui pengenalan sistem perbankan modern dan parlemen lokal",
+      "Menyatukan kongsi dagang Belanda agar mampu bersaing dengan Eropa lain dan menekan biaya operasional perang"
+    ],
+    "correctAnswer": "Menyatukan kongsi dagang Belanda agar mampu bersaing dengan Eropa lain dan menekan biaya operasional perang",
+    "hintLevel1": "Sebelum 1602, banyak perusahaan dagang Belanda saling bersaing sendiri sehingga harga rempah turun di Eropa dan naik di Asia.",
+    "hintLevel2": "Hak seperti memiliki tentara dan membuat perjanjian membuat sebuah perusahaan dagang dapat bertindak layaknya negara di wilayah seberang laut.",
+    "explanation": "Pembentukan VOC bertujuan menghindari persaingan tidak sehat antarkongsi dagang Belanda dan memperkuat daya saing menghadapi negara Eropa lain serta kerajaan lokal. Hak oktroi menjadikan VOC entitas dagang sekaligus militer-politik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Kedatangan Bangsa Eropa dan Perdagangan Rempah",
+    "prompt": "Untuk menjaga harga rempah tetap tinggi di pasar Eropa, VOC menerapkan kebijakan Hongi Tochten (pelayaran Hongi) dan hak ekstirpasi di Maluku. Jika dilihat dari prinsip ekonomi monopoli, logika utama di balik penebangan tanaman pala dan cengkih secara paksa tersebut adalah ...",
+    "options": [
+      "Memberi kesempatan kepada kerajaan Ternate dan Tidore untuk mengembangkan perkebunan cengkih milik rakyat secara mandiri",
+      "Menyesuaikan pola tanam rempah Maluku dengan iklim musim dingin di Eropa Utara",
+      "Meningkatkan kesuburan tanah vulkanik Maluku agar petani dapat beralih menanam komoditas pangan seperti gandum",
+      "Membatasi pasokan rempah di pasar agar kelebihan produksi tidak menjatuhkan harga jual VOC"
+    ],
+    "correctAnswer": "Membatasi pasokan rempah di pasar agar kelebihan produksi tidak menjatuhkan harga jual VOC",
+    "hintLevel1": "Dalam hukum penawaran dan permintaan, apa yang terjadi pada harga suatu barang jika jumlahnya terlalu melimpah di pasar?",
+    "hintLevel2": "Ekstirpasi berarti memusnahkan kelebihan pohon rempah di luar kuota atau wilayah yang diizinkan VOC.",
+    "explanation": "Kebijakan monopoli VOC memerlukan kontrol ketat terhadap suplai. Melalui hak ekstirpasi (penebangan pohon) yang diawasi patroli laut Hongi Tochten, VOC menekan kelebihan produksi agar harga cengkih dan pala di Eropa tetap sangat tinggi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Kedatangan Bangsa Eropa dan Perdagangan Rempah",
+    "prompt": "Pada masa awal kedatangannya di Banten tahun 1596, ekspedisi Cornelis de Houtman sempat ditolak dan diusir oleh penguasa lokal. Sementara itu, ekspedisi lanjutan Belanda tahun 1598 berhasil menjalin hubungan dagang yang baik. Perubahan hasil diplomasi tersebut menunjukkan bahwa ...",
+    "options": [
+      "Keberhasilan awal bangsa Eropa ditentukan oleh diplomasi lokal, bukan semata keunggulan kekuatan militer",
+      "Kesultanan Banten saat itu belum memiliki otoritas pelabuhan sehingga mudah ditekan oleh kekuatan meriam kecil",
+      "Banten tidak memiliki komoditas lada sehingga lebih memilih berdagang sutra dengan rombongan pertama saja",
+      "Armada kedua Cornelis de Houtman langsung membubarkan Kesultanan Banten dan mendirikan kota Batavia"
+    ],
+    "correctAnswer": "Keberhasilan awal bangsa Eropa ditentukan oleh diplomasi lokal, bukan semata keunggulan kekuatan militer",
+    "hintLevel1": "Bandingkan sikap kasar ekspedisi pertama dengan sikap lebih diplomatis pada ekspedisi berikutnya.",
+    "hintLevel2": "Pada akhir abad ke-16, apakah kekuatan militer Eropa sudah mampu menaklukkan kerajaan besar seperti Banten dalam sekali datang?",
+    "explanation": "Ekspedisi Cornelis de Houtman (1596) gagal karena sikap arogan dan tuntutan harga tidak wajar. Ekspedisi berikutnya di bawah Jacob van Neck berhasil karena lebih menghormati aturan pelabuhan dan otoritas Kesultanan Banten.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Kedatangan Bangsa Eropa dan Perdagangan Rempah",
+    "prompt": "Slogan 'Gold, Glory, Gospel' sering digunakan untuk menjelaskan motivasi bangsa Eropa menjelajahi samudra. Ketika diterapkan pada kasus kedatangan Belanda (VOC) dibandingkan Portugis dan Spanyol, pernyataan analitis yang paling tepat adalah ...",
+    "options": [
+      "Belanda datang ke Nusantara semata-mata untuk menghentikan penyebaran Islam tanpa terlibat persaingan dagang dengan Inggris",
+      "VOC lebih menonjolkan motif keuntungan ekonomi dan laba dagang dibanding misi penyebaran agama pada ekspedisi Iberia",
+      "Ketiga negara memiliki porsi misi penyebaran agama yang sama besar sehingga mendirikan seminari di seluruh kota pelabuhan Jawa",
+      "Portugis dan Spanyol menolak keuntungan perdagangan rempah karena seluruh biaya pelayaran ditanggung penuh oleh petani lokal"
+    ],
+    "correctAnswer": "VOC lebih menonjolkan motif keuntungan ekonomi dan laba dagang dibanding misi penyebaran agama pada ekspedisi Iberia",
+    "hintLevel1": "Bandingkan sifat kelembagaan: ekspedisi kerajaan Katolik Iberia versus perusahaan saham gabungan Belanda.",
+    "hintLevel2": "VOC bertanggung jawab kepada pemegang saham (Heeren XVII), sehingga indikator keberhasilan utamanya adalah dividen atau laba dagang.",
+    "explanation": "Meskipun sama-sama terinspirasi semangat 3G, Portugis dan Spanyol membawa mandat kerajaan serta misi penyebaran agama Katolik (Gospel) yang sangat kuat. Sebaliknya, VOC adalah korporasi dagang sehingga motif laba ekonomi (Gold) paling dominan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Kedatangan Bangsa Eropa dan Perdagangan Rempah",
+    "prompt": "Pembubaran VOC pada 31 Desember 1799 sering disederhanakan sebagai akibat korupsi pegawai semata. Jika ditelaah secara struktural, kombinasi faktor internal dan eksternal yang mempercepat kebangkrutan VOC adalah ...",
+    "options": [
+      "Penghapusan sistem perkapalan layar di Belanda sebelum ditemukannya mesin uap pada akhir abad ke-18",
+      "Keberhasilan rakyat Maluku membeli seluruh saham VOC di Bursa Amsterdam sehingga perusahaan berganti nama menjadi milik lokal",
+      "Korupsi internal pegawai, beban biaya perang menghadapi perlawanan lokal, serta persaingan Inggris dan Prancis",
+      "Penurunan minat konsumsi rempah di Asia Timur disertai penutupan pelabuhan Batavia oleh Kesultanan Mataram pada tahun 1799"
+    ],
+    "correctAnswer": "Korupsi internal pegawai, beban biaya perang menghadapi perlawanan lokal, serta persaingan Inggris dan Prancis",
+    "hintLevel1": "Bedakan masalah dari dalam tubuh organisasi VOC dan tekanan dari lingkungan politik-ekonomi internasional akhir abad ke-18.",
+    "hintLevel2": "Perang-perang lokal yang panjang serta perubahan konstelasi politik di Eropa (perang melawan Inggris/Prancis) sangat menguras kas perusahaan.",
+    "explanation": "Kebangkrutan VOC disebabkan oleh faktor majemuk: korupsi dan perdagangan gelap pegawai, biaya perang mempertahankan monopoli, beban dividen tinggi meski rugi, serta persaingan dagang Eropa dan perubahan politik akibat Revolusi Prancis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Kedatangan Bangsa Eropa dan Perdagangan Rempah",
+    "prompt": "Dalam catatan sejarah perdagangan Nusantara, kota Malaka sebelum 1511 dikenal sebagai bandar kosmopolitan tempat berkumpulnya pedagang Melayu, Jawa, Gujarat, Arab, dan Tiongkok. Dampak langsung jatuhnya Malaka ke tangan Portugis pada 1511 terhadap peta perdagangan maritim Nusantara adalah ...",
+    "options": [
+      "Bersatunya seluruh kerajaan pesisir Nusantara di bawah satu komando dagang yang dipimpin gubernur Portugis",
+      "Beralihnya sebagian pedagang Muslim ke bandar alternatif seperti Aceh, Banten, Demak, dan juga Makassar",
+      "Tersebarnya kekuasaan langsung Portugis secara merata hingga ke seluruh wilayah pedalaman Jawa dan Kalimantan",
+      "Berhentinya seluruh aktivitas pelayaran Nusantara menuju India dan Tiongkok selama lebih dari dua abad"
+    ],
+    "correctAnswer": "Beralihnya sebagian pedagang Muslim ke bandar alternatif seperti Aceh, Banten, Demak, dan juga Makassar",
+    "hintLevel1": "Ketika satu pusat perdagangan dikuasai kekuatan yang membatasi akses dan menarik pajak tinggi, ke mana para pedagang akan berpindah?",
+    "hintLevel2": "Perhatikan pesatnya pertumbuhan kesultanan-kesultanan Islam di pesisir Sumatra, Jawa, dan Sulawesi pada abad ke-16.",
+    "explanation": "Jatuhnya Malaka tidak mematikan perdagangan Nusantara. Sebaliknya, pedagang Muslim dan lokal mengalihkan rute serta pusat transit mereka ke Aceh, Banten, Demak, dan Makassar sehingga kesultanan-kesultanan tersebut berkembang pesat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Dampak Penjajahan di Indonesia",
+    "prompt": "Sistem Tanam Paksa (Cultuurstelsel) yang diperkenalkan Gubernur Jenderal Johannes van den Bosch pada 1830 berhasil mengisi kembali kas negara Belanda yang kosong akibat Perang Jawa dan Perang Kemerdekaan Belgia. Namun, dari sisi sosial-ekonomi rakyat Hindia Belanda, paradoks utama kebijakan tersebut adalah ...",
+    "options": [
+      "Petani Jawa dibebaskan dari pajak tanah namun dilarang menanam padi selama seratus tahun penuh di seluruh Pulau Jawa",
+      "Keuntungan komoditas ekspor sepenuhnya dialokasikan untuk membangun sekolah umum bagi anak petani di pedesaan",
+      "Peningkatan pendapatan petani secara merata justru membuat pemerintah kolonial kekurangan tenaga kerja di pabrik gula Eropa",
+      "Surplus kas Belanda tercapai di atas eksploitasi rakyat yang memicu kemiskinan dan kelaparan hebat di Jawa"
+    ],
+    "correctAnswer": "Surplus kas Belanda tercapai di atas eksploitasi rakyat yang memicu kemiskinan dan kelaparan hebat di Jawa",
+    "hintLevel1": "Bandingkan hasil fiskal bagi pemerintah Belanda (batig slot) dengan kondisi pangan rakyat di pedesaan Jawa.",
+    "hintLevel2": "Di lapangan, banyak penyimpangan aturan Tanam Paksa seperti melebihi seperlima tanah dan tetap menarik pajak tanah.",
+    "explanation": "Cultuurstelsel menghasilkan surplus besar (batig slot) bagi Belanda untuk melunasi utang dan membangun infrastruktur di negerinya. Sebaliknya, penyimpangan pelaksanaan dan alih fungsi lahan pangan ke tanaman ekspor menimbulkan kemiskinan serta bencana kelaparan di Jawa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Dampak Penjajahan di Indonesia",
+    "prompt": "Setelah diberlakukannya Undang-Undang Agraria (Agrarische Wet) dan Undang-Undang Gula (Suiker Wet) pada tahun 1870, Hindia Belanda memasuki era Politik Pintu Terbuka. Perubahan struktural paling mendasar dalam sistem kolonial akibat kedua undang-undang tersebut adalah ...",
+    "options": [
+      "Pergeseran ke modal swasta asing melalui skema sewa tanah perkebunan jangka panjang hingga 75 tahun",
+      "Penghapusan sistem kerja paksa maupun kewajiban kontrak bagi seluruh buruh perkebunan di Sumatra Timur",
+      "Berakhirnya dominasi negara kolonial sepenuhnya sehingga tanah-tanah perkebunan dikembalikan sebagai hak milik individu petani lokal",
+      "Penutupan seluruh pelabuhan Hindia Belanda bagi kapal dagang Inggris, Prancis, dan Amerika Serikat"
+    ],
+    "correctAnswer": "Pergeseran ke modal swasta asing melalui skema sewa tanah perkebunan jangka panjang hingga 75 tahun",
+    "hintLevel1": "Ingat kritik kaum liberal Belanda terhadap campur tangan langsung negara dalam sistem Tanam Paksa.",
+    "hintLevel2": "Meskipun modal swasta asing masuk besar-besaran, apakah kondisi buruh pribumi langsung membaik? Ingat keberadaan kuli kontrak dan Poenale Sanctie.",
+    "explanation": "UU Agraria 1870 membuka ruang bagi pemodal swasta asing untuk menyewa tanah milik negara maupun rakyat dalam jangka panjang (erfpacht hingga 75 tahun). Pola eksploitasi bergeser ke kapitalisme swasta namun tetap menekan buruh pribumi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Dampak Penjajahan di Indonesia",
+    "prompt": "Pada masa Politik Pintu Terbuka, perkebunan besar di Sumatra Timur mendatangkan ribuan buruh kontrak yang terikat aturan Poenale Sanctie. Analisis yang paling tepat mengenai fungsi aturan tersebut bagi industri perkebunan kolonial adalah ...",
+    "options": [
+      "Melindungi upah minimum buruh perkebunan dari inflasi akibat perang di Eropa",
+      "Mempermudah proses alih kepemilikan lahan perkebunan tembakau kepada keluarga buruh setelah lima tahun bekerja",
+      "Menjamin tenaga kerja murah lewat ancaman pidana bagi buruh yang melanggar kontrak",
+      "Memberikan jaminan kebebasan berserikat bagi pekerja migran dari Jawa dan Tiongkok"
+    ],
+    "correctAnswer": "Menjamin tenaga kerja murah lewat ancaman pidana bagi buruh yang melanggar kontrak",
+    "hintLevel1": "Kata 'poenale' berkaitan dengan sanksi pidana, bukan jaminan kesejahteraan.",
+    "hintLevel2": "Dalam industri perkebunan di wilayah yang masih jarang penduduknya, pengusaha khawatir pekerja meninggalkan kebun sebelum kontrak selesai.",
+    "explanation": "Poenale Sanctie dalam Koeli Ordonnantie memberi wewenang kepada pengusaha dan otoritas kolonial menjatuhkan hukuman pidana (seperti denda, cambuk, atau penjara) kepada buruh kontrak yang kabur atau dianggap melalaikan pekerjaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Dampak Penjajahan di Indonesia",
+    "prompt": "Pembangunan Jalan Raya Pos (Grote Postweg) dari Anyer hingga Panarukan oleh Gubernur Jenderal Herman Willem Daendels pada 1808-1811 sering dinilai secara ganda. Evaluasi historis yang paling seimbang terhadap pembangunan infrastruktur tersebut adalah ...",
+    "options": [
+      "Hanya menghubungkan kota-kota pelabuhan di pantai selatan Jawa untuk menghindari serangan angkatan laut Inggris",
+      "Memperlancar konektivitas dan pertahanan militer Jawa, namun memakan banyak korban jiwa akibat kerja rodi",
+      "Dibangun dengan tujuan utama meningkatkan perdagangan hasil bumi rakyat tanpa menimbulkan korban jiwa maupun beban kerja paksa",
+      "Menjadi bukti kerja sama setara antara pemerintah Prancis-Belanda dan bupati lokal dengan sistem upah standar Eropa"
+    ],
+    "correctAnswer": "Memperlancar konektivitas dan pertahanan militer Jawa, namun memakan banyak korban jiwa akibat kerja rodi",
+    "hintLevel1": "Pertimbangkan dua sisi: fungsi strategis jangka panjang versus biaya kemanusiaan pada saat pembuatannya.",
+    "hintLevel2": "Daendels diberi tugas utama mempertahankan Pulau Jawa dari potensi serangan Inggris pada masa Perang Napoleon.",
+    "explanation": "Jalan Raya Pos awalnya dirancang untuk kepentingan pertahanan militer dan percepatan distribusi pos. Secara tidak langsung jalur ini mengintegrasikan ekonomi dan transportasi Jawa, tetapi proses pembangunannya memakan banyak korban jiwa akibat kerja rodi dan penyakit.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Dampak Penjajahan di Indonesia",
+    "prompt": "Kebijakan Politik Etis (1901) yang digagas antara lain berdasarkan tulisan Conrad Theodore van Deventer 'Een Eereschuld' mencakup tiga pilar: irigasi, edukasi, dan emigrasi. Apabila diuji dengan realitas pelaksanaannya, kelemahan paling menonjol dari Politik Etis adalah ...",
+    "options": [
+      "Program emigrasi berhasil menyamakan kepadatan penduduk antara Pulau Jawa dan Kalimantan hanya dalam waktu sepuluh tahun",
+      "Seluruh program langsung dihentikan oleh parlemen Belanda pada tahun 1902 sehingga tidak ada satu pun sekolah pribumi yang berdiri",
+      "Dana pendidikan dialokasikan secara merata bagi seluruh anak pribumi tanpa membedakan status sosial maupun kedudukan orang tua",
+      "Pelaksanaannya memprioritaskan irigasi kebun swasta, tenaga administrasi murah, dan suplai buruh di luar Jawa"
+    ],
+    "correctAnswer": "Pelaksanaannya memprioritaskan irigasi kebun swasta, tenaga administrasi murah, dan suplai buruh di luar Jawa",
+    "hintLevel1": "Lihat siapa yang paling diuntungkan oleh saluran air, lulusan sekolah rendah/menengah, dan pemindahan penduduk ke luar Jawa.",
+    "hintLevel2": "Meskipun disebut balas budi, kebijakan negara kolonial tetap berjalan dalam kerangka mempertahankan efisiensi ekonomi penjajahan.",
+    "explanation": "Dalam praktiknya, Politik Etis mengalami penyimpangan: irigasi memprioritaskan tanah perkebunan tebu/tembakau swasta, emigrasi memenuhi kebutuhan buruh murah di luar Jawa, dan edukasi bersifat diskriminatif serta dibatasi untuk memenuhi tenaga terdidik tingkat rendah-menengah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Dampak Penjajahan di Indonesia",
+    "prompt": "Dalam bidang sosial, pemerintah kolonial Hindia Belanda menerapkan stratifikasi rasial yang membagi penduduk menjadi tiga golongan berdasarkan pasal 163 Indische Staatsregeling: Eropa, Timur Asing, dan Pribumi (Inlander). Dampak jangka panjang sistem segregasi hukum tersebut terhadap masyarakat Indonesia adalah ...",
+    "options": [
+      "Menghilangnya peran golongan bupati tradisional sepenuhnya sehingga seluruh urusan desa dikelola langsung oleh pegawai dari Belanda",
+      "Diskriminasi hukum memicu rasa senasib sepenanggungan serta tuntutan emansipasi di kalangan terpelajar pribumi",
+      "Terbentuknya kesetaraan akses pendidikan dan jabatan birokrasi antara penduduk Eropa dan pribumi sejak awal abad ke-20",
+      "Meningkatnya integrasi permukiman antargolongan di kota-kota besar kolonial tanpa batas wilayah rasial"
+    ],
+    "correctAnswer": "Diskriminasi hukum memicu rasa senasib sepenanggungan serta tuntutan emansipasi di kalangan terpelajar pribumi",
+    "hintLevel1": "Ketika suatu kelompok besar secara hukum ditempatkan pada strata paling bawah, reaksi kesadaran politik apa yang lama-kelamaan muncul?",
+    "hintLevel2": "Diskriminasi rasial dalam hukum, gaji, dan pendidikan justru mengaburkan sekat kedaerahan di antara kaum terpelajar pribumi.",
+    "explanation": "Politik segregasi hukum dan status sosial menempatkan pribumi di posisi terbawah. Pengalaman ketidakadilan yang sama ini pada akhirnya melahirkan kesadaran kolektif sebagai kelompok terjajah yang mendorong lahirnya pergerakan kebangsaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Dampak Penjajahan di Indonesia",
+    "prompt": "Di bidang birokrasi pemerintahan, kolonialisme Belanda mengubah kedudukan raja dan bupati dari penguasa otonom tradisional menjadi pegawai negeri (ambtenaren) dalam struktur pemerintahan tidak langsung (indirect rule). Konsekuensi politik perubahan ini adalah ...",
+    "options": [
+      "Berhentinya seluruh tradisi feodal di Jawa sehingga jabatan bupati dipilih melalui pemilihan umum oleh rakyat desa",
+      "Terhapusnya peran pejabat Belanda (residen dan asisten residen) dalam mengawasi administrasi daerah jajahan",
+      "Wibawa tradisional bupati merosot saat dijadikan perantara penarikan pajak dan kerja wajib kolonial",
+      "Meningkatnya kedaulatan militer bupati karena memperoleh pasokan senjata modern langsung dari Batavia"
+    ],
+    "correctAnswer": "Wibawa tradisional bupati merosot saat dijadikan perantara penarikan pajak dan kerja wajib kolonial",
+    "hintLevel1": "Bayangkan posisi seorang pemimpin lokal yang menerima gaji dari penjajah namun tetap harus menagih setoran dari rakyatnya sendiri.",
+    "hintLevel2": "Belanda memanfaatkan wibawa feodal para bupati agar pengumpulan hasil bumi dan pajak berjalan lebih efektif dengan biaya pengawasan rendah.",
+    "explanation": "Dengan menjadikan elite lokal sebagai kepanjangan tangan birokrasi kolonial, Belanda memangkas biaya administrasi. Namun di sisi lain, peran bupati sebagai pemungut pajak dan pelaksana Tanam Paksa menggerus wibawa tradisional serta memicu ketegangan sosial dengan rakyat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Dampak Penjajahan di Indonesia",
+    "prompt": "Masa pemerintahan singkat Thomas Stamford Raffles (1811-1816) memperkenalkan sistem sewa tanah (landrente). Asumsi ekonomi yang melandasi kebijakan Raffles ini berbeda dengan VOC maupun Cultuurstelsel karena ...",
+    "options": [
+      "Raffles membatalkan hasil pemetaan wilayah Jawa karena menganggap data penduduk tidak relevan dengan pemungutan pajak",
+      "Menetapkan tanah sebagai milik negara dengan pajak uang tunai untuk mendorong perkembangan ekonomi pasar",
+      "Raffles mewajibkan setiap desa menanam cengkih dan pala untuk dijual eksklusif kepada pedagang Tiongkok",
+      "Raffles menghapus seluruh bentuk pajak agar rakyat dapat kembali menggunakan sistem barter tanpa uang"
+    ],
+    "correctAnswer": "Menetapkan tanah sebagai milik negara dengan pajak uang tunai untuk mendorong perkembangan ekonomi pasar",
+    "hintLevel1": "Ingat bahwa Raffles dipengaruhi pemikiran liberal Inggris yang mendukung kebebasan petani menjual hasilnya dan monetisasi ekonomi.",
+    "hintLevel2": "Pembayaran sewa tanah dengan uang tunai membuat petani dapat menjadi pembeli produk industri Inggris di pasar.",
+    "explanation": "Terinspirasi teori liberalisme ekonomi Inggris, Raffles menerapkan sistem landrente dengan asumsi semua tanah milik negara (domain pemerintah). Pajak dibayar dalam bentuk uang agar ekonomi uang berkembang dan membuka pasar bagi barang industri Inggris.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Dampak Penjajahan di Indonesia",
+    "prompt": "Pembangunan jaringan rel kereta api di Jawa dan Sumatra pada akhir abad ke-19 hingga awal abad ke-20 membawa perubahan pola ruang dan mobilitas. Namun, jika ditelaah dari arah jaringan rel awal tersebut (misalnya dari pedalaman perkebunan langsung menuju pelabuhan utama), dapat disimpulkan bahwa ...",
+    "options": [
+      "Pemerintah kolonial sengaja menghindari kota-kota pelabuhan besar seperti Surabaya, Semarang, dan Belawan",
+      "Tujuan utama jaringan kereta api adalah mempermudah wisata budaya bagi masyarakat pedesaan antarprovinsi",
+      "Dirancang untuk mempercepat pengangkutan komoditas ekspor dari pedalaman menuju kota pelabuhan utama",
+      "Pembangunan rel sepenuhnya dibiayai oleh iuran sukarela petani padi agar hasil panen tidak busuk di gudang desa"
+    ],
+    "correctAnswer": "Dirancang untuk mempercepat pengangkutan komoditas ekspor dari pedalaman menuju kota pelabuhan utama",
+    "hintLevel1": "Amati fungsi ekonomi utama dari rute 'pedalaman perkebunan/tambang menuju pelabuhan laut'.",
+    "hintLevel2": "Pada era Kapitalisme/Politik Pintu Terbuka, komoditas seperti gula, kopi, teh, tembakau, dan batu bara harus cepat sampai ke kapal uap.",
+    "explanation": "Jaringan transportasi kolonial berpola ekstraktif: menghubungkan perkebunan, pabrik gula, dan tambang di pedalaman menuju pelabuhan ekspor. Meski kemudian mempermudah mobilitas manusia, motif awalnya adalah efisiensi arus komoditas kolonial.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Dampak Penjajahan di Indonesia",
+    "prompt": "Meskipun sistem pendidikan Barat pada masa kolonial didirikan untuk kepentingan birokrasi Hindia Belanda dan bersifat terbatas, sejarawan sering menyebutnya sebagai 'bumerang bagi kolonialisme'. Pernyataan yang paling tepat untuk mendukung analisis tersebut adalah ...",
+    "options": [
+      "Lulusan sekolah kolonial menyerap gagasan demokrasi dan nasionalisme modern untuk menggugat kekuasaan penjajah",
+      "Pendidikan kolonial hanya mengajarkan keterampilan bertani sehingga seluruh alumni kembali menolak sistem modern",
+      "Sekolah-sekolah kolonial langsung ditutup pada 1910 setelah seluruh guru Belanda berpindah mendukung kemerdekaan Indonesia",
+      "Pemerintah Hindia Belanda mewajibkan siswa STOVIA memimpin perlawanan bersenjata di pedesaan Jawa"
+    ],
+    "correctAnswer": "Lulusan sekolah kolonial menyerap gagasan demokrasi dan nasionalisme modern untuk menggugat kekuasaan penjajah",
+    "hintLevel1": "Mengapa istilah 'bumerang' digunakan? Artinya hasil kebijakan itu berbalik melemahkan pembuatnya sendiri.",
+    "hintLevel2": "Pikirkan para pendiri Budi Utomo, Indische Partij, dan Perhimpunan Indonesia yang lahir dari ruang-ruang pendidikan modern Belanda.",
+    "explanation": "Pendidikan Barat memang dibatasi untuk mencetak pegawai murah, tetapi ilmu pengetahuan, bahasa Belanda, serta akses terhadap literatur kebebasan dan demokrasi melahirkan golongan elite terpelajar yang menjadi motor penggerak perjuangan kemerdekaan modern.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Perlawanan Bangsa Indonesia terhadap Kolonialisme",
+    "prompt": "Perang Jawa (1825-1830) yang dipimpin Pangeran Diponegoro tidak hanya dipicu oleh pemasangan patok jalan di atas tanah leluhur di Tegalrejo, tetapi juga oleh akumulasi penderitaan rakyat dan merosotnya martabat keraton. Makna analitis dari pembedaan sebab umum dan sebab khusus dalam peristiwa tersebut adalah ...",
+    "options": [
+      "Tanpa pemasangan patok jalan, masyarakat Jawa tidak akan pernah merasa dirugikan oleh pajak maupun intervensi Belanda",
+      "Belanda sengaja memancing perang agar dapat menyerahkan wilayah Jawa Tengah kepada Kesultanan Banten",
+      "Konflik struktural yang menahun membuat satu insiden simbolik sudah cukup memicu pecahnya perang besar",
+      "Pemasangan patok jalan merupakan satu-satunya alasan seluruh bangsawan dan ulama Jawa mengangkat senjata serentak"
+    ],
+    "correctAnswer": "Konflik struktural yang menahun membuat satu insiden simbolik sudah cukup memicu pecahnya perang besar",
+    "hintLevel1": "Dalam ilmu sejarah, bedakan antara kondisi struktural jangka panjang (sebab umum) dan pemicu langsung (sebab khusus).",
+    "hintLevel2": "Mengapa rakyat kecil dan ulama turut bergabung ketika persoalan tanah pribadi Diponegoro mencuat?",
+    "explanation": "Sebab khusus seperti pemasangan patok jalan di Tegalrejo hanyalah pemantik. Daya ledak besar Perang Jawa justru berakar pada sebab umum: beban pajak kolonial, penyewaan tanah bangsawan yang merugikan petani, serta campur tangan Belanda dalam tradisi keraton.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Perlawanan Bangsa Indonesia terhadap Kolonialisme",
+    "prompt": "Untuk mematahkan perlawanan gerilya Pangeran Diponegoro yang sangat menguras kas, Jenderal Hendrik Merkus de Kock menerapkan taktik Benteng Stelsel. Cara kerja strategis dari taktik tersebut adalah ...",
+    "options": [
+      "Mengalihkan seluruh pertempuran ke laut lepas agar pasukan Diponegoro tidak bisa menggunakan jalur sungai di Jawa",
+      "Menarik seluruh pasukan Belanda ke Batavia dan menyerahkan pertahanan pedalaman kepada tentara bayaran Inggris",
+      "Memberikan otonomi penuh kepada pengikut Diponegoro sebagai imbalan penghentian pajak tanah selama lima tahun",
+      "Membangun jaringan benteng yang saling terhubung guna mempersempit gerak gerilya dan pasokan logistik rakyat"
+    ],
+    "correctAnswer": "Membangun jaringan benteng yang saling terhubung guna mempersempit gerak gerilya dan pasokan logistik rakyat",
+    "hintLevel1": "Gerilya membutuhkan mobilitas tinggi dan dukungan logistik dari desa-desa sekitar.",
+    "hintLevel2": "Dengan mendirikan pos pertahanan berjenjang di titik-titik strategis, ruang gerak pasukan lawan semakin terjepit.",
+    "explanation": "Benteng Stelsel bekerja dengan mendirikan benteng-benteng di setiap daerah yang dikuasai Belanda serta menghubungkannya melalui jalur patroli. Strategi ini membatasi mobilitas pasukan Diponegoro sekaligus memutus jalur bantuan dan pangan dari rakyat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Perlawanan Bangsa Indonesia terhadap Kolonialisme",
+    "prompt": "Perang Padri di Sumatra Barat (1821-1837) awalnya merupakan konflik internal antara kaum Padri (pembaru agama) dan kaum Adat. Namun pada fase akhir, kedua kelompok bersatu melawan Belanda setelah munculnya Plakat Panjang. Pelajaran strategis paling penting dari dinamika tersebut adalah ...",
+    "options": [
+      "Politik adu domba runtuh ketika kelompok lokal menyadari adanya ancaman penjajahan bersama atas daerahnya",
+      "Persatuan kaum Adat dan kaum Padri terjadi semata karena kesamaan strategi perdagangan lada dengan Portugis",
+      "Kaum Padri sejak awal bersepakat menyerahkan pengaturan adat kepada pemerintah Hindia Belanda di Padang",
+      "Belanda berhasil menaklukkan Sumatra Barat tanpa pernah mengalami perlawanan berarti dari masyarakat Minangkabau"
+    ],
+    "correctAnswer": "Politik adu domba runtuh ketika kelompok lokal menyadari adanya ancaman penjajahan bersama atas daerahnya",
+    "hintLevel1": "Perhatikan bagaimana posisi kaum Adat berubah setelah mereka melihat niat sebenarnya campur tangan Belanda.",
+    "hintLevel2": "Konflik internal yang dimanfaatkan penjajah dapat berubah menjadi solidaritas ketika musuh bersama semakin nyata.",
+    "explanation": "Mulanya Belanda memanfaatkan pertikaian Padri-Adat dengan membantu kaum Adat. Ketika campur tangan kolonial makin mendominasi dan menekan keduanya, kaum Adat dan kaum Padri sadar bahwa penjajah adalah ancaman utama sehingga bersatu dalam semangat perlawanan bersama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Perlawanan Bangsa Indonesia terhadap Kolonialisme",
+    "prompt": "Untuk menaklukkan Kesultanan Aceh dalam Perang Aceh yang berlangsung lama (1873-1904), Belanda mengirim Snouck Hurgronje guna meneliti struktur sosial dan keagamaan masyarakat Aceh. Kesimpulan rekomendasi Hurgronje yang kemudian mengubah strategi perang Belanda adalah ...",
+    "options": [
+      "Masyarakat Aceh akan langsung menyerah jika Belanda menutup seluruh pelabuhan di pantai barat Sumatra selama satu bulan",
+      "Perlawanan Aceh sepenuhnya dikendalikan oleh pedagang Eropa yang menyelundupkan senjata dari Penang",
+      "Merangkul golongan bangsawan (uleebalang) sekaligus menekan perlawanan kaum ulama secara tegas dengan militer",
+      "Satu-satunya cara mengakhiri perang adalah membakar seluruh buku keagamaan dan menghapus tradisi kesultanan secara damai"
+    ],
+    "correctAnswer": "Merangkul golongan bangsawan (uleebalang) sekaligus menekan perlawanan kaum ulama secara tegas dengan militer",
+    "hintLevel1": "Snouck Hurgronje membedakan peran tokoh adat/birokrasi (uleebalang) dan tokoh agama (ulama) di Aceh.",
+    "hintLevel2": "Belanda menerapkan strategi pemisahan antara kelompok yang bisa diajak bekerja sama dalam pemerintahan dan kelompok yang terus mengobarkan semangat jihad.",
+    "explanation": "Melalui kajian sosialnya, Snouck Hurgronje menilai perlawanan keras Aceh dimotori semangat jihad para ulama. Ia menyarankan Belanda berdamai dan bekerja sama dengan uleebalang untuk menguasai pemerintahan lokal sembari menindak tegas kaum ulama melalui pasukan Marsose.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Perlawanan Bangsa Indonesia terhadap Kolonialisme",
+    "prompt": "Serangan Sultan Agung dari Mataram ke Batavia pada tahun 1628 dan 1629 mengalami kegagalan meski mengerahkan pasukan dalam jumlah besar. Evaluasi faktor logistik dan geografis yang paling tepat untuk menjelaskan kegagalan tersebut adalah ...",
+    "options": [
+      "Sultan Agung membatalkan penyerangan karena Batavia sudah dibebaskan sepenuhnya oleh armada Portugis",
+      "Jauhnya jarak tempuh pasukan serta pembakaran lumbung padi Mataram di Tegal dan Cirebon oleh pihak VOC",
+      "Terjadi banjir besar yang memutus jalur kereta api antara Yogyakarta dan Batavia selama musim kemarau",
+      "Pasukan Mataram menolak membawa senjata tradisional dan hanya mengandalkan diplomasi perdagangan di pelabuhan"
+    ],
+    "correctAnswer": "Jauhnya jarak tempuh pasukan serta pembakaran lumbung padi Mataram di Tegal dan Cirebon oleh pihak VOC",
+    "hintLevel1": "Pada tahun 1629, serangan kedua disiapkan lebih matang dengan membangun cadangan makanan di sepanjang jalur pantura.",
+    "hintLevel2": "Perang besar jarak jauh sangat bergantung pada rantai pasokan logistik, terutama pangan dan air bersih.",
+    "explanation": "Pada serangan pertama dan kedua, kendala utama Mataram adalah jauhnya jarak tempuh yang menyebabkan kelelahan dan penyakit, serta dihancurkannya lumbung padi Mataram di sepanjang jalur pantai utara Jawa (seperti Tegal dan Cirebon) oleh VOC.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Perlawanan Bangsa Indonesia terhadap Kolonialisme",
+    "prompt": "Dalam Perjanjian Bongaya (1667), VOC berhasil memaksa Sultan Hasanuddin dari Kesultanan Gowa-Tallo menerima monopoli perdagangan dan mengusir bangsa Eropa lain dari Makassar. Salah satu faktor penentu keberhasilan VOC dalam perjanjian tersebut adalah ...",
+    "options": [
+      "Bantuan angkatan laut penuh dari Kesultanan Ternate dan Mataram yang menyerbu Benteng Somba Opu dari arah selatan",
+      "Keputusan Sultan Hasanuddin untuk menghapus pelabuhan Makassar sebagai pusat transit rempah dari Maluku",
+      "Persekutuan militer antara VOC dan Arung Palakka dari Bone yang sedang berseteru dengan Kesultanan Gowa",
+      "Keterlibatan langsung Kerajaan Spanyol yang membombardir pusat Kesultanan Gowa-Tallo demi melindungi hak dagang Belanda"
+    ],
+    "correctAnswer": "Persekutuan militer antara VOC dan Arung Palakka dari Bone yang sedang berseteru dengan Kesultanan Gowa",
+    "hintLevel1": "Pola klasik apa yang sering dipakai VOC saat menghadapi kerajaan maritim kuat di Nusantara?",
+    "hintLevel2": "Ingat tokoh dari Bone (Sulawesi Selatan) yang merasa wilayahnya tertekan oleh hegemoni Gowa sehingga memilih bersekutu dengan VOC.",
+    "explanation": "VOC mampu menundukkan pertahanan kuat Gowa-Tallo bukan semata karena kekuatan pasukannya sendiri, melainkan berkat taktik devide et impera dengan bersekutu bersama Arung Palakka dari Bone yang memiliki kepentingan membebaskan kerajaannya dari dominasi Gowa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Perlawanan Bangsa Indonesia terhadap Kolonialisme",
+    "prompt": "Perlawanan rakyat Maluku tahun 1817 dipimpin Thomas Matulessy (Pattimura) beserta pejuang lain seperti Martha Christina Tiahahu berhasil merebut Benteng Duurstede di Saparua. Faktor yang memicu meletusnya perlawanan tersebut saat peralihan kekuasaan dari Inggris kembali ke Belanda adalah ...",
+    "options": [
+      "Penolakan rakyat Maluku terhadap kebijakan Belanda yang membolehkan semua bangsa Eropa berdagang bebas tanpa pajak",
+      "Pemberlakuan kembali monopoli rempah, kewajiban kerja paksa, serta pajak dan penggunaan uang kertas",
+      "Rencana pemerintah Inggris untuk menukar Kepulauan Maluku dengan wilayah jajahan Belanda di Afrika Selatan",
+      "Keinginan Pattimura memperluas wilayah Kesultanan Saparua hingga menguasai Pulau Jawa bagian timur"
+    ],
+    "correctAnswer": "Pemberlakuan kembali monopoli rempah, kewajiban kerja paksa, serta pajak dan penggunaan uang kertas",
+    "hintLevel1": "Pada masa Inggris (1810-1817), beberapa kebijakan keras Belanda sempat dilonggarkan.",
+    "hintLevel2": "Ketika Belanda kembali berkuasa setelah Konvensi London 1814, masyarakat khawatir penderitaan lama di bawah VOC akan terulang.",
+    "explanation": "Pengembalian kekuasaan kepada Belanda membuat masyarakat Maluku cemas karena aturan monopoli cengkih, kerja wajib (pelayaran Hongi dan penebangan kayu), serta kewajiban penggunaan uang kertas yang merugikan kembali diberlakukan secara ketat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Perlawanan Bangsa Indonesia terhadap Kolonialisme",
+    "prompt": "Perang Puputan di Bali (seperti Puputan Jagaraga 1848-1849 dan Puputan Badung 1906) dipicu oleh penolakan raja-raja Bali terhadap penghapusan Hak Tawan Karang. Makna historis Hak Tawan Karang yang menjadi sumbu konflik tersebut adalah ...",
+    "options": [
+      "Aturan pembagian hasil panen cengkih antara kerajaan Buleleng dan pemerintah Hindia Belanda",
+      "Kewenangan Belanda untuk membangun pangkalan kapal perang di sepanjang selat antara Bali dan Lombok",
+      "Hak kerajaan Bali untuk menarik bea masuk khusus bagi setiap pedagang tekstil yang berasal dari India",
+      "Hak adat kerajaan Bali untuk menyita kapal asing beserta muatan yang kandas di perairan pesisirnya"
+    ],
+    "correctAnswer": "Hak adat kerajaan Bali untuk menyita kapal asing beserta muatan yang kandas di perairan pesisirnya",
+    "hintLevel1": "Hukum adat maritim ini berkaitan dengan kapal asing yang karam di pesisir Bali.",
+    "hintLevel2": "Belanda menuntut penghapusan hak tersebut bukan semata soal hukum laut, melainkan juga sebagai dalih untuk menancapkan kedaulatan politik atas Bali.",
+    "explanation": "Hak Tawan Karang merupakan hukum adat Bali yang mengizinkan kerajaan menawan kapal dan muatan yang kandas di pantainya. Belanda memakai penolakan Bali terhadap penghapusan hak ini sebagai alasan ekspedisi militer yang memicu perlawanan habis-habisan (puputan).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Perlawanan Bangsa Indonesia terhadap Kolonialisme",
+    "prompt": "Jika dibandingkan secara umum, perlawanan bangsa Indonesia sebelum abad ke-20 (seperti Perang Pattimura, Perang Padri, Perang Diponegoro, dan Perang Aceh) cenderung gagal memerdekakan Nusantara secara menyeluruh. Analisis komparatif mengenai pola kelemahan utama perlawanan masa tersebut adalah ...",
+    "options": [
+      "Bersifat lokal, belum terkoordinasi nasional, bergantung pada figur pemimpin, dan kalah persenjataan",
+      "Perlawanan sebelum abad ke-20 selalu dilakukan tanpa melibatkan masyarakat jelata maupun jaringan pedesaan",
+      "Ketiadaan keberanian fisik para pejuang lokal serta penolakan seluruh ulama terhadap usaha melawan penjajah",
+      "Seluruh perlawanan hanya berlangsung di kota pelabuhan sehingga wilayah pedalaman tidak pernah tersentuh konflik"
+    ],
+    "correctAnswer": "Bersifat lokal, belum terkoordinasi nasional, bergantung pada figur pemimpin, dan kalah persenjataan",
+    "hintLevel1": "Bandingkan karakteristik perlawanan abad ke-19 dengan organisasi pergerakan modern setelah 1908.",
+    "hintLevel2": "Perhatikan apa yang biasanya terjadi pada semangat pasukan lokal begitu pemimpin utamanya berhasil ditangkap atau gugur.",
+    "explanation": "Perlawanan sebelum abad ke-20 umumnya bersifat lokal/kedaerahan, belum memiliki organisasi modern berskala nasional, bertumpu kuat pada seorang tokoh (sehingga melemah saat tokoh tertangkap), serta menghadapi ketimpangan teknologi militer dan taktik devide et impera.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Perlawanan Bangsa Indonesia terhadap Kolonialisme",
+    "prompt": "Perang Banjar (1859-1905) yang dipimpin Pangeran Antasari menjadi perlawanan panjang di Kalimantan Selatan. Keberhasilan rakyat Banjar mempertahankan perlawanan puluhan tahun meski Belanda telah menghapus Kesultanan Banjar pada 1860 membuktikan bahwa ...",
+    "options": [
+      "Belanda sebenarnya tidak berminat menguasai cadangan batu bara dan perkebunan lada di Kalimantan Selatan",
+      "Perlawanan kolonial hanya bergantung pada struktur resmi istana dan otomatis berhenti setelah sultan dibuang",
+      "Seluruh armada Belanda ditarik keluar dari Kalimantan pada 1861 akibat tekanan dari Kesultanan Aceh",
+      "Solidaritas rakyat, jaringan adat, dan semangat religius menopang perang melampaui batas lembaga istana"
+    ],
+    "correctAnswer": "Solidaritas rakyat, jaringan adat, dan semangat religius menopang perang melampaui batas lembaga istana",
+    "hintLevel1": "Meski lembaga politik formal kesultanan sudah dibubarkan penjajah, mengapa perlawanan justru tetap bertahan selama lebih dari empat dekade?",
+    "hintLevel2": "Perhatikan konsep 'Haram Manyarah Waja Sampai Kaputing' dan peran tokoh-tokoh daerah hingga ke pedalaman Barito.",
+    "explanation": "Penghapusan Kesultanan Banjar oleh Belanda tidak memadamkan perlawanan. Pangeran Antasari dan para penerusnya memindahkan basis perjuangan ke pedalaman dengan dukungan masyarakat adat dan semangat keagamaan sehingga perlawanan bertahan hingga awal abad ke-20.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Akar Nasionalisme dan Kesadaran Kebangsaan",
+    "prompt": "Pada awal abad ke-20 terjadi pergeseran besar dalam cara bangsa Indonesia melawan kolonialisme: dari perlawanan bersenjata lokal menuju organisasi pergerakan modern. Faktor pendorong utama yang memungkinkan pergeseran strategis tersebut adalah ...",
+    "options": [
+      "Kegagalan perang lokal serta lahirnya kaum terpelajar yang memahami pentingnya strategi organisasi",
+      "Pemberian izin penuh dari gubernur jenderal bagi setiap desa untuk mendirikan partai politik merdeka pada 1901",
+      "Hilangnya seluruh pengaruh ekonomi Belanda di Asia Tenggara setelah kekalahannya dari Spanyol",
+      "Penghentian seluruh penerbitan surat kabar berbahasa Melayu agar rakyat lebih fokus pada kongres pemuda"
+    ],
+    "correctAnswer": "Kegagalan perang lokal serta lahirnya kaum terpelajar yang memahami pentingnya strategi organisasi",
+    "hintLevel1": "Pertimbangkan pelajaran dari kekalahan perang lokal abad ke-19 sekaligus munculnya kelompok intelektual baru.",
+    "hintLevel2": "Para lulusan pendidikan modern mulai melihat bahwa perjuangan memerlukan organisasi lintas daerah, media cetak, dan kesadaran identitas bersama.",
+    "explanation": "Kegagalan perlawanan fisik yang sporadis menyadarkan kalangan terpelajar bahwa penjajahan modern harus dihadapi melalui organisasi terstruktur, kesadaran kebangsaan kolektif, dan saluran diplomasi maupun advokasi publik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Akar Nasionalisme dan Kesadaran Kebangsaan",
+    "prompt": "Kemenangan Jepang atas Rusia dalam Perang Rusia-Jepang (1904-1905) menimbulkan dampak psikologis yang besar di kalangan bangsa-bangsa Asia, termasuk tokoh pergerakan di Hindia Belanda. Signifikansi historis peristiwa tersebut bagi lahirnya nasionalisme Indonesia adalah ...",
+    "options": [
+      "Tertutupnya seluruh perdagangan antara Hindia Belanda dan negara-negara Eropa Barat selama sepuluh tahun",
+      "Terjadinya aliansi militer resmi antara Budi Utomo dan Kaisar Meiji di Tokyo",
+      "Runtuhnya mitos superioritas kulit putih yang menumbuhkan kepercayaan diri bangsa Asia",
+      "Jepang langsung mengirim pasukan pembebasan ke Batavia pada tahun 1906 untuk mengusir Belanda"
+    ],
+    "correctAnswer": "Runtuhnya mitos superioritas kulit putih yang menumbuhkan kepercayaan diri bangsa Asia",
+    "hintLevel1": "Perhatikan efek mental/psikologis ketika negara Asia yang relatif baru memodernisasi diri berhasil mengalahkan kekaisaran besar Eropa.",
+    "hintLevel2": "Selama abad ke-19, banyak bangsa jajahan meyakini bahwa kekuasaan militer Eropa mustahil ditandingi.",
+    "explanation": "Kemenangan Jepang (negara Asia) atas Rusia (kekuatan besar Eropa) membuktikan bahwa dominasi Barat bukanlah sesuatu yang abadi. Fakta ini memicu optimisme dan kesadaran kebangsaan di berbagai wilayah jajahan Asia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Akar Nasionalisme dan Kesadaran Kebangsaan",
+    "prompt": "Perkembangan pers berbahasa Melayu seperti Medan Prijaji yang dipimpin Tirto Adhi Soerjo pada awal abad ke-20 berperan vital dalam pembentukan nasionalisme Indonesia. Berdasarkan konsep 'komunitas terbayang' (imagined communities), fungsi utama surat kabar tersebut adalah ...",
+    "options": [
+      "Membatasi arus informasi politik agar hanya diketahui oleh kalangan bangsawan keraton Jawa",
+      "Mencetak pengumuman resmi pemerintah kolonial untuk mempercepat penarikan pajak tanah di desa-desa",
+      "Menggantikan bahasa daerah seluruh rakyat Nusantara dengan bahasa Belanda dalam pergaulan sehari-hari",
+      "Membantu pembaca dari lintas daerah menyadari kesamaan nasib sebagai satu bangsa yang sama-sama terjajah"
+    ],
+    "correctAnswer": "Membantu pembaca dari lintas daerah menyadari kesamaan nasib sebagai satu bangsa yang sama-sama terjajah",
+    "hintLevel1": "Bagaimana seseorang di Sumatra dapat merasa senasib dengan seseorang di Jawa atau Sulawesi meski belum pernah bertemu langsung?",
+    "hintLevel2": "Media cetak berbahasa Melayu (lingua franca) menjadi jembatan gagasan lintas daerah yang efektif.",
+    "explanation": "Pers bumiputra berbahasa Melayu menyebarkan berita ketidakadilan kolonial dan gagasan kebangsaan secara luas. Pembaca dari latar belakang etnis berbeda mulai membayangkan diri sebagai bagian dari satu komunitas senasib yang kelak dikenal sebagai bangsa Indonesia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Akar Nasionalisme dan Kesadaran Kebangsaan",
+    "prompt": "R.A. Kartini menulis gagasan-gagasan tentang pendidikan, kesetaraan perempuan, dan kritik terhadap feodalisme dalam surat-suratnya yang diterbitkan sebagai 'Door Duisternis tot Licht'. Jika ditempatkan dalam konteks kebangkitan kesadaran kebangsaan, pemikiran Kartini menunjukkan bahwa ...",
+    "options": [
+      "Kartini mendorong perempuan Jawa meninggalkan seluruh budaya lokal dan berpindah menjadi warga negara Belanda",
+      "Pendidikan bagi perempuan menjadi fondasi penting dalam membangun generasi bangsa yang cerdas dan bermartabat",
+      "Kritik sosial pada awal abad ke-20 hanya boleh disampaikan melalui sidang parlemen Volksraad",
+      "Kesadaran kebangsaan hanya berkaitan dengan perebutan kekuasaan militer tanpa menyentuh pembaruan sosial di dalam masyarakat sendiri"
+    ],
+    "correctAnswer": "Pendidikan bagi perempuan menjadi fondasi penting dalam membangun generasi bangsa yang cerdas dan bermartabat",
+    "hintLevel1": "Perhatikan bahwa sebelum kemerdekaan politik tercapai, muncul kesadaran tentang 'kemajuan' sosial dan pendidikan.",
+    "hintLevel2": "Menurut Kartini, seorang ibu yang terdidik akan mampu mendidik generasi penerus bangsa yang lebih kritis dan maju.",
+    "explanation": "Pemikiran Kartini menandai lahirnya kesadaran emansipatoris sebelum berdirinya organisasi modern. Ia melihat pendidikan perempuan sebagai kunci memutus belenggu ketertinggalan feodal maupun kolonial sekaligus membentuk generasi penerus bangsa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Akar Nasionalisme dan Kesadaran Kebangsaan",
+    "prompt": "Kebijakan Pax Nederlandica yang berhasil menyatukan hampir seluruh wilayah Nusantara di bawah satu administrasi Hindia Belanda pada awal abad ke-20 ternyata menimbulkan efek tak terduga bagi lahirnya nasionalisme Indonesia. Efek tersebut adalah ...",
+    "options": [
+      "Berhentinya arus migrasi pelajar antarwilayah akibat ditutupnya kapal pelayaran antarpulau",
+      "Kesatuan wilayah geografis dan administrasi tunggal membentuk acuan ruang kebangsaan Indonesia",
+      "Meningkatnya perpecahan budaya sehingga tidak ada lagi bahasa perhubungan antarpulau di Nusantara",
+      "Terhapusnya seluruh perasaan senasib di kalangan rakyat karena sistem pajak disamakan dengan negara Eropa"
+    ],
+    "correctAnswer": "Kesatuan wilayah geografis dan administrasi tunggal membentuk acuan ruang kebangsaan Indonesia",
+    "hintLevel1": "Sebelum disatukan di bawah satu administrasi kolonial, masyarakat lebih mengidentifikasikan diri dengan kerajaan atau sukunya masing-masing.",
+    "hintLevel2": "Kesatuan administrasi, pos, pelayaran, dan sekolah di kota besar menyatukan pemuda dari Sabang sampai Merauke.",
+    "explanation": "Meski bertujuan mengukuhkan penjajahan, penyatuan administrasi Hindia Belanda menciptakan kesatuan teritorial, jaringan transportasi, serta pengalaman hukum yang seragam. Ruang bersama ini memudahkan munculnya identitas kolektif sebagai satu bangsa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Akar Nasionalisme dan Kesadaran Kebangsaan",
+    "prompt": "Penggunaan istilah 'Indonesia' secara politis dipopulerkan oleh Perhimpunan Indonesia di Belanda sejak 1922-1925 dan kemudian dipertegas melalui Sumpah Pemuda 1928. Makna politis pergantian nama dari 'Hindia Belanda' menjadi 'Indonesia' adalah ...",
+    "options": [
+      "Menolak nama buatan penjajah sekaligus menyatukan beragam suku bangsa dalam satu identitas kolektif",
+      "Penyesuaian administratif agar organisasi pelajar Indonesia memperoleh subsidi pendidikan dari Volksraad",
+      "Bukti bahwa tokoh pergerakan ingin mempertahankan hubungan persemakmuran di bawah Kerajaan Belanda",
+      "Upaya menyamakan struktur pemerintahan Nusantara dengan sistem kerajaan di India Britania"
+    ],
+    "correctAnswer": "Menolak nama buatan penjajah sekaligus menyatukan beragam suku bangsa dalam satu identitas kolektif",
+    "hintLevel1": "Nama 'Hindia Belanda' secara harfiah mengandung makna kepemilikan oleh Belanda.",
+    "hintLevel2": "Mengganti nama sebuah negeri merupakan tindakan simbolik dan politis yang kuat dalam perjuangan antikolonial.",
+    "explanation": "Istilah 'Hindia Belanda' melekatkan identitas tanah air sebagai milik penjajah. Penggunaan nama 'Indonesia' oleh Perhimpunan Indonesia menegaskan bahwa tanah air dan rakyatnya merupakan satu bangsa merdeka yang berbeda dari Belanda.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Akar Nasionalisme dan Kesadaran Kebangsaan",
+    "prompt": "Selain faktor internal, nasionalisme Indonesia juga dipengaruhi oleh perkembangan ideologi dan pergerakan di luar negeri pada akhir abad ke-19 hingga awal abad ke-20. Pasangan peristiwa eksternal dan pengaruhnya yang paling tepat adalah ...",
+    "options": [
+      "Revolusi Industri di Inggris mendorong kaum buruh Jawa menolak penggunaan teknologi listrik di pabrik gula",
+      "All-India Muslim League melarang berdirinya organisasi keagamaan modern di luar kawasan Asia Selatan",
+      "Gerakan swadesi Gandhi di India dan pemikiran Jose Rizal di Filipina turut menginspirasi tokoh pergerakan lokal",
+      "Perang Dunia I menghilangkan seluruh minat masyarakat jajahan di Asia untuk membicarakan hak menentukan nasib sendiri"
+    ],
+    "correctAnswer": "Gerakan swadesi Gandhi di India dan pemikiran Jose Rizal di Filipina turut menginspirasi tokoh pergerakan lokal",
+    "hintLevel1": "Periksa kebenaran isi masing-masing pernyataan terkait pengaruh gerakan antikolonial Asia.",
+    "hintLevel2": "Konsep swadesi (kemandirian ekonomi) dan satyagraha/nonkooperasi dari India sangat dikenal oleh tokoh pergerakan seperti Soekarno dan Hatta.",
+    "explanation": "Gerakan antikolonial di India (swadesi, hartal, nonkooperasi), Filipina (Jose Rizal), Tiongkok (Sun Yat-sen), dan Turki Muda memberikan inspirasi ideologis serta taktis bagi tokoh-tokoh pergerakan kebangsaan di Indonesia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Akar Nasionalisme dan Kesadaran Kebangsaan",
+    "prompt": "Kongres Pemuda II pada 27-28 Oktober 1928 melahirkan Sumpah Pemuda yang mengakui satu tanah air, satu bangsa, dan menjunjung bahasa persatuan Bahasa Indonesia. Mengapa pemilihan bahasa Melayu yang diangkat menjadi Bahasa Indonesia dinilai sebagai keputusan yang sangat visioner?",
+    "options": [
+      "Berfungsi sebagai lingua franca antarpulau serta memiliki struktur lebih egaliter tanpa tingkatan feodal",
+      "Karena seluruh peserta Kongres Pemuda II berasal dari wilayah Sumatra dan Semenanjung Malaya",
+      "Karena bahasa Melayu memiliki penutur asli jauh lebih banyak dibandingkan bahasa Jawa pada tahun 1928",
+      "Karena bahasa Melayu merupakan satu-satunya bahasa daerah yang diajarkan di seluruh sekolah Eropa milik Belanda"
+    ],
+    "correctAnswer": "Berfungsi sebagai lingua franca antarpulau serta memiliki struktur lebih egaliter tanpa tingkatan feodal",
+    "hintLevel1": "Mengapa para pemuda dari Jawa sendiri justru mendukung bahasa Melayu alih-alih bahasa Jawa?",
+    "hintLevel2": "Pertimbangkan fungsi bahasa perdagangan di pelabuhan Nusantara serta nilai kesetaraan (demokratis) tanpa kasta tuturan.",
+    "explanation": "Meskipun penutur bahasa Jawa lebih besar jumlahnya, bahasa Melayu sudah lama menjadi bahasa perhubungan (lingua franca) lintas etnis dan tidak mengenal stratifikasi tuturan feodal yang ketat, sehingga lebih inklusif dan demokratis sebagai bahasa persatuan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Akar Nasionalisme dan Kesadaran Kebangsaan",
+    "prompt": "Lagu 'Indonesia Raya' ciptaan Wage Rudolf Supratman pertama kali diperdengarkan secara instrumental dengan biola pada penutupan Kongres Pemuda II tahun 1928. Keputusan tidak langsung menyanyikan liriknya di hadapan polisi rahasia Belanda (PID) mencerminkan ...",
+    "options": [
+      "Ketentuan resmi pemerintah kolonial yang mewajibkan lagu daerah dimainkan menggunakan biola saja",
+      "Lagu tersebut belum memiliki lirik tertulis hingga Proklamasi Kemerdekaan 1945",
+      "Penolakan sebagian peserta kongres terhadap kata 'Merdeka' yang tercantum dalam bait lagu",
+      "Taktik menjaga simbol pemersatu tanpa memicu pembubaran kongres oleh polisi kolonial"
+    ],
+    "correctAnswer": "Taktik menjaga simbol pemersatu tanpa memicu pembubaran kongres oleh polisi kolonial",
+    "hintLevel1": "Ingat bahwa rapat-rapat pergerakan nasional diawasi ketat oleh aparat PID Belanda.",
+    "hintLevel2": "Kata 'merdeka' dalam lirik berisiko dianggap hasutan politik oleh polisi kolonial.",
+    "explanation": "Kongres Pemuda II diawasi ketat aparat kolonial. Atas saran Sugondo Djojopuspito, W.R. Supratman memainkan melodi Indonesia Raya dengan biola agar semangat kebangsaan tetap menyala tanpa memberi alasan bagi polisi kolonial membubarkan kongres.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "A. Akar Nasionalisme dan Kesadaran Kebangsaan",
+    "prompt": "Sejarawan memandang bahwa kenangan kejayaan kerajaan-kerajaan masa lampau seperti Sriwijaya dan Majapahit turut membangkitkan kesadaran kebangsaan pada awal abad ke-20. Namun, sikap analitis yang tepat terhadap peran sejarah masa lalu tersebut dalam nasionalisme modern adalah ...",
+    "options": [
+      "Rakyat Indonesia pada abad ke-20 menolak menggunakan referensi sejarah kuno karena seluruh kerajaan masa lalu bekerja sama dengan VOC",
+      "Nasionalisme Indonesia semata-mata bertujuan menghidupkan kembali sistem monarki absolut Sriwijaya dan Majapahit",
+      "Kerajaan Majapahit sudah menerapkan sistem pemilihan umum langsung di seluruh kepulauan Nusantara",
+      "Menjadi sumber kepercayaan diri kolektif, walaupun cita-cita politiknya tetap negara bangsa modern demokratis"
+    ],
+    "correctAnswer": "Menjadi sumber kepercayaan diri kolektif, walaupun cita-cita politiknya tetap negara bangsa modern demokratis",
+    "hintLevel1": "Bedakan antara menggunakan sejarah sebagai 'sumber kebanggaan/inspirasi' versus menyalin ulang bentuk negara feodal.",
+    "hintLevel2": "Tokoh pergerakan seperti Soekarno maupun Yamin tetap memperjuangkan republik modern, bukan mengembalikan kekuasaan raja tunggal.",
+    "explanation": "Kenangan kejayaan Sriwijaya dan Majapahit berfungsi membangun martabat dan keyakinan bahwa bangsa Indonesia mampu mengelola pemerintahan besar. Akan tetapi, cita-cita pergerakan nasional tetap berorientasi pada negara-bangsa modern yang berdaulat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Organisasi Pergerakan Nasional",
+    "prompt": "Budi Utomo yang berdiri pada 20 Mei 1908 diperingati sebagai tonggak Hari Kebangkitan Nasional, walaupun ruang geraknya awalnya terbatas pada kalangan priyayi serta wilayah Jawa dan Madura. Alasan historis yang paling kuat mengapa Budi Utomo tetap dianggap sebagai pelopor pergerakan nasional adalah ...",
+    "options": [
+      "Budi Utomo berhasil menggulingkan gubernur jenderal melalui aksi mogok massal buruh perkebunan",
+      "Budi Utomo adalah satu-satunya organisasi pergerakan yang langsung memiliki cabang di seluruh benua Eropa",
+      "Budi Utomo langsung menuntut kemerdekaan penuh Indonesia dari Belanda melalui pemberontakan bersenjata pada 1908",
+      "Organisasi modern pertama kaum terpelajar dengan struktur pengurus, aturan, dan program kerja teratur"
+    ],
+    "correctAnswer": "Organisasi modern pertama kaum terpelajar dengan struktur pengurus, aturan, dan program kerja teratur",
+    "hintLevel1": "Perhatikan aspek 'modernitas cara berorganisasi', bukan langsung menuntut radikal kemerdekaan.",
+    "hintLevel2": "Sebelumnya belum ada organisasi modern yang dikelola secara formal oleh mahasiswa/intelektual pribumi untuk memajukan pendidikan dan martabat bangsanya.",
+    "explanation": "Meskipun awalnya berfokus sosial-budaya dan kedaerahan (Jawa-Madura), Budi Utomo memperkenalkan pola perjuangan modern berbasis organisasi formal, musyawarah, dan kepengurusan jelas yang menginspirasi berdirinya berbagai organisasi berikutnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Organisasi Pergerakan Nasional",
+    "prompt": "Perubahan nama dari Sarekat Dagang Islam (1911) menjadi Sarekat Islam (1912) di bawah kepemimpinan H.O.S. Tjokroaminoto memicu ledakan jumlah anggota hingga ratusan ribu orang di berbagai daerah. Analisis sosiologis yang paling tepat menjelaskan lonjakan tersebut adalah ...",
+    "options": [
+      "Pemerintah kolonial memberikan pembebasan pajak tanah selama sepuluh tahun bagi seluruh pemegang kartu anggota Sarekat Islam",
+      "Sarekat Islam mewajibkan setiap pegawai negeri Belanda mendaftarkan diri sebagai anggota tetap",
+      "Keanggotaan Sarekat Islam hanya terbuka bagi saudagar besar batik di Kota Solo dan Yogyakarta",
+      "Basis massa terbuka lintas profesi dengan ikatan solidaritas Islam yang mampu melampaui sekat etnis"
+    ],
+    "correctAnswer": "Basis massa terbuka lintas profesi dengan ikatan solidaritas Islam yang mampu melampaui sekat etnis",
+    "hintLevel1": "Bandingkan ruang lingkup kata 'Dagang' dengan sifat inklusif masyarakat luas di berbagai wilayah Nusantara.",
+    "hintLevel2": "Saat itu, Budi Utomo dinilai terlalu elitis (priyayi), sedangkan rakyat kecil membutuhkan wadah yang memperjuangkan nasib mereka.",
+    "explanation": "Dengan menanggalkan kata 'Dagang', Sarekat Islam membuka pintu bagi petani, buruh, dan masyarakat umum. Ikatan agama Islam serta pembelaan terhadap ketidakadilan ekonomi menjadikannya organisasi massa pertama berskala nasional.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Organisasi Pergerakan Nasional",
+    "prompt": "Indische Partij yang didirikan Tiga Serangkai (Douwes Dekker, Tjipto Mangoenkoesoemo, dan Suwardi Suryaningrat) pada 1912 memiliki semboyan 'Hindia untuk Orang Hindia'. Gagasan kebangsaan Indische Partij dinilai sangat maju pada masanya karena ...",
+    "options": [
+      "Membatasi keanggotaan hanya bagi keturunan bangsawan Jawa yang telah menyelesaikan studi kedokteran",
+      "Nasionalisme inklusif bagi seluruh penduduk yang menjadikan tanah Hindia sebagai tanah airnya",
+      "Menolak seluruh tujuan kemerdekaan politik dan memilih fokus membuka koperasi simpan pinjam desa",
+      "Menuntut pembentukan pemerintahan terpisah untuk masing-masing suku bangsa di Nusantara"
+    ],
+    "correctAnswer": "Nasionalisme inklusif bagi seluruh penduduk yang menjadikan tanah Hindia sebagai tanah airnya",
+    "hintLevel1": "Lihat latar belakang Douwes Dekker yang merupakan keturunan Indo-Eropa, berdampingan dengan Tjipto dan Suwardi yang Jawa.",
+    "hintLevel2": "Organisasi ini tidak mendefinisikan bangsa berdasarkan darah/ras semata, melainkan kesetiaan pada tanah air Hindia (Indonesia).",
+    "explanation": "Indische Partij adalah organisasi politik pertama yang secara terbuka menuntut kemerdekaan Hindia. Konsep nasionalisme inklusifnya merangkul siapa saja (pribumi maupun peranakan) yang siap bekerja demi kemajuan dan kebebasan tanah air Hindia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Organisasi Pergerakan Nasional",
+    "prompt": "Pada awal 1920-an, Sarekat Islam mengalami perpecahan internal menjadi SI Putih dan SI Merah akibat masuknya pengaruh ideologi komunis melalui ISDV. Langkah disiplin partai yang diambil pimpinan SI Putih pada akhirnya bertujuan untuk ...",
+    "options": [
+      "Menjaga kemurnian asas perjuangan Islam dan melarang keanggotaan ganda yang memecah organisasi",
+      "Menyatukan kembali seluruh organisasi pemuda di bawah komando pemerintah kolonial Belanda",
+      "Membubarkan cabang Sarekat Islam di luar Pulau Jawa agar administrasi keuangan lebih ringkas",
+      "Mengubah Sarekat Islam menjadi lembaga dakwah tertutup yang tidak lagi peduli pada isu sosial masyarakat"
+    ],
+    "correctAnswer": "Menjaga kemurnian asas perjuangan Islam dan melarang keanggotaan ganda yang memecah organisasi",
+    "hintLevel1": "Sebelum disiplin partai diberlakukan, anggota PKI/ISDV juga aktif merangkap di dalam struktur Sarekat Islam.",
+    "hintLevel2": "Disiplin partai melarang rangkap keanggotaan agar haluan organisasi tidak terpecah antara ideologi Islam dan komunisme.",
+    "explanation": "Melalui kongres 1921 (usul Abdul Muis dan Agus Salim), Sarekat Islam menerapkan disiplin partai yang melarang keanggotaan ganda guna mempertahankan asas perjuangan Islam dan mencegah dominasi fraksi radikal-komunis di dalam tubuh organisasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Organisasi Pergerakan Nasional",
+    "prompt": "Muhammadiyah (didirikan K.H. Ahmad Dahlan pada 1912) dan Nahdlatul Ulama (didirikan K.H. Hasyim Asy'ari pada 1926) memilih fokus utama pada bidang pendidikan, sosial, kesehatan, dan penguatan keagamaan. Kontribusi strategis kedua organisasi ini terhadap perjuangan kebangsaan adalah ...",
+    "options": [
+      "Bekerja sama dengan pemerintah kolonial untuk menghapus pesantren tradisional dan sekolah rakyat di seluruh desa",
+      "Menghindari seluruh keterlibatan dalam perjuangan kemerdekaan karena melarang anggotanya membaca surat kabar nasional",
+      "Membangun kekuatan sosial akar rumput melalui pendidikan, layanan kesehatan, dan penguatan moral masyarakat",
+      "Mewajibkan seluruh anggotanya memboikot seluruh kegiatan ekonomi masyarakat pribumi selama dekade 1930-an"
+    ],
+    "correctAnswer": "Membangun kekuatan sosial akar rumput melalui pendidikan, layanan kesehatan, dan penguatan moral masyarakat",
+    "hintLevel1": "Perjuangan kebangsaan tidak hanya terjadi di mimbar partai politik, melainkan juga dalam pembangunan sumber daya manusia.",
+    "hintLevel2": "Sekolah, rumah sakit, panti asuhan, serta jaringan pesantren dan ulama memiliki dampak langsung yang mengakar di tengah rakyat.",
+    "explanation": "Muhammadiyah dan NU berperan membangun fondasi sosial, intelektual, dan spiritual bangsa melalui sekolah modern, pesantren, layanan kesehatan, serta solidaritas keumatan. Kekuatan akar rumput ini menjadi modal besar dalam mempertahankan eksistensi bangsa Indonesia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Organisasi Pergerakan Nasional",
+    "prompt": "Taman Siswa yang didirikan Ki Hajar Dewantara pada 1922 hadir sebagai respons atas sistem pendidikan kolonial yang diskriminatif dan berorientasi mencetak pegawai. Dalam kerangka pergerakan nasional, sifat perlawanan Taman Siswa dapat dikategorikan sebagai ...",
+    "options": [
+      "Perjuangan kultural-edukatif untuk membentuk pikiran merdeka di luar kendali kurikulum kolonial",
+      "Gerakan sosial yang hanya menerima murid dari keturunan ningrat dan pejabat pemerintahan kolonial",
+      "Perlawanan fisik terbuka melalui pembentukan laskar pelajar bersenjata di Yogyakarta",
+      "Upaya menyamakan kurikulum sekolah rakyat Hindia Belanda dengan standar sekolah militer di Jepang"
+    ],
+    "correctAnswer": "Perjuangan kultural-edukatif untuk membentuk pikiran merdeka di luar kendali kurikulum kolonial",
+    "hintLevel1": "Mengapa pemerintah Belanda kemudian mengeluarkan Ordonansi Sekolah Liar (Wilde Scholen Ordonnantie) pada 1932?",
+    "hintLevel2": "Kemerdekaan sebuah bangsa dinilai berawal dari kemerdekaan berpikir dan kepribadian yang berakar pada budaya sendiri.",
+    "explanation": "Taman Siswa menerapkan konsep 'sekolah swasta nasional' yang bebas dari subsidi kolonial agar merdeka menanamkan semangat kebangsaan dan budi pekerti luhur. Pemerintah Belanda merasa terancam hingga sempat menerbitkan Ordonansi Sekolah Liar untuk membatasinya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Organisasi Pergerakan Nasional",
+    "prompt": "Perhimpunan Indonesia (PI) di Belanda mengalami transformasi penting dari perkumpulan sosial mahasiswa (Indische Vereeniging) menjadi organisasi politik antikolonial dengan Manifesto Politik 1925. Nilai utama Manifesto Politik PI yang memengaruhi gerakan di tanah air adalah ...",
+    "options": [
+      "Ketergantungan pada bantuan militer Eropa untuk menggulingkan pemerintahan Hindia Belanda",
+      "Prinsip penentuan nasib sendiri, persatuan nasional, solidaritas terjajah, serta strategi swadaya",
+      "Penolakan terhadap kerja sama lintas suku dan pembentukan federasi kerajaan-kerajaan otonom",
+      "Anjuran agar seluruh organisasi di Hindia Belanda membubarkan diri dan hanya menunggu keputusan parlemen Belanda"
+    ],
+    "correctAnswer": "Prinsip penentuan nasib sendiri, persatuan nasional, solidaritas terjajah, serta strategi swadaya",
+    "hintLevel1": "Tokoh seperti Mohammad Hatta merumuskan bahwa kemerdekaan harus dicapai dengan kekuatan sendiri (self-help).",
+    "hintLevel2": "Konsep ini tidak hanya memengaruhi perjuangan di dalam negeri, tetapi juga menyuarakan tuntutan kemerdekaan Indonesia di forum internasional Eropa.",
+    "explanation": "Manifesto Politik PI 1925 menegaskan tiga pokok: persatuan nasional, solidaritas terhadap sesama terjajah, dan nonkooperasi/swadaya (kekuatan sendiri) untuk mencapai kemerdekaan penuh. Gagasan ini sangat memengaruhi berdirinya PNI dan Kongres Pemuda II.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Organisasi Pergerakan Nasional",
+    "prompt": "Kegagalan pemberontakan PKI pada 1926-1927 membawa perubahan besar dalam situasi politik Hindia Belanda menjelang akhir dekade 1920-an. Dampak langsung yang dirasakan oleh organisasi pergerakan nasional lainnya adalah ...",
+    "options": [
+      "Meningkatnya represi pemerintah kolonial serta pengasingan tokoh radikal ke wilayah Boven Digoel",
+      "Diangkatnya perwakilan partai politik nonkooperatif untuk menduduki jabatan menteri dalam pemerintahan Batavia",
+      "Dibubarkannya seluruh organisasi keagamaan seperti Muhammadiyah dan NU oleh gubernur jenderal",
+      "Pemerintah kolonial melonggarkan kebebasan pers dan membolehkan rapat umum tanpa pengawasan polisi"
+    ],
+    "correctAnswer": "Meningkatnya represi pemerintah kolonial serta pengasingan tokoh radikal ke wilayah Boven Digoel",
+    "hintLevel1": "Setelah suatu pemberontakan gagal, biasanya penguasa kolonial bereaksi lebih represif terhadap aktivitas politik rakyat.",
+    "hintLevel2": "Ingat dibukanya kamp pengasingan di Papua (Boven Digoel) serta penerapan pasal-pasal karet seperti haatzaai artikelen.",
+    "explanation": "Pasca-pemberontakan 1926-1927, pemerintah kolonial memperketat kontrol keamanan, melarang PKI, mendirikan pengasingan Boven Digoel, dan semakin mencurigai organisasi nasionalis radikal seperti PNI dan Partindo.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Organisasi Pergerakan Nasional",
+    "prompt": "Partai Nasional Indonesia (PNI) yang didirikan pada 1927 mengusung asas Marhaenisme serta taktik nonkooperasi. Berbeda dari organisasi sebelumnya yang cenderung sektoral, fokus utama PNI adalah ...",
+    "options": [
+      "Menggantikan pendidikan modern dengan sistem pesantren di seluruh wilayah kepulauan",
+      "Mencalonkan diri sebanyak-banyaknya ke kursi Volksraad untuk mempertahankan otonomi di bawah Kerajaan Belanda",
+      "Menyatukan rakyat kecil lintas suku dan agama demi memperjuangkan cita-cita kemerdekaan politik penuh",
+      "Membatasi perjuangan hanya pada perbaikan upah buruh pabrik gula di wilayah Surabaya dan Semarang"
+    ],
+    "correctAnswer": "Menyatukan rakyat kecil lintas suku dan agama demi memperjuangkan cita-cita kemerdekaan politik penuh",
+    "hintLevel1": "Istilah 'Marhaen' menggambarkan rakyat kecil yang memiliki alat produksi sederhana namun tetap miskin akibat sistem kolonial.",
+    "hintLevel2": "PNI memilih jalur massa dan persatuan lintas golongan demi mencapai Indonesia Merdeka secepatnya.",
+    "explanation": "PNI di bawah Soekarno menekankan nasionalisme sekuler-inklusif dan pembelaan terhadap kaum Marhaen. Melalui strategi nonkooperasi dan mobilisasi massa, PNI menuntut kemerdekaan penuh di luar lembaga parlemen kolonial.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "B. Organisasi Pergerakan Nasional",
+    "prompt": "Pada Desember 1928, diselenggarakan Kongres Perempuan Indonesia pertama di Yogyakarta yang kemudian melatarbelakangi lahirnya Hari Ibu. Signifikansi historis kongres tersebut dalam lanskap pergerakan nasional adalah ...",
+    "options": [
+      "Menetapkan seluruh organisasi perempuan harus bergabung sebagai sayap resmi partai politik di Volksraad",
+      "Isu pendidikan dan perbaikan hak perempuan menyatu dengan cita-cita perjuangan kemerdekaan bangsa",
+      "Menyetujui kebijakan pemerintah kolonial yang membatasi akses perempuan masuk sekolah menengah",
+      "Menyatakan pemisahan gerakan perempuan dari perjuangan kebangsaan yang dipimpin kaum laki-laki"
+    ],
+    "correctAnswer": "Isu pendidikan dan perbaikan hak perempuan menyatu dengan cita-cita perjuangan kemerdekaan bangsa",
+    "hintLevel1": "Kongres Perempuan I hanya berselang dua bulan setelah Sumpah Pemuda 1928.",
+    "hintLevel2": "Berbagai organisasi perempuan dari latar belakang agama, daerah, dan sosial berbeda berkumpul menyatukan agenda kebangsaan dan kemanusiaan.",
+    "explanation": "Kongres Perempuan Indonesia I (22 Desember 1928) menyatukan berbagai perkumpulan perempuan untuk memperjuangkan pendidikan, hak dalam perkawinan, dan peran aktif dalam pembangunan bangsa. Peristiwa ini menegaskan karakter inklusif pergerakan nasional.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Tokoh dan Strategi Pergerakan Nasional",
+    "prompt": "Artikel satire Suwardi Suryaningrat berjudul 'Als ik eens Nederlander was' (Andaikan Aku Seorang Belanda) pada 1913 merupakan kritik tajam terhadap rencana perayaan 100 tahun kemerdekaan Belanda dari Prancis yang dananya dipungut dari rakyat Hindia. Kekuatan retoris artikel tersebut terletak pada ...",
+    "options": [
+      "Dukungan penuh terhadap perayaan tersebut asalkan dilaksanakan di seluruh kota besar di Sumatra",
+      "Permintaan resmi agar parlemen Belanda menaikkan pajak perdagangan kopi dan teh di Pulau Jawa",
+      "Logika moral bahwa sebuah bangsa merdeka tak pantas merayakan kebebasan di negeri jajahan",
+      "Ancaman pemberontakan bersenjata langsung terhadap istana Gubernur Jenderal di Buitenzorg"
+    ],
+    "correctAnswer": "Logika moral bahwa sebuah bangsa merdeka tak pantas merayakan kebebasan di negeri jajahan",
+    "hintLevel1": "Bayangkan ironi merayakan 'kebebasan dari penjajah' sambil meminta sumbangan uang kepada bangsa yang justru sedang Anda jajah.",
+    "hintLevel2": "Retorika semacam ini sangat efektif menelanjangi standar ganda pemerintah kolonial di mata publik Belanda sendiri.",
+    "explanation": "Suwardi membalik sudut pandang pembaca Belanda: jika ia orang Belanda, ia akan merasa malu merayakan kemerdekaan dari Prancis sambil menginjak-injak kemerdekaan rakyat Hindia. Kritik moral ini berujung pada pengasingannya bersama Douwes Dekker dan Tjipto.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Tokoh dan Strategi Pergerakan Nasional",
+    "prompt": "Pidato pembelaan Soekarno berjudul 'Indonesia Menggugat' di depan pengadilan kolonial Landraad Bandung (1930) menunjukkan strategi pemanfaatan ruang hukum penjajah. Tujuan politis utama Soekarno dalam pembelaan tersebut adalah ...",
+    "options": [
+      "Memakai ruang sidang pengadilan untuk menggugat imperialisme sekaligus membangkitkan rakyat",
+      "Menuntut pembentukan mahkamah internasional di bawah pimpinan Jepang untuk mengadili para bupati Jawa",
+      "Memohon keringanan hukuman penjara dengan berjanji menghentikan seluruh aktivitas politik nasionalis",
+      "Membuktikan bahwa PNI merupakan bagian resmi dari aparat keamanan pemerintah Hindia Belanda"
+    ],
+    "correctAnswer": "Memakai ruang sidang pengadilan untuk menggugat imperialisme sekaligus membangkitkan rakyat",
+    "hintLevel1": "Judul pledoinya saja adalah 'Indonesia Menggugat', bukan 'Indonesia Meminta Maaf'.",
+    "hintLevel2": "Walaupun hakim sudah cenderung memihak pemerintah kolonial, pemberitaan pers atas sidang tersebut menjangkau jutaan pembaca.",
+    "explanation": "Melalui 'Indonesia Menggugat', Soekarno tidak sekadar membela diri secara hukum, melainkan membalik posisi terdakwa menjadi penuntut moral atas sistem kolonialisme dan imperialisme sehingga menggaungkan kesadaran merdeka di kalangan publik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Tokoh dan Strategi Pergerakan Nasional",
+    "prompt": "Setelah PNI lama dibubarkan pada 1931, muncul perpecahan strategi antara Partindo (Soekarno) yang mengutamakan agitasi massa besar dan PNI Baru (Mohammad Hatta dan Sutan Sjahrir) yang mengutamakan pendidikan kader. Perbedaan filosofis di antara kedua strategi tersebut adalah ...",
+    "options": [
+      "PNI Baru menolak tujuan kemerdekaan Indonesia dan hanya mendirikan sekolah kejuruan pertanian",
+      "Partindo mengandalkan bantuan militer luar negeri, sedangkan PNI Baru menuntut penggabungan wilayah dengan Kerajaan Belanda",
+      "Partindo melarang rakyat jelata ikut serta dalam rapat umum di kota-kota besar",
+      "Partindo mengutamakan aksi massa cepat, sedangkan PNI Baru membangun ketahanan kader terdidik secara matang"
+    ],
+    "correctAnswer": "Partindo mengutamakan aksi massa cepat, sedangkan PNI Baru membangun ketahanan kader terdidik secara matang",
+    "hintLevel1": "Ingat pengalaman ketika Soekarno ditangkap pada 1929: PNI lama langsung goyah dan bahkan dibubarkan.",
+    "hintLevel2": "Hatta dan Sjahrir ingin agar jika seorang pimpinan ditangkap, akan selalu ada kader pengganti yang sama kuat pemahamannya.",
+    "explanation": "Partindo menonjolkan mobilisasi massa (mass-action) yang digerakkan tokoh karismatik. Sebaliknya, PNI Baru (Pendidikan Nasional Indonesia) menekankan kaderisasi agar kesadaran ideologis merata dan organisasi tidak mudah runtuh ketika tokoh sentralnya ditahan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Tokoh dan Strategi Pergerakan Nasional",
+    "prompt": "Pada masa 1930-an ketika represi kolonial sangat keras, sebagian organisasi seperti Parindra dan Gerindo memilih strategi kooperatif dengan duduk di Volksraad (Dewan Rakyat). Argumentasi rasional yang mendasari pilihan strategi kooperatif tersebut adalah ...",
+    "options": [
+      "Keanggotaan Volksraad memberikan jaminan kekayaan pribadi bagi setiap tokoh pergerakan yang terlibat",
+      "Memanfaatkan ruang legal menyuarakan aspirasi rakyat ketika kegiatan rapat umum mulai dibatasi ketat",
+      "Pemerintah kolonial memberikan hak veto penuh kepada anggota pribumi Volksraad untuk memecat gubernur jenderal",
+      "Organisasi kooperatif tidak lagi menginginkan Indonesia merdeka dan puas menjadi provinsi Belanda"
+    ],
+    "correctAnswer": "Memanfaatkan ruang legal menyuarakan aspirasi rakyat ketika kegiatan rapat umum mulai dibatasi ketat",
+    "hintLevel1": "Ingat konteks dekade 1930-an: Gubernur Jenderal de Jonge sangat keras menekan organisasi nonkooperatif.",
+    "hintLevel2": "Tujuan akhir kaum kooperatif dan nonkooperatif sama (kemajuan/kemerdekaan Indonesia), hanya taktik menghadapinya yang menyesuaikan situasi.",
+    "explanation": "Dalam kondisi pengawasan ketat dan pengasingan tokoh radikal pada 1930-an, strategi kooperatif memberi celah legal agar suara pergerakan tetap terdengar di ruang publik serta mencegah gerakan kebangsaan mati suri.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Tokoh dan Strategi Pergerakan Nasional",
+    "prompt": "Pada 1936, Soetardjo Kartohadikoesoemo mengajukan Petisi Soetardjo di Volksraad yang meminta penyelenggaraan konferensi untuk membahas status otonomi Indonesia dalam jangka sepuluh tahun. Penolakan pemerintah Belanda terhadap petisi moderat ini pada 1938 menyadarkan kaum pergerakan bahwa ...",
+    "options": [
+      "Penolakan usulan moderat mendorong persatuan nasional yang lebih kuat melalui pembentukan GAPI",
+      "Tuntutan kemerdekaan sebaiknya diajukan secara terpisah oleh setiap provinsi di luar Volksraad",
+      "Perjuangan melalui petisi parlemen otomatis langsung diterima apabila ditulis dalam bahasa Melayu",
+      "Volksraad sudah sepenuhnya mewakili kepentingan seluruh rakyat Hindia Belanda tanpa perlu pembaruan"
+    ],
+    "correctAnswer": "Penolakan usulan moderat mendorong persatuan nasional yang lebih kuat melalui pembentukan GAPI",
+    "hintLevel1": "Petisi Soetardjo bukanlah tuntutan merdeka penuh seketika, melainkan otonomi bertahap dalam sepuluh tahun di bawah mahkota Belanda.",
+    "hintLevel2": "Ketika usulan paling sopan pun ditolak, strategi persatuan apa yang muncul pada 1939 dengan semboyan 'Indonesia Berparlemen'?",
+    "explanation": "Penolakan Petisi Soetardjo membuktikan kerasnya sikap pemerintah kolonial yang tak mau memberi kelonggaran politik bahkan dalam bentuk paling moderat. Kekecewaan itu mendorong penyatuan berbagai organisasi ke dalam GAPI (Gabungan Politik Indonesia) pada 1939.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Tokoh dan Strategi Pergerakan Nasional",
+    "prompt": "Gabungan Politik Indonesia (GAPI) yang dibentuk tahun 1939 mengusung tuntutan 'Indonesia Berparlemen' menjelang pecahnya Perang Dunia II di Eropa. Alasan strategis mengapa GAPI menawarkan kerja sama pertahanan kepada Belanda jika tuntutan parlemen dipenuhi adalah ...",
+    "options": [
+      "GAPI sepenuhnya yakin Belanda akan menyerahkan kemerdekaan tanpa syarat sebelum perang dimulai",
+      "Pemimpin GAPI menentang penggunaan bahasa Indonesia dalam sidang parlemen kolonial",
+      "GAPI ingin mengirim seluruh pemuda Indonesia berperang di front barat Eropa menghadapi Jerman",
+      "Bahaya fasisme dijadikan momentum tawar-menawar diplomasi untuk menuntut hak politik nyata dari Belanda"
+    ],
+    "correctAnswer": "Bahaya fasisme dijadikan momentum tawar-menawar diplomasi untuk menuntut hak politik nyata dari Belanda",
+    "hintLevel1": "Pada akhir 1930-an, ekspansi militer Jepang di Asia Timur dan Jerman di Eropa semakin mengkhawatirkan.",
+    "hintLevel2": "GAPI memanfaatkan kerentanan Belanda untuk mendesak pembentukan parlemen yang benar-benar mewakili rakyat Indonesia.",
+    "explanation": "Di tengah ancaman fasisme global, GAPI melihat peluang diplomasi: mereka siap mendukung pertahanan bersama melawan agresi fasis apabila Belanda membentuk parlemen yang bertanggung jawab kepada rakyat Indonesia. Namun, tuntutan ini kembali diabaikan hingga Jepang masuk pada 1942.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Tokoh dan Strategi Pergerakan Nasional",
+    "prompt": "Mohammad Husni Thamrin dikenal sebagai tokoh Betawi dan anggota Volksraad yang vokal membela masyarakat kecil melalui Fraksi Nasional. Langkah-langkahnya seperti mengkritik pembongkaran kampung kumuh dan ketidakadilan pajak mencerminkan strategi ...",
+    "options": [
+      "Penolakan terhadap kerja sama lintas partai demi kepentingan pribadi kalangan pedagang kaya Betawi",
+      "Upaya memisahkan kota Batavia dari wilayah pergerakan nasional di Pulau Jawa dan Sumatra",
+      "Advokasi kebijakan publik dari dalam lembaga resmi sambil tetap berpihak erat pada rakyat kecil",
+      "Strategi pemboikotan total sidang parlemen sejak hari pertama ia dilantik sebagai anggota Volksraad"
+    ],
+    "correctAnswer": "Advokasi kebijakan publik dari dalam lembaga resmi sambil tetap berpihak erat pada rakyat kecil",
+    "hintLevel1": "Ingat peran ganda M.H. Thamrin: duduk di Dewan Kota/Volksraad sekaligus membangun Fraksi Nasional dan GAPI.",
+    "hintLevel2": "Ia membuktikan bahwa taktik kooperatif tidak selalu berarti tunduk, melainkan dapat digunakan untuk mengkritik kebijakan yang merugikan rakyat.",
+    "explanation": "M.H. Thamrin menggunakan panggung Dewan Kota dan Volksraad secara tajam untuk memperjuangkan perbaikan sanitasi kampung, keadilan pajak, dan hak politik pribumi. Sikap tegasnya menunjukkan bahwa jalur kooperatif tetap berpihak penuh pada kemerdekaan bangsa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Tokoh dan Strategi Pergerakan Nasional",
+    "prompt": "Perbandingan taktik nonkooperatif dan kooperatif selama masa pergerakan nasional (1908-1942) mengajarkan kesimpulan penting dalam studi sejarah politik, yaitu ...",
+    "options": [
+      "Perbedaan taktik menyebabkan bangsa Indonesia tidak pernah berhasil membentuk federasi organisasi hingga 1945",
+      "Keduanya saling melengkapi sesuai tingkat represi kolonial demi menjaga nyala semangat kemerdekaan bangsa",
+      "Hanya satu taktik saja yang benar sepanjang waktu tanpa memandang perubahan situasi represi negara kolonial",
+      "Kaum nonkooperatif selalu berada di pihak Belanda sementara kaum kooperatif memimpin pemberontakan bersenjata"
+    ],
+    "correctAnswer": "Keduanya saling melengkapi sesuai tingkat represi kolonial demi menjaga nyala semangat kemerdekaan bangsa",
+    "hintLevel1": "Lihat kapan nonkooperasi menguat (1920-an) dan kapan kooperasi lebih dominan (akhir 1930-an).",
+    "hintLevel2": "Keduanya tetap memiliki tujuan akhir yang sama, yaitu kemerdekaan Indonesia.",
+    "explanation": "Kooperasi dan nonkooperasi bukanlah pengkhianatan satu sama lain, melainkan respons taktis terhadap kondisi politik berbeda. Saat kaum radikal dipenjarakan atau diasingkan, jalur moderat-kooperatif memastikan aspirasi kebangsaan tetap hadir di ruang publik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Tokoh dan Strategi Pergerakan Nasional",
+    "prompt": "Dalam menghadapi Ordonansi Sekolah Liar (Wilde Scholen Ordonnantie) tahun 1932 yang melarang guru mengajar tanpa izin ketat pemerintah, Ki Hajar Dewantara memimpin perlawanan damai hingga aturan tersebut dicabut. Pelajaran utama dari peristiwa itu adalah ...",
+    "options": [
+      "Perlawanan Ki Hajar Dewantara gagal total sehingga seluruh sekolah swasta nasional resmi ditutup pada 1933",
+      "Pemerintah kolonial hanya mencabut aturan tersebut setelah seluruh gedung Taman Siswa diserahkan kepada dinas pendidikan Belanda",
+      "Mobilisasi dukungan moral lintas organisasi mampu menekan pemerintah kolonial tanpa kekerasan bersenjata",
+      "Hanya partai politik berhaluan komunis yang mendukung penolakan terhadap Ordonansi Sekolah Liar"
+    ],
+    "correctAnswer": "Mobilisasi dukungan moral lintas organisasi mampu menekan pemerintah kolonial tanpa kekerasan bersenjata",
+    "hintLevel1": "Ki Hajar Dewantara mengirim telegram protes keras dan memperoleh dukungan luas dari berbagai organisasi pergerakan.",
+    "hintLevel2": "Solidaritas lintas organisasi serta ancaman boikot/pembangkangan sipil damai membuat pemerintah Hindia Belanda akhirnya mencabut ordonansi tersebut pada 1933.",
+    "explanation": "Melalui protes tegas dan dukungan solidaritas dari Budi Utomo, Muhammadiyah, Parindra, hingga anggota Volksraad, Taman Siswa berhasil menekan pemerintah Hindia Belanda sehingga Ordonansi Sekolah Liar dibekukan dan dicabut pada 1933.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 1,
+    "chapterTag": "C. Tokoh dan Strategi Pergerakan Nasional",
+    "prompt": "Tjipto Mangoenkoesoemo dikenal menolak kompromi dengan hierarki feodal priyayi serta memperjuangkan kesetaraan rakyat. Sikap kritisnya yang terlihat pula dalam tulisannya ketika tetap membantu masyarakat miskin di masa wabah pes di Malang menunjukkan bahwa ...",
+    "options": [
+      "Tokoh pergerakan nasional sejati hanya memikirkan pidato politik tanpa peduli pada penderitaan kesehatan rakyat sehari-hari",
+      "Nasionalisme kerakyatan menuntut keberpihakan nyata pada keselamatan rakyat di tengah tekanan penguasa",
+      "Tjipto bekerja sama dengan pemerintah kolonial untuk memperketat sistem kasta feodal di Jawa",
+      "Dokter-dokter lulusan STOVIA dilarang memberikan pengobatan bagi warga pribumi di luar lingkungan istana"
+    ],
+    "correctAnswer": "Nasionalisme kerakyatan menuntut keberpihakan nyata pada keselamatan rakyat di tengah tekanan penguasa",
+    "hintLevel1": "Ingat bahwa Tjipto adalah seorang dokter yang rela terjun langsung menanggulangi wabah pes meski sangat berisiko.",
+    "hintLevel2": "Baginya, perjuangan kebangsaan dan pengabdian kemanusiaan adalah satu kesatuan.",
+    "explanation": "Pengabdian Tjipto Mangoenkoesoemo dalam penanganan wabah pes di Malang sekaligus keberaniannya mengkritik sistem feodal dan kolonial memperlihatkan bahwa nasionalisme Indonesia berakar pada kepedulian kemanusiaan dan kesetaraan sosial.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Latar Belakang dan Kebijakan Pendudukan Jepang",
+    "prompt": "Setelah menyerang Pearl Harbor pada Desember 1941, militer Jepang bergerak cepat ke selatan dan menguasai Hindia Belanda yang ditandai penyerahan tanpa syarat Belanda melalui Perjanjian Kalijati (8 Maret 1942). Motivasi strategis utama Jepang mengincar wilayah Indonesia adalah ...",
+    "options": [
+      "Mengembalikan kekuasaan Kesultanan Mataram dan Sriwijaya sebagai mitra dagang utama",
+      "Menolong bangsa Indonesia membentuk negara republik merdeka tanpa imbalan ekonomi apa pun",
+      "Mencari lahan kosong untuk memindahkan seluruh penduduk Tokyo akibat letusan Gunung Fuji",
+      "Menguasai sumber daya minyak bumi, karet, dan timah guna menopang kebutuhan mesin perang Jepang"
+    ],
+    "correctAnswer": "Menguasai sumber daya minyak bumi, karet, dan timah guna menopang kebutuhan mesin perang Jepang",
+    "hintLevel1": "Ingat embargo minyak bumi Amerika Serikat terhadap Jepang pada 1941 sebelum serangan Pearl Harbor.",
+    "hintLevel2": "Mesin perang modern (pesawat, kapal perang, tank) sangat bergantung pada pasokan bahan bakar dan karet.",
+    "explanation": "Sebagai negara industri minim sumber daya alam yang terkena embargo Barat, Jepang menjadikan Asia Tenggara (khususnya Hindia Belanda yang kaya minyak bumi di Tarakan, Balikpapan, Palembang, serta karet dan timah) sebagai sasaran utama untuk menopang Perang Pasifik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Latar Belakang dan Kebijakan Pendudukan Jepang",
+    "prompt": "Pada awal kedatangannya tahun 1942, Jepang disambut hangat oleh sebagian rakyat Indonesia karena propaganda 'Saudara Tua', slogan Gerakan 3A, izin pengibaran bendera Merah Putih berdampingan dengan Hinomaru, serta pemutaran lagu Indonesia Raya. Tujuan politis sebenarnya di balik propaganda ramah tersebut adalah ...",
+    "options": [
+      "Menunjukkan kepatuhan Jepang terhadap Piagam Atlantik yang ditandatangani Amerika Serikat dan Inggris",
+      "Menghapus seluruh perbedaan budaya antara Jepang dan Nusantara melalui pendidikan bebas pajak",
+      "Meraih simpati rakyat agar mobilisasi tenaga dan sumber daya perang Jepang dapat berjalan lebih mulus",
+      "Memastikan peralihan kekuasaan dari Belanda ke pemerintahan demokratis Indonesia berjalan dalam waktu satu bulan"
+    ],
+    "correctAnswer": "Meraih simpati rakyat agar mobilisasi tenaga dan sumber daya perang Jepang dapat berjalan lebih mulus",
+    "hintLevel1": "Bandingkan sikap Jepang di awal 1942 dengan kebijakan larangan bendera dan penindasan berat beberapa bulan kemudian.",
+    "hintLevel2": "Dalam pendudukan militer di wilayah luas, biaya pengamanan jauh lebih murah jika penduduk awalnya bersikap kooperatif.",
+    "explanation": "Propaganda 'Saudara Tua' dan Gerakan 3A bertujuan melunakkan perlawanan masyarakat Indonesia. Setelah posisi militernya mapan, Jepang segera melarang lagu Indonesia Raya, membatasi bendera Merah Putih, dan mengintensifkan eksploitasi perang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Latar Belakang dan Kebijakan Pendudukan Jepang",
+    "prompt": "Pada masa pendudukan, pemerintah militer Jepang membagi wilayah Indonesia menjadi tiga komando pemerintahan: Sumatra (Angkatan Darat ke-25 di Bukittinggi), Jawa-Madura (Angkatan Darat ke-16 di Jakarta), dan Kalimantan serta Indonesia Timur (Angkatan Laut/Kaigun di Makassar). Rasionalitas militer di balik pembagian wilayah tersebut adalah ...",
+    "options": [
+      "Menyesuaikan keamanan dan fungsi logistik tiap daerah dengan sistem pertahanan darat-laut Jepang",
+      "Memenuhi tuntutan tokoh pergerakan nasional agar wilayah Indonesia segera dipecah menjadi tiga negara terpisah",
+      "Memudahkan pelaksanaan pemilihan kepala daerah otonom di masing-masing pulau besar Indonesia",
+      "Mengurangi jumlah tentara Jepang di Asia Tenggara dengan menyerahkan seluruh administrasi kepada residen Belanda"
+    ],
+    "correctAnswer": "Menyesuaikan keamanan dan fungsi logistik tiap daerah dengan sistem pertahanan darat-laut Jepang",
+    "hintLevel1": "Perhatikan karakter geografis wilayah barat (pulau besar padat penduduk) dibanding wilayah timur (kepulauan luas berorientasi laut).",
+    "hintLevel2": "Jawa diproyeksikan sebagai pemasok pangan dan tenaga kerja, sementara kawasan timur dijaga Angkatan Laut untuk pertahanan maritim Pasifik.",
+    "explanation": "Pembagian tiga wilayah komando (dua Rikugun dan satu Kaigun) mencerminkan kebutuhan militer Jepang: efisiensi logistik, perbedaan karakter darat/maritim, serta tingkat kepentingan strategis tiap daerah terhadap garis depan Perang Pasifik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Latar Belakang dan Kebijakan Pendudukan Jepang",
+    "prompt": "Jepang mendirikan organisasi Putera (Pusat Tenaga Rakyat) pada 1943 dengan menunjuk Empat Serangkai (Soekarno, Hatta, Ki Hajar Dewantara, dan K.H. Mas Mansyur) sebagai pemimpinnya, namun kemudian membubarkannya pada 1944 dan menggantinya dengan Jawa Hokokai. Alasan utama Jepang membubarkan Putera adalah ...",
+    "options": [
+      "Rakyat Indonesia menolak keras keberadaan organisasi yang dipimpin oleh tokoh bangsa sendiri",
+      "Putera gagal meningkatkan jumlah pelajar sekolah dasar di kota Jakarta dan Bandung",
+      "Putera dinilai justru dimanfaatkan kaum nasionalis untuk menanamkan kesadaran kemerdekaan rakyat",
+      "Keempat tokoh Putera meminta agar seluruh wilayah Jawa digabungkan ke bawah komando Angkatan Laut di Makassar"
+    ],
+    "correctAnswer": "Putera dinilai justru dimanfaatkan kaum nasionalis untuk menanamkan kesadaran kemerdekaan rakyat",
+    "hintLevel1": "Perhatikan siapa yang menjadi penggerak utama di dalam Putera dibandingkan Jawa Hokokai yang dikendalikan langsung oleh Gunseikan.",
+    "hintLevel2": "Radio dan rapat umum Putera digunakan Soekarno dan Hatta untuk menyapa serta mengobarkan semangat persatuan bangsa.",
+    "explanation": "Putera justru efektif meningkatkan semangat kebangsaan rakyat melalui figur Empat Serangkai. Menyadari organisasi itu lebih menguntungkan kaum nasionalis, Jepang membubarkan Putera dan membentuk Jawa Hokokai yang berada langsung di bawah kendali penguasa militer Jepang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Latar Belakang dan Kebijakan Pendudukan Jepang",
+    "prompt": "Meskipun melarang organisasi politik bentukan masa Belanda, pemerintah pendudukan Jepang tetap membolehkan dan memfasilitasi berdirinya Masyumi (Majelis Syuro Muslimin Indonesia) pada 1943 sebagai pengganti MIAI. Analisis politik di balik kebijakan tersebut adalah ...",
+    "options": [
+      "Merangkul pengaruh para ulama demi menjaga stabilitas masyarakat dan mendukung mobilisasi perang",
+      "Masyumi secara khusus diminta oleh Jepang untuk menghapus tradisi pesantren di seluruh desa",
+      "Seluruh perwira militer Jepang memeluk agama Islam setelah mendarat di Pulau Jawa",
+      "Pemerintah Belanda sebelumnya telah menandatangani perjanjian perlindungan khusus bagi Masyumi"
+    ],
+    "correctAnswer": "Merangkul pengaruh para ulama demi menjaga stabilitas masyarakat dan mendukung mobilisasi perang",
+    "hintLevel1": "Mengapa Jepang lebih lunak terhadap kelompok Islam dibanding partai politik sekuler pada awalnya?",
+    "hintLevel2": "Kelompok Islam dianggap kuat pengaruhnya di pedesaan dan cenderung antikolonial terhadap penguasa Barat (Belanda).",
+    "explanation": "Jepang memandang tokoh dan umat Islam memiliki akar massa yang sangat kuat di masyarakat Indonesia. Melalui Masyumi, Jepang berharap dapat merangkul ulama guna meredam gejolak serta membantu penggalangan dukungan rakyat (meski banyak ulama tetap melawan saat kebijakan Jepang menyimpang).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Latar Belakang dan Kebijakan Pendudukan Jepang",
+    "prompt": "Kebijakan Jepang membentuk struktur Tonarigumi (Rukun Tetangga) yang terdiri atas 10-20 kepala keluarga di setiap lingkungan permukiman sebenarnya membawa dua sisi fungsi. Fungsi utama Tonarigumi dari sudut pandang pemerintah pendudukan Jepang adalah ...",
+    "options": [
+      "Membebaskan warga desa dari kewajiban melapor kepada aparat pemerintahan setempat",
+      "Menggantikan peran pengadilan negeri dalam menyelesaikan sengketa perdagangan internasional",
+      "Mengawasi warga tingkat kampung sekaligus mengatur distribusi pangan dan kerja wajib",
+      "Menyediakan sarana pemilu lokal tahunan bagi seluruh warga masyarakat Indonesia"
+    ],
+    "correctAnswer": "Mengawasi warga tingkat kampung sekaligus mengatur distribusi pangan dan kerja wajib",
+    "hintLevel1": "Sistem pengelompokan tetangga kecil memudahkan negara mengetahui setiap aktivitas warganya secara cepat.",
+    "hintLevel2": "Menariknya, struktur administratif ini kemudian tetap bertahan dan berevolusi menjadi RT/RW di Indonesia hingga sekarang.",
+    "explanation": "Tonarigumi (cikal bakal RT) dirancang untuk pengawasan sosial timbal balik (mendeteksi mata-mata atau penentang Jepang), distribusi bahan kebutuhan pokok yang langka, serta pengerahan tenaga kerja dan setoran pangan secara terorganisasi dari tingkat kampung.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Latar Belakang dan Kebijakan Pendudukan Jepang",
+    "prompt": "Pada masa pendudukan, Jepang melarang penggunaan bahasa Belanda secara resmi dalam pemerintahan, pers, dan pendidikan, lalu mewajibkan penggunaan bahasa Jepang dan bahasa Indonesia. Dampak tak terduga kebijakan ini bagi integrasi kebangsaan Indonesia adalah ...",
+    "options": [
+      "Menghilangnya seluruh bahasa daerah dari kehidupan keluarga di Nusantara dalam waktu tiga tahun",
+      "Tergantikannya bahasa Indonesia sepenuhnya oleh huruf Kanji dalam surat kabar lokal sejak 1943",
+      "Menurunnya jumlah penutur bahasa Melayu di kota-kota besar Sumatra dan Jawa",
+      "Meluasnya bahasa Indonesia di sekolah, birokrasi resmi, dan komunikasi publik"
+    ],
+    "correctAnswer": "Meluasnya bahasa Indonesia di sekolah, birokrasi resmi, dan komunikasi publik",
+    "hintLevel1": "Sebelum 1942, bahasa resmi birokrasi tinggi dan sekolah elite adalah bahasa Belanda.",
+    "hintLevel2": "Karena penguasaan bahasa Jepang membutuhkan waktu lama, bahasa mana yang akhirnya paling praktis dipakai agar komunikasi pemerintahan tetap jalan?",
+    "explanation": "Larangan bahasa Belanda mendorong penggunaan bahasa Indonesia secara resmi di sekolah, kantor pemerintahan, media cetak, dan sastra. Secara tidak langsung, kebijakan Jepang justru mempercepat pematangan dan penyebaran bahasa persatuan Indonesia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Latar Belakang dan Kebijakan Pendudukan Jepang",
+    "prompt": "Pemerintah pendudukan Jepang memaksakan tradisi Seikerei (membungkuk ke arah matahari terbit/Tokyo) dalam berbagai upacara resmi, yang memicu penolakan keras dari banyak tokoh agama Islam. Alasan ideologis utama di balik penolakan tersebut adalah ...",
+    "options": [
+      "Pelaksanaan Seikerei mengharuskan rakyat membayar pajak tambahan sebesar setengah hasil panen",
+      "Tokoh agama menolak menghadap ke timur karena arah pusat kota Tokyo berada di sebelah barat Indonesia",
+      "Seikerei hanya boleh dilakukan oleh petani pada musim panen raya menurut tradisi keraton Jawa",
+      "Bertentangan dengan ajaran tauhid Islam karena menyerupai gerakan rukuk kepada Kaisar Jepang"
+    ],
+    "correctAnswer": "Bertentangan dengan ajaran tauhid Islam karena menyerupai gerakan rukuk kepada Kaisar Jepang",
+    "hintLevel1": "Perhatikan kaitan antara penghormatan kepada Kaisar Jepang (dianggap keturunan dewa matahari Amaterasu) dengan akidah Islam.",
+    "hintLevel2": "Salah satu perlawanan besar akibat isu ini adalah pemberontakan K.H. Zainal Mustafa di Singaparna (1944).",
+    "explanation": "Seikerei merupakan ritual penghormatan kepada Kaisar Jepang sebagai sosok suci (keturunan dewa matahari). Banyak ulama, seperti K.H. Zainal Mustafa di Singaparna dan Abdul Jalil di Cot Plieng, menolaknya karena melanggar prinsip ketauhidan Islam.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Latar Belakang dan Kebijakan Pendudukan Jepang",
+    "prompt": "Menjelang akhir 1944, ketika posisi Jepang di Perang Pasifik makin terdesak, Perdana Menteri Koiso menyampaikan Janji Kemerdekaan Indonesia di kelak kemudian hari (7 September 1944). Analisis yang paling tepat mengenai motif di balik janji tersebut adalah ...",
+    "options": [
+      "Pemenuhan syarat gencatan senjata yang sudah ditandatangani antara Jepang dan Amerika Serikat di Tokyo",
+      "Menjaga loyalitas rakyat Indonesia agar tetap membantu Jepang menghadapi ancaman serangan Sekutu",
+      "Komitmen tulus parlemen Jepang yang sejak 1942 merencanakan penarikan pasukan sukarela dari seluruh Asia",
+      "Tindak lanjut dari keberhasilan pemberontakan tentara PETA di Blitar pada awal tahun 1944"
+    ],
+    "correctAnswer": "Menjaga loyalitas rakyat Indonesia agar tetap membantu Jepang menghadapi ancaman serangan Sekutu",
+    "hintLevel1": "Perhatikan waktu dikeluarkannya Janji Koiso (September 1944), ketika Jepang baru kalah besar di Saipan dan garis depan mulai bergeser.",
+    "hintLevel2": "Sebagai catatan kronologi, pemberontakan PETA Blitar baru terjadi Februari 1945.",
+    "explanation": "Janji Koiso keluar saat posisi militer Jepang semakin terpojok oleh serangan balik Sekutu. Jepang khawatir rakyat Indonesia berbalik membantu Sekutu, sehingga menawarkan janji kemerdekaan untuk mempertahankan dukungan dan semangat tempur penduduk.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Latar Belakang dan Kebijakan Pendudukan Jepang",
+    "prompt": "Dalam bidang pendidikan, Jepang menyederhanakan sistem sekolah masa Belanda yang semula diskriminatif berdasarkan ras dan status sosial menjadi satu jenjang seragam (misalnya Sekolah Rakyat/Kokumin Gakko selama 6 tahun). Namun, kelemahan mendasar kebijakan pendidikan Jepang adalah ...",
+    "options": [
+      "Siswa sekolah menengah dilarang mengikuti latihan fisik maupun baris-berbaris selama masa pendudukan",
+      "Kurikulum terlalu dipadati indoktrinasi militer sehingga kualitas keilmuan siswa merosot tajam",
+      "Pemerintah Jepang mewajibkan seluruh siswa mempelajari bahasa Belanda dan Inggris sebagai bahasa utama",
+      "Jumlah sekolah dasar ditutup seluruhnya sehingga tidak ada anak pribumi yang dapat belajar membaca"
+    ],
+    "correctAnswer": "Kurikulum terlalu dipadati indoktrinasi militer sehingga kualitas keilmuan siswa merosot tajam",
+    "hintLevel1": "Sekolah tidak lagi membedakan Eropa dan pribumi, tetapi apa isi kegiatan belajar sehari-hari yang dipaksakan Jepang?",
+    "hintLevel2": "Banyak jam pelajaran diganti dengan senam taiso, baris-berbaris, mengumpulkan besi/karet, dan propaganda Hakko Ichiu.",
+    "explanation": "Meskipun secara struktural menghapus segregasi rasial sistem kolonial Belanda, pendidikan masa Jepang sangat dipolitisasi untuk kepentingan perang. Waktu belajar terpotong oleh kerja paksa, latihan militer, dan propaganda sehingga mutu akademik menurun.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Dampak Sosial, Ekonomi, dan Militer Jepang",
+    "prompt": "Pengerahan romusha (pekerja paksa) oleh Jepang berbeda dalam skala dan intensitas dibanding kerja rodi masa kolonial Belanda. Analisis yang paling akurat tentang dampak sosial-demografis kebijakan romusha bagi masyarakat Indonesia adalah ...",
+    "options": [
+      "Pemindahan romusha berhasil meningkatkan produksi beras nasional hingga tiga kali lipat pada 1944",
+      "Jutaan petani kehilangan mata pencaharian serta banyak korban jiwa akibat kelaparan dan penyakit",
+      "Seluruh pekerja romusha kembali ke desa dengan membawa modal usaha besar dari gaji militer Jepang",
+      "Program romusha hanya melibatkan sukarelawan dari kalangan bangsawan kota besar di Pulau Jawa"
+    ],
+    "correctAnswer": "Jutaan petani kehilangan mata pencaharian serta banyak korban jiwa akibat kelaparan dan penyakit",
+    "hintLevel1": "Banyak romusha dikirim hingga ke proyek infrastruktur berat seperti jalur kereta api di Burma-Siam, Sumatra, dan Banten (Bayah).",
+    "hintLevel2": "Ketika tenaga produktif (laki-laki muda) diambil dari desa, apa yang terjadi pada produksi pertanian pangan desa itu?",
+    "explanation": "Romusha awalnya dikemas sebagai 'prajurit ekonomi', tetapi praktiknya menjadi kerja paksa brutal. Selain memakan korban jiwa besar akibat kurang gizi dan penyakit, hilangnya tenaga petani laki-laki memperparah krisis pangan dan kemiskinan pedesaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Dampak Sosial, Ekonomi, dan Militer Jepang",
+    "prompt": "Jepang menerapkan sistem ekonomi perang (autarki) yang mewajibkan setiap daerah mencukupi kebutuhan sendiri sekaligus menyetor sebagian besar hasil panen padi kepada pemerintah militer. Akibat berantai kebijakan ini terhadap kehidupan sehari-hari rakyat adalah ...",
+    "options": [
+      "Melimpahnya stok tekstil murah dari Eropa di seluruh pasar tradisional pedesaan",
+      "Menurunnya tingkat inflasi secara drastis karena Jepang melarang peredaran uang kertas militer",
+      "Kelangkaan pangan berat, kelaparan, dan pemakaian karung goni akibat krisis sandang",
+      "Meningkatnya kesejahteraan petani Jawa karena harga beras bebas ditentukan oleh pasar internasional"
+    ],
+    "correctAnswer": "Kelangkaan pangan berat, kelaparan, dan pemakaian karung goni akibat krisis sandang",
+    "hintLevel1": "Dalam sistem ekonomi perang, prioritas distribusi pangan dan bahan baku diberikan kepada siapa?",
+    "hintLevel2": "Ingat pula blokade laut Sekutu yang memutus impor kain sehingga rakyat terpaksa memakai karung goni atau serat rami.",
+    "explanation": "Ekonomi perang dan setoran wajib padi (yang sering melebihi separuh hasil panen) disertai kelumpuhan impor akibat perang mengakibatkan krisis pangan parah, busung lapar, pasar gelap, dan kelangkaan pakaian yang memaksa rakyat mengenakan karung goni.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Dampak Sosial, Ekonomi, dan Militer Jepang",
+    "prompt": "Kebijakan wajib tanam jarak (ricinus) di lahan-lahan produktif maupun pekarangan warga pada masa pendudukan Jepang merupakan contoh langsung subordinasi ekonomi rakyat demi kepentingan militer. Kegunaan strategis tanaman jarak bagi Jepang adalah ...",
+    "options": [
+      "Minyak pelumas mesin pesawat terbang dan peralatan militer Jepang yang terblokade impor",
+      "Tanaman pangan pokok pengganti beras bagi masyarakat di wilayah Jawa dan Sumatra",
+      "Bahan baku utama pembuat obat malaria bagi penduduk pedesaan yang terkena wabah",
+      "Komoditas ekspor pengganti gula pasir untuk dijual ke pasar Amerika Serikat"
+    ],
+    "correctAnswer": "Minyak pelumas mesin pesawat terbang dan peralatan militer Jepang yang terblokade impor",
+    "hintLevel1": "Tanaman jarak menghasilkan minyak nabati yang tahan suhu tinggi dan bukan untuk makanan.",
+    "hintLevel2": "Ingat bahwa blokade Sekutu membuat Jepang kekurangan pelumas mesin tempur selain bahan bakar.",
+    "explanation": "Minyak jarak digunakan sebagai pelumas berkualitas tinggi untuk mesin pesawat tempur dan perangkat militer Jepang. Pemaksaan alih fungsi lahan menjadi kebun jarak makin menyempitkan lahan pangan rakyat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Dampak Sosial, Ekonomi, dan Militer Jepang",
+    "prompt": "Selain dampak penderitaan berat, terdapat pula tragedi kemanusiaan tersembunyi pada masa pendudukan Jepang terhadap perempuan Indonesia yang dikenal dengan istilah 'jugun ianfu'. Pelajaran etis dan historiografis terpenting dari pengungkapan fakta jugun ianfu adalah ...",
+    "options": [
+      "Pendudukan Jepang berhasil menghapus seluruh bentuk eksploitasi berbasis gender di Asia Tenggara",
+      "Sejarah perang juga wajib merekam pelanggaran HAM terhadap perempuan serta kelompok sipil rentan",
+      "Tragedi tersebut membuktikan seluruh rakyat Indonesia diperlakukan sebagai sekutu setara dalam perang Pasifik",
+      "Keberadaan jugun ianfu sepenuhnya bersifat sukarela sebagai bentuk pelatihan perawat rumah sakit modern"
+    ],
+    "correctAnswer": "Sejarah perang juga wajib merekam pelanggaran HAM terhadap perempuan serta kelompok sipil rentan",
+    "hintLevel1": "Jugun ianfu merujuk pada praktik perbudakan seksual yang dipaksakan militer Jepang terhadap perempuan di wilayah jajahan.",
+    "hintLevel2": "Historiografi modern menuntut suara korban dan perspektif kemanusiaan tidak dihapus dari catatan sejarah.",
+    "explanation": "Praktik jugun ianfu merupakan pelanggaran hak asasi manusia serius selama Perang Dunia II. Mencatatnya dalam sejarah resmi penting untuk keadilan memori kolektif dan kesadaran bahwa dampak perang paling kejam kerap menimpa kelompok sipil rentan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Dampak Sosial, Ekonomi, dan Militer Jepang",
+    "prompt": "Pada masa pendudukan Jepang dibentuk berbagai organisasi semi-militer dan militer seperti Seinendan, Keibodan, Fujinkai, Heiho, dan PETA (Pembela Tanah Air). Perbedaan struktural paling penting antara Heiho dan PETA adalah ...",
+    "options": [
+      "Heiho masuk langsung ke unit tentara Jepang, sedangkan PETA memiliki perwira pribumi sendiri di daerah",
+      "PETA hanya bertugas sebagai pasukan polisi lalu lintas kota tanpa pernah dilatih menggunakan senjata api",
+      "Heiho dibentuk khusus untuk perempuan, sementara PETA dibentuk khusus bagi anak-anak sekolah dasar",
+      "Heiho dipimpin oleh perwira Indonesia hingga pangkat jenderal, sedangkan PETA seluruhnya diisi prajurit dari Tokyo"
+    ],
+    "correctAnswer": "Heiho masuk langsung ke unit tentara Jepang, sedangkan PETA memiliki perwira pribumi sendiri di daerah",
+    "hintLevel1": "Bandingkan posisi komando dan jenjang kepangkatan prajurit Indonesia di dalam kedua organisasi tersebut.",
+    "hintLevel2": "Tokoh-tokoh seperti Sudirman dan Gatot Mangkupraja pernah menjadi perwira di dalam PETA.",
+    "explanation": "Heiho ditempatkan langsung di bawah struktur militer Jepang sebagai tenaga pembantu (dan bisa dikirim ke luar negeri). Sebaliknya, PETA dibentuk sebagai pasukan pertahanan lokal di Jawa-Bali dengan jenjang perwira pribumi (daidancho, chudancho, shodancho).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Dampak Sosial, Ekonomi, dan Militer Jepang",
+    "prompt": "Dampak tak terduga (unintended consequence) dari pembentukan organisasi militer dan semi-militer Jepang (PETA, Heiho, Seinendan, dan lain-lain) bagi perjalanan sejarah kemerdekaan Indonesia pasca-1945 adalah ...",
+    "options": [
+      "Melahirkan ribuan pemuda terlatih militer yang kelak menjadi tulang punggung pembentukan pasukan TKR",
+      "Pemuda Indonesia menolak terlibat dalam upaya mempertahankan kemerdekaan setelah Jepang menyerah",
+      "Terbentuknya tradisi angkatan bersenjata Indonesia yang seluruhnya dikendalikan oleh perwira bekas tentara Belanda",
+      "Meningkatnya loyalitas tentara PETA kepada Kekaisaran Jepang sehingga mereka bertempur melawan pemerintah Republik Indonesia"
+    ],
+    "correctAnswer": "Melahirkan ribuan pemuda terlatih militer yang kelak menjadi tulang punggung pembentukan pasukan TKR",
+    "hintLevel1": "Bandingkan dengan masa kolonial Belanda: apakah banyak pemuda pribumi diberi latihan militer dan senjata secara massal?",
+    "hintLevel2": "Perhatikan latar belakang Panglima Besar Jenderal Sudirman serta banyak perwira awal TNI.",
+    "explanation": "Meski awalnya dilatih Jepang untuk menghadapi serangan Sekutu, keterampilan militer dan jaringan kepemimpinan para mantan anggota PETA, Heiho, dan laskar pemuda justru menjadi modal krusial Indonesia ketika membentuk TKR/TNI dan menghadapi agresi militer Belanda pasca-Proklamasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Dampak Sosial, Ekonomi, dan Militer Jepang",
+    "prompt": "Dalam bidang sosial, pemerintah militer Jepang memberlakukan sistem inflasi yang parah karena mencetak uang kertas invasi (gunpyo) secara berlebihan tanpa jaminan emas untuk membiayai kebutuhan perang. Dampak ekonomi langsung kondisi tersebut bagi masyarakat adalah ...",
+    "options": [
+      "Gaji guru dan buruh naik sebanding dengan kenaikan harga beras di pasaran bebas",
+      "Tabungan rakyat di bank kolonial meningkat dua kali lipat dalam bentuk emas batangan",
+      "Harga kebutuhan pokok di kota dan desa menjadi seragam serta stabil hingga akhir tahun 1945",
+      "Hiperinflasi menjatuhkan daya beli sehingga masyarakat kembali ke transaksi barter"
+    ],
+    "correctAnswer": "Hiperinflasi menjatuhkan daya beli sehingga masyarakat kembali ke transaksi barter",
+    "hintLevel1": "Apa yang terjadi menurut teori ekonomi bila jumlah uang beredar dicetak sangat banyak sementara stok barang makin langka?",
+    "hintLevel2": "Ketika uang kertas kehilangan kepercayaan publik, masyarakat mencari cara tukar yang memiliki nilai nyata.",
+    "explanation": "Pencetakan uang kertas Jepang secara tak terkendali di tengah kelangkaan barang memicu hiperinflasi parah. Uang kehilangan daya beli, harga pangan melambung tinggi, dan di sejumlah wilayah masyarakat terpaksa kembali pada sistem barter.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Dampak Sosial, Ekonomi, dan Militer Jepang",
+    "prompt": "Pada masa pendudukan Jepang, muncul pula organisasi perempuan Fujinkai dan barisan pemuda seperti Hizbullah dan Barisan Pelopor (Suishintai). Keterlibatan luas perempuan dan pemuda dalam mobilisasi organisasi tersebut menggeser struktur sosial Indonesia karena ...",
+    "options": [
+      "Menghilangkan kesenjangan antara elite keraton dan masyarakat desa melalui penghapusan seluruh tradisi lokal",
+      "Membatasi hak berorganisasi hanya untuk warga keturunan Jepang yang tinggal di Pulau Jawa",
+      "Mengurung kembali seluruh perempuan di ruang domestik tanpa aktivitas kemasyarakatan apa pun",
+      "Melatih kapasitas kepemimpinan dan partisipasi publik perempuan serta pemuda menjelang revolusi"
+    ],
+    "correctAnswer": "Melatih kapasitas kepemimpinan dan partisipasi publik perempuan serta pemuda menjelang revolusi",
+    "hintLevel1": "Lihat aktivitas nyata Fujinkai (dapur umum, P3K, penyuluhan) dan dinamika para pemuda dalam Barisan Pelopor.",
+    "hintLevel2": "Pengalaman bergerak di ruang publik selama 1942-1945 ikut membentuk kesiapan sosial masyarakat pada Agustus 1945.",
+    "explanation": "Meski awalnya digerakkan untuk menopang kebutuhan perang Jepang, organisasi seperti Fujinkai, Barisan Pelopor, dan Hizbullah memberi pengalaman organisasi, solidaritas, serta keterampilan praktis (kesehatan, logistik, keamanan) yang kemudian dimanfaatkan dalam perjuangan kemerdekaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Dampak Sosial, Ekonomi, dan Militer Jepang",
+    "prompt": "Pemutusan hubungan dengan Belanda dan kebijakan Jepang membentuk badan seni-budaya seperti Keimin Bunka Shidoso disertai sensor ketat terhadap seniman dan wartawan. Namun, di balik sensor tersebut, banyak sastrawan dan pelukis Indonesia (seperti Chairil Anwar atau Affandi) justru berkembang. Fenomena ini menunjukkan bahwa ...",
+    "options": [
+      "Sensor total Jepang secara otomatis mematikan seluruh kreativitas sastra dan seni rupa Indonesia selama tiga setengah tahun",
+      "Seluruh seniman Indonesia saat itu hanya menulis puisi berbahasa Jepang yang memuji serangan ke Pearl Harbor",
+      "Keimin Bunka Shidoso menjamin kebebasan kritik penuh tanpa batas terhadap Kaisar Jepang",
+      "Karya bernilai kebangsaan tetap lahir melalui simbol, metafora sastra, dan peredaran bawah tanah"
+    ],
+    "correctAnswer": "Karya bernilai kebangsaan tetap lahir melalui simbol, metafora sastra, dan peredaran bawah tanah",
+    "hintLevel1": "Ingat karya Chairil Anwar seperti puisi 'Aku' (1943) yang justru menyuarakan semangat kebebasan individu di tengah tirani.",
+    "hintLevel2": "Ketika kritik terbuka dilarang, seniman kerap memakai bahasa simbolik atau jalur komunikasi terbatas.",
+    "explanation": "Meskipun Jepang mengendalikan dan menyensor media melalui Keimin Bunka Shidoso, tekanan pendudukan justru memicu lahirnya karya-karya sastra dan seni rupa modern (Angkatan 45) yang mengekspresikan vitalitas, pemberontakan batin, dan kemanusiaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Dampak Sosial, Ekonomi, dan Militer Jepang",
+    "prompt": "Perbandingan dampak sosial-politik pendudukan Jepang (1942-1945) yang singkat dengan penjajahan Belanda yang berlangsung lama menunjukkan sebuah paradoks sejarah. Pernyataan yang paling tepat merumuskan paradoks tersebut adalah ...",
+    "options": [
+      "Pendudukan Jepang membawa kemakmuran ekonomi tinggi bagi rakyat namun menghancurkan seluruh kesadaran nasionalisme Indonesia",
+      "Belanda memberikan latihan militer massal kepada jutaan pemuda, sedangkan Jepang melarang penggunaan bahasa Indonesia",
+      "Meski sangat singkat, pendudukan Jepang amat kejam namun mempercepat kesiapan bangsa menuju kemerdekaan",
+      "Jepang menghapus seluruh jejak penjajahan tanpa pernah menerapkan kerja paksa maupun sensor politik"
+    ],
+    "correctAnswer": "Meski sangat singkat, pendudukan Jepang amat kejam namun mempercepat kesiapan bangsa menuju kemerdekaan",
+    "hintLevel1": "Bandingkan dua sisi pendudukan Jepang: intensitas eksploitasi perang versus efek percepatan kesadaran/kesiapan merdeka.",
+    "hintLevel2": "Perhatikan hilangnya ilusi terhadap kekuatan Belanda, menguatnya bahasa Indonesia, dan terlatihnya pemuda secara militer.",
+    "explanation": "Pendudukan Jepang berlangsung hanya 3,5 tahun tetapi intensitas eksploitasinya (romusha, setoran pangan, hiperinflasi) sangat kejam. Di sisi lain, runtuhnya wibawa kolonial Belanda, meluasnya bahasa Indonesia, dan latihan militer pemuda mempercepat momentum kemerdekaan 1945.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Strategi Perjuangan Menghadapi Jepang",
+    "prompt": "Selama masa pendudukan Jepang, para tokoh pergerakan Indonesia terbagi ke dalam dua garis taktis utama: perjuangan kooperatif (seperti Soekarno dan Hatta melalui Putera/Chuo Sangi In/BPUPKI) serta gerakan bawah tanah (seperti Sutan Sjahrir dan Amir Sjarifuddin). Hubungan fungsional antara kedua strategi tersebut adalah ...",
+    "options": [
+      "Kaum kooperatif berusaha mempertahankan Jepang selama seratus tahun, sementara kaum bawah tanah ingin mengembalikan Belanda",
+      "Jalur resmi melindungi serta menggalang rakyat, sedangkan bawah tanah memantau berita perang dunia",
+      "Gerakan bawah tanah hanya bertugas mengatur jadwal kerja romusha di kota Jakarta dan Surabaya",
+      "Keduanya saling berkhianat sehingga tidak pernah ada komunikasi rahasia maupun kesamaan tujuan kemerdekaan"
+    ],
+    "correctAnswer": "Jalur resmi melindungi serta menggalang rakyat, sedangkan bawah tanah memantau berita perang dunia",
+    "hintLevel1": "Sejarawan mencatat adanya komunikasi rahasia antara Soekarno-Hatta dan jaringan Sjahrir, termasuk terkait siaran radio Sekutu.",
+    "hintLevel2": "Menghadapi rezim militer fasis yang represif, kombinasi jalur terbuka (resmi) dan jalur tertutup (bawah tanah) memperkecil risiko padamnya perjuangan.",
+    "explanation": "Perjuangan kooperatif dan gerakan bawah tanah bukanlah permusuhan ideologis, melainkan strategi komplementer. Soekarno-Hatta memanfaatkan panggung organisasi resmi untuk memperkuat persatuan dan menyiapkan kerangka negara, sementara kelompok Sjahrir menyadap berita radio terlarang dan mengkonsolidasi kader muda.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Strategi Perjuangan Menghadapi Jepang",
+    "prompt": "Sutan Sjahrir dikenal menolak bekerja sama secara terbuka dengan Jepang dan memilih jalur bawah tanah dengan membangun jaringan kader terpelajar. Salah satu peran paling krusial jaringan bawah tanah tersebut menjelang Agustus 1945 adalah ...",
+    "options": [
+      "Membujuk BPUPKI agar menunda seluruh perumusan dasar negara hingga akhir tahun 1950",
+      "Mendaftarkan seluruh pemuda Jakarta ke dalam pasukan polisi rahasia Kempeitai",
+      "Menyadap radio luar negeri untuk mengetahui kekalahan Jepang secara lebih cepat",
+      "Mengirim pasukan bersenjata untuk menyerbu Tokyo secara langsung melalui Laut Tiongkok Selatan"
+    ],
+    "correctAnswer": "Menyadap radio luar negeri untuk mengetahui kekalahan Jepang secara lebih cepat",
+    "hintLevel1": "Ingat bahwa Jepang menyegel radio rakyat agar hanya bisa menangkap siaran lokal yang telah disensor.",
+    "hintLevel2": "Mengapa Sjahrir begitu yakin pada 14-15 Agustus 1945 bahwa Jepang sudah kalah dan kemerdekaan harus segera diproklamasikan?",
+    "explanation": "Kelompok bawah tanah Sjahrir memelihara jaringan kader dan secara diam-diam mendengarkan siaran radio Sekutu (seperti BBC dan radio San Francisco). Informasi cepat mengenai kekalahan Jepang menjadi pemacu penting desakan Proklamasi Kemerdekaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Strategi Perjuangan Menghadapi Jepang",
+    "prompt": "Perlawanan bersenjata di Cot Plieng, Aceh (1942) yang dipimpin Tengku Abdul Jalil dan perlawanan di Singaparna, Tasikmalaya (1944) yang dipimpin K.H. Zainal Mustafa memiliki kesamaan pemicu utama, yaitu ...",
+    "options": [
+      "Penolakan pemaksaan Seikerei serta penderitaan berat akibat pungutan pangan dan kerja paksa",
+      "Persaingan dagang antara pedagang batik Tasikmalaya dan perusahaan ekspor sutra di Kyoto",
+      "Instruksi resmi dari pemerintah Belanda di Australia untuk menyerang kantor gubernur di Jakarta",
+      "Keinginan kedua tokoh tersebut untuk menjadi pimpinan tertinggi organisasi Putera di tingkat nasional"
+    ],
+    "correctAnswer": "Penolakan pemaksaan Seikerei serta penderitaan berat akibat pungutan pangan dan kerja paksa",
+    "hintLevel1": "Kedua tokoh merupakan ulama pesantren yang menjadi panutan masyarakat di daerahnya.",
+    "hintLevel2": "Pemicunya menyentuh baik keyakinan keagamaan (Seikerei) maupun penderitaan ekonomi rakyat.",
+    "explanation": "Perlawanan Cot Plieng dan Singaparna berakar pada penolakan moral-keagamaan terhadap ritual Seikerei yang dianggap melanggar tauhid sekaligus kemarahan atas perampasan hasil panen dan kekejaman militer Jepang terhadap masyarakat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Strategi Perjuangan Menghadapi Jepang",
+    "prompt": "Pemberontakan PETA di Blitar pada 14 Februari 1945 yang dipimpin Supriyadi memiliki signifikansi simbolik dan strategis yang sangat besar meskipun berhasil dipadamkan oleh Jepang dalam waktu singkat. Mengapa peristiwa ini mengguncang penguasa militer Jepang?",
+    "options": [
+      "Karena pasukan Supriyadi berhasil menduduki kantor Gunseikan di Jakarta selama tiga bulan",
+      "Perlawanan muncul langsung dari pasukan bentukan Jepang sendiri yang semestinya menjaga kesetiaan",
+      "Karena seluruh perwira Angkatan Darat ke-16 Jepang memutuskan bergabung menjadi bagian dari pasukan Supriyadi",
+      "Karena pemberontakan tersebut dibiayai penuh oleh kas pemerintahan Kaisar Hirohito"
+    ],
+    "correctAnswer": "Perlawanan muncul langsung dari pasukan bentukan Jepang sendiri yang semestinya menjaga kesetiaan",
+    "hintLevel1": "Bayangkan dampak psikologis ketika tentara yang Anda latih dan persenjatai justru berbalik menembakkan senjata ke arah Anda.",
+    "hintLevel2": "Pemicu utamanya adalah kepedihan hati para prajurit PETA melihat penderitaan romusha serta perlakuan kasar pelatih Jepang.",
+    "explanation": "Pemberontakan PETA Blitar menyadarkan Jepang bahwa pasukan pribumi yang mereka bentuk tidak bisa diandalkan sepenuhnya karena loyalitas mereka berpihak pada rakyat Indonesia sendiri yang menderita akibat romusha dan tirani Jepang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Strategi Perjuangan Menghadapi Jepang",
+    "prompt": "Di Indramayu pada tahun 1944 terjadi pemberontakan petani yang dipimpin antara lain oleh H. Madriyas dan tokoh-tokoh lokal lainnya. Faktor utama yang menyebabkan kerusuhan di wilayah lumbung beras pantai utara Jawa tersebut adalah ...",
+    "options": [
+      "Larangan menanam pohon karet di pekarangan rumah masyarakat pesisir Indramayu",
+      "Perebutan takhta kesultanan antara dua keluarga bangsawan besar di Cirebon",
+      "Penutupan sekolah-sekolah kejuruan pelayaran yang dikelola penduduk lokal",
+      "Setoran wajib padi melampaui batas sehingga petani terancam kelaparan sendiri"
+    ],
+    "correctAnswer": "Setoran wajib padi melampaui batas sehingga petani terancam kelaparan sendiri",
+    "hintLevel1": "Ingat bahwa Indramayu dikenal sebagai daerah penghasil beras utama di Jawa Barat.",
+    "hintLevel2": "Kontradiksi antara wilayah yang menghasilkan banyak beras dan rakyatnya yang kelaparan memicu amarah kolektif.",
+    "explanation": "Perlawanan rakyat Indramayu (di Lohbener dan Sindang, 1944) meletus akibat kebijakan setoran wajib padi yang sangat kejam serta praktik pemerasan oleh aparat setempat, membuat para petani kekurangan pangan dan memilih memberontak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Strategi Perjuangan Menghadapi Jepang",
+    "prompt": "Kelompok pergerakan di asrama Menteng 31 (seperti Sukarni, Chaerul Saleh, dan Wikana) serta asrama Prapatan 10 melatih pemuda melalui diskusi politik dan kesadaran nasional. Peran strategis kelompok pemuda dalam dinamika perjuangan menghadapi Jepang adalah ...",
+    "options": [
+      "Mencegah tokoh tua seperti Soekarno dan Hatta berpidato di depan masyarakat Jakarta",
+      "Mendukung penuh sistem kerja paksa romusha hingga perang Pasifik selesai sepenuhnya",
+      "Menolak ketergantungan pada 'hadiah' kemerdekaan dari pemerintah militer Jepang yang menindas",
+      "Mengubah seluruh organisasi pemuda menjadi bagian resmi tentara pendudukan Jepang"
+    ],
+    "correctAnswer": "Menolak ketergantungan pada 'hadiah' kemerdekaan dari pemerintah militer Jepang yang menindas",
+    "hintLevel1": "Ingat ketegangan pemikiran antara golongan muda dan golongan tua menjelang Proklamasi Agustus 1945.",
+    "hintLevel2": "Bagi para pemuda, kemerdekaan harus menjadi hasil tekad dan perjuangan bangsa sendiri, bukan pemberian kekuasaan asing.",
+    "explanation": "Asrama-asrama pemuda seperti Menteng 31 dan Prapatan 10 menjadi pusat penggodokan kesadaran nasional radikal. Mereka menjadi penyeimbang sikap hati-hati golongan tua sehingga Indonesia berani mengambil momentum kemerdekaan sendiri tanpa tunduk pada skenario Jepang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Strategi Perjuangan Menghadapi Jepang",
+    "prompt": "Di Kalimantan Barat, perlawanan dan jaringan antipendudukan yang melibatkan berbagai unsur masyarakat (dikenal dalam tragedi Mandor 1943-1944) berakhir dengan penangkapan dan eksekusi massal tokoh-tokoh lokal, cendekiawan, serta raja-raja oleh Jepang. Makna historis peristiwa tersebut adalah ...",
+    "options": [
+      "Peristiwa Mandor membuktikan seluruh raja-raja Kalimantan berhasil melarikan diri ke Eropa sebelum 1944",
+      "Masyarakat Kalimantan Barat seluruhnya mendukung rencana Jepang membentuk negara boneka terpisah",
+      "Perlawanan terhadap tirani Jepang hanya terjadi di Pulau Jawa dan tidak pernah menyentuh pulau lain",
+      "Kekerasan aparat Jepang menewaskan banyak tokoh daerah lintas etnis di wilayah Kalimantan Barat"
+    ],
+    "correctAnswer": "Kekerasan aparat Jepang menewaskan banyak tokoh daerah lintas etnis di wilayah Kalimantan Barat",
+    "hintLevel1": "Perhatikan dampak represi ekstrem terhadap struktur kepemimpinan lokal di wilayah luar Jawa.",
+    "hintLevel2": "Korban peristiwa Mandor mencakup sultan, bangsawan, dokter, guru, wartawan, hingga masyarakat lintas suku.",
+    "explanation": "Peristiwa Mandor di Kalimantan Barat memperlihatkan sisi paling brutal pendudukan Jepang. Atas tuduhan persekongkolan anti-Jepang, militer Jepang membantai ribuan tokoh masyarakat lintas etnis, sultan, dan kaum terpelajar yang melemahkan kepemimpinan lokal daerah tersebut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Strategi Perjuangan Menghadapi Jepang",
+    "prompt": "Pemanfaatan lembaga BPUPKI (Dokuritsu Junbi Cosakai) yang dibentuk Jepang pada 1945 oleh para tokoh bangsa menunjukkan kecerdasan strategi diplomasi. Meskipun BPUPKI dibentuk Jepang untuk mempertahankan dukungan perang, para anggota Indonesia memanfaatkannya untuk ...",
+    "options": [
+      "Merumuskan Pancasila dan rancangan UUD sebagai bentuk kesiapan konstitusional negara baru",
+      "Menghapus seluruh perbedaan ideologi secara paksa dengan melarang perdebatan di dalam sidang",
+      "Menyerahkan perumusan Undang-Undang Dasar sepenuhnya kepada pejabat militer Angkatan Darat Jepang",
+      "Menyusun rencana pengiriman tentara Indonesia untuk membantu Jepang mempertahankan Tokyo"
+    ],
+    "correctAnswer": "Merumuskan Pancasila dan rancangan UUD sebagai bentuk kesiapan konstitusional negara baru",
+    "hintLevel1": "Ingat sidang pertama BPUPKI (29 Mei - 1 Juni 1945) dan sidang kedua (10 - 17 Juli 1945).",
+    "hintLevel2": "Mengapa setelah Proklamasi 17 Agustus, hanya dalam sehari (18 Agustus 1945) Indonesia langsung mampu mengesahkan UUD?",
+    "explanation": "Tokoh bangsa mengubah lembaga bentukan Jepang menjadi ruang musyawarah kebangsaan yang serius. Perumusan Pancasila, Piagam Jakarta, dan rancangan UUD dalam sidang BPUPKI menjadi kesiapan konstitusional yang memungkinkan Indonesia segera berdiri sebagai negara berdaulat pada Agustus 1945.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Strategi Perjuangan Menghadapi Jepang",
+    "prompt": "Dalam sidang BPUPKI dan Panitia Sembilan muncul perdebatan sengit mengenai dasar negara antara golongan kebangsaan dan golongan Islam, yang akhirnya melahirkan kompromi Piagam Jakarta (22 Juni 1945). Nilai politik kenegarawanan terpenting dari proses tersebut adalah ...",
+    "options": [
+      "Mengelola perbedaan ideologis lewat musyawarah dan kompromi demi persatuan bangsa",
+      "Penyerahan keputusan dasar negara kepada perwira tinggi Jepang yang mengawasi jalannya sidang",
+      "Dominasi sepihak kelompok mayoritas yang memaksakan kehendaknya tanpa mendengar kelompok lain",
+      "Pembatalan total sidang BPUPKI karena para tokoh menolak duduk dalam satu ruangan"
+    ],
+    "correctAnswer": "Mengelola perbedaan ideologis lewat musyawarah dan kompromi demi persatuan bangsa",
+    "hintLevel1": "Amati bagaimana tokoh dari beragam latar belakang tetap mencari titik temu bersama di tengah perbedaan pandangan yang tajam.",
+    "hintLevel2": "Proses kompromi ini kelak berlanjut pula pada penyempurnaan sila pertama UUD 1945 tanggal 18 Agustus 1945.",
+    "explanation": "Perdebatan dasar negara membuktikan dinamika demokrasi para pendiri bangsa. Meski memiliki visi ideologis berbeda, mereka mengutamakan persatuan Indonesia dengan merumuskan kesepakatan bersama secara musyawarah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Strategi Perjuangan Menghadapi Jepang",
+    "prompt": "Jika dievaluasi secara keseluruhan, mengapa perlawanan-perlawanan bersenjata terhadap Jepang di berbagai daerah (Cot Plieng, Singaparna, Indramayu, Blitar) umumnya gagal menumbangkan kekuasaan militer Jepang secara langsung?",
+    "options": [
+      "Karena seluruh perlawanan tersebut baru terjadi setelah tentara Jepang meninggalkan Indonesia pada akhir 1945",
+      "Bersifat lokal, belum terkoordinasi daerah, dan menghadapi aparat Kempeitai bersenjata lengkap",
+      "Karena Sekutu secara langsung membantu pasukan Jepang memadamkan pemberontakan rakyat Indonesia",
+      "Karena rakyat Indonesia sebenarnya tidak merasa dirugikan oleh kebijakan ekonomi perang Jepang"
+    ],
+    "correctAnswer": "Bersifat lokal, belum terkoordinasi daerah, dan menghadapi aparat Kempeitai bersenjata lengkap",
+    "hintLevel1": "Bandingkan keterbatasan geografis, koordinasi, dan persenjataan perlawanan lokal melawan kekuatan militer yang mengendalikan penuh komunikasi.",
+    "hintLevel2": "Walaupun gagal secara militer, perlawanan tersebut membakar semangat dan meruntuhkan kepercayaan Jepang terhadap loyalitas rakyat.",
+    "explanation": "Kontrol informasi ketat dan aparat represif Jepang membuat perlawanan daerah tidak mudah berkoordinasi secara serentak. Ditambah ketimpangan senjata, pemberontakan lokal dapat dipadamkan cepat, meski dampak moral dan politiknya sangat melemahkan posisi Jepang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Situasi Akhir Perang Dunia II dan Rengasdengklok",
+    "prompt": "Pengeboman atom Hiroshima (6 Agustus 1945) dan Nagasaki (9 Agustus 1945) oleh Amerika Serikat, disertai deklarasi perang Uni Soviet terhadap Jepang, mendorong Jepang menyerah kepada Sekutu pada 14-15 Agustus 1945. Kondisi ketatanegaraan di Indonesia segera setelah peristiwa itu disebut 'vacuum of power' karena ...",
+    "options": [
+      "Belanda telah kembali menguasai seluruh pulau di Nusantara sebelum tanggal 15 Agustus 1945",
+      "Jepang secara de facto telah kalah, sementara pasukan Sekutu belum tiba mengambil alih wilayah",
+      "Seluruh tentara Jepang langsung kembali ke negaranya pada malam tanggal 14 Agustus 1945",
+      "PPKI telah resmi menyerahkan kekuasaan pemerintahan Indonesia kepada Perserikatan Bangsa-Bangsa"
+    ],
+    "correctAnswer": "Jepang secara de facto telah kalah, sementara pasukan Sekutu belum tiba mengambil alih wilayah",
+    "hintLevel1": "Secara harfiah, 'vacuum of power' berarti kekosongan kekuasaan efektif.",
+    "hintLevel2": "Ada jeda waktu genting antara pengumuman menyerahnya Jepang dan kedatangan tentara Sekutu (serta Belanda) ke Indonesia.",
+    "explanation": "Vacuum of power terjadi karena Jepang sudah menyerah (namun ditugasi Sekutu menjaga status quo sementara) dan pasukan Sekutu belum mendarat di Indonesia. Celah sejarah inilah yang menjadi momentum emas untuk memproklamasikan kemerdekaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Situasi Akhir Perang Dunia II dan Rengasdengklok",
+    "prompt": "Perbedaan sikap antara golongan tua (Soekarno, Hatta, dkk.) dan golongan muda (Wikana, Sukarni, Chaerul Saleh, dkk.) pada 15 Agustus 1945 bukan terletak pada tujuan akhir merdeka atau tidak, melainkan pada cara dan momentum Proklamasi. Pokok perbedaan analisis strategis keduanya adalah ...",
+    "options": [
+      "Golongan tua memilih mekanisme sidang PPKI, sementara golongan muda mendesak proklamasi mandiri segera",
+      "Golongan tua menolak kemerdekaan Indonesia sebelum 1950, sedangkan golongan muda ingin langsung bergabung ke dalam persemakmuran Belanda",
+      "Golongan tua ingin menggunakan cara perang gerilya di hutan, sedangkan golongan muda mengandalkan diplomasi PPKI",
+      "Golongan muda meminta persetujuan resmi Kaisar Hirohito sebelum membacakan teks proklamasi di Jakarta"
+    ],
+    "correctAnswer": "Golongan tua memilih mekanisme sidang PPKI, sementara golongan muda mendesak proklamasi mandiri segera",
+    "hintLevel1": "Pertimbangkan dua kekhawatiran besar: golongan tua mengkhawatirkan bentrokan berdarah dan prosedur, sementara golongan muda mengkhawatirkan legitimasi politik di mata Sekutu/dunia.",
+    "hintLevel2": "Ingat bahwa PPKI (Dokuritsu Junbi Inkai) secara formal dibentuk oleh pemerintah militer Jepang.",
+    "explanation": "Golongan tua bersikap hati-hati dengan tetap memperhatikan peran PPKI dan ancaman kekerasan pasukan Jepang yang masih bersenjata. Golongan muda mendesak proklamasi mandiri secepatnya agar Sekutu tidak menilai Republik Indonesia sebagai negara boneka buatan Jepang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Situasi Akhir Perang Dunia II dan Rengasdengklok",
+    "prompt": "Pada 12 Agustus 1945, Soekarno, Hatta, dan Radjiman Wedyodiningrat memenuhi panggilan Marsekal Terauchi di Dalat (Vietnam Selatan) yang menjanjikan kemerdekaan Indonesia. Mengapa pertemuan Dalat justru memperbesar kekhawatiran golongan muda sepulangnya para tokoh tersebut ke Jakarta?",
+    "options": [
+      "Karena Soekarno menyetujui syarat agar seluruh wilayah Sumatra diserahkan kepada Inggris",
+      "Kekhawatiran kemerdekaan dicap dunia sebagai hadiah dari Jepang yang kalah perang",
+      "Karena Terauchi secara tegas membatalkan keberadaan PPKI dan menangkap seluruh tokoh Indonesia di Dalat",
+      "Karena pertemuan Dalat memutuskan pemindahan ibu kota Indonesia ke kota Saigon"
+    ],
+    "correctAnswer": "Kekhawatiran kemerdekaan dicap dunia sebagai hadiah dari Jepang yang kalah perang",
+    "hintLevel1": "Ingat situasi global: pada 12 Agustus Jepang sudah di ambang menyerah akibat dua bom atom dan serangan Uni Soviet.",
+    "hintLevel2": "Jika sebuah negara merdeka dari 'hadiah' pihak yang kalah perang, bagaimana pandangan negara-negara pemenang perang (Sekutu)?",
+    "explanation": "Di tengah kekalahan Jepang yang sudah tampak, golongan muda menilai kemerdekaan yang dikaitkan dengan janji Marsekal Terauchi di Dalat akan melemahkan kedaulatan moral Indonesia dan memberi alasan Sekutu membubarkannya sebagai negara buatan Jepang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Situasi Akhir Perang Dunia II dan Rengasdengklok",
+    "prompt": "Peristiwa Rengasdengklok pada dini hari 16 Agustus 1945 merupakan langkah drastis golongan muda yang 'mengamankan' Soekarno dan Hatta ke luar Jakarta (Karawang). Tujuan taktis pemilihan lokasi Rengasdengklok yang dijaga pasukan PETA adalah ...",
+    "options": [
+      "Membuka sidang darurat PPKI di Rengasdengklok untuk memilih menteri-menteri kabinet pertama",
+      "Menyerahkan Soekarno dan Hatta kepada tentara Sekutu yang sudah mendarat di pantai utara Karawang",
+      "Mengumumkan pembatalan rencana kemerdekaan sampai pertempuran di Pulau Jawa berakhir",
+      "Menjauhkan keduanya dari tekanan militer Jepang sekaligus mendesak agar proklamasi dipercepat"
+    ],
+    "correctAnswer": "Menjauhkan keduanya dari tekanan militer Jepang sekaligus mendesak agar proklamasi dipercepat",
+    "hintLevel1": "Rengasdengklok dipilih karena berada di bawah kendali asrama PETA yang pro-pejuang dan cukup jauh dari pusat militer Jepang di Jakarta.",
+    "hintLevel2": "Perhatikan pula bahwa golongan muda sama sekali tidak berniat menggantikan peran Soekarno-Hatta sebagai proklamator.",
+    "explanation": "Rengasdengklok dipilih karena aman dari pengawasan langsung tentara Jepang dan mudah dipantau ke arah Jakarta. Golongan muda tetap menghormati Soekarno-Hatta sebagai pemimpin bangsa yang harus membacakan Proklamasi, hanya saja bebas dari campur tangan Jepang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Situasi Akhir Perang Dunia II dan Rengasdengklok",
+    "prompt": "Tokoh Achmad Soebardjo memainkan peran kunci dalam mengakhiri kebuntuan Peristiwa Rengasdengklok dengan mendatangi Karawang pada sore 16 Agustus 1945. Jaminan politik apa yang berhasil meyakinkan Wikana dan golongan muda untuk memulangkan Soekarno-Hatta ke Jakarta?",
+    "options": [
+      "Jaminan bahwa tentara Sekutu akan datang ke Jakarta pada pagi 17 Agustus untuk menyaksikan upacara",
+      "Jaminan bahwa seluruh anggota golongan muda langsung diangkat menjadi menteri dalam kabinet pertama",
+      "Jaminan taruhan nyawa bahwa Proklamasi berlangsung 17 Agustus paling lambat pukul 12.00",
+      "Jaminan bahwa Jepang akan meninggalkan Indonesia malam itu juga tanpa membawa senjata"
+    ],
+    "correctAnswer": "Jaminan taruhan nyawa bahwa Proklamasi berlangsung 17 Agustus paling lambat pukul 12.00",
+    "hintLevel1": "Ingat kalimat tegas Achmad Soebardjo di hadapan para pemuda sebagai mediator antara dua generasi.",
+    "hintLevel2": "Kesepakatan itulah yang membuka jalan bagi perumusan teks proklamasi pada malam 16-17 Agustus 1945 di Jakarta.",
+    "explanation": "Achmad Soebardjo berhasil menjembatani ketegangan kedua golongan dengan memberi jaminan tegas (mempertaruhkan nyawanya) bahwa Proklamasi pasti dikumandangkan pada 17 Agustus 1945 paling lambat pukul 12.00. Kesepakatan itu membuat Soekarno-Hatta segera dibawa kembali ke Jakarta.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Situasi Akhir Perang Dunia II dan Rengasdengklok",
+    "prompt": "Setelah pengumuman kekalahan Jepang pada 15 Agustus 1945, pimpinan Sekutu memerintahkan tentara Jepang di wilayah jajahan menjaga 'status quo' hingga pasukan Sekutu datang. Konsekuensi politik perintah tersebut bagi perjuangan Indonesia adalah ...",
+    "options": [
+      "Jepang diwajibkan segera menyerahkan seluruh gudang senjata dan gedung pemerintahan kepada rakyat Indonesia",
+      "Jepang dilarang merestui perubahan kekuasaan sehingga proklamasi berisiko memicu bentrokan",
+      "Sekutu secara resmi mengakui kedaulatan Republik Indonesia tepat pada tanggal 15 Agustus 1945",
+      "Pemerintah Belanda langsung membatalkan niatnya untuk kembali berkuasa di Hindia Belanda"
+    ],
+    "correctAnswer": "Jepang dilarang merestui perubahan kekuasaan sehingga proklamasi berisiko memicu bentrokan",
+    "hintLevel1": "'Status quo' berarti mempertahankan keadaan tetap seperti saat penyerahan sampai pihak pemenang perang tiba.",
+    "hintLevel2": "Hal inilah yang menjelaskan mengapa pejabat militer Angkatan Darat Jepang (Gunseikan/Nishimura) menolak mendukung rapat PPKI malam 16 Agustus.",
+    "explanation": "Perintah menjaga status quo membuat Jepang terikat tanggung jawab terhadap Sekutu untuk tidak merestui kemerdekaan baru. Karena itulah Mayor Jenderal Nishimura menolak memberi izin kegiatan PPKI, memaksa para tokoh Indonesia merumuskan proklamasi secara mandiri.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Situasi Akhir Perang Dunia II dan Rengasdengklok",
+    "prompt": "Pembentukan PPKI (Panitia Persiapan Kemerdekaan Indonesia) pada 7 Agustus 1945 untuk menggantikan BPUPKI disertai perluasan cakupan wilayah keanggotaan yang tidak lagi terbatas di Jawa (wilayah Angkatan Darat ke-16), melainkan turut mewakili Sumatra, Sulawesi, Kalimantan, Sunda Kecil, Maluku, serta golongan Tionghoa. Makna strategis perluasan komposisi tersebut adalah ...",
+    "options": [
+      "Menurunkan peran tokoh-tokoh dari Pulau Jawa sehingga dilarang menghadiri rapat panitia",
+      "Membuktikan bahwa perjuangan kemerdekaan Indonesia semata-mata dirancang untuk wilayah Pulau Jawa",
+      "Menyesuaikan jumlah kursi parlemen dengan tuntutan gubernur jenderal Belanda",
+      "Menegaskan legitimasi bahwa negara mencakup seluruh wilayah kepulauan Nusantara"
+    ],
+    "correctAnswer": "Menegaskan legitimasi bahwa negara mencakup seluruh wilayah kepulauan Nusantara",
+    "hintLevel1": "Perhatikan cakupan wilayah anggota PPKI: ada Teuku Moh. Hasan (Sumatra), Ratulangi (Sulawesi), Latuharhary (Maluku), I Gusti Ketut Pudja (Sunda Kecil), dan lainnya.",
+    "hintLevel2": "Keterwakilan lintas pulau sangat vital agar Proklamasi dan UUD 1945 diakui sebagai kehendak seluruh bangsa Indonesia.",
+    "explanation": "Dengan keanggotaan lintas pulau (Sumatra, Kalimantan, Sulawesi, Maluku, Sunda Kecil, Jawa, dan perwakilan Tionghoa), PPKI mencerminkan keutuhan kebangsaan Indonesia sehingga memiliki legitimasi kuat saat mengambil keputusan kenegaraan pada 18 Agustus 1945.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Situasi Akhir Perang Dunia II dan Rengasdengklok",
+    "prompt": "Jika ditelaah dari sisi psikologi politik, keputusan golongan tua dan golongan muda yang sempat bersitegang di Rengasdengklok namun segera bersatu kembali merumuskan Proklamasi di Jakarta malam itu juga menunjukkan ...",
+    "options": [
+      "Kedewasaan lintas generasi yang mampu menempatkan kemerdekaan bangsa di atas perbedaan",
+      "Kelemahan kepemimpinan bangsa karena tidak pernah berani mengambil keputusan cepat",
+      "Ketiadaan peran pemuda dalam seluruh rangkaian persiapan menjelang 17 Agustus 1945",
+      "Kemenangan mutlak salah satu kelompok yang meminggirkan kelompok lain dari panggung sejarah"
+    ],
+    "correctAnswer": "Kedewasaan lintas generasi yang mampu menempatkan kemerdekaan bangsa di atas perbedaan",
+    "hintLevel1": "Perhatikan bahwa perbedaan tajam tanggal 15-16 Agustus langsung berubah menjadi kerja sama erat pada malam 16-17 Agustus.",
+    "hintLevel2": "Baik golongan tua maupun golongan muda hadir bersama di rumah Laksamana Maeda.",
+    "explanation": "Meski sempat bersitegang keras soal waktu dan mekanisme, kedua generasi tidak terjebak dalam konflik berkepanjangan. Mereka cepat bersatu kembali demi memastikan momentum sejarah tidak terlepas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Situasi Akhir Perang Dunia II dan Rengasdengklok",
+    "prompt": "Seorang siswa menilai bahwa 'Peristiwa Rengasdengklok merupakan kegagalan karena Soekarno tidak langsung membacakan proklamasi di Karawang.' Tanggapan historis paling kritis untuk meluruskan penilaian tersebut adalah ...",
+    "options": [
+      "Kurang tepat, karena teks Proklamasi sebenarnya dibacakan pertama kali di Karawang lalu diulang di Tokyo",
+      "Benar, karena tidak ada kesepakatan apa pun yang tercapai antara kedua golongan selama di Rengasdengklok",
+      "Berhasil mempercepat konsensus pelaksanaan Proklamasi 17 Agustus di Jakarta tanpa menunggu restu Jepang",
+      "Benar, karena setelah Rengasdengklok proklamasi justru ditunda sampai akhir bulan September 1945"
+    ],
+    "correctAnswer": "Berhasil mempercepat konsensus pelaksanaan Proklamasi 17 Agustus di Jakarta tanpa menunggu restu Jepang",
+    "hintLevel1": "Evaluasilah keberhasilan sebuah tindakan politik berdasarkan apakah tujuan utamanya tercapai atau tidak.",
+    "hintLevel2": "Mengapa secara simbolik dan strategis Proklamasi lebih tepat dibacakan di Jakarta daripada di sebuah kota kecamatan kecil?",
+    "explanation": "Rengasdengklok berhasil mempercepat titik temu lintas generasi dan memastikan Proklamasi dikumandangkan tanggal 17 Agustus 1945 di Jakarta, pusat pemerintahan dan komunikasi, sehingga gaungnya cepat menjangkau seluruh Indonesia dan dunia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "A. Situasi Akhir Perang Dunia II dan Rengasdengklok",
+    "prompt": "Sebelum menuju rumah Laksamana Tadashi Maeda pada malam 16 Agustus 1945, Soekarno dan Hatta sempat menemui Jenderal Nishimura (Kepala Pemerintahan Umum Angkatan Darat Jepang). Pernyataan tegas Nishimura yang menolak mengizinkan rapat PPKI karena kewajiban status quo justru berdampak penting karena ...",
+    "options": [
+      "Mempercepat kedatangan pasukan Belanda ke Batavia pada dini hari 17 Agustus 1945",
+      "Mengalihkan seluruh kekuasaan pemerintahan Jakarta langsung kepada Laksamana Maeda",
+      "Memantapkan Soekarno-Hatta memproklamasikan kemerdekaan mandiri di luar izin Jepang",
+      "Membuat Soekarno dan Hatta membatalkan seluruh rencana penyusunan teks proklamasi malam itu"
+    ],
+    "correctAnswer": "Memantapkan Soekarno-Hatta memproklamasikan kemerdekaan mandiri di luar izin Jepang",
+    "hintLevel1": "Sebelum bertemu Nishimura, golongan tua masih menguji apakah Jepang masih konsisten pada janji Dalat.",
+    "hintLevel2": "Penolakan Nishimura menjadi bukti nyata bahwa harapan akan dukungan resmi Jepang telah tertutup.",
+    "explanation": "Sikap kaku Nishimura yang berpegang pada perintah status quo Sekutu menghilangkan keraguan Soekarno-Hatta. Sejak pertemuan itu, keduanya mantap berjalan bersama golongan muda merumuskan Proklamasi Kemerdekaan atas kekuatan bangsa Indonesia sendiri.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Perumusan dan Pembacaan Proklamasi Kemerdekaan",
+    "prompt": "Perumusan teks Proklamasi dilaksanakan pada dini hari 17 Agustus 1945 di rumah Laksamana Tadashi Maeda (Jl. Imam Bonjol No. 1, Jakarta). Pemilihan kediaman seorang perwira tinggi Angkatan Laut Jepang tersebut dilakukan karena pertimbangan praktis, yaitu ...",
+    "options": [
+      "Wibawa Maeda dari Angkatan Laut melindungi jalannya pertemuan perumusan dari gangguan Kempeitai",
+      "Rumah Maeda adalah satu-satunya bangunan di Jakarta yang memiliki tiang bendera dari bambu",
+      "Para tokoh Indonesia dilarang keluar dari rumah tersebut sampai tentara Sekutu mendarat di Tanjung Priok",
+      "Seluruh teks Proklamasi memang didiktekan langsung oleh Laksamana Maeda atas perintah Kaisar Jepang"
+    ],
+    "correctAnswer": "Wibawa Maeda dari Angkatan Laut melindungi jalannya pertemuan perumusan dari gangguan Kempeitai",
+    "hintLevel1": "Ingat bahwa hubungan antara Angkatan Laut (Kaigun) dan Angkatan Darat (Rikugun) Jepang memiliki rivalitas yurisdiksi, dan kediaman perwira tinggi cukup aman dari patroli mendadak.",
+    "hintLevel2": "Maeda hanya menyediakan tempat yang aman dan tidak ikut menentukan isi kalimat Proklamasi.",
+    "explanation": "Rumah Laksamana Maeda dipilih sebagai tempat aman karena statusnya sebagai pejabat tinggi Kaigun (Angkatan Laut) menghindarkan pertemuan tokoh bangsa dari penggerebekan polisi militer Angkatan Darat (Kempeitai).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Perumusan dan Pembacaan Proklamasi Kemerdekaan",
+    "prompt": "Dalam penyempurnaan teks Proklamasi dari konsep tulisan tangan Soekarno ke naskah ketikan Sayuti Melik, dilakukan beberapa perubahan redaksi penting seperti 'tempoh' menjadi 'tempo', 'Hal2' menjadi 'Hal-hal', serta 'wakil-wakil bangsa Indonesia' menjadi 'atas nama bangsa Indonesia'. Makna historis perubahan frasa 'atas nama bangsa Indonesia' (atas usul Sukarni) adalah ...",
+    "options": [
+      "Menyesuaikan aturan ejaan bahasa Melayu agar lebih mudah diterjemahkan ke dalam bahasa Belanda",
+      "Menegaskan kedaulatan rakyat sekaligus mengatasi sengketa tanda tangan para anggota PPKI",
+      "Menegaskan bahwa Proklamasi hanya sah apabila ditandatangani oleh seluruh anggota PPKI tanpa terkecuali",
+      "Mengubah bentuk negara Indonesia dari republik menjadi kerajaan federasi yang dipimpin dua orang"
+    ],
+    "correctAnswer": "Menegaskan kedaulatan rakyat sekaligus mengatasi sengketa tanda tangan para anggota PPKI",
+    "hintLevel1": "Awalnya ada usul agar seluruh yang hadir di rumah Maeda ikut menandatangani teks Proklamasi.",
+    "hintLevel2": "Golongan muda menolak bila anggota PPKI ikut menandatangani karena PPKI dinilai lembaga bentukan Jepang.",
+    "explanation": "Perdebatan siapa yang harus menandatangani naskah Proklamasi dipecahkan oleh usulan Sukarni: cukup Soekarno dan Hatta yang menandatangani 'atas nama bangsa Indonesia'. Solusi ini melampaui perpecahan faksi dan menegaskan legitimasi kolektif seluruh bangsa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Perumusan dan Pembacaan Proklamasi Kemerdekaan",
+    "prompt": "Pada bagian penutup naskah otentik ketikan Sayuti Melik tercantum penanggalan 'Djakarta, hari 17 boelan 8 tahoen 05' (diubah dari 'Djakarta, 17 - 8 - '05' pada konsep tulisan tangan). Penjelasan historis yang tepat mengenai penggunaan angka tahun '05' tersebut adalah ...",
+    "options": [
+      "Kesalahan ketik Sayuti Melik yang sebenarnya ingin menulis tahun 1945 tetapi kehabisan tinta",
+      "Penanggalan khusus yang menandai tahun kelima sejak berdirinya organisasi Budi Utomo",
+      "Kode rahasia militer PETA untuk menandai bulan kelima sejak pemberontakan di Blitar",
+      "Pemakaian kalender resmi Jepang (Sumera 2605) yang setara dengan tahun penanggalan Masehi 1945"
+    ],
+    "correctAnswer": "Pemakaian kalender resmi Jepang (Sumera 2605) yang setara dengan tahun penanggalan Masehi 1945",
+    "hintLevel1": "Selama masa pendudukan 1942-1945, sistem penanggalan administrasi resmi menggunakan kalender Kekaisaran Jepang.",
+    "hintLevel2": "Tahun 1945 Masehi bertepatan dengan tahun 2605 dalam penanggalan Koki/Sumera.",
+    "explanation": "Pada masa pendudukan Jepang, kalender yang lazim dipakai dalam dokumen resmi di Indonesia adalah tahun Jepang (Sumera/Koki). Tahun 2605 disingkat '05', yang setara dengan tahun Masehi 1945.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Perumusan dan Pembacaan Proklamasi Kemerdekaan",
+    "prompt": "Dalam merumuskan kalimat pertama naskah Proklamasi ('Kami bangsa Indonesia dengan ini menjatakan kemerdekaan Indonesia') yang disarankan Achmad Soebardjo, terlihat pengaruh rumusan sebelumnya di BPUPKI dan Piagam Jakarta namun ditulis jauh lebih ringkas dan tegas. Alasan praktis mengapa teks Proklamasi dirumuskan sangat singkat dan padat adalah ...",
+    "options": [
+      "Ketiadaan kertas kosong di rumah Laksamana Maeda untuk menulis naskah pembukaan yang lebih panjang",
+      "Ketakutan para tokoh apabila kalimat panjang tidak dapat diterjemahkan ke dalam huruf Latin",
+      "Keputusan rapat untuk sengaja menyembunyikan isi kemerdekaan dari masyarakat di luar Kota Jakarta",
+      "Pernyataan politik darurat yang lugas agar mudah disiarkan secara cepat kepada rakyat dan dunia"
+    ],
+    "correctAnswer": "Pernyataan politik darurat yang lugas agar mudah disiarkan secara cepat kepada rakyat dan dunia",
+    "hintLevel1": "Bandingkan fungsi naskah Proklamasi (pengumuman cepat) dengan fungsi Pembukaan UUD 1945 (filosofi dasar dan tujuan negara).",
+    "hintLevel2": "Teks pendek jauh lebih cepat disalin ulang, dikirim lewat telegram, dan dihafalkan rakyat di tengah pengawasan ketat.",
+    "explanation": "Sebuah proklamasi kemerdekaan menuntut kejelasan, ketegasan, dan kemudahan penyebaran di situasi genting. Uraian mendalam mengenai cita-cita dan dasar filosofis negara diletakkan secara tepat dalam Pembukaan UUD 1945 yang disahkan sehari sesudahnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Perumusan dan Pembacaan Proklamasi Kemerdekaan",
+    "prompt": "Awalnya pembacaan Proklamasi direncanakan berlangsung di Lapangan Ikada (sekarang Monas). Namun lokasi itu dipindahkan mendadak ke halaman rumah Soekarno di Jl. Pegangsaan Timur No. 56 Jakarta pada pagi 17 Agustus 1945. Pertimbangan keamanan utama di balik pemindahan lokasi tersebut adalah ...",
+    "options": [
+      "Barikade senjata Jepang di Ikada berisiko memicu bentrokan berdarah sebelum teks sempat dibacakan",
+      "Seluruh tamu negara dari Eropa meminta acara digelar secara tertutup di ruang makan",
+      "Halaman rumah Soekarno memiliki kapasitas sepuluh kali lebih luas dibanding Lapangan Ikada",
+      "Lapangan Ikada sedang digunakan sebagai tempat perlombaan olahraga resmi oleh masyarakat Jakarta"
+    ],
+    "correctAnswer": "Barikade senjata Jepang di Ikada berisiko memicu bentrokan berdarah sebelum teks sempat dibacakan",
+    "hintLevel1": "Ingat bahwa pihak militer Jepang masih memegang senjata dan terikat perintah menjaga status quo.",
+    "hintLevel2": "Apabila ribuan massa berhadapan dengan barikade tentara Jepang sebelum teks dibacakan, proklamasi berisiko digagalkan oleh kekerasan.",
+    "explanation": "Kekhawatiran bentrokan bersenjata di Lapangan Ikada yang telah dijaga ketat tentara Jepang membuat pelaksanaan Proklamasi dipindahkan ke kediaman Soekarno di Jl. Pegangsaan Timur No. 56, sehingga upacara dapat berjalan aman, khidmat, dan tuntas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Perumusan dan Pembacaan Proklamasi Kemerdekaan",
+    "prompt": "Perhatikan kisah penyelamatan naskah asli tulisan tangan Soekarno yang sempat dibuang ke keranjang sampah setelah diketik oleh Sayuti Melik, lalu dipungut dan disimpan oleh B.M. Diah hingga diserahkan kepada negara pada 1992. Dari perspektif ilmu sejarah (metode penelitian sejarah), tindakan B.M. Diah tersebut sangat bernilai karena ...",
+    "options": [
+      "Memungkinkan setiap daerah mengganti isi kalimat Proklamasi sesuai bahasa masing-masing",
+      "Menghilangkan seluruh bukti keterlibatan Sayuti Melik dalam pengetikan naskah resmi",
+      "Menjaga kelestarian dokumen sumber primer otentik proses perumusan teks Proklamasi",
+      "Mengubah isi sejarah Proklamasi karena naskah ketikan tidak lagi diakui kebenarannya"
+    ],
+    "correctAnswer": "Menjaga kelestarian dokumen sumber primer otentik proses perumusan teks Proklamasi",
+    "hintLevel1": "Dalam penelitian sejarah, artefak atau dokumen yang dibuat langsung pada saat peristiwa terjadi disebut sumber apa?",
+    "hintLevel2": "Naskah tulisan tangan memungkinkan sejarawan menelusuri proses coretan dan penyempurnaan kalimat secara akurat.",
+    "explanation": "Naskah tulisan tangan (klat) Proklamasi adalah sumber primer tingkat tertinggi. Dengan menyimpannya secara rahasia selama puluhan tahun, B.M. Diah menyelamatkan bukti otentik proses kelahiran negara Indonesia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Perumusan dan Pembacaan Proklamasi Kemerdekaan",
+    "prompt": "Pengibaran bendera Merah Putih yang dijahit tangan oleh Fatmawati diiringi nyanyian lagu 'Indonesia Raya' secara spontan oleh hadirin pada 17 Agustus 1945 memiliki fungsi simbolik yang sangat penting dalam konteks kenegaraan karena ...",
+    "options": [
+      "Menunjukkan bahwa lagu kebangsaan Indonesia Raya baru pertama kali diciptakan pada pagi 17 Agustus 1945",
+      "Menggantikan kebutuhan pembuatan Undang-Undang Dasar Negara Republik Indonesia",
+      "Meneguhkan kedaulatan bangsa sekaligus menyambung cita-cita Sumpah Pemuda 1928",
+      "Memenuhi syarat administratif wajib dari tentara Jepang agar upacara dianggap sah secara militer"
+    ],
+    "correctAnswer": "Meneguhkan kedaulatan bangsa sekaligus menyambung cita-cita Sumpah Pemuda 1928",
+    "hintLevel1": "Ingat bahwa Sang Saka Merah Putih dan lagu Indonesia Raya sempat dilarang pengibarannya/pemutarannya oleh Belanda maupun Jepang.",
+    "hintLevel2": "Menampilkan keduanya saat proklamasi menyatukan memori kolektif perjuangan sejak dekade 1920-an.",
+    "explanation": "Pengibaran Merah Putih dan lagu Indonesia Raya menjadi pernyataan simbolik yang sangat kuat bahwa sebuah bangsa berdaulat telah lahir, menyambungkan benang merah pergerakan kebangsaan 1928 dengan kemerdekaan 1945.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Perumusan dan Pembacaan Proklamasi Kemerdekaan",
+    "prompt": "Dalam dokumentasi upacara 17 Agustus 1945, fotografer Frans Mendur dan Alex Mendur (IPPHOS) berhasil menyelamatkan negatif foto ikonik pembacaan Proklamasi dari penyitaan tentara Jepang dengan cara mengubur roll film di tanah. Nilai sejarah dari tindakan berisiko tersebut adalah ...",
+    "options": [
+      "Membuktikan bahwa masyarakat Jakarta tidak mengetahui adanya peristiwa Proklamasi tanpa adanya koran",
+      "Menunjukkan bahwa Jepang berhasil menghancurkan seluruh foto upacara kemerdekaan Indonesia",
+      "Menyediakan bukti visual otentik bagi memori kolektif bangsa dan dunia internasional",
+      "Menjadikan foto tersebut sebagai pengganti naskah resmi Undang-Undang Dasar 1945"
+    ],
+    "correctAnswer": "Menyediakan bukti visual otentik bagi memori kolektif bangsa dan dunia internasional",
+    "hintLevel1": "Pikirkan bagaimana dunia internasional dan generasi kita hari ini membayangkan momen 17 Agustus 1945.",
+    "hintLevel2": "Sumber sejarah tidak hanya berupa tulisan, melainkan juga sumber visual/fotografi.",
+    "explanation": "Foto-foto karya Frans dan Alex Mendur (seperti momen Soekarno membaca teks dan pengibaran bendera) menjadi bukti sejarah visual yang sangat krusial. Tanpa keberanian menyembunyikan negatif film tersebut, dokumentasi otentik Proklamasi bisa hilang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Perumusan dan Pembacaan Proklamasi Kemerdekaan",
+    "prompt": "Di antara dua kalimat teks Proklamasi, kalimat kedua menyatakan 'Hal-hal yang mengenai pemindahan kekuasaan d.l.l., diselenggarakan dengan cara saksama dan dalam tempo yang sesingkat-singkatnya.' Mengapa pilihan kata 'pemindahan kekuasaan' (bukan 'penyerahan' atau 'pengambilalihan kekerasan') dianggap cerdas secara diplomatis?",
+    "options": [
+      "Karena para tokoh bangsa memang berencana menyerahkan kembali kekuasaan kepada pemerintah Hindia Belanda",
+      "Karena teks Proklamasi hanya ditujukan kepada kalangan pedagang di kawasan Asia Timur",
+      "Karena kata 'pemindahan kekuasaan' mewajibkan tentara Jepang tetap memerintah Indonesia selama sepuluh tahun",
+      "Merumuskan peralihan kekuasaan tertib tanpa memicu serangan militer Jepang pada hari itu juga"
+    ],
+    "correctAnswer": "Merumuskan peralihan kekuasaan tertib tanpa memicu serangan militer Jepang pada hari itu juga",
+    "hintLevel1": "Bandingkan nuansa kata 'pemindahan secara saksama' dengan 'rebut dengan kekerasan sekarang juga'.",
+    "hintLevel2": "Saat teks dirumuskan, Jakarta masih dipenuhi puluhan ribu serdadu Jepang yang siap menindak dengan senjata.",
+    "explanation": "Diksi 'pemindahan kekuasaan ... dengan cara saksama' merupakan kompromi diplomatis brilian. Secara tegas menegaskan peralihan kedaulatan ke tangan bangsa Indonesia tanpa secara frontal memicu serangan militer Jepang pada hari itu juga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "B. Perumusan dan Pembacaan Proklamasi Kemerdekaan",
+    "prompt": "Setelah pembacaan teks Proklamasi selesai pada pukul 10.00 WIB, para pemuda segera mengambil peran menjaga keamanan dan menyalin teks ke berbagai saluran. Fakta bahwa acara pembacaan Proklamasi dipimpin tokoh tua namun dikawal dan disiarkan oleh jejaring pemuda (seperti Latief Hendraningrat, Suhud, dan Yusuf Ronodipuro) menegaskan bahwa ...",
+    "options": [
+      "Golongan tua dan golongan muda tidak lagi saling mengenal setelah pulang dari rumah Laksamana Maeda",
+      "Karya kolektif lintas generasi antara wibawa kepemimpinan tokoh tua dan keberanian para pemuda",
+      "Pemuda hanya bertindak sebagai penonton pasif yang menolak mengibarkan bendera Merah Putih",
+      "Seluruh persiapan teknis upacara Proklamasi sepenuhnya dikerjakan oleh pegawai kedutaan Belanda"
+    ],
+    "correctAnswer": "Karya kolektif lintas generasi antara wibawa kepemimpinan tokoh tua dan keberanian para pemuda",
+    "hintLevel1": "Amati pembagian peran antara pembaca teks, pengibar bendera, pengaman lokasi, dan penyebar berita.",
+    "hintLevel2": "Keberhasilan peristiwa sejarah besar jarang berdiri di atas satu orang saja.",
+    "explanation": "Proklamasi 17 Agustus 1945 berhasil berkat sinergi lintas generasi: Soekarno-Hatta memberi legitimasi dan wibawa nasional, sementara para pemuda seperti Latief Hendraningrat, Suhud, SK Trimurti, dan para penyiar radio memastikan keamanan, pengibaran bendera, dan penyebaran beritanya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Sambutan Rakyat dan Pembentukan Negara",
+    "prompt": "Walaupun Jepang menyegel pemancar radio dan melarang pemberitaan Proklamasi, berita kemerdekaan berhasil menyebar ke seluruh Nusantara dan luar negeri melalui siaran rahasia kantor berita Domei (disiarkan Yusuf Ronodipuro, Syahruddin, dan rekan), surat kabar (Soeara Asia, Tjahaja), serta kurir. Pelajaran strategis dari upaya penyebaran berita ini adalah ...",
+    "options": [
+      "Penyebaran berita hanya berlangsung di Pulau Jawa sehingga daerah luar Jawa baru mengetahui kemerdekaan pada tahun 1949",
+      "Jepang secara resmi membiayai penyebaran teks Proklamasi ke seluruh stasiun radio Sekutu di dunia",
+      "Pemberitaan melalui radio tidak memiliki pengaruh apa pun karena seluruh rakyat Indonesia tidak memiliki telinga maupun surat kabar",
+      "Pengumuman luas kepada publik diperlukan untuk melahirkan legitimasi rakyat dan perhatian dunia internasional"
+    ],
+    "correctAnswer": "Pengumuman luas kepada publik diperlukan untuk melahirkan legitimasi rakyat dan perhatian dunia internasional",
+    "hintLevel1": "Mengapa para pegawai radio dan wartawan rela mempertaruhkan nyawa menghadapi sensor Kempeitai untuk menyiarkan teks pendek itu?",
+    "hintLevel2": "Semakin luas rakyat mengetahui kemerdekaan, semakin kuat pula kesiapan mempertahankan kedaulatan ketika ancaman datang.",
+    "explanation": "Mengatasi blokade informasi Jepang sangat menentukan. Penyebaran berita melalui radio Domei, koran daerah, kawat pos, dan utusan gubernur membuat rakyat di seluruh kepulauan segera bersatu menyambut dan menegakkan Republik Indonesia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Sambutan Rakyat dan Pembentukan Negara",
+    "prompt": "Rapat Raksasa di Lapangan Ikada pada 19 September 1945 menghadirkan sekitar 200.000 massa yang berhadapan langsung dengan barikade tentara Jepang bersenjata lengkap. Meskipun Soekarno hanya berpidato singkat meminta rakyat tenang dan kembali pulang, peristiwa tersebut dinilai sebagai kemenangan politik luar biasa karena ...",
+    "options": [
+      "Menunjukkan bahwa rakyat Jakarta menolak isi teks Proklamasi yang dibacakan bulan Agustus",
+      "Membuat pimpinan Sekutu membatalkan pengiriman pasukan ke seluruh wilayah Asia Tenggara",
+      "Membuktikan rakyat bersatu dan patuh secara tertib di bawah kepemimpinan nasional Soekarno-Hatta",
+      "Berhasil melucuti seluruh senjata kapal perang Jepang hanya dalam waktu satu jam tanpa negosiasi"
+    ],
+    "correctAnswer": "Membuktikan rakyat bersatu dan patuh secara tertib di bawah kepemimpinan nasional Soekarno-Hatta",
+    "hintLevel1": "Saat itu masih beredar anggapan asing bahwa Republik Indonesia hanya didukung segelintir elite di Jakarta.",
+    "hintLevel2": "Disiplin massa yang patuh pada arahan singkat presidennya menunjukkan legitimasi kepemimpinan yang sangat kuat.",
+    "explanation": "Rapat Raksasa Ikada mematahkan propaganda bahwa kemerdekaan Indonesia sekadar proyek elite atau boneka Jepang. Kehadiran ratusan ribu rakyat secara tertib serta ketaatan mereka pada pidato singkat Soekarno membuktikan kekuatan kedaulatan rakyat yang nyata.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Sambutan Rakyat dan Pembentukan Negara",
+    "prompt": "Pada sidang PPKI tanggal 18 Agustus 1945, terjadi perubahan tujuh kata dalam Piagam Jakarta pada Pembukaan UUD 1945 menjadi 'Ketuhanan Yang Maha Esa'. Jika ditelaah secara politis-strategis, keputusan cepat Mohammad Hatta bersama tokoh-tokoh Islam (seperti Ki Bagus Hadikusumo dan Teuku Moh. Hasan) tersebut bertujuan ...",
+    "options": [
+      "Membatalkan status Pancasila sebagai dasar negara Republik Indonesia",
+      "Memenuhi syarat mutlak dari tentara Jepang sebelum mengizinkan pemilihan presiden",
+      "Menghapus seluruh nilai religiusitas dari kehidupan bernegara masyarakat Indonesia",
+      "Menjaga keutuhan wilayah setelah adanya aspirasi keberatan dari Indonesia Timur"
+    ],
+    "correctAnswer": "Menjaga keutuhan wilayah setelah adanya aspirasi keberatan dari Indonesia Timur",
+    "hintLevel1": "Sehari setelah Proklamasi, sebuah negara yang baru lahir menghadapi risiko besar bila ada wilayah yang merasa terpinggirkan.",
+    "hintLevel2": "Pengorbanan kepentingan kelompok tertentu demi persatuan nasional merupakan ciri utama kenegarawanan pendiri bangsa.",
+    "explanation": "Menanggapi pesan dari perwakilan Indonesia Timur mengenai keberatan atas tujuh kata Piagam Jakarta, Mohammad Hatta dan para tokoh Islam menunjukkan jiwa besar dengan menyepakati rumusan 'Ketuhanan Yang Maha Esa' demi menjamin persatuan seluruh rakyat Indonesia yang majemuk.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Sambutan Rakyat dan Pembentukan Negara",
+    "prompt": "Dalam waktu kurang dari seminggu pasca-Proklamasi, PPKI menyelenggarakan tiga sidang penting (18, 19, dan 22 Agustus 1945) yang mengesahkan UUD, memilih Presiden-Wakil Presiden, membentuk 12 kementerian dan 8 provinsi, serta membentuk KNIP, PNI (rencana), dan BKR. Urutan prioritas pembentukan lembaga ini mencerminkan prinsip hukum negara modern bahwa ...",
+    "options": [
+      "Melengkapi unsur konstitusi, eksekutif, wilayah, dan keamanan agar negara baru efektif berjalan",
+      "Pembentukan tentara reguler selalu dilarang dalam setiap konstitusi negara baru di Asia",
+      "Pemerintahan daerah hanya boleh dibentuk setelah negara memperoleh pengakuan resmi dari bekas penjajah",
+      "Seluruh urusan kementerian selama lima tahun pertama wajib dikelola langsung oleh seorang presiden tanpa pembantu"
+    ],
+    "correctAnswer": "Melengkapi unsur konstitusi, eksekutif, wilayah, dan keamanan agar negara baru efektif berjalan",
+    "hintLevel1": "Ingat syarat berdirinya sebuah negara secara de jure dan de facto: wilayah, rakyat, pemerintahan yang berdaulat.",
+    "hintLevel2": "Tanpa konstitusi, presiden, kementerian, dan provinsi, Proklamasi berisiko hanya menjadi pernyataan politik tanpa mesin pemerintahan.",
+    "explanation": "Rangkaian sidang PPKI tanggal 18-22 Agustus 1945 secara sistematis melengkapi perangkat negara: konstitusi dan pucuk pimpinan (18 Agustus), struktur kabinet dan daerah (19 Agustus), serta embrio parlemen/KNIP dan keamanan/BKR (22 Agustus).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Sambutan Rakyat dan Pembentukan Negara",
+    "prompt": "Pada 5 September 1945, Sri Sultan Hamengkubuwono IX dan Sri Paku Alam VIII mengeluarkan Amanat yang menyatakan Kesultanan Yogyakarta dan Kadipaten Pakualaman menjadi bagian dari Negara Republik Indonesia. Signifikansi historis tindakan tersebut adalah ...",
+    "options": [
+      "Menunjukkan bahwa kerajaan tradisional Jawa menentang bentuk negara republik dan menuntut pemulihan sistem feodal",
+      "Memberi legitimasi kultural serta ruang wilayah strategis yang kelak menjadi ibu kota darurat",
+      "Membatalkan kedudukan Yogyakarta sebagai wilayah istimewa dalam sistem ketatanegaraan Indonesia",
+      "Menyerahkan seluruh aset keraton Yogyakarta kepada tentara Inggris yang mendarat di Semarang"
+    ],
+    "correctAnswer": "Memberi legitimasi kultural serta ruang wilayah strategis yang kelak menjadi ibu kota darurat",
+    "hintLevel1": "Ingat bahwa di berbagai daerah lain, beberapa penguasa tradisional masih ragu atau menunggu kepastian kembalinya Belanda.",
+    "hintLevel2": "Pada awal 1946, Yogyakarta bahkan menjadi tempat pemindahan ibu kota Republik Indonesia.",
+    "explanation": "Amanat 5 September 1945 menjadi contoh kuat dukungan daerah dan penguasa tradisional terhadap Republik. Sikap tegas Yogyakarta memperkokoh legitimasi negara baru sekaligus kelak menyelamatkan republik saat pusat pemerintahan dipindahkan ke Yogyakarta.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Sambutan Rakyat dan Pembentukan Negara",
+    "prompt": "Pada sidang PPKI 22 Agustus 1945, pemerintah membentuk BKR (Badan Keamanan Rakyat), bukan langsung tentara kebangsaan penuh (TKR). Alasan diplomatis di balik kehati-hatian pemilihan nama dan bentuk BKR saat itu adalah ...",
+    "options": [
+      "Mencegah masyarakat Indonesia Timur bergabung ke dalam pasukan keamanan Republik",
+      "Melarang penggunaan seluruh senjata api dalam menjaga keamanan gedung pemerintahan di daerah",
+      "Bangsa Indonesia tidak memiliki satu pun pemuda yang pernah menjalani pelatihan militer sebelumnya",
+      "Menghindari kecurigaan Jepang maupun Sekutu sambil tetap menghimpun para eks-PETA dan Heiho"
+    ],
+    "correctAnswer": "Menghindari kecurigaan Jepang maupun Sekutu sambil tetap menghimpun para eks-PETA dan Heiho",
+    "hintLevel1": "Pertimbangkan situasi Agustus 1945: siapa yang masih memegang kontrol senjata besar di kota-kota Indonesia?",
+    "hintLevel2": "Ketika ancaman militer Sekutu dan NICA makin nyata pada Oktober 1945, BKR segera ditingkatkan menjadi TKR.",
+    "explanation": "Pembentukan BKR sebagai bagian dari Badan Penolong Keluarga Korban Perang (BPKKP) merupakan taktik diplomatis agar Indonesia tidak dianggap agresif secara militer oleh Jepang maupun Sekutu, sambil diam-diam menyatukan mantan pejuang PETA, Heiho, dan pemuda.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Sambutan Rakyat dan Pembentukan Negara",
+    "prompt": "Komite Nasional Indonesia Pusat (KNIP) awalnya berfungsi membantu presiden sebelum MPR/DPR terbentuk. Namun, setelah dikeluarkannya Maklumat Wakil Presiden No. X tanggal 16 Oktober 1945, terjadi perubahan penting dalam sistem ketatanegaraan Indonesia awal, yaitu ...",
+    "options": [
+      "KNIP diberi kewenangan legislatif untuk menepis tuduhan asing bahwa Republik bersifat fasis",
+      "Seluruh keputusan politik luar negeri Republik Indonesia wajib disetujui oleh pasukan Inggris",
+      "KNIP dibubarkan secara permanen sehingga seluruh kekuasaan legislatif diserahkan kepada Mahkamah Agung",
+      "Pemerintahan Indonesia langsung kembali ke bawah pengawasan parlemen Volksraad di Batavia"
+    ],
+    "correctAnswer": "KNIP diberi kewenangan legislatif untuk menepis tuduhan asing bahwa Republik bersifat fasis",
+    "hintLevel1": "Sekutu dan Belanda sempat mempropagandakan bahwa Republik Indonesia adalah rezim otoriter warisan Jepang karena kekuasaan terpusat pada presiden.",
+    "hintLevel2": "Memberikan fungsi legislatif kepada KNIP menunjukkan wajah demokratis Indonesia di mata dunia.",
+    "explanation": "Maklumat No. X mengubah KNIP dari sekadar pembantu presiden menjadi badan legislatif sebelum terbentuknya DPR/MPR. Langkah ini memperkuat prinsip demokrasi konstitusional sekaligus membantah propaganda Belanda/Sekutu yang mencap Indonesia sebagai negara fasis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Sambutan Rakyat dan Pembentukan Negara",
+    "prompt": "Dalam sidang PPKI 19 Agustus 1945 dibentuk 8 provinsi awal Indonesia: Sumatra, Jawa Barat, Jawa Tengah, Jawa Timur, Sunda Kecil, Maluku, Sulawesi, dan Borneo (Kalimantan). Fakta bahwa struktur ini segera dibentuk termasuk di wilayah yang jauh dari Jakarta menegaskan bahwa ...",
+    "options": [
+      "Pembagian 8 provinsi hanya bersifat sementara selama satu minggu sebelum Indonesia dipecah menjadi negara bagian",
+      "Mengklaim seluruh bekas wilayah Hindia Belanda sebagai satu kesatuan kedaulatan negara Republik",
+      "Penduduk di luar Pulau Jawa tidak diakui sebagai warga negara Indonesia sebelum tahun 1950",
+      "Seluruh gubernur yang diangkat pada 19 Agustus 1945 berasal dari kalangan pejabat militer Jepang"
+    ],
+    "correctAnswer": "Mengklaim seluruh bekas wilayah Hindia Belanda sebagai satu kesatuan kedaulatan negara Republik",
+    "hintLevel1": "Perhatikan nama-nama gubernur awal: Teuku Moh. Hasan (Sumatra), Sam Ratulangi (Sulawesi), Latuharhary (Maluku), I Gusti Ketut Pudja (Sunda Kecil), Pangeran Noor (Borneo).",
+    "hintLevel2": "Prinsip hukum internasional 'uti possidetis juris' menyatakan batas negara baru merdeka lazim mengikuti batas administratif wilayah kolonial sebelumnya.",
+    "explanation": "Pembentukan 8 provinsi lintas kepulauan beserta pengangkatan putra-putra daerah sebagai gubernur menegaskan klaim kedaulatan utuh Republik Indonesia atas seluruh wilayah Nusantara bekas Hindia Belanda.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Sambutan Rakyat dan Pembentukan Negara",
+    "prompt": "Reaksi spontan rakyat di berbagai kota seperti pengambilalihan gedung pemerintahan, jawatan kereta api, pelabuhan, serta perlucutan senjata Jepang (misalnya di Surabaya, Semarang, dan Bandung) pada September-Oktober 1945 menunjukkan bahwa ...",
+    "options": [
+      "Seluruh proses peralihan kekuasaan di Indonesia berlangsung tanpa ketegangan ataupun perlawanan dari pihak Jepang",
+      "Rakyat di daerah lebih memilih mengibarkan bendera Belanda di gedung-gedung jawatan umum",
+      "Kesadaran merdeka mengakar sangat luas dan memicu agensi lokal rakyat menegakkan kedaulatan",
+      "Masyarakat daerah bersikap pasif dan hanya menunggu kiriman instruksi tertulis dari Jakarta sebelum mengakui kemerdekaan"
+    ],
+    "correctAnswer": "Kesadaran merdeka mengakar sangat luas dan memicu agensi lokal rakyat menegakkan kedaulatan",
+    "hintLevel1": "Amati bagaimana para buruh kereta api, pemuda, dan pegawai kantor bergerak cepat mengganti bendera Hinomaru dengan Merah Putih.",
+    "hintLevel2": "Gerakan pengambilalihan aset publik dan senjata ini sekaligus memperkuat modal fisik Republik menjelang kedatangan Sekutu/NICA.",
+    "explanation": "Gelombang pengambilalihan kantor pemerintahan dan perlucutan senjata di berbagai kota menunjukkan bahwa kemerdekaan bukan sekadar peristiwa Jakarta, melainkan disambut dan diwujudkan secara nyata oleh solidaritas rakyat di seluruh daerah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sejarah",
+    "semester": 2,
+    "chapterTag": "C. Sambutan Rakyat dan Pembentukan Negara",
+    "prompt": "Bandingkan peristiwa 'Perubahan Sistem Pemerintahan' melalui Maklumat Pemerintah 14 November 1945 (dari kabinet presidensial ke parlementer dengan Sutan Sjahrir sebagai Perdana Menteri) dengan ketentuan UUD 1945. Rasionalitas politik di balik perubahan cepat tersebut adalah ...",
+    "options": [
+      "Menampilkan Sjahrir yang bebas dari kolaborasi Jepang guna memperkuat posisi diplomasi Sekutu",
+      "Menunjukkan kelemahan Soekarno sehingga ia mengundurkan diri permanen dari jabatan Presiden Republik Indonesia",
+      "Melarang seluruh partai politik baru berdiri sebagaimana diatur dalam Maklumat 3 November 1945",
+      "Mengembalikan sistem pemerintahan monarki absolut seperti yang pernah berlaku pada masa Mataram"
+    ],
+    "correctAnswer": "Menampilkan Sjahrir yang bebas dari kolaborasi Jepang guna memperkuat posisi diplomasi Sekutu",
+    "hintLevel1": "Ingat latar belakang Sutan Sjahrir selama masa pendudukan Jepang (gerakan bawah tanah/antifasis).",
+    "hintLevel2": "Dalam diplomasi pasca-Perang Dunia II, pihak Sekutu sangat sensitif terhadap tokoh yang dinilai pernah bekerja sama dengan Jepang.",
+    "explanation": "Pengalihan kekuasaan eksekutif ke kabinet parlementer dipimpin Sutan Sjahrir (yang tidak pernah berkolaborasi dengan Jepang) bertujuan memperkuat posisi tawar diplomasi Indonesia di hadapan Sekutu serta membantah tuduhan Belanda bahwa Republik adalah negara boneka Jepang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+]

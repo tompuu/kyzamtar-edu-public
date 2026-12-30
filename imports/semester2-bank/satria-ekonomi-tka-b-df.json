@@ -1,0 +1,57 @@
+[
+  {
+    "prompt": "Di kawasan pinggiran kota besar, alih fungsi lahan pertanian menjadi kawasan perumahan dan komersial terus meningkat. Akibatnya, harga bahan pangan lokal naik karena pasokan terbatas dan biaya distribusi dari luar kota meningkat. Petani kecil kehilangan lahannya karena tawaran harga tinggi dari pengembang, namun setelah menjual, sebagian besar tidak mampu lagi bertani. Pemerintah kota mempertimbangkan opsi dengan membatasi izin pengembang, menyediakan insentif bertani di lahan sempit, atau mendorong urban farming dan lahan produktif vertikal. Apa penyebab peralihan lahan dan solusi berdasarkan prinsip ekonomi dari masalah tersebut?",
+    "options": [
+      "Terjadinya pemekaran wilayah dipinggiran kota dan solusinya menurunkan pajak pembangunan untuk menurunkan harga rumah.",
+      "Meningkatnya pembangunan gedung-gedung berbanding terbalik dengan ketersediaan tanah dan solusinya menetapkan zona perlindungan lahan.",
+      "Meningkatnya permintaan hasil pertanian diperkotaan dan solusi menghentikan seluruh pembangunan perumahan baru di wilayah tersebut.",
+      "Memberi peringatan kepada pemilik lahan agar tidak membangun dan solusinya memberi bantuan tunai kepada petani agar tidak menjual lahan mereka."
+    ],
+    "correctAnswer": "Meningkatnya pembangunan gedung-gedung berbanding terbalik dengan ketersediaan tanah dan solusinya menetapkan zona perlindungan lahan.",
+    "sourceLabel": "Defantri.com TKA Ekonomi SMA Model B"
+  },
+  {
+    "prompt": "Perusahaan minuman sehat \"Segar Abadi\" mengalami kenaikan harga bahan baku utama seperti jahe, madu, dan lemon akibat gagal panen di daerah penghasil. Jika perusahaan tetap menggunakan bahan yang sama, biaya produksi meningkat dan keuntungan menurun. Namun jika mengganti bahan baku dengan bahan sintetis, harga bisa ditekan, tetapi kualitas produk menurun dan kepercayaan konsumen bisa terganggu. Berdasarkan ilustrasi tersebut, manakah tindakan yang paling tepat diambil oleh perusahaan dengan mempertimbangkan prinsip ekonomi?",
+    "options": [
+      "Mengganti bahan alami dengan bahan sintetis agar biaya produksi murah dan harga produk tetap.",
+      "Mengurangi produksi agar tidak mengalami kerugian besar sampai harga bahan baku kembali normal.",
+      "Menurunkan kualitas produk untuk menjaga keuntungan dan keberlangsungan perusahaan.",
+      "Mencari alternatif bahan baku alami dari daerah lain dengan harga lebih kompetitif."
+    ],
+    "correctAnswer": "Mencari alternatif bahan baku alami dari daerah lain dengan harga lebih kompetitif.",
+    "sourceLabel": "Defantri.com TKA Ekonomi SMA Model B"
+  },
+  {
+    "prompt": "Pada kuartal pertama tahun ini, Badan Pusat Statistik (BPS) mencatat lonjakan harga pada sejumlah bahan pokok seperti beras, minyak goreng, telur ayam, dan cabai rawit di berbagai daerah di Indonesia. Kenaikan harga ini terjadi menjelang bulan Ramadan, di mana konsumsi masyarakat meningkat pesat. Di sisi lain, hasil panen beberapa komoditas menurun akibat curah hujan yang sangat tinggi dan banjir di sejumlah sentra pertanian. Berdasarkan ilustrasi tersebut, faktor utama yang menyebabkan inflasi adalah....",
+    "options": [
+      "kenaikan upah buruh dan harga bahan baku industri.",
+      "peningkatan biaya distribusi karena kenaikan harga Bahan Bakar Minyak (BBM).",
+      "peningkatan permintaan barang yang lebih cepat dari pasokannyapeningkatan permintaan barang yang lebih cepat dari pasokannya.",
+      "melemahnya nilai tukar Rupiah terhadap dolar Amerika Serikat."
+    ],
+    "correctAnswer": "peningkatan permintaan barang yang lebih cepat dari pasokannyapeningkatan permintaan barang yang lebih cepat dari pasokannya.",
+    "sourceLabel": "Defantri.com TKA Ekonomi SMA Model B"
+  },
+  {
+    "prompt": "Rokok, minuman beralkohol, dan kendaraan berbahan bakar fosil merupakan barang yang dikategorikan sebagai demerit goods karena dapat membahayakan kesehatan. Oleh karena, pemerintah menerapkan kebijakan fungsi regulasi pajak, yakni menaikkan tarif pajak atas produk-produk yang memiliki eksternalitas negatif. Sebagai pelengkap, pemerintah juga memberikan insentif pajak kepada industri yang mengembangkan alternatif ramah lingkungan seperti kendaraan listrik dan produk substitusi non-alkohol. Berdasarkan ilustrasi tersebut, dampak yang paling tepat dari penerapan fungsi regulasi pajak adalah....",
+    "options": [
+      "meningkatnya ketergantungan fiskal terhadap sektor barang dengan dampak eksternalitas tinggi.",
+      "penurunan pendapatan masyarakat akibat meningkatnya harga barang konsumsi umum.",
+      "perubahan preferensi konsumsi masyarakat menuju barang yang lebih sehat dan ramah lingkungan.",
+      "terhambatnya ekspansi industri berbasis energi fosil akibat insentif yang tidak merata."
+    ],
+    "correctAnswer": "perubahan preferensi konsumsi masyarakat menuju barang yang lebih sehat dan ramah lingkungan.",
+    "sourceLabel": "Defantri.com TKA Ekonomi SMA Model B"
+  },
+  {
+    "prompt": "Beberapa negara di Asia Tenggara termasuk Indonesia membentuk sebuah organisasi yang bertujuan mempererat hubungan politik, ekonomi, dan sosial di kawasan mereka. Sementara itu, Indonesia juga menjalin perjanjian perdagangan barang dan jasa dengan Korea Selatan yang hanya melibatkan kedua negara tersebut. Di sisi lain, ada organisasi global yang anggotanya berasal dari berbagai negara di seluruh dunia yang fokus pada masalah perdagangan internasional. Berdasarkan ilustrasi tersebut, apa jenis kerja sama internasional yang tepat?...",
+    "options": [
+      "Kerja sama bilateral untuk ASEAN, kerja sama regional untuk perjanjian Indonesia-Korea, dan kerja sama multilateral untuk organisasi perdagangan global.",
+      "Kerja sama multilateral untuk ASEAN, kerja sama bilateral untuk perjanjian Indonesia-Korea, dan kerja sama multilateral untuk organisasi perdagangan global.",
+      "Kerja sama regional untuk ASEAN, kerja sama multilateral untuk perjanjian Indonesia-Korea, dan kerja sama bilateral untuk organisasi perdagangan global.",
+      "Kerja sama regional untuk ASEAN, kerja sama bilateral untuk perjanjian Indonesia-Korea, dan kerja sama multilateral untuk organisasi perdagangan global."
+    ],
+    "correctAnswer": "Kerja sama regional untuk ASEAN, kerja sama bilateral untuk perjanjian Indonesia-Korea, dan kerja sama multilateral untuk organisasi perdagangan global.",
+    "sourceLabel": "Defantri.com TKA Ekonomi SMA Model B"
+  }
+]

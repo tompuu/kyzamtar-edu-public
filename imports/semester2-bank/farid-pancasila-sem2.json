@@ -1,0 +1,277 @@
+[
+  {
+    "prompt": "Harga diri seseorang didasarkan pada....",
+    "options": [
+      "Hartanya",
+      "Mobilnya",
+      "Bukunya",
+      "Perilakunya"
+    ],
+    "correctAnswer": "Perilakunya",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Salah satu tempat untuk memupuk harga diri adalah dalam lingkungan....",
+    "options": [
+      "Keluarga",
+      "Alam",
+      "Hutan",
+      "Laut"
+    ],
+    "correctAnswer": "Keluarga",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Contoh perilaku yang dapat meningkatkan harga diri adalah....",
+    "options": [
+      "Bersikap sombong",
+      "Bersikap meremehkan orang lain",
+      "Gengsi dengan kekurangannya",
+      "Menghargai orang lain"
+    ],
+    "correctAnswer": "Menghargai orang lain",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Sebagai anak yang baik maka sebelum berangkat ke sekolah kita harus....",
+    "options": [
+      "Minta uang saku yang banyak",
+      "Pamit kepada kedua orang tua",
+      "Menangis terlebih dahulu",
+      "Minta uang jajan lebih dahulu"
+    ],
+    "correctAnswer": "Pamit kepada kedua orang tua",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Untuk bisa dihargai orang lain maka sebelumnya kita harus....",
+    "options": [
+      "Meminta dihargai orang lain",
+      "Memaksa dihargai oleh orang lain",
+      "Menghargai orang lain lebih dahulu",
+      "Mengejek teman yang tidak mau menghargai"
+    ],
+    "correctAnswer": "Menghargai orang lain lebih dahulu",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Ketika kita menemukan dompet dipinggir jalan, maka sikap kita....",
+    "options": [
+      "Mengembalikan dompetnya dan mengambil uangnya",
+      "Menyimpannya sebelum ada yang tahu",
+      "Meminta imbalan sebelum dikembalikan",
+      "Mengembalikan kepada pemiliknya dengan ikhlas"
+    ],
+    "correctAnswer": "Mengembalikan kepada pemiliknya dengan ikhlas",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Harga diri suatu bangsa tergantung dari sikap....",
+    "options": [
+      "Presidennya",
+      "Tentaranya",
+      "Seluruh warganya",
+      "Pegawai negerinya"
+    ],
+    "correctAnswer": "Seluruh warganya",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Berikut hal-hal yang membuat harga diri kita menjadi rendah kecuali....",
+    "options": [
+      "Berbuat jahat kepada orang lain",
+      "Melakukan perbuatan yang terpuji",
+      "Melakukan perbuatan yang melanggar norma",
+      "Berlaku sombong kepada orang lain"
+    ],
+    "correctAnswer": "Melakukan perbuatan yang terpuji",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Terhadap teman yang sedang meminta maaf kepada kita, sikap kita adalah....",
+    "options": [
+      "Memaafkannya dengan syarat",
+      "Memaafkannya dengan ikhlas",
+      "Tidak mau memaafkannya",
+      "Membalas dendam kepadanya"
+    ],
+    "correctAnswer": "Memaafkannya dengan ikhlas",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Jika kita melihat teman yang kesusahan maka sikap kita adalah....",
+    "options": [
+      "Mencari orang lain untuk membantunya a",
+      "Pura-pura tidak tahu",
+      "Membantu semampu kit",
+      "Mentertawai kesusahannya"
+    ],
+    "correctAnswer": "Membantu semampu kit",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Perilaku yang baik sebaiknya dibiasakan dalam....",
+    "options": [
+      "Rumah saja",
+      "Setiap pulang sekolah",
+      "Kehidupan di sekolah",
+      "Kehidupan sehari-hari"
+    ],
+    "correctAnswer": "Kehidupan sehari-hari",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Kelebihan dan kekurangan yang telah kita miliki maka kita harus....",
+    "options": [
+      "Mensyukurinya",
+      "Menjauhinya",
+      "Membencinya",
+      "Melupakannya"
+    ],
+    "correctAnswer": "Mensyukurinya",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Bangsa Indonesia merupakan bangsa yang terdiri dari....",
+    "options": [
+      "Banyak suku",
+      "Satu suku",
+      "Dua saku",
+      "Sedikit saku"
+    ],
+    "correctAnswer": "Banyak suku",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Terhadap budaya yang dimiliki bangsa Indonesia maka kita harus....",
+    "options": [
+      "Menjauhinya",
+      "Melupakannya",
+      "Meremehkannya",
+      "Melestarikannya"
+    ],
+    "correctAnswer": "Melestarikannya",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Bahasa daerah adalah....",
+    "options": [
+      "Bahas yang digunakan sehari-hari",
+      "Bahasa yang digunakan di suatu daerah",
+      "Bahasa yang digunakan secara nasional",
+      "Bahasa dari negara lain"
+    ],
+    "correctAnswer": "Bahasa yang digunakan di suatu daerah",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Berikut ini yang bukan merupakan bentuk budaya daerah dari bangsa Indonesia adalah....",
+    "options": [
+      "Lagu daerah",
+      "Gamelan",
+      "Lagu Metal",
+      "Pakaian adat"
+    ],
+    "correctAnswer": "Lagu Metal",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Berikut sikap yang mencerminkan sikap bangga dengan bangsa sendiri....",
+    "options": [
+      "Memakai pakaian impor",
+      "Memakai pakaian batik",
+      "Mempelajari lagu luar negeri",
+      "Membeli baju merk negara lain"
+    ],
+    "correctAnswer": "Memakai pakaian batik",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Wilayah Indonesia membentang dari Sabang sampai....",
+    "options": [
+      "Papua",
+      "Jawa Timur",
+      "Bali",
+      "Merauke"
+    ],
+    "correctAnswer": "Merauke",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Selain kaya dengan budaya. Negara Indonesia juga kaya dengan....",
+    "options": [
+      "Lagu luar negeri",
+      "Sumber daya alam",
+      "Benda luar angkasa",
+      "Teknologi modern"
+    ],
+    "correctAnswer": "Sumber daya alam",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Kesenian tari kecak berasal dari....",
+    "options": [
+      "Sumatra selatan",
+      "Bali",
+      "Sulawei selatan",
+      "Jawa Tengah"
+    ],
+    "correctAnswer": "Bali",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Makanan rendang adalah makanan khas yang berasal dari....",
+    "options": [
+      "Sumatra barat",
+      "Kalimantan barat",
+      "Jawa barat",
+      "Sulawesi barat"
+    ],
+    "correctAnswer": "Sumatra barat",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Peninggalan sejarah bangunan candi bisa menjadikan negara Indonesia sebagai tempat....",
+    "options": [
+      "Pertambangan",
+      "Wisata",
+      "Perindustrian",
+      "Perkantoran"
+    ],
+    "correctAnswer": "Wisata",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Kekayaan alam bangsa Indonesia yang tidak termasuk patut dibanggakan ialah....",
+    "options": [
+      "Tanah yang sangat subur",
+      "Bencana alam yang sering terjadi",
+      "Pemandangan alam yang indah",
+      "Kekayaan alam yang melimpah"
+    ],
+    "correctAnswer": "Bencana alam yang sering terjadi",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Semboyan Bhinneka Tunggal Ika berasal dari bahasa....",
+    "options": [
+      "Melayu",
+      "Arab",
+      "Sanskerta",
+      "Indonesia"
+    ],
+    "correctAnswer": "Sanskerta",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Bahasa Sunda adalah bahasa daerah di Provinsi....",
+    "options": [
+      "Jawa Tengah",
+      "Jawa Timur",
+      "Jawa Barat",
+      "Madura"
+    ],
+    "correctAnswer": "Jawa Barat",
+    "sourceLabel": "Defantri.com Pancasila Kelas 3 Sem 2 (KM)"
+  }
+]

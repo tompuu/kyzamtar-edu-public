@@ -1,0 +1,2522 @@
+[
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengevaluasi Tema untuk Menulis Puisi",
+    "prompt": "Dalam lokakarya menulis puisi bertema 'kesempatan untuk semua', seorang siswa menulis bait yang hanya menceritakan kesedihan tokoh difabel tanpa menunjukkan ruang partisipasi atau harapan. Kritik yang paling tepat terhadap kesesuaian tema puisi tersebut adalah...",
+    "options": [
+      "Puisi bertema sosial wajib memakai rima akhir a-a-a-a agar pesan kesetaraan terdengar jelas.",
+      "Penggunaan sudut pandang orang pertama membuat pembaca tidak bisa bersimpati pada tema.",
+      "Puisi sebaiknya menghindari tokoh nyata dan menggantinya seluruhnya dengan simbol alam abstrak.",
+      "Tema kesetaraan kesempatan kurang tergali karena puisi hanya menonjolkan rasa kasihan, bukan martabat dan potensi tokoh."
+    ],
+    "correctAnswer": "Tema kesetaraan kesempatan kurang tergali karena puisi hanya menonjolkan rasa kasihan, bukan martabat dan potensi tokoh.",
+    "hintLevel1": "Evaluasi apakah nada puisi mendukung makna 'kesempatan untuk semua' secara utuh.",
+    "hintLevel2": "Bedakan antara sudut pandang mengasihani dan sudut pandang menghargai kemampuan setara.",
+    "explanation": "Evaluasi tema menilai apakah isi puisi selaras dengan pesan utama. Tema kesempatan untuk semua menekankan akses, martabat, dan kesetaraan peran, bukan sekadar rasa iba.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengevaluasi Tema untuk Menulis Puisi",
+    "prompt": "Mengapa seorang penyair perlu membatasi fokus gagasan ketika memilih tema besar seperti 'pendidikan inklusif'?",
+    "options": [
+      "Agar jumlah bait puisi tidak melebihi empat baris pada setiap halaman buku.",
+      "Agar puisi dapat menggali satu sudut pengalaman secara mendalam dan menyentuh emosi pembaca.",
+      "Supaya puisi berubah bentuk menjadi laporan berita yang memuat data statistik lengkap.",
+      "Karena puisi modern melarang penyebutan lebih dari satu latar tempat."
+    ],
+    "correctAnswer": "Agar puisi dapat menggali satu sudut pengalaman secara mendalam dan menyentuh emosi pembaca.",
+    "hintLevel1": "Pikirkan perbedaan antara tema luas dan sudut pandang puitis yang tajam.",
+    "hintLevel2": "Cerita kecil tentang satu siswa di bangku depan sering lebih kuat daripada ringkasan kebijakan.",
+    "explanation": "Tema besar yang dipersempit ke satu peristiwa atau emosi konkret membuat citraan dan diksi puisi lebih tajam, fokus, dan berkesan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengevaluasi Tema untuk Menulis Puisi",
+    "prompt": "Manakah judul puisi berikut yang paling relevan dengan tema 'akses pendidikan setara di daerah terpencil'?",
+    "options": [
+      "Resep Kopi Pagi di Meja Kafe",
+      "Catatan Belanja Akhir Pekan di Kota",
+      "Antrean Panjang di Loket Kereta Cepat",
+      "Lampu Minyak di Ujung Dermaga Ilmu"
+    ],
+    "correctAnswer": "Lampu Minyak di Ujung Dermaga Ilmu",
+    "hintLevel1": "Cari simbol yang mewakili perjuangan belajar di tempat jauh dari fasilitas kota.",
+    "hintLevel2": "Hubungkan kata 'dermaga' dan 'lampu minyak' dengan semangat menuntut ilmu.",
+    "explanation": "Metafora lampu minyak dan dermaga ilmu secara kuat menyimbolkan semangat belajar di wilayah pesisir atau terpencil yang berjuang mendapat akses pendidikan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengevaluasi Tema untuk Menulis Puisi",
+    "prompt": "Ketika mengevaluasi draf tema puisi teman, indikator manakah yang menunjukkan bahwa tema tersebut orisinal dan tidak klise?",
+    "options": [
+      "Mengangkat pengamatan detail sehari-hari yang spesifik daripada slogan umum.",
+      "Menggunakan sebanyak mungkin kata arkais yang sulit dipahami.",
+      "Mengulang kalimat motivasi populer yang sering dipakai di spanduk.",
+      "Menyusun setiap larik dengan panjang suku kata yang sama persis."
+    ],
+    "correctAnswer": "Mengangkat pengamatan detail sehari-hari yang spesifik daripada slogan umum.",
+    "hintLevel1": "Pikirkan apa yang membuat pembaca merasa melihat sesuatu dari sudut baru.",
+    "hintLevel2": "Bandingkan 'jangan menyerah menggapai mimpi' dengan gambaran jari yang meraba huruf Braille.",
+    "explanation": "Tema orisinal tampak dari sudut pandang segar dan detail pengalaman nyata yang autentik, bukan pengulangan kalimat slogan klise.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengevaluasi Tema untuk Menulis Puisi",
+    "prompt": "Seorang penulis ingin mengkritik diskriminasi usia di dunia kerja melalui puisi. Pendekatan tema yang paling efektif adalah...",
+    "options": [
+      "Menulis daftar pasal undang-undang ketenagakerjaan dalam bentuk bait.",
+      "Menyampaikan kemarahan tanpa konteks peristiwa atau gambaran tokoh sama sekali.",
+      "Menampilkan kontras antara pengalaman pekerja senior dan penolakan sistem seleksi otomatis.",
+      "Mengubah topik menjadi kisah persahabatan masa kecil di desa."
+    ],
+    "correctAnswer": "Menampilkan kontras antara pengalaman pekerja senior dan penolakan sistem seleksi otomatis.",
+    "hintLevel1": "Pilih cara penyampaian puitis yang menunjukkan ketimpangan secara konkret.",
+    "hintLevel2": "Kontras emosional bekerja lebih kuat daripada paparan pasal hukum.",
+    "explanation": "Kontras antara nilai pengalaman manusia dan dinginnya batas usia otomatis membangun kritik sosial yang tajam sekaligus puitis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengevaluasi Tema untuk Menulis Puisi",
+    "prompt": "Sebelum menulis puisi tentang anak jalanan yang bersekolah sore, langkah riset tema paling bernilai adalah...",
+    "options": [
+      "Menentukan jenis huruf cetak untuk sampul antologi puisi.",
+      "Menyimak cerita langsung dan mengamati keseharian mereka secara empatik.",
+      "Menghafalkan kamus sinonim bahasa Indonesia dari halaman awal.",
+      "Menghitung jumlah rata-rata kata pada puisi penyair terkenal."
+    ],
+    "correctAnswer": "Menyimak cerita langsung dan mengamati keseharian mereka secara empatik.",
+    "hintLevel1": "Dari mana detail autentik tentang kehidupan nyata diperoleh?",
+    "hintLevel2": "Riset lapangan atau wawancara memberi gambaran nyata yang tidak ada di slogan.",
+    "explanation": "Mendengar langsung pengalaman subjek mencegah stereotip dangkal dan menghasilkan detail puitis yang jujur serta akurat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengevaluasi Tema untuk Menulis Puisi",
+    "prompt": "Bacalah penggalan larik: 'Kursi rodaku tak meminta tangga dihilangkan / cukup satu jalur landai agar kita sejajar melangkah.' Tema utama larik tersebut adalah...",
+    "options": [
+      "Kesetaraan aksesibilitas bagi penyandang disabilitas dalam ruang publik.",
+      "Kerinduan seseorang untuk kembali ke kampung halaman.",
+      "Keindahan arsitektur bangunan klasik peninggalan sejarah.",
+      "Keunggulan teknologi otomotif modern dalam transportasi kota."
+    ],
+    "correctAnswer": "Kesetaraan aksesibilitas bagi penyandang disabilitas dalam ruang publik.",
+    "hintLevel1": "Perhatikan metafora 'jalur landai' dan frasa 'sejajar melangkah'.",
+    "hintLevel2": "Keduanya merujuk pada fasilitas inklusif agar semua orang punya ruang yang sama.",
+    "explanation": "Permintaan akan jalur landai untuk melangkah sejajar menegaskan gagasan kesetaraan akses dan inklusivitas ruang publik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengevaluasi Tema untuk Menulis Puisi",
+    "prompt": "Kesalahan umum dalam mengevaluasi tema puisi bertema keberagaman adalah...",
+    "options": [
+      "Menilai mutu puisi hanya dari panjang bait tanpa memeriksa kedalaman pesan.",
+      "Meninjau apakah simbol yang dipakai selaras dengan nilai penghormatan.",
+      "Mengaitkan relevansi tema dengan pengalaman sosial pembaca masa kini.",
+      "Memeriksa apakah diksi mendukung suasana yang hendak dibangun."
+    ],
+    "correctAnswer": "Menilai mutu puisi hanya dari panjang bait tanpa memeriksa kedalaman pesan.",
+    "hintLevel1": "Pilih tindakan yang keliru karena mengabaikan substansi puisi.",
+    "hintLevel2": "Puisi pendek pun dapat memuat tema mendalam jika diksinya tepat.",
+    "explanation": "Mutu tema puisi ditentukan oleh kedalaman gagasan dan ketepatan ungkap, bukan sekadar banyak atau sedikitnya bait.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengevaluasi Tema untuk Menulis Puisi",
+    "prompt": "Dua puisi sama-sama bertema 'kesempatan kedua'. Puisi X bernada optimistis penuh rekonsiliasi, sedangkan Puisi Y bernada reflektif penuh penyesalan. Simpulan yang tepat adalah...",
+    "options": [
+      "Tema kedua puisi harus diganti karena tidak boleh ada judul serupa.",
+      "Salah satu puisi pasti gagal karena tidak mengikuti pola suasana yang seragam.",
+      "Tema yang sama dapat melahirkan suasana dan amanat berbeda sesuai sikap penyair.",
+      "Puisi Y tidak termasuk karya sastra karena tidak berakhir bahagia."
+    ],
+    "correctAnswer": "Tema yang sama dapat melahirkan suasana dan amanat berbeda sesuai sikap penyair.",
+    "hintLevel1": "Ingat hubungan antara tema, nada, dan sudut pandang penyair.",
+    "hintLevel2": "Satu topik besar dapat direspons secara optimistis maupun reflektif.",
+    "explanation": "Dalam sastra, tema bersifat terbuka; sikap penyair (nada) menentukan arah emosi, konflik batin, dan amanat puisi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengevaluasi Tema untuk Menulis Puisi",
+    "prompt": "Pertanyaan reflektif terbaik untuk memastikan tema puisi layak dipertahankan sebelum proses revisi diksi adalah...",
+    "options": [
+      "Apakah puisi ini sudah memakai minimal sepuluh kata serapan bahasa asing?",
+      "Apakah perasaan dan gagasan utama puisi ini masih terasa utuh dan bermakna bagi pembaca?",
+      "Apakah semua huruf awal setiap baris sudah dicetak tebal dan berwarna?",
+      "Apakah jumlah koma di bait pertama sama persis dengan bait terakhir?"
+    ],
+    "correctAnswer": "Apakah perasaan dan gagasan utama puisi ini masih terasa utuh dan bermakna bagi pembaca?",
+    "hintLevel1": "Fokus pada dampak gagasan dan keutuhan makna bagi pembaca.",
+    "hintLevel2": "Format cetak dan jumlah koma adalah hal teknis minor dibandingkan makna tema.",
+    "explanation": "Evaluasi tema berpusat pada kekuatan gagasan, relevansi emosional, dan keutuhan makna yang diterima pembaca.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Mengenal Unsur-Unsur Puisi",
+    "prompt": "Perhatikan larik: 'Angin malam mengetuk jendela ruang belajar yang sepi.' Majas dan citraan yang paling dominan pada larik tersebut adalah...",
+    "options": [
+      "Hiperbola dengan citraan pengecapan.",
+      "Simile dengan citraan penglihatan warna.",
+      "Ironi dengan citraan penciuman.",
+      "Personifikasi dengan citraan pendengaran dan perabaan."
+    ],
+    "correctAnswer": "Personifikasi dengan citraan pendengaran dan perabaan.",
+    "hintLevel1": "Perhatikan kata kerja manusia 'mengetuk' yang dikenakan pada angin.",
+    "hintLevel2": "Bunyi ketukan merangsang indra dengar, sementara angin malam terkait indra raba.",
+    "explanation": "Angin diberi perilaku manusia (mengetuk) sehingga bermajas personifikasi, memicu citraan pendengaran dan suhu malam.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Mengenal Unsur-Unsur Puisi",
+    "prompt": "Perbedaan mendasar antara unsur fisik dan unsur batin puisi terletak pada...",
+    "options": [
+      "Unsur fisik hanya terdapat pada puisi lama, sedangkan unsur batin hanya ada pada puisi bebas.",
+      "Unsur fisik selalu menggunakan kalimat denotatif tanpa majas.",
+      "Unsur fisik ditentukan oleh pembaca, sedangkan unsur batin ditentukan oleh penerbit buku.",
+      "Unsur fisik berwujud perangkat bahasa dan bentuk yang tampak, sedangkan unsur batin berupa makna, nada, rasa, dan amanat."
+    ],
+    "correctAnswer": "Unsur fisik berwujud perangkat bahasa dan bentuk yang tampak, sedangkan unsur batin berupa makna, nada, rasa, dan amanat.",
+    "hintLevel1": "Kelompokkan diksi, rima, dan tipografi dibandingkan tema dan amanat.",
+    "hintLevel2": "Struktur luar vs muatan makna di balik kata-kata.",
+    "explanation": "Unsur fisik (diksi, imaji, kata konkret, majas, verifikasi/rima, tipografi) membangun bentuk tampak; unsur batin (tema, rasa, nada, amanat) membangun isi maknanya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Mengenal Unsur-Unsur Puisi",
+    "prompt": "Dalam puisi, pemilihan kata 'merangkak' alih-alih 'berjalan pelan' untuk menggambarkan usaha seorang pelajar menunjukkan fungsi...",
+    "options": [
+      "Rima dalam yang menyamakan bunyi vokal akhir setiap bait.",
+      "Diksi konotatif yang menguatkan kesan berat dan gigih dalam perjuangan.",
+      "Amanat tersurat yang memaksa pembaca mengikuti tokoh.",
+      "Tipografi zig-zag yang mengatur jarak antarbaris puisi."
+    ],
+    "correctAnswer": "Diksi konotatif yang menguatkan kesan berat dan gigih dalam perjuangan.",
+    "hintLevel1": "Bandingkan nuansa emosi antara kata 'berjalan pelan' dan 'merangkak'.",
+    "hintLevel2": "Pilihan kata dengan nilai rasa tambahan disebut diksi konotatif.",
+    "explanation": "Diksi 'merangkak' mengandung konotasi usaha keras di tengah keterbatasan sehingga jauh lebih ekspresif daripada frasa netral.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Mengenal Unsur-Unsur Puisi",
+    "prompt": "Fungsi tipografi pada puisi kontemporer yang menyusun larik membentuk tangga menanjak biasanya adalah...",
+    "options": [
+      "Memastikan jumlah huruf di setiap bait selalu berjumlah ganjil.",
+      "Menyesuaikan puisi dengan aturan margin resmi surat dinas.",
+      "Memperkuat makna visual tentang proses kemajuan atau perjuangan bertahap.",
+      "Menggantikan kebutuhan penyair terhadap pilihan kata yang tepat."
+    ],
+    "correctAnswer": "Memperkuat makna visual tentang proses kemajuan atau perjuangan bertahap.",
+    "hintLevel1": "Bayangkan apa yang terlintas di mata saat melihat baris puisi naik seperti tangga.",
+    "hintLevel2": "Bentuk visual tata letak ikut berbicara bersama makna kata.",
+    "explanation": "Tipografi adalah tata wajah puisi yang tidak hanya estetis tetapi juga membantu memvisualisasikan makna atau irama baca.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Mengenal Unsur-Unsur Puisi",
+    "prompt": "Pengulangan bunyi konsonan /s/ pada larik 'Sunyi menyusup di sela suara senja' merupakan contoh...",
+    "options": [
+      "Metafora yang menyamakan senja dengan benda tajam.",
+      "Enjambemen karena memutus kalimat di tengah bait.",
+      "Aliterasi yang menciptakan efek bunyi lembut dan senyap.",
+      "Asonansi karena mengulang bunyi vokal /a/ di akhir kata."
+    ],
+    "correctAnswer": "Aliterasi yang menciptakan efek bunyi lembut dan senyap.",
+    "hintLevel1": "Perhatikan huruf mati (konsonan) yang berulang di awal atau tengah kata.",
+    "hintLevel2": "Ulangan konsonan = aliterasi; ulangan vokal = asonansi.",
+    "explanation": "Aliterasi adalah perulangan bunyi konsonan berdekatan; bunyi desis /s/ memperkuat atmosfer sunyi dan pelan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Mengenal Unsur-Unsur Puisi",
+    "prompt": "Larik puisi 'Gemerlap lampu kota / menenggelamkan suara kecil di gang sempit' menampilkan contoh kata konkret sekaligus citraan...",
+    "options": [
+      "Penglihatan dan pendengaran untuk membangun kontras sosial.",
+      "Pengecapan dan perabaan untuk menggambarkan cuaca dingin.",
+      "Penciuman dan gerak untuk menggambarkan pesta rakyat.",
+      "Keseimbangan tubuh untuk menggambarkan olahraga malam."
+    ],
+    "correctAnswer": "Penglihatan dan pendengaran untuk membangun kontras sosial.",
+    "hintLevel1": "'Gemerlap lampu' ditangkap mata, sedangkan 'suara kecil' ditangkap telinga.",
+    "hintLevel2": "Kontras indra ini menunjukkan suara kelompok kecil yang tenggelam oleh gemerlap kota.",
+    "explanation": "Citraan visual (gemerlap lampu) dikontraskan dengan citraan auditif (suara kecil) untuk menyoroti ketimpangan perhatian sosial.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Mengenal Unsur-Unsur Puisi",
+    "prompt": "Unsur batin 'nada' dalam puisi mengacu pada...",
+    "options": [
+      "Sikap penyair terhadap pembaca atau persoalan, misalnya menggurui, menyindir, atau mengajak.",
+      "Letak tanda titik dan koma pada akhir setiap bait puisi.",
+      "Jumlah suku kata pada baris pertama dan ketiga dalam pantun.",
+      "Tinggi rendahnya frekuensi gitar pengiring saat puisi dinyanyikan."
+    ],
+    "correctAnswer": "Sikap penyair terhadap pembaca atau persoalan, misalnya menggurui, menyindir, atau mengajak.",
+    "hintLevel1": "Bedakan istilah 'nada' dalam analisis teks puisi dengan nada musik.",
+    "hintLevel2": "Nada membentuk suasana (efek psikologis) yang dirasakan pembaca.",
+    "explanation": "Dalam unsur batin puisi, nada (tone) adalah sikap penyair terhadap pokok bahasan dan pembacanya, yang kemudian melahirkan suasana tertentu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Mengenal Unsur-Unsur Puisi",
+    "prompt": "Apa yang dimaksud dengan 'enjambemen' dalam struktur fisik puisi?",
+    "options": [
+      "Pengakhiran seluruh larik puisi dengan huruf vokal yang sama.",
+      "Penggunaan satu kata secara berulang-ulang pada setiap awal bait.",
+      "Pemutusan satu kalimat di akhir larik yang maknanya dilanjutkan ke larik berikutnya.",
+      "Penggantian kata kasar dengan ungkapan yang terdengar lebih halus."
+    ],
+    "correctAnswer": "Pemutusan satu kalimat di akhir larik yang maknanya dilanjutkan ke larik berikutnya.",
+    "hintLevel1": "Bayangkan kalimat mengalir melompat ke baris di bawahnya tanpa tanda titik.",
+    "hintLevel2": "Teknik ini mengatur jeda, ritme, dan penekanan kata tertentu saat dibaca.",
+    "explanation": "Enjambemen menyambung gagasan lintas larik untuk menciptakan efek jeda dramatis dan menekankan kata kunci di awal atau akhir baris.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Mengenal Unsur-Unsur Puisi",
+    "prompt": "Perhatikan kalimat: 'Kota ini adalah panggung raksasa tempat setiap mimpi diuji.' Majas yang digunakan kalimat tersebut adalah...",
+    "options": [
+      "Litotes, karena merendahkan diri agar terdengar sopan.",
+      "Metafora, karena menyamakan kota secara langsung dengan panggung tanpa kata pembanding.",
+      "Simile, karena menggunakan kata penghubung bagaikan dan laksana.",
+      "Onomatope, karena menirukan bunyi panggung kayu."
+    ],
+    "correctAnswer": "Metafora, karena menyamakan kota secara langsung dengan panggung tanpa kata pembanding.",
+    "hintLevel1": "Cari apakah ada kata 'seperti', 'bagai', atau 'laksana' di kalimat tersebut.",
+    "hintLevel2": "Perbandingan langsung tanpa kata penghubung disebut metafora.",
+    "explanation": "Metafora membandingkan dua hal secara implisit/langsung ('kota ini adalah panggung raksasa').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Mengenal Unsur-Unsur Puisi",
+    "prompt": "Mengapa kata konkret lebih kuat daripada pernyataan abstrak seperti 'ia merasa sangat sedih' dalam menulis puisi?",
+    "options": [
+      "Pernyataan abstrak hanya boleh dipakai di dalam daftar pustaka.",
+      "Kata abstrak selalu melanggar kaidah ejaan yang disempurnakan.",
+      "Kata konkret selalu berjumlah satu suku kata sehingga hemat halaman.",
+      "Kata konkret memicu gambaran indrawi sehingga pembaca dapat merasakan emosi itu sendiri."
+    ],
+    "correctAnswer": "Kata konkret memicu gambaran indrawi sehingga pembaca dapat merasakan emosi itu sendiri.",
+    "hintLevel1": "Ingat prinsip 'show, don't tell' dalam penulisan sastra.",
+    "hintLevel2": "Menggambarkan tangan gemetar memegang surat lebih terasa daripada menulis kata 'sedih'.",
+    "explanation": "Kata konkret menghadirkan citraan nyata (benda, gerak, bunyi) sehingga pembaca mengalami emosi puisi secara langsung.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Puisi Berdasarkan Cerpen",
+    "prompt": "Saat mengalihwahanakan sebuah cerpen menjadi puisi, langkah pertama yang paling strategis adalah...",
+    "options": [
+      "Mengubah sudut pandang cerita menjadi tabel ringkasan kronologis.",
+      "Mengidentifikasi konflik inti, emosi dominan, dan simbol penting dari cerpen.",
+      "Membuang seluruh tokoh lalu menambahkan daftar istilah ilmiah baru.",
+      "Menyalin seluruh dialog tokoh cerpen baris demi baris tanpa mengubah satu kata pun."
+    ],
+    "correctAnswer": "Mengidentifikasi konflik inti, emosi dominan, dan simbol penting dari cerpen.",
+    "hintLevel1": "Puisi bersifat padat, sehingga kamu perlu menyaring inti dari cerpen yang panjang.",
+    "hintLevel2": "Cari satu adegan atau benda kunci yang mewakili keseluruhan rasa cerita.",
+    "explanation": "Transformasi cerpen ke puisi menuntut pemadatan makna: menemukan inti konflik, rasa dominan, dan simbol puitis sebelum merangkai diksi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Puisi Berdasarkan Cerpen",
+    "prompt": "Dalam cerpen diceritakan seorang siswi berjalan lima kilometer sambil menjinjing sepatu agar tidak rusak oleh lumpur. Pemadatan menjadi larik puisi paling tepat adalah...",
+    "options": [
+      "Sepatu putih di genggaman tangan / meniti lumpur demi bangku harapan.",
+      "Siswi itu pergi ke sekolah sejauh lima kilometer karena jalanan becek saat hujan.",
+      "Ia tidak memakai sepatu supaya sepatunya tidak kotor ketika melewati tanah basah.",
+      "Pada pukul enam pagi ia berjalan kaki dari rumahnya menuju sekolah di desa seberang."
+    ],
+    "correctAnswer": "Sepatu putih di genggaman tangan / meniti lumpur demi bangku harapan.",
+    "hintLevel1": "Pilih baris yang memadatkan fakta menjadi imaji dan metafora ringkas.",
+    "hintLevel2": "Tiga opsi lain masih berpola kalimat prosa informatif.",
+    "explanation": "Larik 'meniti lumpur demi bangku harapan' mengubah narasi panjang menjadi citraan padat, ritmis, dan sarat makna.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Puisi Berdasarkan Cerpen",
+    "prompt": "Hal yang paling harus dipertahankan ketika mengubah cerpen menjadi puisi adalah...",
+    "options": [
+      "Daftar nama tokoh figuran beserta pekerjaan seluruh keluarganya.",
+      "Jumlah halaman dan jumlah paragraf yang sama persis dengan cerpen asli.",
+      "Kalimat keterangan waktu kronologis pada setiap awal paragraf.",
+      "Roh gagasan, konflik emosional, dan pesan kemanusiaan dari cerpen sumber."
+    ],
+    "correctAnswer": "Roh gagasan, konflik emosional, dan pesan kemanusiaan dari cerpen sumber.",
+    "hintLevel1": "Bentuk boleh berubah total, tetapi apa inti yang tidak boleh hilang?",
+    "hintLevel2": "Karya alih wahana tetap setia pada jiwa dan amanat teks sumber.",
+    "explanation": "Alih wahana boleh menyederhanakan alur dan tokoh, tetapi esensi gagasan, suasana emosi, dan amanat cerpen tetap dijaga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Puisi Berdasarkan Cerpen",
+    "prompt": "Mengapa bagian eksposisi panjang tentang asal-usul kota dalam cerpen biasanya dipangkas saat dijadikan puisi?",
+    "options": [
+      "Karena aturan baku puisi membatasi latar hanya pada malam hari.",
+      "Karena puisi tidak boleh menyebut nama kota atau wilayah di Indonesia.",
+      "Karena pembaca puisi tidak memahami keterangan tempat.",
+      "Karena puisi mengutamakan kepadatan makna dan menyiratkan latar lewat satu atau dua citraan."
+    ],
+    "correctAnswer": "Karena puisi mengutamakan kepadatan makna dan menyiratkan latar lewat satu atau dua citraan.",
+    "hintLevel1": "Bandingkan ekonomi kata pada puisi dan prosa.",
+    "hintLevel2": "Satu detail seperti 'bau garam di atap seng' sudah bisa menyiratkan desa pesisir.",
+    "explanation": "Prinsip kepadatan puisi memangkas penjelasan datar dan menggantinya dengan citraan simbolis yang langsung membayangkan latar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Puisi Berdasarkan Cerpen",
+    "prompt": "Tokoh cerpen adalah seorang tukang jahit tua yang merasa terharu saat pelanggannya memakai seragam buatannya ke wisuda. Sudut pandang puisi yang paling intim adalah...",
+    "options": [
+      "Sudut pandang 'aku' sebagai tukang jahit yang menyaksikan benangnya berubah menjadi kebanggaan.",
+      "Sudut pandang katalog produk seragam sekolah tanpa tokoh manusia.",
+      "Sudut pandang laporan keuangan usaha jahit selama satu tahun.",
+      "Sudut pandang pengamat luar yang hanya mencatat harga kain per meter."
+    ],
+    "correctAnswer": "Sudut pandang 'aku' sebagai tukang jahit yang menyaksikan benangnya berubah menjadi kebanggaan.",
+    "hintLevel1": "Sudut pandang mana yang paling dekat dengan getar batin tokoh utama?",
+    "hintLevel2": "Suara 'aku lirik' memperkuat kedalaman refleksi pribadi dalam puisi.",
+    "explanation": "Penggunaan aku lirik langsung membawa pembaca merasakan keharuan dan kebanggaan batin sang penjahit.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Puisi Berdasarkan Cerpen",
+    "prompt": "Seorang siswa mengubah cerpen bertema keberanian menjadi puisi, tetapi masih memuat kalimat seperti 'Kemudian pada hari berikutnya, ia pun pulang.' Perbaikan yang tepat adalah...",
+    "options": [
+      "Mengulang kalimat itu tiga kali sebagai judul setiap bait.",
+      "Menghapus konjungsi kronologis datar dan menggantinya dengan imaji pergantian waktu seperti 'senja melipat langkahnya ke ambang pintu'.",
+      "Menambahkan jam dan tanggal lengkap supaya kronologi cerita makin jelas.",
+      "Memperpanjang kalimat itu dengan menjelaskan makanan yang ia beli di jalan."
+    ],
+    "correctAnswer": "Menghapus konjungsi kronologis datar dan menggantinya dengan imaji pergantian waktu seperti 'senja melipat langkahnya ke ambang pintu'.",
+    "hintLevel1": "Ciri khas prosa adalah rangkaian 'kemudian', 'lalu', 'pada hari berikutnya'.",
+    "hintLevel2": "Dalam puisi, peralihan waktu lebih hidup bila diungkap secara metaforis.",
+    "explanation": "Menanggalkan konjungsi kronologis prosais dan menggantinya dengan metafora waktu membuat teks benar-benar terasa sebagai puisi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Puisi Berdasarkan Cerpen",
+    "prompt": "Untuk menjaga etika berkarya saat menulis puisi yang terinspirasi dari cerpen pengarang lain, tindakan wajib penulis adalah...",
+    "options": [
+      "Mengubah satu nama tokoh lalu mengklaim gagasan sepenuhnya milik sendiri.",
+      "Mencantumkan keterangan 'terinspirasi dari cerpen ... karya ...' pada catatan karya.",
+      "Menyalin seluruh paragraf cerpen sebagai catatan kaki puisi.",
+      "Menghapus judul cerpen sumber agar tidak ada yang tahu asal idenya."
+    ],
+    "correctAnswer": "Mencantumkan keterangan 'terinspirasi dari cerpen ... karya ...' pada catatan karya.",
+    "hintLevel1": "Pikirkan prinsip penghargaan hak cipta dan kejujuran akademik/literasi.",
+    "hintLevel2": "Kredit sumber menunjukkan penghormatan pada penulis asli.",
+    "explanation": "Atribusi sumber secara terbuka adalah etika literasi yang menghormati karya pengarang cerpen sekaligus menghindari plagiarisme.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Puisi Berdasarkan Cerpen",
+    "prompt": "Benda konkret yang muncul berulang dalam cerpen (misalnya 'payung robek' milik ayah) dapat dimanfaatkan dalam puisi sebagai...",
+    "options": [
+      "Hiasan daftar isi di halaman belakang buku.",
+      "Alasan untuk menghilangkan seluruh pesan emosional cerita.",
+      "Motif atau simbol sentral yang mengikat seluruh bait puisi.",
+      "Pengganti judul wajib semua karya sastra daerah."
+    ],
+    "correctAnswer": "Motif atau simbol sentral yang mengikat seluruh bait puisi.",
+    "hintLevel1": "Benda berulang dalam cerita biasanya menyimpan makna emosional tertentu.",
+    "hintLevel2": "Payung robek dapat melambangkan perlindungan ayah meski hidup sederhana.",
+    "explanation": "Benda konkret berulang menjadi motif puitis yang kuat karena menyatukan citraan dan memperdalam makna simbolis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Puisi Berdasarkan Cerpen",
+    "prompt": "Ketika merevisi puisi hasil alih wahana cerpen, pemeriksaan utama agar tidak terdengar seperti ringkasan cerpen adalah...",
+    "options": [
+      "Memastikan setiap baris memiliki nilai rasa, irama, dan kepadatan imaji, bukan sekadar daftar kejadian.",
+      "Mengubah semua kata kerja menjadi kata benda serapan.",
+      "Memastikan semua tokoh cerpen disebut lengkap namanya di bait pertama.",
+      "Memanjangkan setiap baris hingga lebih dari tiga puluh kata."
+    ],
+    "correctAnswer": "Memastikan setiap baris memiliki nilai rasa, irama, dan kepadatan imaji, bukan sekadar daftar kejadian.",
+    "hintLevel1": "Bedakan sinopsis cerita dengan puisi.",
+    "hintLevel2": "Puisi mengolah emosi dan bunyi, bukan merangkum siapa melakukan apa.",
+    "explanation": "Revisi alih wahana memastikan bahasa tertransformasi menjadi ekspresi liris yang berirama, padat, dan menyentuh rasa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Puisi Berdasarkan Cerpen",
+    "prompt": "Sebuah cerpen memiliki akhir menggantung (open ending). Cara cerdas mempertahankannya dalam puisi adalah...",
+    "options": [
+      "Menambahkan paragraf penjelasan panjang di bawah puisi agar nasib tokoh pasti.",
+      "Menulis kata 'bersambung ke episode berikutnya' di akhir bait.",
+      "Menutup bait terakhir dengan citraan atau pertanyaan reflektif yang membuka ruang tafsir pembaca.",
+      "Mengubah akhir menjadi kesimpulan moral yang memerintah pembaca secara kaku."
+    ],
+    "correctAnswer": "Menutup bait terakhir dengan citraan atau pertanyaan reflektif yang membuka ruang tafsir pembaca.",
+    "hintLevel1": "Akhir terbuka justru menjadi kekuatan besar bagi sebuah puisi.",
+    "hintLevel2": "Biarkan pembaca ikut merenungkan kemungkinan lanjutan cerita.",
+    "explanation": "Penutup reflektif atau simbolis mempertahankan karakter open ending cerpen sekaligus memperkuat daya gema puisi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Persiapan Musikalisasi Puisi",
+    "prompt": "Prinsip terpenting dalam mempersiapkan musikalisasi puisi adalah...",
+    "options": [
+      "Volume alat musik harus selalu jauh lebih keras daripada suara pembaca puisi.",
+      "Semua puisi sedih wajib diiringi tempo cepat dan ketukan tari meriah.",
+      "Kata-kata puisi boleh diganti seluruhnya agar cocok dengan lagu populer.",
+      "Musik berfungsi menafsirkan dan memperkuat suasana puisi tanpa menenggelamkan makna syairnya."
+    ],
+    "correctAnswer": "Musik berfungsi menafsirkan dan memperkuat suasana puisi tanpa menenggelamkan makna syairnya.",
+    "hintLevel1": "Siapa pemeran utama dalam musikalisasi puisi: musik atau puisi?",
+    "hintLevel2": "Musik adalah mitra penafsir emosi dan irama bagi lirik puisi.",
+    "explanation": "Musikalisasi puisi menyatukan sastra dan musik dengan tetap menempatkan keutuhan makna serta penghayatan puisi sebagai pusat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Persiapan Musikalisasi Puisi",
+    "prompt": "Langkah awal yang tepat sebelum tim menentukan akor atau alat musik untuk musikalisasi puisi adalah...",
+    "options": [
+      "Merekam iringan musik acak lalu memaksa puisi mengikuti ketukannya.",
+      "Menganalisis makna, suasana, perubahan emosi tiap bait, dan tanda jeda puisi secara bersama.",
+      "Menentukan urutan penutup acara tanpa membaca teks puisi.",
+      "Membeli kostum panggung semewah mungkin sebelum memilih puisi."
+    ],
+    "correctAnswer": "Menganalisis makna, suasana, perubahan emosi tiap bait, dan tanda jeda puisi secara bersama.",
+    "hintLevel1": "Bagaimana musisi tahu kapan harus lembut atau memuncak jika belum membedah isi puisi?",
+    "hintLevel2": "Analisis teks adalah peta emosi bagi aransemen musik.",
+    "explanation": "Memahami dinamika emosi tiap bait memastikan pemilihan tempo, tangga nada, dan dinamika musik selaras dengan jiwa puisi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Persiapan Musikalisasi Puisi",
+    "prompt": "Fungsi tanda jeda '/' dan '//' pada naskah latihan musikalisasi puisi adalah...",
+    "options": [
+      "Memisahkan nama pemain gitar dari nama pemain perkusi.",
+      "Menandai baris yang harus dinyanyikan dengan suara paling keras.",
+      "Menunjukkan bagian puisi yang harus dihapus saat tampil.",
+      "Menandai jeda napas pendek antarfrasa dan jeda berhenti panjang antarbagian/bait."
+    ],
+    "correctAnswer": "Menandai jeda napas pendek antarfrasa dan jeda berhenti panjang antarbagian/bait.",
+    "hintLevel1": "Ingat notasi deklamasi: satu garis miring vs dua garis miring.",
+    "hintLevel2": "Pengaturan jeda menjaga artikulasi jelas dan ketepatan masuk musik.",
+    "explanation": "Satu garis miring (/) menandai jeda pendek, sedangkan dua garis miring (//) menandai jeda panjang agar pelafalan dan emosi terjaga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Persiapan Musikalisasi Puisi",
+    "prompt": "Sebuah puisi diawali suasana hening lalu memuncak pada seruan harapan. Dinamika aransemen yang paling tepat adalah...",
+    "options": [
+      "Seluruh alat musik berhenti total di bagian klimaks dan hanya tampil di pembukaan.",
+      "Dimainkan sangat keras (fortissimo) dari awal hingga akhir tanpa perubahan.",
+      "Mengubah tempo secara acak tanpa mengikuti alur kalimat puisi.",
+      "Dimulai lembut (piano) dengan instrumen tunggal, lalu bertahap menguat (crescendo) hingga klimaks."
+    ],
+    "correctAnswer": "Dimulai lembut (piano) dengan instrumen tunggal, lalu bertahap menguat (crescendo) hingga klimaks.",
+    "hintLevel1": "Selaraskan perubahan keras-lembut musik dengan perjalanan emosi bait.",
+    "hintLevel2": "Peningkatan bertahap disebut crescendo.",
+    "explanation": "Dinamika bertahap (piano ke crescendo) menuntun emosi penonton dari keheningan menuju puncak harapan secara organis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Persiapan Musikalisasi Puisi",
+    "prompt": "Mengapa artikulasi vokal tetap harus dilatih secara khusus dalam pertunjukan musikalisasi puisi?",
+    "options": [
+      "Agar seluruh bait terdengar seperti pidato kampanye yang kaku.",
+      "Agar setiap kata dan konsonan terdengar jernih sehingga pesan puisi tetap tertangkap utuh.",
+      "Agar durasi pertunjukan dapat dipersingkat setengahnya.",
+      "Supaya pemain musik tidak perlu memperhatikan keseimbangan suara."
+    ],
+    "correctAnswer": "Agar setiap kata dan konsonan terdengar jernih sehingga pesan puisi tetap tertangkap utuh.",
+    "hintLevel1": "Apa akibatnya jika vokal tidak jelas di tengah iringan instrumen?",
+    "hintLevel2": "Kejelasan pengucapan huruf vokal dan konsonan membuat makna puisi sampai ke penonton.",
+    "explanation": "Artikulasi yang tegas dan bersih memastikan makna puisi tidak kabur saat berpadu dengan harmoni musik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Persiapan Musikalisasi Puisi",
+    "prompt": "Jenis musikalisasi puisi 'terapan' (murni/penuh lagu) berbeda dengan 'awal/deklamasi beriringan' karena...",
+    "options": [
+      "Seluruh teks puisi diubah menjadi nyanyian bernada tanpa bagian deklamasi lepas.",
+      "Teks puisi hanya ditampilkan di layar proyektor tanpa suara manusia.",
+      "Musik hanya dimainkan setelah seluruh puisi selesai dibaca.",
+      "Pertunjukan tidak boleh memakai alat musik apa pun selain tepuk tangan."
+    ],
+    "correctAnswer": "Seluruh teks puisi diubah menjadi nyanyian bernada tanpa bagian deklamasi lepas.",
+    "hintLevel1": "Bandingkan puisi yang sepenuhnya dilagukan dengan puisi yang dibaca dengan latar musik.",
+    "hintLevel2": "Musikalisasi total menyusun melodi untuk seluruh bait puisi.",
+    "explanation": "Pada musikalisasi total/terapan, seluruh puisi dinyanyikan menjadi komposisi lagu utuh; pada bentuk deklamasi beriringan, puisi dibacakan dengan latar musik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Persiapan Musikalisasi Puisi",
+    "prompt": "Jika sebuah kelompok hanya memiliki botol kaca, cajon sederhana, dan gitar akustik, hal terbaik yang dapat dilakukan saat persiapan adalah...",
+    "options": [
+      "Memutar rekaman musik band lain secara penuh untuk menutupi seluruh suara vokal.",
+      "Membatalkan penampilan karena tidak memiliki orkestra simfoni lengkap.",
+      "Mengoptimalkan warna bunyi unik tiap benda sederhana sesuai suasana puisi secara harmonis.",
+      "Memukul semua benda sekeras mungkin agar terdengar meriah."
+    ],
+    "correctAnswer": "Mengoptimalkan warna bunyi unik tiap benda sederhana sesuai suasana puisi secara harmonis.",
+    "hintLevel1": "Kreativitas timbre (warna bunyi) lebih penting daripada mahalnya alat.",
+    "hintLevel2": "Gitar untuk harmoni lembut, cajon untuk denyut halus, botol untuk efek gemericik.",
+    "explanation": "Instrumen sederhana yang diolah secara kreatif dan selaras dengan makna puisi justru menghasilkan pertunjukan yang intim dan orisinal.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Persiapan Musikalisasi Puisi",
+    "prompt": "Tujuan utama melakukan 'geladi bersih' sebelum pentas musikalisasi puisi adalah...",
+    "options": [
+      "Membagikan nilai akhir kepada seluruh penonton sebelum pertunjukan.",
+      "Mengganti judul puisi dan seluruh liriknya tepat lima menit sebelum tampil.",
+      "Menguji kekompakan transisi, keseimbangan volume, tata panggung, dan kesiapan teknis seperti mikrofon.",
+      "Menghafalkan komentar juri dari lomba tahun sebelumnya."
+    ],
+    "correctAnswer": "Menguji kekompakan transisi, keseimbangan volume, tata panggung, dan kesiapan teknis seperti mikrofon.",
+    "hintLevel1": "Apa bedanya latihan awal di kelas dengan simulasi menyeluruh di panggung?",
+    "hintLevel2": "Geladi bersih menyerupai kondisi pementasan sebenarnya.",
+    "explanation": "Geladi bersih memastikan alur pementasan, balancing audio, pencahayaan, dan kepercayaan diri tim berjalan lancar saat tampil nyata.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Persiapan Musikalisasi Puisi",
+    "prompt": "Kesalahan teknis panggung yang paling sering merusak penghayatan musikalisasi puisi adalah...",
+    "options": [
+      "Balancing suara tidak seimbang sehingga suara gitar atau perkusi menutupi suara pelafal puisi.",
+      "Pemusik memberi jeda senyap sejenak untuk menegaskan kalimat penting.",
+      "Penampil melakukan kontak pandang yang wajar dengan arah penonton.",
+      "Tim mengenakan busana sopan berwarna serasi dengan suasana puisi."
+    ],
+    "correctAnswer": "Balancing suara tidak seimbang sehingga suara gitar atau perkusi menutupi suara pelafal puisi.",
+    "hintLevel1": "Cari satu faktor yang langsung mengganggu penerimaan makna kata.",
+    "hintLevel2": "Telinga penonton harus tetap menangkap setiap baris puisi dengan mudah.",
+    "explanation": "Mixing/balancing suara yang buruk membuat vokal tenggelam sehingga ruh musikalisasi puisi hilang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Persiapan Musikalisasi Puisi",
+    "prompt": "Indikator keberhasilan utama seorang anggota tim yang berperan sebagai penafsir ekspresi dan gerak panggung adalah...",
+    "options": [
+      "Membelakangi penonton selama seluruh pertunjukan berlangsung.",
+      "Meniru gaya penyanyi pop meski bertolak belakang dengan tema puisi.",
+      "Ekspresi wajah dan gestur terasa jujur, proporsional, serta menguatkan emosi syair.",
+      "Bergerak terus-menerus di seluruh sudut panggung agar terlihat sibuk."
+    ],
+    "correctAnswer": "Ekspresi wajah dan gestur terasa jujur, proporsional, serta menguatkan emosi syair.",
+    "hintLevel1": "Dalam musikalisasi puisi, gestur yang berlebihan justru mengalihkan perhatian.",
+    "hintLevel2": "Pilih yang paling selaras dengan penghayatan tulus.",
+    "explanation": "Gestur dan mimik yang wajar dan jujur membantu penonton merasakan getaran emosi puisi tanpa terganggu oleh akting berlebihan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Perbedaan Drama, Puisi, dan Prosa",
+    "prompt": "Ciri pembeda paling fundamental naskah drama dibandingkan prosa (cerpen/novel) dan puisi adalah...",
+    "options": [
+      "Drama melarang penggunaan latar tempat lebih dari satu ruangan.",
+      "Drama ditulis terutama dalam bentuk dialog dan petunjuk laku (kramagung) untuk dipentaskan.",
+      "Drama tidak pernah memiliki konflik tokoh maupun alur cerita.",
+      "Drama selalu ditulis dengan jumlah suku kata yang tetap di setiap baris."
+    ],
+    "correctAnswer": "Drama ditulis terutama dalam bentuk dialog dan petunjuk laku (kramagung) untuk dipentaskan.",
+    "hintLevel1": "Perhatikan format teks drama saat kamu membuka halamannya.",
+    "hintLevel2": "Ada nama tokoh, titik dua, percakapan langsung, dan arahan tindakan.",
+    "explanation": "Drama memiliki dimensi sastra sekaligus pertunjukan sehingga tersusun atas dialog (wawancang) dan arahan panggung (kramagung).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Perbedaan Drama, Puisi, dan Prosa",
+    "prompt": "Dalam perbandingan struktur penyampaian, bagaimana cara pembaca mengenal watak tokoh dalam drama vs prosa?",
+    "options": [
+      "Pada drama narator selalu menjelaskan isi pikiran tokoh di setiap kalimat.",
+      "Pada drama watak terungkap melalui dialog dan tindakan tokoh; pada prosa dapat pula diuraikan langsung oleh narator.",
+      "Pada drama watak selalu ditulis dalam daftar tabel di sampul belakang.",
+      "Pada prosa tokoh tidak pernah berbicara langsung dengan tokoh lain."
+    ],
+    "correctAnswer": "Pada drama watak terungkap melalui dialog dan tindakan tokoh; pada prosa dapat pula diuraikan langsung oleh narator.",
+    "hintLevel1": "Ingat peran narator dalam novel dibandingkan panggung drama.",
+    "hintLevel2": "Drama menunjukkan (showing), prosa bisa menceritakan langsung (telling) dan menunjukkan.",
+    "explanation": "Drama umumnya tidak memakai narator serbatahu sehingga karakterisasi terungkap lewat dialog, ekspresi, dan aksi panggung.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Perbedaan Drama, Puisi, dan Prosa",
+    "prompt": "Bacalah kutipan: '(Lampu meredup. Rani menatap surat di tangannya dengan bahu bergetar.) RANI: Aku tak pernah tahu ayah menyimpan ini selama sepuluh tahun.' Bagian dalam tanda kurung disebut...",
+    "options": [
+      "Wawancang, yakni kalimat dialog yang wajib diucapkan lantang.",
+      "Epilog, yakni ringkasan moral di akhir seluruh pementasan.",
+      "Bait tipografi, yakni pengaturan rima akhir pada puisi bebas.",
+      "Kramagung, yakni petunjuk teknis laku, mimik, dan tata panggung."
+    ],
+    "correctAnswer": "Kramagung, yakni petunjuk teknis laku, mimik, dan tata panggung.",
+    "hintLevel1": "Apakah teks di dalam tanda kurung itu diucapkan tokoh di panggung?",
+    "hintLevel2": "Arahan gerak dan lampu disebut kramagung; dialog yang diucapkan disebut wawancang.",
+    "explanation": "Kramagung memberi arahan tindakan, ekspresi, suara, atau tata lampu untuk aktor dan sutradara, bukan untuk dilafalkan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Perbedaan Drama, Puisi, dan Prosa",
+    "prompt": "Jika sebuah gagasan persahabatan dituangkan dalam puisi, prosa, dan drama, perbedaan cara menikmati ketiga karya itu secara khas adalah...",
+    "options": [
+      "Ketiganya memiliki aturan penulisan paragraf dan panjang kalimat yang persis sama.",
+      "Hanya prosa yang boleh mengangkat tema persahabatan dan keluarga.",
+      "Puisi menekankan kepadatan bunyi dan citraan; prosa memaparkan alur naratif; drama menghidupkan konflik secara langsung di panggung.",
+      "Puisi dan drama sama sekali tidak memiliki pesan atau amanat."
+    ],
+    "correctAnswer": "Puisi menekankan kepadatan bunyi dan citraan; prosa memaparkan alur naratif; drama menghidupkan konflik secara langsung di panggung.",
+    "hintLevel1": "Bandingkan kekuatan khas masing-masing dari tiga genre sastra utama.",
+    "hintLevel2": "Liris-padat (puisi), naratif-terurai (prosa), dialogis-pementasan (drama).",
+    "explanation": "Tiga genre utama memiliki medium ekspresi berbeda: puisi pada irama dan simbol, prosa pada narasi dan deskripsi, drama pada dialog dan aksi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Perbedaan Drama, Puisi, dan Prosa",
+    "prompt": "Pernyataan berikut yang tepat mengenai istilah 'wawancang' dalam teks drama adalah...",
+    "options": [
+      "Daftar nama sponsor yang dicetak pada selebaran pertunjukan.",
+      "Seluruh ucapan atau dialog yang dilisankan oleh tokoh saat pementasan.",
+      "Arahan pencahayaan dan tata rias di bagian belakang panggung.",
+      "Ulasan kritikus seni setelah pertunjukan drama selesai."
+    ],
+    "correctAnswer": "Seluruh ucapan atau dialog yang dilisankan oleh tokoh saat pementasan.",
+    "hintLevel1": "Wawancang berasal dari kata yang berkaitan dengan ucapan/pembicaraan.",
+    "hintLevel2": "Lawan pasangan kramagung (tindakan/arahan).",
+    "explanation": "Wawancang adalah bagian dialog atau monolog yang diucapkan oleh aktor sesuai peran masing-masing.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Perbedaan Drama, Puisi, dan Prosa",
+    "prompt": "Salah satu alasan mengapa konflik dalam drama harus lebih terfokus dibandingkan novel adalah...",
+    "options": [
+      "Waktu pementasan terbatas sehingga perubahan konflik perlu langsung terlihat di atas panggung.",
+      "Naskah drama tidak mengizinkan tokoh mengalami perubahan sikap.",
+      "Penonton drama hanya mampu membaca tulisan tanpa mendengar suara.",
+      "Novel modern tidak pernah memuat konflik antartokoh."
+    ],
+    "correctAnswer": "Waktu pementasan terbatas sehingga perubahan konflik perlu langsung terlihat di atas panggung.",
+    "hintLevel1": "Bandingkan membaca novel selama berhari-hari vs menonton pentas 60 menit.",
+    "hintLevel2": "Keterbatasan durasi menuntut alur padat dan konflik yang jelas.",
+    "explanation": "Drama dipentaskan dalam durasi tertentu sehingga konflik dibangun secara padat, tajam, dan segera tampak lewat interaksi panggung.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Perbedaan Drama, Puisi, dan Prosa",
+    "prompt": "Kutipan manakah berikut ini yang paling jelas berformat teks drama?",
+    "options": [
+      "DINA: (meletakkan buku) Kau yakin ingin pindah sekolah semester depan?",
+      "Berdasarkan data survei, 72 persen siswa memilih mengikuti kegiatan ekstrakurikuler seni.",
+      "Sejak pagi Dina gelisah memikirkan rencana kepindahan sahabatnya ke luar kota.",
+      "Senja merayap pelan / memeluk bahu yang enggan pulang."
+    ],
+    "correctAnswer": "DINA: (meletakkan buku) Kau yakin ingin pindah sekolah semester depan?",
+    "hintLevel1": "Cari tanda nama tokoh diikuti titik dua, kramagung, dan dialog langsung.",
+    "hintLevel2": "Tiga opsi lain berbentuk puisi, prosa naratif, dan teks laporan.",
+    "explanation": "Format 'NAMA TOKOH: (arahan laku) dialog' merupakan konvensi khas naskah drama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Perbedaan Drama, Puisi, dan Prosa",
+    "prompt": "Bagian pembuka dalam drama yang memberikan pengantar awal mengenai situasi dan tokoh sebelum babak pertama dimulai disebut...",
+    "options": [
+      "Monolog",
+      "Anotasi",
+      "Prolog",
+      "Epilog"
+    ],
+    "correctAnswer": "Prolog",
+    "hintLevel1": "Awalan 'pro-' berarti sebelum/depan.",
+    "hintLevel2": "Bandingkan prolog (pembuka) dengan epilog (penutup).",
+    "explanation": "Prolog adalah bagian pengantar drama yang memaparkan gambaran awal latar, tokoh, atau konflik sebelum aksi utama dimulai.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Perbedaan Drama, Puisi, dan Prosa",
+    "prompt": "Berbeda dari puisi yang sangat ringkas dan simbolis, prosa naratif memberikan ruang lebih luas untuk...",
+    "options": [
+      "Mengatur musik pengiring dan tata cahaya panggung secara fisik.",
+      "Membatasi setiap paragraf menjadi satu kata saja.",
+      "Menampilkan aktor yang berbicara langsung di depan ratusan penonton secara serentak.",
+      "Menguraikan latar, kronologi kejadian, dan isi pikiran tokoh secara terperinci."
+    ],
+    "correctAnswer": "Menguraikan latar, kronologi kejadian, dan isi pikiran tokoh secara terperinci.",
+    "hintLevel1": "Pikirkan keunggulan bentuk paragraf bebas pada cerpen dan novel.",
+    "hintLevel2": "Prosa luwes menggambarkan psikologi tokoh dan detail latar.",
+    "explanation": "Prosa naratif leluasa memaparkan alur, latar detail, dan dinamika batin tokoh secara deskriptif maupun naratif.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Perbedaan Drama, Puisi, dan Prosa",
+    "prompt": "Persamaan paling mendasar antara drama, puisi, dan prosa sebagai karya sastra adalah...",
+    "options": [
+      "Ketiganya merupakan media ekspresi kreatif yang memuat pengalaman manusia, nilai kehidupan, dan daya imajinasi.",
+      "Ketiganya wajib ditulis menggunakan bahasa baku ilmiah tanpa majas.",
+      "Ketiganya selalu memiliki babak, adegan, dan penataan lampu sorot.",
+      "Ketiganya disusun berdasarkan wawancara lapangan terhadap minimal seratus responden."
+    ],
+    "correctAnswer": "Ketiganya merupakan media ekspresi kreatif yang memuat pengalaman manusia, nilai kehidupan, dan daya imajinasi.",
+    "hintLevel1": "Cari benang merah yang menyatukan seluruh genre sastra.",
+    "hintLevel2": "Tiga opsi lain hanya berlaku pada satu genre atau teks nonfiksi.",
+    "explanation": "Drama, puisi, dan prosa sama-sama karya sastra imajinatif yang mengolah bahasa untuk mengekspresikan nilai dan pengalaman manusia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Unsur-Unsur Pembangun Pertunjukan Drama",
+    "prompt": "Manakah pembagian yang tepat antara unsur intrinsik naskah drama dan unsur artistik pendukung pementasan?",
+    "options": [
+      "Tata panggung dan kostum adalah unsur intrinsik; tema dan amanat adalah unsur teknis panggung.",
+      "Semua unsur drama hanya berupa pencahayaan dan mikrofon tanpa perlu tokoh.",
+      "Konflik dan latar hanya dibutuhkan bila naskah drama tidak dipentaskan.",
+      "Alur, tokoh, dan konflik adalah unsur intrinsik; tata cahaya, tata rias, dan tata suara adalah unsur artistik pementasan."
+    ],
+    "correctAnswer": "Alur, tokoh, dan konflik adalah unsur intrinsik; tata cahaya, tata rias, dan tata suara adalah unsur artistik pementasan.",
+    "hintLevel1": "Bedakan elemen yang hidup di dalam teks vs elemen visual/audio di panggung.",
+    "hintLevel2": "Naskah = tema, tokoh, alur, konflik, latar, amanat; pementasan = artistik.",
+    "explanation": "Unsur intrinsik membentuk struktur cerita naskah, sedangkan unsur artistik menerjemahkan naskah menjadi pengalaman audio-visual di panggung.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Unsur-Unsur Pembangun Pertunjukan Drama",
+    "prompt": "Urutan struktur alur dramatik klasik yang tepat dalam sebuah pertunjukan drama adalah...",
+    "options": [
+      "Resolusi, klimaks, pengenalan tokoh, lalu pemunculan konflik di akhir.",
+      "Orientasi (pengenalan), pemunculan konflik, klimaks, peleraian (antiklimaks), dan resolusi.",
+      "Peleraian, konflik baru, pengenalan tanpa penutup cerita.",
+      "Klimaks, pengenalan latar, penutup moral, lalu daftar pemeran."
+    ],
+    "correctAnswer": "Orientasi (pengenalan), pemunculan konflik, klimaks, peleraian (antiklimaks), dan resolusi.",
+    "hintLevel1": "Bayangkan kurva ketegangan cerita dari tenang, menanjak, puncak, lalu menurun.",
+    "hintLevel2": "Struktur ini mengikuti piramida dramatik Freytag.",
+    "explanation": "Alur dramatik membangun ketegangan bertahap dari pengenalan menuju puncak konflik (klimaks) hingga penyelesaian (resolusi).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Unsur-Unsur Pembangun Pertunjukan Drama",
+    "prompt": "Dalam pementasan drama bertema perjuangan lokal, tata cahaya biru redup saat adegan perpisahan berfungsi untuk...",
+    "options": [
+      "Membangun suasana haru, sepi, dan memperkuat emosi dialog tokoh.",
+      "Menyembunyikan wajah aktor utama agar tidak dikenali penonton.",
+      "Menghemat daya listrik gedung pertunjukan saat dialog panjang.",
+      "Menandakan bahwa seluruh penonton harus meninggalkan gedung."
+    ],
+    "correctAnswer": "Membangun suasana haru, sepi, dan memperkuat emosi dialog tokoh.",
+    "hintLevel1": "Perhatikan efek psikologis warna dingin (biru) dan cahaya redup.",
+    "hintLevel2": "Tata cahaya disebut juga penata suasana visual panggung.",
+    "explanation": "Tata cahaya (lighting) bukan sekadar penerangan, melainkan bahasa visual untuk membangun suasana, waktu, dan fokus emosi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Unsur-Unsur Pembangun Pertunjukan Drama",
+    "prompt": "Peran 'tokoh tritagonis' dalam konflik drama biasanya adalah...",
+    "options": [
+      "Tokoh utama yang menentang nilai kebaikan secara mutlak.",
+      "Tokoh penengah atau pembantu yang menjembatani hubungan antara protagonis dan antagonis.",
+      "Petugas keamanan yang menjaga pintu masuk gedung teater.",
+      "Penulis resensi yang menilai pementasan di surat kabar."
+    ],
+    "correctAnswer": "Tokoh penengah atau pembantu yang menjembatani hubungan antara protagonis dan antagonis.",
+    "hintLevel1": "Ingat pasangan istilah: protagonis, antagonis, dan tritagonis.",
+    "hintLevel2": "Tri- menunjukkan pihak ketiga sebagai penengah atau pendamping konflik.",
+    "explanation": "Protagonis adalah penggerak utama, antagonis adalah penentangnya, dan tritagonis berperan sebagai penengah atau pembantu cerita.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Unsur-Unsur Pembangun Pertunjukan Drama",
+    "prompt": "Pemilihan tata busana (kostum) dan tata rias dalam pertunjukan drama harus didasarkan pada...",
+    "options": [
+      "Harga pakaian termahal agar terlihat mewah di mata penonton.",
+      "Selera pribadi masing-masing aktor meski bertentangan dengan latar cerita.",
+      "Karakter tokoh, zaman/latar sosial cerita, dan keselarasan visual panggung.",
+      "Warna seragam yang sama persis untuk seluruh tokoh dari zaman berbeda."
+    ],
+    "correctAnswer": "Karakter tokoh, zaman/latar sosial cerita, dan keselarasan visual panggung.",
+    "hintLevel1": "Bagaimana penonton langsung mengenali tokoh petani abad ke-19 vs pelajar modern?",
+    "hintLevel2": "Kostum dan rias adalah identitas visual tokoh.",
+    "explanation": "Kostum dan rias membantu menghidupkan usia, profesi, status sosial, serta periode historis tokoh secara meyakinkan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Unsur-Unsur Pembangun Pertunjukan Drama",
+    "prompt": "Fungsi utama tata suara dan efek bunyi (misalnya suara ombak dan kentongan malam) dalam pementasan drama adalah...",
+    "options": [
+      "Menghapus peran sutradara selama proses latihan.",
+      "Menggantikan seluruh dialog tokoh sehingga aktor tidak perlu berbicara.",
+      "Membuat penonton tidak dapat mendengar intonasi aktor utama.",
+      "Menghadirkan imajinasi latar ruang, waktu, dan ketegangan adegan secara realistis."
+    ],
+    "correctAnswer": "Menghadirkan imajinasi latar ruang, waktu, dan ketegangan adegan secara realistis.",
+    "hintLevel1": "Panggung teater terbatas ukurannya; bagaimana penonton 'merasa' berada di pantai?",
+    "hintLevel2": "Efek suara memperluas ruang imajinasi pendengaran.",
+    "explanation": "Tata suara memperkuat atmosfer, latar tempat/waktu, serta intensitas dramatik adegan panggung.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Unsur-Unsur Pembangun Pertunjukan Drama",
+    "prompt": "Unsur 'bloking' (penataan gerak dan posisi aktor di panggung) sangat penting supaya...",
+    "options": [
+      "Aktor bebas membelakangi penonton selama seluruh adegan konflik.",
+      "Penonton di barisan belakang tidak bisa melihat perubahan ekspresi tokoh.",
+      "Semua aktor selalu berdiri diam sejajar di pojok kanan panggung.",
+      "Komposisi panggung seimbang, aktor tidak saling menutupi, dan fokus penonton terarah tepat."
+    ],
+    "correctAnswer": "Komposisi panggung seimbang, aktor tidak saling menutupi, dan fokus penonton terarah tepat.",
+    "hintLevel1": "Pikirkan sudut pandang penonton saat dua aktor berdiri segaris.",
+    "hintLevel2": "Bloking mengatur gerak agar visual panggung jelas dan hidup.",
+    "explanation": "Bloking yang baik menciptakan keseimbangan ruang, menghindari tumpang tindih tubuh aktor, dan menegaskan pusat perhatian adegan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Unsur-Unsur Pembangun Pertunjukan Drama",
+    "prompt": "Mengapa 'dialog yang tajam dan alamiah' menjadi penopang utama mutu pementasan drama?",
+    "options": [
+      "Karena dialog sekaligus menggerakkan alur, membangun konflik, dan menyingkap karakter tokoh.",
+      "Karena dialog panjang dapat menggantikan seluruh fungsi tata panggung.",
+      "Karena penonton hanya menilai drama dari seberapa cepat aktor berbicara.",
+      "Karena dialog harus selalu menggunakan kalimat majemuk bertingkat lima."
+    ],
+    "correctAnswer": "Karena dialog sekaligus menggerakkan alur, membangun konflik, dan menyingkap karakter tokoh.",
+    "hintLevel1": "Dalam drama, kata-kata adalah tindakan.",
+    "hintLevel2": "Dialog yang baik terasa alami namun penuh dorongan konflik.",
+    "explanation": "Dialog dramatik tidak basa-basi; setiap ucapan menggeser relasi antartokoh, memperjelas motif, dan mendorong cerita maju.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Unsur-Unsur Pembangun Pertunjukan Drama",
+    "prompt": "Yang dimaksud dengan 'setting/latar' dalam drama mencakup tiga dimensi utama, yaitu...",
+    "options": [
+      "Latar harga tiket, latar sponsor, dan latar cuaca penonton.",
+      "Latar warna sampul, latar huruf cetak, dan latar kertas naskah.",
+      "Latar tempat, latar waktu, dan latar suasana/sosial.",
+      "Latar belakang sekolah sutradara, penulis, dan penonton."
+    ],
+    "correctAnswer": "Latar tempat, latar waktu, dan latar suasana/sosial.",
+    "hintLevel1": "Tiga pertanyaan dasar latar: di mana, kapan, dan bagaimana suasananya?",
+    "hintLevel2": "Ini berlaku untuk fiksi maupun naskah drama.",
+    "explanation": "Latar mencakup ruang (tempat), waktu (zaman/jam), serta kondisi sosial atau suasana batin yang melingkupi peristiwa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Unsur-Unsur Pembangun Pertunjukan Drama",
+    "prompt": "Jika sebuah pertunjukan memiliki naskah bagus tetapi properti meja di tengah panggung berantakan dan tidak relevan dengan adegan, dampak langsungnya adalah...",
+    "options": [
+      "Tata suara berubah menjadi lebih jernih secara otomatis.",
+      "Kualitas alur naskah otomatis meningkat karena terlihat rumit.",
+      "Konsentrasi penonton terganggu dan ilusi realistis panggung melemah.",
+      "Amanat drama menjadi lebih mudah dipahami penonton baru."
+    ],
+    "correctAnswer": "Konsentrasi penonton terganggu dan ilusi realistis panggung melemah.",
+    "hintLevel1": "Properti panggung harus fungsional, bukan asal penuh.",
+    "hintLevel2": "Benda tak relevan mematahkan fokus visual.",
+    "explanation": "Setiap properti panggung semestinya mendukung latar dan tindakan aktor; benda tak perlu justru merusak keutuhan artistik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Naskah Drama Berdasarkan Cerita Pendek",
+    "prompt": "Langkah paling tepat ketika mengubah paragraf narasi batin tokoh dalam cerpen menjadi adegan drama adalah...",
+    "options": [
+      "Menerjemahkan pikiran batin itu ke dalam dialog, ekspresi wajah, tindakan simbolis, atau monolog singkat.",
+      "Menghapus konflik batin tokoh supaya cerita menjadi datar tanpa ketegangan.",
+      "Menyuruh salah satu aktor membacakan seluruh halaman cerpen asli di tengah panggung.",
+      "Menempelkan isi pikiran tokoh pada spanduk di atas pintu masuk penonton."
+    ],
+    "correctAnswer": "Menerjemahkan pikiran batin itu ke dalam dialog, ekspresi wajah, tindakan simbolis, atau monolog singkat.",
+    "hintLevel1": "Di panggung, penonton tidak bisa membaca isi kepala tokoh secara langsung.",
+    "hintLevel2": "Pikirkan cara 'menampakkan' keraguan lewat gerak tangan atau dialog pendek.",
+    "explanation": "Konversi narasi batin ke drama menuntut eksternalisasi: menjadikan pikiran tampak melalui laku panggung, intonasi, atau monolog.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Naskah Drama Berdasarkan Cerita Pendek",
+    "prompt": "Dalam cerpen tertulis: 'Arif akhirnya mengalah meski hatinya kecewa melihat kakaknya pergi.' Penulisan dialog + kramagung yang paling akurat adalah...",
+    "options": [
+      "ARIF: (menghela napas panjang, lalu meletakkan kunci di meja) Baiklah, Kak. Hati-hati di jalan.",
+      "KAKAK: Mengapa kamu tidak ikut menjelaskan isi bab tiga buku ini sekarang?",
+      "ARIF: Aku sekarang sedang mengalah walaupun hatiku sangat kecewa melihat kamu pergi.",
+      "NARATOR: Arif adalah anak yang baik hati dan selalu menurut kepada kakaknya setiap hari."
+    ],
+    "correctAnswer": "ARIF: (menghela napas panjang, lalu meletakkan kunci di meja) Baiklah, Kak. Hati-hati di jalan.",
+    "hintLevel1": "Cari opsi yang menunjukkan kekecewaan secara halus lewat kramagung, bukan penjelasan kaku.",
+    "hintLevel2": "Prinsip subteks membuat dialog drama terdengar nyata.",
+    "explanation": "Menghela napas dan meletakkan kunci menyiratkan keikhlasan sekaligus kekecewaan secara alami tanpa dialog yang kaku/eksplisit berlebihan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Naskah Drama Berdasarkan Cerita Pendek",
+    "prompt": "Apa yang dimaksud dengan pembagian 'babak' dan 'adegan' saat menyusun naskah drama dari cerpen?",
+    "options": [
+      "Babak hanya memuat nama kru panggung, sedangkan adegan berisi daftar sponsor.",
+      "Keduanya hanya digunakan pada drama radio tanpa penonton.",
+      "Babak adalah bagian besar peristiwa/latar utama, sedangkan adegan adalah pecahan babak saat terjadi pergantian tokoh atau suasana.",
+      "Babak berarti satu kalimat dialog, sedangkan adegan berarti satu tanda koma."
+    ],
+    "correctAnswer": "Babak adalah bagian besar peristiwa/latar utama, sedangkan adegan adalah pecahan babak saat terjadi pergantian tokoh atau suasana.",
+    "hintLevel1": "Pikirkan hierarki struktur: naskah > babak > adegan.",
+    "hintLevel2": "Perubahan fokus/keluar masuk tokoh dalam satu latar membentuk adegan baru.",
+    "explanation": "Satu babak memuat rangkaian peristiwa besar (sering kali berubah latar/waktu antarbabak), dibagi lagi menjadi beberapa adegan kecil.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Naskah Drama Berdasarkan Cerita Pendek",
+    "prompt": "Cerpen sumber berpindah-pindah di tujuh lokasi berbeda dalam waktu dua menit. Solusi paling cerdas saat mengadaptasinya ke naskah drama sekolah adalah...",
+    "options": [
+      "Meminta tim membangun tujuh panggung beton terpisah di luar gedung.",
+      "Membuang enam lokasi tanpa menyambungkan logika sebab-akibat cerita.",
+      "Mengubah seluruh adegan menjadi teks diam tanpa gerakan aktor.",
+      "Menyatukan peristiwa penting ke dalam dua atau tiga latar utama yang efektif dan mudah ditata."
+    ],
+    "correctAnswer": "Menyatukan peristiwa penting ke dalam dua atau tiga latar utama yang efektif dan mudah ditata.",
+    "hintLevel1": "Pertimbangkan kepraktisan pentas sekaligus keutuhan alur cerita.",
+    "hintLevel2": "Adaptasi kreatif memadatkan latar tanpa menghilangkan inti konflik.",
+    "explanation": "Menyederhanakan jumlah latar membuat transisi panggung lancar, menjaga ritme penonton, dan tetap hemat secara produksi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Naskah Drama Berdasarkan Cerita Pendek",
+    "prompt": "Fungsi kramagung yang ditulis dengan huruf miring di dalam tanda kurung pada naskah drama adalah...",
+    "options": [
+      "Menggantikan tanda tanya dan tanda seru di akhir kalimat dialog.",
+      "Memberi panduan konkret bagi aktor dan sutradara tentang intonasi, gerak, dan situasi panggung.",
+      "Mencatat skor nilai ujian akhir siswa di setiap adegan.",
+      "Menjadi judul bab baru yang harus dicetak di poster pertunjukan."
+    ],
+    "correctAnswer": "Memberi panduan konkret bagi aktor dan sutradara tentang intonasi, gerak, dan situasi panggung.",
+    "hintLevel1": "Kramagung selalu berfungsi sebagai petunjuk teknis pementasan.",
+    "hintLevel2": "Aktor tidak membacakannya, tetapi memainkannya.",
+    "explanation": "Format huruf miring dalam kurung membedakan arahan aksi/suasana dari kalimat dialog agar mudah dibaca saat latihan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Naskah Drama Berdasarkan Cerita Pendek",
+    "prompt": "Manakah dialog pembuka naskah drama yang paling efektif membangun konflik sejak awal?",
+    "options": [
+      "SINTA: Mari kita mulai drama tentang keluarga ini dengan tertib dan tenang.",
+      "SINTA: (memegang amplop terbuka) Surat beasiswa ini seharusnya sudah sampai seminggu lalu. Siapa yang menyembunyikannya?",
+      "SINTA: Selamat pagi, hari ini cuacanya cerah dan saya baru saja sarapan roti.",
+      "SINTA: Nama saya Sinta, umur saya tujuh belas tahun, hobi saya membaca novel."
+    ],
+    "correctAnswer": "SINTA: (memegang amplop terbuka) Surat beasiswa ini seharusnya sudah sampai seminggu lalu. Siapa yang menyembunyikannya?",
+    "hintLevel1": "Konflik lahir ketika ada masalah, rahasia, atau benturan tujuan.",
+    "hintLevel2": "Pilih dialog yang langsung memicu rasa penasaran penonton.",
+    "explanation": "Surat beasiswa yang disembunyikan langsung menghadirkan misteri, taruhan emosional, dan pertanyaan dramatik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Naskah Drama Berdasarkan Cerita Pendek",
+    "prompt": "Ketika mengadaptasi cerpen menjadi naskah drama, kapan penggunaan 'monolog' layak dipertimbangkan?",
+    "options": [
+      "Pada momen puncak dilema batin yang tidak mungkin terungkap wajar lewat percakapan dengan tokoh lain.",
+      "Saat tidak ada konflik sama sekali dalam cerpen sumber.",
+      "Untuk menggantikan seluruh daftar pemeran dan catatan properti.",
+      "Pada setiap adegan awal sampai akhir agar kelompok hanya butuh satu aktor."
+    ],
+    "correctAnswer": "Pada momen puncak dilema batin yang tidak mungkin terungkap wajar lewat percakapan dengan tokoh lain.",
+    "hintLevel1": "Monolog efektif saat tokoh sendirian menghadapi pergulatan batin.",
+    "hintLevel2": "Jika dipakai berlebihan, drama kehilangan dinamika interaksi.",
+    "explanation": "Monolog selektif menyingkap konflik psikologis terdalam tokoh secara kuat tanpa merusak alur dialog antartokoh.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Naskah Drama Berdasarkan Cerita Pendek",
+    "prompt": "Mengapa pencantuman 'daftar tokoh dan deskripsi singkat karakter' di halaman awal naskah drama sangat berguna?",
+    "options": [
+      "Agar naskah terlihat lebih tebal saat dikumpulkan kepada guru.",
+      "Untuk menyembunyikan nama tokoh antagonis dari penonton.",
+      "Supaya penulis tidak perlu lagi menuliskan dialog di babak kedua.",
+      "Memudahkan sutradara memilih pemeran (casting) dan membantu aktor memahami relasi antartokoh sejak awal."
+    ],
+    "correctAnswer": "Memudahkan sutradara memilih pemeran (casting) dan membantu aktor memahami relasi antartokoh sejak awal.",
+    "hintLevel1": "Bayangkan tim produksi membaca naskah untuk pertama kali.",
+    "hintLevel2": "Deskripsi tokoh menjadi panduan awal casting, kostum, dan akting.",
+    "explanation": "Daftar tokoh merangkum usia, sifat, dan relasi peran sehingga mempermudah seluruh divisi produksi bekerja selaras.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Naskah Drama Berdasarkan Cerita Pendek",
+    "prompt": "Dalam penulisan dialog drama yang alami, hal yang sebaiknya dihindari adalah...",
+    "options": [
+      "Menyelipkan jeda emosi sesuai perubahan perasaan tokoh.",
+      "Menulis kalimat pidato terlalu panjang yang tidak memberi ruang respons bagi lawan main.",
+      "Menyesuaikan ragam bahasa dialog dengan usia dan latar belakang tokoh.",
+      "Menggunakan kalimat yang mendorong tindakan lanjutan dalam adegan."
+    ],
+    "correctAnswer": "Menulis kalimat pidato terlalu panjang yang tidak memberi ruang respons bagi lawan main.",
+    "hintLevel1": "Drama adalah interaksi timbal balik, bukan pembacaan makalah.",
+    "hintLevel2": "Dialog yang terlalu panjang membuat ritme panggung terasa lamban.",
+    "explanation": "Dialog efektif bersifat responsif, dinamis, dan memberi ruang aksi-reaksi di antara para pemeran.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menulis Naskah Drama Berdasarkan Cerita Pendek",
+    "prompt": "Sebelum naskah adaptasi cerpen difinalisasi untuk latihan panggung, langkah uji kelayakan paling efektif adalah...",
+    "options": [
+      "Langsung mencetak ratusan tiket tanpa mengecek isi naskah.",
+      "Menghapus seluruh kramagung supaya halaman naskah terlihat bersih.",
+      "Melakukan table reading (membaca nyaring naskah bersama) untuk merasakan tempo dialog dan durasi.",
+      "Menyerahkan naskah hanya kepada penata lampu tanpa dibaca aktor."
+    ],
+    "correctAnswer": "Melakukan table reading (membaca nyaring naskah bersama) untuk merasakan tempo dialog dan durasi.",
+    "hintLevel1": "Teks yang enak dibaca dalam hati kadang terasa kaku saat diucapkan.",
+    "hintLevel2": "Pembacaan meja mengungkap dialog canggung dan estimasi waktu pentas.",
+    "explanation": "Table reading menguji keluwesan dialog, keterpahaman alur, dan estimasi durasi pementasan sebelum latihan gerak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Mempersiapkan Pertunjukan Drama",
+    "prompt": "Pembagian tugas antara sutradara dan manajer panggung (stage manager) yang tepat dalam persiapan drama adalah...",
+    "options": [
+      "Sutradara memimpin visi artistik dan penyutradaraan aktor; stage manager mengoordinasikan teknis jadwal, properti, dan alur belakang panggung.",
+      "Keduanya hanya bertugas menjadi pemeran utama tanpa memikirkan tim teknis.",
+      "Sutradara hanya menjual tiket; stage manager menulis ulang seluruh naskah setiap hari.",
+      "Sutradara mengatur listrik gedung; stage manager menentukan nilai rapat OSIS."
+    ],
+    "correctAnswer": "Sutradara memimpin visi artistik dan penyutradaraan aktor; stage manager mengoordinasikan teknis jadwal, properti, dan alur belakang panggung.",
+    "hintLevel1": "Bedakan kendali kreatif/artistik dengan kendali operasional/teknis.",
+    "hintLevel2": "Kolaborasi keduanya menjaga pentas tetap artistik sekaligus disiplin waktu.",
+    "explanation": "Sutradara fokus pada interpretasi artistik dan akting, sedangkan stage manager memastikan seluruh koordinasi teknis berjalan tepat waktu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Mempersiapkan Pertunjukan Drama",
+    "prompt": "Urutan tahapan latihan aktor yang paling sistematis menuju pementasan drama adalah...",
+    "options": [
+      "Langsung naik panggung menghafal kostum tanpa pernah membaca naskah bersama.",
+      "Bedah naskah, latihan olah vokal/rasa, bloking gerak, latihan gabungan artistik, lalu geladi bersih.",
+      "Latihan tata cahaya penuh selama seminggu sebelum ada aktor yang dipilih.",
+      "Geladi bersih, cetak poster, bedah naskah, lalu pemilihan peran di hari pentas."
+    ],
+    "correctAnswer": "Bedah naskah, latihan olah vokal/rasa, bloking gerak, latihan gabungan artistik, lalu geladi bersih.",
+    "hintLevel1": "Mulailah dari pemahaman isi, lalu suara/gerak, lalu penyatuan teknis.",
+    "hintLevel2": "Setiap tahap membangun pondasi bagi tahap berikutnya.",
+    "explanation": "Tahapan sistematis mencegah aktor sekadar menghafal dialog tanpa penghayatan dan memastikan koordinasi teknis matang saat pentas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Mempersiapkan Pertunjukan Drama",
+    "prompt": "Mengapa latihan pernapasan diafragma penting bagi pemeran drama panggung?",
+    "options": [
+      "Membuat aktor dapat berdiri tanpa mengedipkan mata selama satu jam.",
+      "Mempercepat durasi pementasan hingga menjadi lima menit saja.",
+      "Menghasilkan suara yang proyeksinya kuat, stabil, dan tidak cepat serak meski dialog panjang.",
+      "Menggantikan kebutuhan tata rias wajah dan busana daerah."
+    ],
+    "correctAnswer": "Menghasilkan suara yang proyeksinya kuat, stabil, dan tidak cepat serak meski dialog panjang.",
+    "hintLevel1": "Suara panggung harus sampai ke kursi belakang tanpa berteriak liar.",
+    "hintLevel2": "Napas diafragma memberi dukungan tenaga vokal yang tahan lama.",
+    "explanation": "Teknik diafragma menopang proyeksi, ketahanan napas, dan kendali intonasi sehingga vokal terdengar bertenaga dan sehat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Mempersiapkan Pertunjukan Drama",
+    "prompt": "Apa yang seharusnya dilakukan aktor saat rekan main tiba-tiba lupa satu kalimat dialog di tengah pementasan langsung?",
+    "options": [
+      "Keluar dari panggung sambil meminta panitia mengulang acara dari awal.",
+      "Berhenti bermain lalu tertawa keras menghadap penonton.",
+      "Memarahi rekan main secara terbuka di hadapan seluruh penonton.",
+      "Melakukan improvisasi wajar yang tetap sesuai karakter dan tujuan adegan untuk membantu memulihkan alur."
+    ],
+    "correctAnswer": "Melakukan improvisasi wajar yang tetap sesuai karakter dan tujuan adegan untuk membantu memulihkan alur.",
+    "hintLevel1": "Prinsip teater langsung: pertunjukan harus tetap hidup secara wajar.",
+    "hintLevel2": "Jembatan dialog improvisasi menyelamatkan keutuhan ilusi cerita.",
+    "explanation": "Improvisasi terkendali sesuai karakter menjaga fokus penonton dan membantu aktor lain kembali ke jalur naskah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Mempersiapkan Pertunjukan Drama",
+    "prompt": "Catatan 'cue sheet' yang dipegang tim teknis panggung (lampu dan suara) berfungsi untuk...",
+    "options": [
+      "Mencatat daftar belanja makanan seluruh penonton selama acara.",
+      "Menghitung jumlah halaman buku novel di perpustakaan sekolah.",
+      "Memastikan perubahan lampu dan bunyi masuk tepat pada kata kunci atau aksi tertentu.",
+      "Menentukan nilai rapor bahasa Indonesia setiap anggota tim."
+    ],
+    "correctAnswer": "Memastikan perubahan lampu dan bunyi masuk tepat pada kata kunci atau aksi tertentu.",
+    "hintLevel1": "'Cue' berarti aba-aba/isyarat masuk.",
+    "hintLevel2": "Kesalahan detik pada efek petir atau lampu mati bisa merusak emosi adegan.",
+    "explanation": "Cue sheet menyelaraskan eksekusi lighting dan audio dengan baris dialog/aksi agar efek dramatik tepat waktu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Mempersiapkan Pertunjukan Drama",
+    "prompt": "Dalam proses casting (pemilihan pemeran), pertimbangan paling objektif yang dilakukan sutradara adalah...",
+    "options": [
+      "Memberikan semua peran sulit kepada siswa yang paling jarang hadir rapat.",
+      "Kecocokan karakter vokal, ekspresi, penghayatan, serta komitmen latihan dengan tuntutan peran.",
+      "Memilih peran utama hanya berdasarkan pertemanan dekat di luar latihan.",
+      "Menentukan pemeran lewat undian acak tanpa membaca satu baris dialog."
+    ],
+    "correctAnswer": "Kecocokan karakter vokal, ekspresi, penghayatan, serta komitmen latihan dengan tuntutan peran.",
+    "hintLevel1": "Kualitas pementasan bergantung pada kesesuaian aktor dengan karakter.",
+    "hintLevel2": "Komitmen latihan sama pentingnya dengan bakat dasar.",
+    "explanation": "Casting profesional menilai kesesuaian teknis-ekspresif sekaligus kedisiplinan kerja tim selama proses persiapan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Mempersiapkan Pertunjukan Drama",
+    "prompt": "Kegiatan evaluasi pascapementasan dilakukan seluruh tim dengan tujuan...",
+    "options": [
+      "Mengidentifikasi kekuatan dan kekurangan artistik maupun teknis sebagai bahan belajar untuk produksi berikutnya.",
+      "Mencari satu orang yang paling layak disalahkan di depan publik.",
+      "Menghapus seluruh dokumentasi foto dan video pertunjukan.",
+      "Membatalkan ucapan terima kasih kepada penonton dan pendukung acara."
+    ],
+    "correctAnswer": "Mengidentifikasi kekuatan dan kekurangan artistik maupun teknis sebagai bahan belajar untuk produksi berikutnya.",
+    "hintLevel1": "Evaluasi yang sehat bersifat konstruktif, bukan saling menyalahkan.",
+    "hintLevel2": "Catat hal yang berhasil untuk diulang dan kendala untuk diperbaiki.",
+    "explanation": "Refleksi dan evaluasi kolektif meningkatkan kematangan organisasi seni serta kualitas karya selanjutnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Mempersiapkan Pertunjukan Drama",
+    "prompt": "Agar pergantian set/properti antarbabak berlangsung cepat tanpa memutus perhatian penonton, strategi terbaik adalah...",
+    "options": [
+      "Membiarkan semua aktor memindahkan meja secara acak saat lampu terang penuh.",
+      "Menumpuk seluruh properti di pintu keluar darurat gedung.",
+      "Menetapkan alur keluar-masuk kru terlatih (shifting) dengan penanda lantai (spiking) dan penerangan transisi yang terencana.",
+      "Menghentikan pertunjukan selama dua puluh menit di setiap pergantian adegan."
+    ],
+    "correctAnswer": "Menetapkan alur keluar-masuk kru terlatih (shifting) dengan penanda lantai (spiking) dan penerangan transisi yang terencana.",
+    "hintLevel1": "Tanda selotip tipis di lantai panggung membantu kru meletakkan properti presisi dalam gelap.",
+    "hintLevel2": "Latihan transisi sama pentingnya dengan latihan dialog.",
+    "explanation": "Spiking dan latihan shifting kru membuat transisi babak cepat, aman, presisi, dan menjaga ritme pertunjukan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Mempersiapkan Pertunjukan Drama",
+    "prompt": "Indikator utama bahwa aktor benar-benar mendengarkan (active listening) lawan mainnya di atas panggung adalah...",
+    "options": [
+      "Matanya terus menatap lantai menunggu giliran melafalkan baris hafalan.",
+      "Mengucapkan dialog lebih cepat tanpa memedulikan akhir kalimat lawan main.",
+      "Mengulang kata terakhir lawan main dalam setiap kalimat.",
+      "Reaksi ekspresi dan tempo jawabannya lahir secara wajar mengikuti intonasi ucapan lawan main."
+    ],
+    "correctAnswer": "Reaksi ekspresi dan tempo jawabannya lahir secara wajar mengikuti intonasi ucapan lawan main.",
+    "hintLevel1": "Akting bukan sekadar menunggu giliran bicara.",
+    "hintLevel2": "Respons spontan menunjukkan koneksi nyata antarkarakter.",
+    "explanation": "Mendengarkan secara aktif menghidupkan dialog karena setiap tanggapan tampak organik dan bukan hafalan mekanis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Mempersiapkan Pertunjukan Drama",
+    "prompt": "Ketika memilih tema drama untuk dipentaskan di lingkungan sekolah yang majemuk, hal etis yang wajib diperhatikan adalah...",
+    "options": [
+      "Menonjolkan stereotip negatif terhadap suku tertentu agar penonton tertawa.",
+      "Mengabaikan relevansi nilai kemanusiaan demi mengejar sensasi sesaat.",
+      "Memilih adegan berbahaya tanpa pengawasan guru atau pengaman teknis.",
+      "Menghormati keberagaman latar budaya dan menjaga agar pesan cerita tidak merendahkan kelompok mana pun."
+    ],
+    "correctAnswer": "Menghormati keberagaman latar budaya dan menjaga agar pesan cerita tidak merendahkan kelompok mana pun.",
+    "hintLevel1": "Seni di sekolah tetap menjunjung etika sosial dan keselamatan.",
+    "hintLevel2": "Konflik tajam tetap bisa kuat tanpa merendahkan kelompok tertentu.",
+    "explanation": "Pertunjukan edukatif harus peka budaya, aman secara fisik, dan menyajikan refleksi kemanusiaan yang membangun.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Mempromosikan Pertunjukan Drama Melalui Pamflet",
+    "prompt": "Informasi esensial (5W+1H ringkas) yang wajib tercantum pada pamflet promosi pertunjukan drama adalah...",
+    "options": [
+      "Seluruh teks dialog babak pertama hingga babak ketiga tanpa jadwal pentas.",
+      "Judul drama, sinopsis singkat/tema, tanggal dan jam pentas, lokasi, serta kontak/cara memperoleh tiket.",
+      "Laporan keuangan pengeluaran dekorasi sejak rapat pertama.",
+      "Daftar riwayat pendidikan dasar seluruh kru kebersihan gedung."
+    ],
+    "correctAnswer": "Judul drama, sinopsis singkat/tema, tanggal dan jam pentas, lokasi, serta kontak/cara memperoleh tiket.",
+    "hintLevel1": "Tanyakan: apa yang harus diketahui calon penonton agar mau dan bisa hadir?",
+    "hintLevel2": "Judul, waktu, tempat, daya tarik, dan cara hadir.",
+    "explanation": "Pamflet promosi yang lengkap dan ringkas menjawab apa acaranya, mengapa menarik, kapan, di mana, dan bagaimana cara menontonnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Mempromosikan Pertunjukan Drama Melalui Pamflet",
+    "prompt": "Prinsip hierarki visual pada pamflet pertunjukan drama diterapkan paling tepat dengan cara...",
+    "options": [
+      "Memenuhi seluruh ruang pamflet tanpa menyisakan ruang kosong (white space).",
+      "Meletakkan informasi lokasi pentas dengan warna teks yang menyatu dengan latar.",
+      "Menulis seluruh teks dengan ukuran huruf, warna, dan ketebalan yang persis sama.",
+      "Membuat judul pertunjukan paling menonjol, diikuti tanggal/lokasi, lalu rincian informasi pendukung berukuran lebih kecil."
+    ],
+    "correctAnswer": "Membuat judul pertunjukan paling menonjol, diikuti tanggal/lokasi, lalu rincian informasi pendukung berukuran lebih kecil.",
+    "hintLevel1": "Mata pembaca harus langsung tertuju ke pesan utama dalam 3 detik pertama.",
+    "hintLevel2": "Ukuran, kontras warna, dan ruang kosong membentuk alur baca.",
+    "explanation": "Hierarki visual yang jelas memandu pandangan penonton dari daya tarik utama menuju informasi praktis secara cepat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Mempromosikan Pertunjukan Drama Melalui Pamflet",
+    "prompt": "Bacalah kalimat ajakan (call to action) pada pamflet berikut. Manakah yang paling persuasif sekaligus jelas?",
+    "options": [
+      "Saksikan kisah penuh haru di Aula Nusantara, Sabtu 19.00 WIB. Pesan kursimu sebelum kuota habis!",
+      "Pentas seni merupakan kegiatan tahunan sesuai program kerja panitia.",
+      "Pertunjukan ini diadakan di sekolah dan silakan datang kalau sempat.",
+      "Mungkin drama ini lumayan bagus kalau kalian tidak ada acara lain di rumah."
+    ],
+    "correctAnswer": "Saksikan kisah penuh haru di Aula Nusantara, Sabtu 19.00 WIB. Pesan kursimu sebelum kuota habis!",
+    "hintLevel1": "Call to action yang kuat memberi alasan emosional sekaligus ajakan tindakan konkret.",
+    "hintLevel2": "Hindari kalimat ragu atau terlalu birokratis.",
+    "explanation": "Ajakan langsung yang menggabungkan daya tarik, info waktu/tempat, dan urgensi tiket mendorong tindakan penonton.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Mempromosikan Pertunjukan Drama Melalui Pamflet",
+    "prompt": "Mengapa sinopsis pada pamflet drama sebaiknya berupa teaser 1 sampai 2 kalimat, bukan ringkasan hingga akhir cerita?",
+    "options": [
+      "Karena panitia belum menentukan siapa penulis naskah aslinya.",
+      "Supaya calon penonton tidak mengetahui sama sekali tema besar pementasan.",
+      "Karena aturan ejaan melarang penggunaan titik lebih dari dua kali pada pamflet.",
+      "Agar membangun rasa penasaran calon penonton tanpa membocorkan kejutan klimaks (spoiler)."
+    ],
+    "correctAnswer": "Agar membangun rasa penasaran calon penonton tanpa membocorkan kejutan klimaks (spoiler).",
+    "hintLevel1": "Pikirkan cara trailer film memikat penonton tanpa membocorkan ending.",
+    "hintLevel2": "Pamflet harus mengundang rasa ingin tahu.",
+    "explanation": "Teaser singkat memunculkan pertanyaan dramatik tanpa merusak pengalaman kejutan penonton saat menyaksikan pertunjukan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Mempromosikan Pertunjukan Drama Melalui Pamflet",
+    "prompt": "Sebuah drama bertema perjuangan rakyat tradisional di pesisir akan dipromosikan lewat pamflet. Pilihan warna dan tipografi paling selaras adalah...",
+    "options": [
+      "Latar penuh foto acak peralatan elektronik kantor modern.",
+      "Palet warna hangat-maritim (biru tua, krem, cokelat tanah) dengan huruf ekspresif yang tetap mudah dibaca.",
+      "Teks abu-abu muda di atas latar putih terang agar tampak misterius.",
+      "Neon merah muda menyilaukan dengan lima belas jenis huruf berbeda sekaligus."
+    ],
+    "correctAnswer": "Palet warna hangat-maritim (biru tua, krem, cokelat tanah) dengan huruf ekspresif yang tetap mudah dibaca.",
+    "hintLevel1": "Desain visual harus mencerminkan suasana cerita sekaligus menjaga keterbacaan.",
+    "hintLevel2": "Batasi variasi font agar rapi dan harmonis.",
+    "explanation": "Palet dan tipografi selaras tema membangun identitas visual kuat sekaligus menjamin kontras keterbacaan tinggi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Mempromosikan Pertunjukan Drama Melalui Pamflet",
+    "prompt": "Tanda bahwa pamflet promosi digital di media sosial ramah pembaca ponsel adalah...",
+    "options": [
+      "Rasio jelas, ukuran huruf cukup besar terbaca tanpa zoom, dan tautan/QR pendaftaran berfungsi.",
+      "Menyembunyikan tanggal pertunjukan di kolom komentar terpisah.",
+      "Teks berparagraf panjang berukuran sangat kecil di sudut bawah gambar.",
+      "Memakai warna mencolok tanpa batas kontras antara judul dan latar."
+    ],
+    "correctAnswer": "Rasio jelas, ukuran huruf cukup besar terbaca tanpa zoom, dan tautan/QR pendaftaran berfungsi.",
+    "hintLevel1": "Bayangkan melihat pamflet di layar ponsel 6 inci sambil menggulir cepat.",
+    "hintLevel2": "Uji keterbacaan di layar kecil sebelum dipublikasikan.",
+    "explanation": "Pamflet digital harus ringkas, terbaca cepat di layar kecil, dan memudahkan calon penonton langsung memesan tempat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Mempromosikan Pertunjukan Drama Melalui Pamflet",
+    "prompt": "Perhatikan kalimat pamflet: 'Drama karya siswa ini paling spektakuler sepanjang sejarah manusia!' Evaluasi kebahasaan paling tepat adalah...",
+    "options": [
+      "Kalimat tersebut wajib dipakai sebagai motto resmi setiap pentas sekolah.",
+      "Kalimat tersebut hiperbolis berlebihan sehingga terkesan kurang kredibel; lebih baik gunakan bahasa memikat yang tetap wajar.",
+      "Kalimat tersebut sudah objektif karena dilengkapi tanda seru di akhir.",
+      "Kalimat tersebut merupakan data statistik yang sahih tanpa perlu bukti."
+    ],
+    "correctAnswer": "Kalimat tersebut hiperbolis berlebihan sehingga terkesan kurang kredibel; lebih baik gunakan bahasa memikat yang tetap wajar.",
+    "hintLevel1": "Bandingkan promosi yang jujur dan menggugah vs klaim berlebihan.",
+    "hintLevel2": "Kredibilitas membuat penonton lebih percaya.",
+    "explanation": "Bahasa promosi efektif boleh persuasif, namun klaim hiperbolis tak berdasar justru mengurangi kepercayaan audiens.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Mempromosikan Pertunjukan Drama Melalui Pamflet",
+    "prompt": "Mengapa penggunaan 'white space' (ruang kosong terencana) sangat penting dalam tata letak pamflet?",
+    "options": [
+      "Memberi ruang napas visual sehingga informasi utama menonjol dan nyaman dibaca.",
+      "Menghilangkan kewajiban mencantumkan nama kelompok teater.",
+      "Mengurangi jumlah informasi penting seperti tanggal dan lokasi pentas.",
+      "Menandakan bahwa perancang pamflet kehabisan ide gambar."
+    ],
+    "correctAnswer": "Memberi ruang napas visual sehingga informasi utama menonjol dan nyaman dibaca.",
+    "hintLevel1": "Bandingkan selebaran padat penuh tulisan dengan poster teater profesional.",
+    "hintLevel2": "Ruang kosong membantu mata fokus dan memisahkan kelompok informasi.",
+    "explanation": "White space mencegah kepenatan visual, memperjelas hierarki informasi, dan menaikkan kesan profesional pamflet.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Mempromosikan Pertunjukan Drama Melalui Pamflet",
+    "prompt": "Sebelum pamflet dicetak dalam jumlah besar, pemeriksaan akhir (proofreading) paling krusial meliputi...",
+    "options": [
+      "Menghapus logo penyelenggara tanpa konfirmasi panitia.",
+      "Memastikan jumlah warna melebihi sepuluh macam dalam satu desain.",
+      "Ketepatan ejaan, tanggal/hari, jam, lokasi, harga tiket, serta uji pindai kode QR/nomor kontak.",
+      "Mengganti nama sutradara menjadi nama samaran acak."
+    ],
+    "correctAnswer": "Ketepatan ejaan, tanggal/hari, jam, lokasi, harga tiket, serta uji pindai kode QR/nomor kontak.",
+    "hintLevel1": "Satu salah ketik pada hari atau jam dapat membuat penonton datang di waktu keliru.",
+    "hintLevel2": "Data praktis dan kode QR wajib diuji sebelum cetak massal.",
+    "explanation": "Proofreading menyelamatkan reputasi acara dan mencegah kerugian akibat salah informasi teknis pada pamflet cetak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Mempromosikan Pertunjukan Drama Melalui Pamflet",
+    "prompt": "Dalam pamflet drama yang mengangkat tema inklusivitas, pencantuman keterangan 'Tersedia jalur kursi roda dan juru bahasa isyarat' mencerminkan...",
+    "options": [
+      "Strategi menyembunyikan informasi jam mulai pertunjukan.",
+      "Informasi berlebihan yang tidak pernah dibutuhkan calon penonton.",
+      "Penerapan prinsip komunikasi publik yang inklusif dan selaras dengan nilai pertunjukan.",
+      "Upaya membatasi jumlah penonton umum di gedung pertunjukan."
+    ],
+    "correctAnswer": "Penerapan prinsip komunikasi publik yang inklusif dan selaras dengan nilai pertunjukan.",
+    "hintLevel1": "Bagaimana keterangan aksesibilitas membantu penonton difabel?",
+    "hintLevel2": "Kesesuaian pesan dan tindakan memperkuat integritas promosi.",
+    "explanation": "Informasi aksesibilitas memudahkan seluruh lapisan penonton hadir serta mewujudkan nilai kesetaraan yang diusung drama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Karya Ilmiah tentang Konservasi Alam",
+    "prompt": "Ciri utama yang membedakan karya ilmiah tentang konservasi alam dari artikel opini pribadi di blog adalah...",
+    "options": [
+      "Menghindari penyebutan tabel, grafik, maupun daftar pustaka.",
+      "Menyimpulkan penyebab kerusakan hutan hanya dari perasaan penulis.",
+      "Disusun secara sistematis berdasarkan data empiris, metode penelitian jelas, dan rujukan ilmiah tepercaya.",
+      "Menggunakan gaya bahasa santai penuh candaan tanpa perlu sumber data."
+    ],
+    "correctAnswer": "Disusun secara sistematis berdasarkan data empiris, metode penelitian jelas, dan rujukan ilmiah tepercaya.",
+    "hintLevel1": "Pikirkan bukti apa yang membuat simpulan ilmiah dapat diuji ulang.",
+    "hintLevel2": "Data terukur, metode transparan, dan referensi kredibel adalah ciri pokok karya ilmiah.",
+    "explanation": "Karya ilmiah menuntut objektivitas, sistematika baku, metode yang dapat diverifikasi, serta rujukan akademik tepercaya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Karya Ilmiah tentang Konservasi Alam",
+    "prompt": "Topik penelitian konservasi berikut yang paling spesifik, terukur, dan layak diteliti oleh siswa SMA adalah...",
+    "options": [
+      "Keefektifan Bank Sampah Sekolah dalam Mengurangi Volume Sampah Plastik Harian di Kantin SMA",
+      "Mengapa Alam Itu Indah dan Penting bagi Semua Makhluk Hidup",
+      "Daftar Hewan Lucu yang Saya Sukai di Kebun Binatang",
+      "Segala Permasalahan Lingkungan Hidup di Seluruh Dunia Sepanjang Abad"
+    ],
+    "correctAnswer": "Keefektifan Bank Sampah Sekolah dalam Mengurangi Volume Sampah Plastik Harian di Kantin SMA",
+    "hintLevel1": "Pilih topik dengan lokasi jelas, variabel terukur, dan jangkauan realistis.",
+    "hintLevel2": "Topik terlalu luas atau berbasis selera pribadi sulit diteliti secara ilmiah.",
+    "explanation": "Topik yang baik bersifat fokus, memiliki variabel terukur (volume sampah plastik), serta ruang lingkup realistis untuk diteliti.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Karya Ilmiah tentang Konservasi Alam",
+    "prompt": "Dalam penelitian konservasi mangrove, seorang siswa mengutip laporan lembaga riset resmi. Mengapa verifikasi sumber primer sangat penting?",
+    "options": [
+      "Agar daftar pustaka terlihat panjang sehingga mengesankan penguji.",
+      "Karena jurnal ilmiah melarang penulis melakukan observasi lapangan langsung.",
+      "Memastikan data luas hutan dan tahun pengamatan akurat serta bebas dari manipulasi atau kutipan berantai keliru.",
+      "Supaya karya ilmiah dapat diselesaikan tanpa menyusun kesimpulan."
+    ],
+    "correctAnswer": "Memastikan data luas hutan dan tahun pengamatan akurat serta bebas dari manipulasi atau kutipan berantai keliru.",
+    "hintLevel1": "Sumber primer adalah data langsung dari lembaga/peneliti asli.",
+    "hintLevel2": "Mengutip ulang dari blog tak dikenal berisiko menyebarkan angka usang atau keliru.",
+    "explanation": "Verifikasi ke sumber primer menjaga validitas data, konteks tahun, dan integritas ilmiah argumen konservasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Karya Ilmiah tentang Konservasi Alam",
+    "prompt": "Perbedaan antara karya ilmiah populer dan karya ilmiah murni (formal) dalam tema konservasi terletak pada...",
+    "options": [
+      "Karya ilmiah murni tidak memerlukan data maupun metode penelitian.",
+      "Karya ilmiah populer menyajikan fakta ilmiah dengan bahasa komunikatif bagi masyarakat luas, sedangkan karya ilmiah murni mengikuti struktur akademik ketat.",
+      "Karya ilmiah populer boleh memuat hoaks selama tampilannya menarik.",
+      "Keduanya wajib ditulis dalam bentuk puisi berima."
+    ],
+    "correctAnswer": "Karya ilmiah populer menyajikan fakta ilmiah dengan bahasa komunikatif bagi masyarakat luas, sedangkan karya ilmiah murni mengikuti struktur akademik ketat.",
+    "hintLevel1": "Perhatikan perbedaan sasaran pembaca: publik umum vs akademisi.",
+    "hintLevel2": "Keduanya tetap berbasis fakta ilmiah yang benar.",
+    "explanation": "Keduanya berlandaskan data sahih, namun karya ilmiah populer melonggarkan gaya bahasa agar mudah dicerna khalayak luas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Karya Ilmiah tentang Konservasi Alam",
+    "prompt": "Manfaat praktis karya ilmiah konservasi alam yang disusun siswa bagi komunitas sekolah adalah...",
+    "options": [
+      "Menggantikan seluruh pelajaran sains dengan kegiatan mencetak brosur.",
+      "Menghapus kewajiban menjaga kebersihan kelas setelah makalah dikumpulkan.",
+      "Menghasilkan klaim populer yang tidak perlu diuji di lapangan.",
+      "Menyediakan rekomendasi kebijakan berbasis bukti, misalnya sistem pemilahan sampah atau penghematan air sekolah."
+    ],
+    "correctAnswer": "Menyediakan rekomendasi kebijakan berbasis bukti, misalnya sistem pemilahan sampah atau penghematan air sekolah.",
+    "hintLevel1": "Bagaimana hasil riset bisa mengubah perilaku nyata di sekitar kita?",
+    "hintLevel2": "Rekomendasi berbasis data lebih mudah diterima dan dijalankan.",
+    "explanation": "Karya ilmiah tidak berhenti di kertas; temuannya memberi dasar rasional untuk program konservasi nyata di sekolah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Karya Ilmiah tentang Konservasi Alam",
+    "prompt": "Seorang peneliti menulis: 'Penurunan populasi penyu di pantai selatan sudah pasti disebabkan oleh satu faktor saja tanpa memeriksa data cahaya lampu pesisir.' Sikap ilmiah yang terabaikan adalah...",
+    "options": [
+      "Kecepatan menyelesaikan laporan tanpa revisi.",
+      "Sikap skeptis dan objektif terhadap kausalitas sebelum seluruh bukti relevan diuji.",
+      "Sikap percaya diri dalam menyampaikan pendapat pribadi.",
+      "Kemampuan memilih foto sampul berwarna cerah."
+    ],
+    "correctAnswer": "Sikap skeptis dan objektif terhadap kausalitas sebelum seluruh bukti relevan diuji.",
+    "hintLevel1": "Kerusakan ekosistem biasanya dipengaruhi banyak faktor.",
+    "hintLevel2": "Peneliti harus membuka kemungkinan variabel lain sebelum menyimpulkan.",
+    "explanation": "Objektivitas ilmiah mencegah kesimpulan tergesa-gesa sebelum semua variabel penting dianalisis berdasarkan bukti.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Karya Ilmiah tentang Konservasi Alam",
+    "prompt": "Jenis data manakah yang tergolong data primer dalam penelitian kualitas air sungai sekitar sekolah?",
+    "options": [
+      "Kutipan teori siklus hidrologi dari buku teks geografi.",
+      "Ringkasan artikel mengenai polusi sungai dari ensiklopedia daring.",
+      "Data curah hujan tahunan dari arsip publikasi BPS lima tahun lalu.",
+      "Hasil pengukuran pH, kekeruhan, dan pengamatan langsung oleh peneliti di tiga titik sungai."
+    ],
+    "correctAnswer": "Hasil pengukuran pH, kekeruhan, dan pengamatan langsung oleh peneliti di tiga titik sungai.",
+    "hintLevel1": "Data primer diambil langsung oleh peneliti di lapangan.",
+    "hintLevel2": "Data dari BPS, jurnal, atau buku teks adalah data sekunder.",
+    "explanation": "Pengukuran langsung di titik sungai merupakan data primer; dokumen yang sudah ada sebelumnya adalah data sekunder.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Karya Ilmiah tentang Konservasi Alam",
+    "prompt": "Pernyataan rumusan masalah yang baik untuk penelitian konservasi energi di gedung sekolah adalah...",
+    "options": [
+      "Berapa besar penghematan konsumsi listrik bulanan setelah penerapan jadwal pemadaman lampu ruang kosong?",
+      "Penghematan listrik adalah perilaku terpuji yang harus dibiasakan.",
+      "Apakah energi matahari itu sangat bermanfaat bagi semua orang di dunia?",
+      "Mari kita hemat listrik sejak sekarang demi masa depan bumi!"
+    ],
+    "correctAnswer": "Berapa besar penghematan konsumsi listrik bulanan setelah penerapan jadwal pemadaman lampu ruang kosong?",
+    "hintLevel1": "Rumusan masalah berupa kalimat tanya yang fokus dan dapat dijawab dengan data.",
+    "hintLevel2": "Singkirkan kalimat seruan, pernyataan umum, dan pertanyaan ya/tidak yang dangkal.",
+    "explanation": "Rumusan masalah ilmiah berbentuk pertanyaan spesifik yang menuntut jawaban berbasis pengumpulan dan analisis data.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Karya Ilmiah tentang Konservasi Alam",
+    "prompt": "Mengapa peneliti konservasi perlu mematuhi etika tidak mengganggu satwa saat mengambil data observasi?",
+    "options": [
+      "Supaya peneliti tidak perlu membawa alat tulis ke lapangan.",
+      "Karena foto satwa tidak berguna dalam laporan penelitian.",
+      "Agar keselamatan satwa terjaga dan perilaku alami yang diamati tidak terdistorsi oleh kehadiran peneliti.",
+      "Agar laporan dapat ditulis dalam satu paragraf singkat saja."
+    ],
+    "correctAnswer": "Agar keselamatan satwa terjaga dan perilaku alami yang diamati tidak terdistorsi oleh kehadiran peneliti.",
+    "hintLevel1": "Pikirkan dampak etis dan dampak keakuratan data bila satwa stres.",
+    "hintLevel2": "Etika konservasi melindungi objek riset sekaligus kualitas temuan.",
+    "explanation": "Observasi non-invasif melindungi kesejahteraan ekosistem sekaligus memastikan data perilaku satwa tetap autentik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Karya Ilmiah tentang Konservasi Alam",
+    "prompt": "Salah satu kriteria bahwa judul karya ilmiah konservasi telah dirumuskan secara efektif adalah...",
+    "options": [
+      "Memuat singkatan pribadi yang hanya dimengerti oleh penulisnya.",
+      "Ditulis dengan kalimat tanya panjang sepanjang empat baris.",
+      "Menggunakan kata seruan seperti 'Ayo Selamatkan!' di akhir judul.",
+      "Ringkas, mencerminkan variabel utama serta konteks kajian, dan tidak memakai bahasa kiasan berlebihan."
+    ],
+    "correctAnswer": "Ringkas, mencerminkan variabel utama serta konteks kajian, dan tidak memakai bahasa kiasan berlebihan.",
+    "hintLevel1": "Judul ilmiah harus langsung menggambarkan apa yang diteliti.",
+    "hintLevel2": "Hindari kalimat persuasif seperti poster atau slogan.",
+    "explanation": "Judul karya ilmiah informatif, denotatif, ringkas, dan secara tepat merepresentasikan variabel serta fokus penelitian.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Memahami Struktur Karya Ilmiah",
+    "prompt": "Urutan sistematika bagian inti karya ilmiah (format makalah/artikel penelitian formal) yang tepat adalah...",
+    "options": [
+      "Pendahuluan, Tinjauan Pustaka/Landasan Teori, Metodologi Penelitian, Hasil dan Pembahasan, serta Simpulan dan Saran.",
+      "Abstrak, Ucapan Terima Kasih, Simpulan, lalu Rumusan Masalah.",
+      "Simpulan, Daftar Pustaka, Pendahuluan, lalu Metodologi Penelitian.",
+      "Metodologi, Saran, Judul, lalu Hasil Pengamatan."
+    ],
+    "correctAnswer": "Pendahuluan, Tinjauan Pustaka/Landasan Teori, Metodologi Penelitian, Hasil dan Pembahasan, serta Simpulan dan Saran.",
+    "hintLevel1": "Ikuti alur logis: mengapa diteliti, teori apa dipakai, bagaimana caranya, apa temuannya, lalu apa kesimpulannya.",
+    "hintLevel2": "Pola IMRaD (Introduction, Method, Results, and Discussion).",
+    "explanation": "Sistematika ilmiah disusun berurutan secara logis dari latar masalah hingga kesimpulan dan rekomendasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Memahami Struktur Karya Ilmiah",
+    "prompt": "Fungsi utama bagian 'Abstrak' pada halaman awal artikel ilmiah adalah...",
+    "options": [
+      "Menjelaskan riwayat hidup penulis beserta daftar penghargaan sekolah.",
+      "Menyajikan ringkasan padat mencakup tujuan, metode, temuan utama, dan simpulan dalam satu paragraf.",
+      "Menyalin seluruh tabel hasil wawancara selama penelitian berlangsung.",
+      "Memuat kalimat promosi agar pembaca membeli buku referensi."
+    ],
+    "correctAnswer": "Menyajikan ringkasan padat mencakup tujuan, metode, temuan utama, dan simpulan dalam satu paragraf.",
+    "hintLevel1": "Pembaca memutuskan apakah artikel relevan dalam 30 detik lewat abstrak.",
+    "hintLevel2": "Abstrak biasanya berkisar 150 sampai 250 kata tanpa kutipan panjang.",
+    "explanation": "Abstrak merangkum inti seluruh penelitian secara singkat sehingga pembaca langsung memahami isi tanpa membaca penuh.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Memahami Struktur Karya Ilmiah",
+    "prompt": "Apa yang seharusnya dimuat di dalam bagian 'Latar Belakang Masalah' pada Bab Pendahuluan?",
+    "options": [
+      "Kesimpulan akhir beserta rekomendasi kebijakan jangka panjang.",
+      "Daftar lengkap definisi seluruh kata dari kamus umum.",
+      "Kesenjangan antara kondisi ideal dan fakta nyata di lapangan beserta urgensi mengapa topik perlu diteliti.",
+      "Kumpulan foto wisata keluarga penulis di dekat lokasi penelitian."
+    ],
+    "correctAnswer": "Kesenjangan antara kondisi ideal dan fakta nyata di lapangan beserta urgensi mengapa topik perlu diteliti.",
+    "hintLevel1": "Latar belakang menjawab pertanyaan 'mengapa penelitian ini penting dilakukan sekarang?'",
+    "hintLevel2": "Gunakan pola piramida terbalik: konteks umum menuju masalah spesifik.",
+    "explanation": "Latar belakang memaparkan gap masalah berbasis fakta awal untuk menegaskan urgensi penelitian.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Memahami Struktur Karya Ilmiah",
+    "prompt": "Mengapa bagian 'Metodologi Penelitian' harus ditulis secara rinci dan jelas?",
+    "options": [
+      "Supaya jumlah halaman makalah memenuhi batas minimal cetak.",
+      "Agar pembaca tidak perlu membaca bagian hasil dan pembahasan.",
+      "Agar peneliti lain dapat memahami, menilai keabsahan proses, atau mereplikasi penelitian yang serupa.",
+      "Karena metodologi berfungsi menggantikan daftar pustaka."
+    ],
+    "correctAnswer": "Agar peneliti lain dapat memahami, menilai keabsahan proses, atau mereplikasi penelitian yang serupa.",
+    "hintLevel1": "Transparansi prosedur adalah syarat utama ilmu pengetahuan.",
+    "hintLevel2": "Cantumkan lokasi, waktu, populasi/sampel, instrumen, dan teknik analisis.",
+    "explanation": "Rincian metodologi menjamin akuntabilitas ilmiah dan memungkinkan replikasi atau verifikasi hasil penelitian.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Memahami Struktur Karya Ilmiah",
+    "prompt": "Perbedaan antara subbagian 'Hasil' dan 'Pembahasan' dalam karya ilmiah adalah...",
+    "options": [
+      "Hasil ditulis di awal makalah; Pembahasan ditulis di sampul depan.",
+      "Keduanya wajib memuat kalimat identik yang disalin ulang.",
+      "Hasil hanya memuat opini pribadi penulis; Pembahasan hanya memuat foto lapangan.",
+      "Hasil memaparkan temuan data secara objektif; Pembahasan menafsirkan makna temuan itu dengan mengaitkannya pada teori dan riset terdahulu."
+    ],
+    "correctAnswer": "Hasil memaparkan temuan data secara objektif; Pembahasan menafsirkan makna temuan itu dengan mengaitkannya pada teori dan riset terdahulu.",
+    "hintLevel1": "Apa datanya (Hasil) vs apa arti data tersebut (Pembahasan).",
+    "hintLevel2": "Pembahasan menjawab mengapa pola data muncul demikian.",
+    "explanation": "Penyajian hasil melaporkan fakta data, sedangkan pembahasan menganalisis, membandingkan teori, dan menjelaskan implikasinya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Memahami Struktur Karya Ilmiah",
+    "prompt": "Syarat utama penulisan bagian 'Simpulan' dalam karya ilmiah adalah...",
+    "options": [
+      "Menjawab langsung rumusan masalah secara ringkas, tegas, dan sepenuhnya didasarkan pada temuan penelitian.",
+      "Mengulang seluruh isi tinjauan pustaka dari paragraf pertama.",
+      "Menulis harapan emosional panjang tanpa mengacu pada hasil data.",
+      "Memasukkan data statistik baru yang belum pernah dibahas sebelumnya."
+    ],
+    "correctAnswer": "Menjawab langsung rumusan masalah secara ringkas, tegas, dan sepenuhnya didasarkan pada temuan penelitian.",
+    "hintLevel1": "Simpulan harus selaras satu-satu dengan rumusan masalah di Bab I.",
+    "hintLevel2": "Jangan memperkenalkan data atau klaim baru di luar hasil.",
+    "explanation": "Simpulan merupakan sintesis jawaban terhadap rumusan masalah yang ditopang bukti dari hasil dan pembahasan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Memahami Struktur Karya Ilmiah",
+    "prompt": "Fungsi bagian 'Daftar Pustaka' pada akhir karya ilmiah adalah...",
+    "options": [
+      "Menggantikan perlunya mencantumkan sumber kutipan di dalam teks.",
+      "Memperindah tata letak halaman terakhir agar tidak kosong.",
+      "Mencatat seluruh buku yang pernah dibaca penulis sejak SD.",
+      "Menghargai sumber referensi, mencegah plagiarisme, dan memudahkan pembaca menelusuri rujukan asli."
+    ],
+    "correctAnswer": "Menghargai sumber referensi, mencegah plagiarisme, dan memudahkan pembaca menelusuri rujukan asli.",
+    "hintLevel1": "Setiap kutipan di dalam teks harus berpasangan dengan entri di Daftar Pustaka.",
+    "hintLevel2": "Transparansi sumber adalah pilar etika akademik.",
+    "explanation": "Daftar pustaka mendokumentasikan semua sumber yang benar-benar dikutip dalam teks secara konsisten dan dapat dilacak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Memahami Struktur Karya Ilmiah",
+    "prompt": "Unsur apa saja yang seharusnya ada dalam 'Tinjauan Pustaka/Kerangka Teori'?",
+    "options": [
+      "Daftar nama petugas piket kebersihan sekolah selama satu semester.",
+      "Konsep teoritis relevan, definisi operasional dari pakar, dan temuan penelitian terdahulu yang terkait.",
+      "Lampiran kuitansi pembelian tinta printer dan kertas HVS.",
+      "Jadwal istirahat makan siang tim peneliti di lapangan."
+    ],
+    "correctAnswer": "Konsep teoritis relevan, definisi operasional dari pakar, dan temuan penelitian terdahulu yang terkait.",
+    "hintLevel1": "Kerangka teori menjadi pisau analisis untuk membaca data lapangan.",
+    "hintLevel2": "Penelitian terdahulu menunjukkan kebaruan studi kita.",
+    "explanation": "Tinjauan pustaka membangun landasan konseptual dan menempatkan penelitian baru dalam percakapan ilmiah yang sudah ada.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Memahami Struktur Karya Ilmiah",
+    "prompt": "Pernyataan 'Saran' yang bermutu di akhir penelitian konservasi adalah...",
+    "options": [
+      "Spesifik, realistis, dan menyebutkan pihak sasaran beserta langkah tindak lanjut berdasarkan temuan.",
+      "Tidak berkaitan sama sekali dengan topik dan hasil penelitian.",
+      "Menyalahkan masyarakat tanpa menawarkan alternatif solusi apa pun.",
+      "Sangat umum seperti 'Semua orang harus selalu mencintai bumi selamanya.'"
+    ],
+    "correctAnswer": "Spesifik, realistis, dan menyebutkan pihak sasaran beserta langkah tindak lanjut berdasarkan temuan.",
+    "hintLevel1": "Saran baik menjawab 'siapa melakukan apa' berdasarkan bukti riset.",
+    "hintLevel2": "Contoh: saran untuk pengelola kantin, OSIS, dan peneliti selanjutnya.",
+    "explanation": "Saran operasional dan terarah membuat hasil penelitian dapat ditindaklanjuti secara nyata.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "B. Memahami Struktur Karya Ilmiah",
+    "prompt": "Di manakah instrumen mentah seperti daftar kuesioner lengkap, lembar observasi kosong, dan foto pendukung sebaiknya diletakkan?",
+    "options": [
+      "Bagian Judul utama pada sampul depan.",
+      "Bagian Lampiran setelah Daftar Pustaka.",
+      "Bagian Abstrak di halaman pertama.",
+      "Tengah-tengah kalimat rumusan masalah."
+    ],
+    "correctAnswer": "Bagian Lampiran setelah Daftar Pustaka.",
+    "hintLevel1": "Dokumen pendukung rinci tidak boleh memutus kelancaran bacaan bab inti.",
+    "hintLevel2": "Bagian akhir pelengkap disebut lampiran (appendix).",
+    "explanation": "Lampiran menampung bukti dan instrumen lengkap agar alur teks utama tetap ringkas namun tetap transparan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menganalisis Ragam Bahasa Karya Ilmiah",
+    "prompt": "Ciri kebahasaan wajib pada kalimat karya ilmiah adalah...",
+    "options": [
+      "Menggunakan hiperbola dan metafora romantis di setiap kalimat.",
+      "Menggabungkan bahasa gaul percakapan agar terdengar akrab dengan remaja.",
+      "Bermakna denotatif (lugas), baku sesuai EYD V, objektif, dan tidak ambigu.",
+      "Menonjolkan kata ganti 'aku' dan ekspresi perasaan subjektif secara intens."
+    ],
+    "correctAnswer": "Bermakna denotatif (lugas), baku sesuai EYD V, objektif, dan tidak ambigu.",
+    "hintLevel1": "Bahasa ilmiah menghindari tafsir ganda (ambiguitas).",
+    "hintLevel2": "Denotatif = makna sebenarnya; konotatif = makna kiasan.",
+    "explanation": "Karya ilmiah menuntut ketepatan makna, kelugasan, kebakuan, dan objektivitas agar gagasan dipahami sama oleh semua pembaca.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menganalisis Ragam Bahasa Karya Ilmiah",
+    "prompt": "Manakah perbaikan kalimat tidak efektif 'Para peneliti-peneliti melakukan observasi dimana hasilnya itu sangat bagus sekali' yang paling ilmiah?",
+    "options": [
+      "Hasil dari observasi para peneliti-peneliti adalah bagus sekali.",
+      "Peneliti-peneliti semuanya telah melihat hasil yang sangat baik sekali.",
+      "Banyak peneliti-peneliti mengobservasi dimana hasilnya bagus banget.",
+      "Para peneliti melakukan observasi dengan hasil yang sangat baik."
+    ],
+    "correctAnswer": "Para peneliti melakukan observasi dengan hasil yang sangat baik.",
+    "hintLevel1": "Hapus bentuk jamak ganda ('para peneliti-peneliti'), kata penghubung tak baku ('dimana'), dan pleonasme ('sangat bagus sekali').",
+    "hintLevel2": "Pilih opsi paling ringkas, baku, dan efektif.",
+    "explanation": "Kalimat efektif menghindari pleonasme ('para peneliti-peneliti', 'sangat... sekali') dan penggunaan 'di mana' sebagai konjungsi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menganalisis Ragam Bahasa Karya Ilmiah",
+    "prompt": "Mengapa bentuk pasif seperti 'Pengukuran dilakukan pada pukul 08.00 WIB' lazim digunakan dalam laporan metode ilmiah?",
+    "options": [
+      "Karena kata kerja aktif dilarang seluruhnya oleh KBBI.",
+      "Untuk menekankan proses dan objek tindakan secara objektif alih-alih menonjolkan pelaku pribadi.",
+      "Agar penulis bisa menyembunyikan lokasi pengamatan dari pembaca.",
+      "Supaya kalimat menjadi jauh lebih panjang dan puitis."
+    ],
+    "correctAnswer": "Untuk menekankan proses dan objek tindakan secara objektif alih-alih menonjolkan pelaku pribadi.",
+    "hintLevel1": "Dalam ilmiah, yang utama adalah prosedurnya, bukan siapa penulisnya.",
+    "hintLevel2": "Kalimat pasif memperkuat nada impersonal dan objektif.",
+    "explanation": "Ragam impersonal dengan kalimat pasif menjaga fokus pembaca pada data dan prosedur, bukan sosok 'saya/kami'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menganalisis Ragam Bahasa Karya Ilmiah",
+    "prompt": "Manakah pasangan penulisan kata baku yang seluruhnya tepat menurut KBBI dan EYD V?",
+    "options": [
+      "Analisa, praktik, risiko, kwalitas",
+      "Analisis, praktek, resiko, kualitas",
+      "Analisa, praktek, resiko, kwalitas",
+      "Analisis, praktik, risiko, kualitas"
+    ],
+    "correctAnswer": "Analisis, praktik, risiko, kualitas",
+    "hintLevel1": "Cek satu per satu akhiran -sis (bukan -sa), -tik (bukan -tek), dan huruf 'u' pada kualitas.",
+    "hintLevel2": "Bentuk baku selalu merujuk KBBI.",
+    "explanation": "Keempat bentuk baku sesuai KBBI adalah analisis, praktik, risiko, dan kualitas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menganalisis Ragam Bahasa Karya Ilmiah",
+    "prompt": "Pemakaian istilah 'konservasi', 'biodiversitas', dan 'degradasi lahan' dalam artikel ilmiah lingkungan merupakan contoh...",
+    "options": [
+      "Penggunaan istilah teknis bidang keilmuan untuk ketepatan konsep.",
+      "Kalimat tidak efektif yang wajib diganti bahasa daerah.",
+      "Bahasa konotatif untuk memicu rasa haru pembaca.",
+      "Kesalahan penulisan karena memuat terlalu banyak suku kata."
+    ],
+    "correctAnswer": "Penggunaan istilah teknis bidang keilmuan untuk ketepatan konsep.",
+    "hintLevel1": "Setiap disiplin ilmu memiliki kosakata presisi (register keilmuan).",
+    "hintLevel2": "Istilah teknis menghindari penjelasan bertele-tele dan multitafsir.",
+    "explanation": "Istilah teknis menyampaikan konsep spesifik secara akurat dalam komunikasi akademik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menganalisis Ragam Bahasa Karya Ilmiah",
+    "prompt": "Kalimat manakah yang menunjukkan kesalahan penulisan kata depan 'di' dan awalan 'di-'?",
+    "options": [
+      "Penelitian dilaksanakan di wilayah pesisir utara selama dua minggu.",
+      "Data disimpan dalam tabel dan diolah menggunakan rumus statistik.",
+      "Sampel air di ambil dari sungai yang mengalir disekitar area industri.",
+      "Sampel air diambil dari sungai yang mengalir di sekitar area industri."
+    ],
+    "correctAnswer": "Sampel air di ambil dari sungai yang mengalir disekitar area industri.",
+    "hintLevel1": "Awalan 'di-' dirangkai pada kata kerja pasif; kata depan 'di' dipisah pada keterangan tempat.",
+    "hintLevel2": "'diambil' dirangkai, 'di sekitar' dipisah.",
+    "explanation": "Pada kalimat pertama, 'di ambil' seharusnya dirangkai menjadi 'diambil', sedangkan 'disekitar' seharusnya dipisah menjadi 'di sekitar'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menganalisis Ragam Bahasa Karya Ilmiah",
+    "prompt": "Makna denotatif dari frasa 'daun mangrove' yang tepat dalam ragam ilmiah adalah...",
+    "options": [
+      "Tangan hijau yang melambai penuh doa kepada para nelayan.",
+      "Simbol abadi persahabatan anak pantai di bawah cahaya rembulan.",
+      "Bagian tumbuhan pesisir yang berperan dalam fotosintesis dan adaptasi kadar garam.",
+      "Pelukan hangat alam yang menenangkan jiwa orang yang sedang bersedih."
+    ],
+    "correctAnswer": "Bagian tumbuhan pesisir yang berperan dalam fotosintesis dan adaptasi kadar garam.",
+    "hintLevel1": "Pilih penjelasan faktual dan biologis, bukan kiasan sastra.",
+    "hintLevel2": "Denotatif = makna lugas sesuai rujukan nyata.",
+    "explanation": "Ragam ilmiah menjelaskan fenomena secara denotatif dan terukur, bebas dari majas personifikasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menganalisis Ragam Bahasa Karya Ilmiah",
+    "prompt": "Penggunaan kata 'mungkin', 'cenderung', atau 'mengindikasikan' dalam pembahasan hasil penelitian berfungsi untuk...",
+    "options": [
+      "Menjadikan kalimat terdengar seperti tebakan tak berdasar.",
+      "Menunjukkan bahwa penulis tidak percaya pada data yang dikumpulkan sendiri.",
+      "Menghapus tanggung jawab peneliti terhadap keakuratan tabel.",
+      "Menjaga kehati-hatian ilmiah (hedging) agar klaim tidak melampaui batas bukti yang tersedia."
+    ],
+    "correctAnswer": "Menjaga kehati-hatian ilmiah (hedging) agar klaim tidak melampaui batas bukti yang tersedia.",
+    "hintLevel1": "Korelasi dalam riset terbatas tidak selalu membuktikan kepastian mutlak.",
+    "hintLevel2": "Hedging menunjukkan kerendahan hati akademik sesuai cakupan sampel.",
+    "explanation": "Bahasa berhati-hati (academic hedging) penting agar interpretasi proporsional dengan cakupan data dan keterbatasan metode.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menganalisis Ragam Bahasa Karya Ilmiah",
+    "prompt": "Kalimat manakah yang memiliki struktur sejajar (paralelisme) yang tepat dalam karya ilmiah?",
+    "options": [
+      "Tahapan penelitian meliputi pengumpulan data, pengolahan data, dan penyajian laporan.",
+      "Tahapan penelitian meliputi pengumpulan data, diolahnya data, dan membuat laporan.",
+      "Tahapan penelitian meliputi data dikumpulkan, mengolah data, dan penyajian laporan.",
+      "Tahapan penelitian meliputi mengumpulkan data, pengolahan data, dan laporan disajikan."
+    ],
+    "correctAnswer": "Tahapan penelitian meliputi pengumpulan data, pengolahan data, dan penyajian laporan.",
+    "hintLevel1": "Perhatikan keseragaman imbuhan kata benda peN-...-an pada ketiga unsur.",
+    "hintLevel2": "Paralelisme meningkatkan kelancaran dan kejelasan baca.",
+    "explanation": "Ketiga rincian memakai pola nomina paralel (pengumpulan, pengolahan, penyajian) sehingga kalimat efektif dan rapi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "C. Menganalisis Ragam Bahasa Karya Ilmiah",
+    "prompt": "Penggunaan huruf miring sesuai EYD V dalam karya ilmiah tepat diterapkan pada...",
+    "options": [
+      "Nama lembaga negara dan nama kota lokasi penelitian.",
+      "Nama ilmiah spesies seperti Rhizophora mucronata dan judul buku pada daftar pustaka.",
+      "Seluruh kalimat pada bagian kesimpulan agar terlihat penting.",
+      "Semua angka persentase di dalam paragraf pembahasan."
+    ],
+    "correctAnswer": "Nama ilmiah spesies seperti Rhizophora mucronata dan judul buku pada daftar pustaka.",
+    "hintLevel1": "Ingat aturan EYD V untuk bahasa asing/Latin dan judul buku.",
+    "hintLevel2": "Nama lembaga dan angka ditulis tegak.",
+    "explanation": "Menurut EYD V, huruf miring dipakai untuk kata/istilah asing (termasuk taksonomi Latin) dan judul buku/jurnal yang dirujuk.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Menulis Karya Ilmiah",
+    "prompt": "Langkah pertama yang paling tepat dalam alur menulis karya ilmiah setelah menetapkan topik konservasi adalah...",
+    "options": [
+      "Langsung mendesain sampul berwarna penuh sebelum membaca satu referensi pun.",
+      "Menulis kesimpulan dan saran terlebih dahulu agar cepat selesai.",
+      "Menyalin paragraf dari tiga situs web berbeda tanpa membaca isinya.",
+      "Merumuskan masalah dan tujuan penelitian secara fokus lalu menyusun kerangka tulisan (outline)."
+    ],
+    "correctAnswer": "Merumuskan masalah dan tujuan penelitian secara fokus lalu menyusun kerangka tulisan (outline).",
+    "hintLevel1": "Outline menjadi peta jalan sebelum pengumpulan data dan penulisan draf.",
+    "hintLevel2": "Rumusan masalah mengarahkan teori dan metode apa yang dibutuhkan.",
+    "explanation": "Perumusan masalah, tujuan, dan outline memastikan pengumpulan data serta penulisan draf terarah dan terstruktur.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Menulis Karya Ilmiah",
+    "prompt": "Teknik 'parafrasa' yang benar saat mengintegrasikan gagasan ahli ke dalam karya ilmiah adalah...",
+    "options": [
+      "Menghapus fakta inti dari sumber supaya kalimat terlihat berbeda.",
+      "Menyalin seluruh kalimat persis sama tanpa tanda kutip dan tanpa menyebut nama penulis.",
+      "Menulis ulang ide ahli dengan struktur kalimat dan kosakata sendiri secara akurat lalu tetap mencantumkan sitasi sumber.",
+      "Mengubah hanya satu kata penghubung lalu mengakui ide sebagai temuan pribadi."
+    ],
+    "correctAnswer": "Menulis ulang ide ahli dengan struktur kalimat dan kosakata sendiri secara akurat lalu tetap mencantumkan sitasi sumber.",
+    "hintLevel1": "Mengubah kata sendiri TIDAK menghapus kewajiban menyebut sumber.",
+    "hintLevel2": "Parafrasa yang sah menjaga makna asli dan memberi sitasi.",
+    "explanation": "Parafrasa yang etis menyerap gagasan, mengungkapkannya dengan kalimat sendiri tanpa mengubah makna, serta tetap menyertakan sitasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Menulis Karya Ilmiah",
+    "prompt": "Penulisan sitasi dalam teks (in-text citation) gaya APA yang tepat untuk buku karangan tunggal berjudul 'Ekologi Hutan Tropis' oleh Rahmat Hidayat terbit tahun 2023 halaman 45 adalah...",
+    "options": [
+      "(Hidayat, 2023, hlm. 45)",
+      "(2023, Rahmat, hal. 45)",
+      "(Ekologi, 45, 2023)",
+      "(Rahmat Hidayat, Ekologi Hutan Tropis, 2023)"
+    ],
+    "correctAnswer": "(Hidayat, 2023, hlm. 45)",
+    "hintLevel1": "Gaya APA menggunakan nama belakang penulis, tahun, dan halaman bila mengutip spesifik.",
+    "hintLevel2": "Format standar: (NamaBelakang, Tahun, hlm. X).",
+    "explanation": "Sitasi APA mencantumkan nama belakang penulis, tahun terbit, dan nomor halaman untuk kutipan langsung atau spesifik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Menulis Karya Ilmiah",
+    "prompt": "Ketika mengembangkan satu paragraf pembahasan dari tabel data, susunan alur paragraf yang paling logis adalah...",
+    "options": [
+      "Menyalin seluruh baris tabel menjadi satu kalimat tanpa tanda titik.",
+      "Menyebut temuan utama tabel, menyajikan angka pembanding, menafsirkan penyebab, lalu mengaitkan dengan teori.",
+      "Mengulang judul penelitian lima kali dalam satu paragraf.",
+      "Menulis opini pribadi tanpa menyebut satu angka pun dari tabel."
+    ],
+    "correctAnswer": "Menyebut temuan utama tabel, menyajikan angka pembanding, menafsirkan penyebab, lalu mengaitkan dengan teori.",
+    "hintLevel1": "Gunakan alur klaim, bukti angka, penalaran, dan rujukan teori.",
+    "hintLevel2": "Pembaca tidak cukup hanya diberi angka tanpa interpretasi.",
+    "explanation": "Paragraf pembahasan yang utuh memadukan data kunci, analisis perbandingan, dan sintesis dengan teori pendukung.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Menulis Karya Ilmiah",
+    "prompt": "Fungsi kalimat topik dalam setiap paragraf karya ilmiah adalah...",
+    "options": [
+      "Mengakhiri karya ilmiah dengan ucapan terima kasih.",
+      "Menyatakan gagasan utama paragraf sehingga kalimat penjelas berikutnya koheren dan terarah.",
+      "Menggantikan kebutuhan tanda baca koma dan titik.",
+      "Menyisipkan lelucon ringan agar pembaca tidak bosan."
+    ],
+    "correctAnswer": "Menyatakan gagasan utama paragraf sehingga kalimat penjelas berikutnya koheren dan terarah.",
+    "hintLevel1": "Satu paragraf idealnya memuat satu gagasan pokok yang jelas.",
+    "hintLevel2": "Kalimat topik mengikat kepaduan (kohesi dan koherensi) paragraf.",
+    "explanation": "Kalimat topik berfungsi sebagai jangkar gagasan yang menyatukan seluruh bukti dan elaborasi dalam satu paragraf.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Menulis Karya Ilmiah",
+    "prompt": "Mengapa seorang penulis perlu memisahkan tahap 'menyusun draf' dan tahap 'penyuntingan akhir'?",
+    "options": [
+      "Agar pengembangan alur gagasan tidak terhambat saat draf, sementara ketepatan ejaan dan sitasi diperiksa teliti saat sunting.",
+      "Agar karya ilmiah tidak memiliki sistematika bab yang jelas.",
+      "Karena proses penyuntingan tidak membutuhkan pembacaan ulang teks.",
+      "Supaya draf awal boleh memuat data palsu lalu diganti belakangan."
+    ],
+    "correctAnswer": "Agar pengembangan alur gagasan tidak terhambat saat draf, sementara ketepatan ejaan dan sitasi diperiksa teliti saat sunting.",
+    "hintLevel1": "Fokus kognitif menulis ide berbeda dengan fokus mengoreksi detail ejaan.",
+    "hintLevel2": "Penyuntingan memeriksa logika argumen, kalimat efektif, EYD V, dan konsistensi rujukan.",
+    "explanation": "Memisahkan drafting dan editing menghasilkan gagasan yang mengalir sekaligus naskah akhir yang bersih secara bahasa dan sitasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Menulis Karya Ilmiah",
+    "prompt": "Tindakan manakah yang termasuk pelanggaran etika 'fabrikasi data' dalam menulis karya ilmiah?",
+    "options": [
+      "Melaporkan keterbatasan jumlah sampel penelitian secara jujur.",
+      "Mencantumkan dua penelitian terdahulu yang mendukung argumen.",
+      "Mengarang angka hasil pengamatan lapangan yang sebenarnya tidak pernah diukur.",
+      "Meminta bimbingan guru untuk memperbaiki struktur kalimat bab metode."
+    ],
+    "correctAnswer": "Mengarang angka hasil pengamatan lapangan yang sebenarnya tidak pernah diukur.",
+    "hintLevel1": "Fabrikasi berarti menciptakan/mengada-ada data fiktif.",
+    "hintLevel2": "Kejujuran data adalah integritas tertinggi penelitian.",
+    "explanation": "Fabrikasi data (membuat data palsu tanpa pengukuran nyata) merupakan pelanggaran berat integritas ilmiah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Menulis Karya Ilmiah",
+    "prompt": "Penggunaan konjungsi antarkalimat seperti 'Oleh karena itu,', 'Sementara itu,', dan 'Sebaliknya,' dalam karya ilmiah bertujuan untuk...",
+    "options": [
+      "Mengganti seluruh istilah ilmiah dengan kata sambung santai.",
+      "Membangun keterkaitan logis (koherensi) sebab-akibat, waktu, atau pertentangan antarkalimat.",
+      "Menghindari pemakaian tanda koma di setiap awal paragraf.",
+      "Menambah jumlah kata agar halaman makalah menjadi lebih tebal."
+    ],
+    "correctAnswer": "Membangun keterkaitan logis (koherensi) sebab-akibat, waktu, atau pertentangan antarkalimat.",
+    "hintLevel1": "Kata sambung antarkalimat diikuti tanda koma dan mengarahkan alur logika.",
+    "hintLevel2": "'Oleh karena itu' = simpulan/akibat; 'Sebaliknya' = kontras.",
+    "explanation": "Konjungsi antarkalimat yang tepat menjembatani penalaran pembaca sehingga argumen mengalir runtut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Menulis Karya Ilmiah",
+    "prompt": "Pada penulisan daftar pustaka gaya APA, urutan penyusunan seluruh entri referensi yang benar adalah...",
+    "options": [
+      "Diurutkan secara alfabetis berdasarkan nama belakang penulis pertama (A sampai Z).",
+      "Diurutkan secara acak sesuai tanggal penulis membelinya di toko buku.",
+      "Diurutkan berdasarkan ketebalan halaman setiap buku rujukan.",
+      "Diurutkan mulai dari sumber yang tidak ada tahun terbitnya di paling atas."
+    ],
+    "correctAnswer": "Diurutkan secara alfabetis berdasarkan nama belakang penulis pertama (A sampai Z).",
+    "hintLevel1": "Bagaimana pembaca mencari referensi '(Sari, 2022)' secara cepat di daftar pustaka?",
+    "hintLevel2": "Urutan alfabetis nama belakang memudahkan pelacakan silang.",
+    "explanation": "Daftar pustaka gaya APA disusun alfabetis menurut nama belakang penulis pertama tanpa penomoran urut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "D. Menulis Karya Ilmiah",
+    "prompt": "Jika hasil penelitian konservasi ternyata menolak hipotesis awal peneliti, sikap terbaik saat menulis laporan adalah...",
+    "options": [
+      "Menghapus seluruh rumusan masalah agar tidak terlihat kontradiktif.",
+      "Mengubah angka tabel agar tampak sesuai dengan hipotesis awal.",
+      "Menyembunyikan bab hasil dan langsung menutup dengan kesimpulan palsu.",
+      "Melaporkan hasil apa adanya secara jujur dan membahas kemungkinan faktor penyebab perbedaan tersebut."
+    ],
+    "correctAnswer": "Melaporkan hasil apa adanya secara jujur dan membahas kemungkinan faktor penyebab perbedaan tersebut.",
+    "hintLevel1": "Dalam sains, temuan yang menolak hipotesis tetap bernilai tinggi.",
+    "hintLevel2": "Kejujuran ilmiah mendorong penelitian lanjutan yang lebih akurat.",
+    "explanation": "Hasil negatif atau berbeda dari dugaan tetap sahih dan justru memperkaya pemahaman ilmiah bila dianalisis jujur.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Menyajikan Karya Ilmiah",
+    "prompt": "Prinsip utama dalam merancang salindia (slide) presentasi karya ilmiah yang efektif adalah...",
+    "options": [
+      "Menyalin seluruh isi makalah ke setiap slide dengan ukuran huruf 10 pt.",
+      "Menampilkan poin kunci ringkas, grafik/visual data bersih, dan kontras terbaca tanpa menyalin seluruh paragraf makalah.",
+      "Menyembunyikan seluruh sumber data dan angka hasil penelitian.",
+      "Memasukkan animasi berputar pada setiap huruf agar audiens terhibur."
+    ],
+    "correctAnswer": "Menampilkan poin kunci ringkas, grafik/visual data bersih, dan kontras terbaca tanpa menyalin seluruh paragraf makalah.",
+    "hintLevel1": "Slide adalah alat bantu visual, bukan naskah bacaan penuh.",
+    "hintLevel2": "Penjelasan rinci disampaikan secara lisan oleh penyaji.",
+    "explanation": "Slide ringkas dan visual memudahkan audiens menangkap pesan inti sambil tetap menyimak penjelasan penyaji.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Menyajikan Karya Ilmiah",
+    "prompt": "Visualisasi data paling tepat untuk menampilkan perbandingan volume sampah plastik sebelum dan sesudah program bank sampah selama enam bulan adalah...",
+    "options": [
+      "Paragraf naratif panjang tanpa mencantumkan angka dan bulan.",
+      "Gambar kartun hiasan tanpa skala pengukuran apa pun.",
+      "Diagram lingkaran tunggal tanpa keterangan waktu.",
+      "Grafik garis atau diagram batang berkala yang dilengkapi label sumbu, satuan, dan sumber data."
+    ],
+    "correctAnswer": "Grafik garis atau diagram batang berkala yang dilengkapi label sumbu, satuan, dan sumber data.",
+    "hintLevel1": "Bagaimana audiens melihat tren perubahan antarbulan dalam sekejap?",
+    "hintLevel2": "Grafik tren wajib punya sumbu jelas, satuan (kg), dan periode waktu.",
+    "explanation": "Grafik garis atau batang menampilkan tren perubahan waktu secara jernih dan terukur dibanding teks panjang atau pie chart tunggal.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Menyajikan Karya Ilmiah",
+    "prompt": "Struktur alur penyajian lisan karya ilmiah selama 10 menit yang paling proporsional adalah...",
+    "options": [
+      "Pembukaan & latar singkat (1-2 mnt), metode (2 mnt), hasil & pembahasan utama (4 mnt), simpulan & saran (1-2 mnt).",
+      "Membuka presentasi langsung dengan penutupan tanpa menyebut topik.",
+      "Menyajikan daftar pustaka satu per satu dari awal sampai menit terakhir.",
+      "Membacakan kata pengantar dan ucapan terima kasih selama 8 menit penuh."
+    ],
+    "correctAnswer": "Pembukaan & latar singkat (1-2 mnt), metode (2 mnt), hasil & pembahasan utama (4 mnt), simpulan & saran (1-2 mnt).",
+    "hintLevel1": "Porsi waktu terbesar seharusnya diberikan pada temuan dan analisis utama.",
+    "hintLevel2": "Pembuka ringkas menjaga audiens tetap fokus sampai simpulan.",
+    "explanation": "Pembagian waktu proporsional menonjolkan inti kontribusi ilmiah (hasil dan pembahasan) serta tetap menepati batas waktu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Menyajikan Karya Ilmiah",
+    "prompt": "Saat menghadapi pertanyaan kritis penguji yang belum dapat dijawab pasti karena berada di luar cakupan data penelitian, respons paling profesional adalah...",
+    "options": [
+      "Menyalahkan penguji karena bertanya terlalu sulit.",
+      "Mengarang angka statistik dadakan agar terlihat menguasai semua hal.",
+      "Mengakui keterbatasan cakupan penelitian secara jujur dan menawarkan gagasan bahwa pertanyaan tersebut layak diteliti pada studi lanjutan.",
+      "Langsung mematikan proyektor dan mengakhiri diskusi."
+    ],
+    "correctAnswer": "Mengakui keterbatasan cakupan penelitian secara jujur dan menawarkan gagasan bahwa pertanyaan tersebut layak diteliti pada studi lanjutan.",
+    "hintLevel1": "Kejujuran akademik jauh lebih dihormati daripada jawaban spekulatif.",
+    "hintLevel2": "Batasi jawaban pada apa yang didukung bukti risetmu.",
+    "explanation": "Mengakui batas penelitian secara terbuka mencerminkan integritas dan kedewasaan sikap ilmiah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Menyajikan Karya Ilmiah",
+    "prompt": "Bahasa tubuh dan cara bicara presenter ilmiah yang membangun kredibilitas di hadapan audiens adalah...",
+    "options": [
+      "Menyelipkan terlalu banyak kata pengisi seperti 'eee', 'anu', dan 'gitu'.",
+      "Membaca layar proyektor sambil membelakangi audiens sepanjang waktu.",
+      "Kontak mata merata, postur tegap terbuka, intonasi jelas, serta tempo bicara terukur.",
+      "Berbicara secepat mungkin tanpa jeda agar segera turun panggung."
+    ],
+    "correctAnswer": "Kontak mata merata, postur tegap terbuka, intonasi jelas, serta tempo bicara terukur.",
+    "hintLevel1": "Komunikasi nonverbal memengaruhi kepercayaan audiens terhadap datamu.",
+    "hintLevel2": "Jeda pendek memberi waktu audiens mencerna angka penting.",
+    "explanation": "Penguasaan panggung, artikulasi tegas, dan kontak mata menunjukkan kesiapan serta meningkatkan kejelasan pesan ilmiah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Menyajikan Karya Ilmiah",
+    "prompt": "Ketika menyajikan sebuah grafik hasil penelitian konservasi kepada audiens, langkah penjelasan yang tepat adalah...",
+    "options": [
+      "Menjelaskan terlebih dahulu arti sumbu/satuan, menyoroti pola utama atau anomali, lalu menyampaikan implikasinya.",
+      "Menunjuk layar sebentar dan berkata 'seperti yang terlihat sendiri' tanpa penjelasan.",
+      "Melewati slide grafik begitu saja karena dianggap terlalu teknis.",
+      "Membaca satu per satu dua puluh angka desimal secara monoton tanpa simpulan."
+    ],
+    "correctAnswer": "Menjelaskan terlebih dahulu arti sumbu/satuan, menyoroti pola utama atau anomali, lalu menyampaikan implikasinya.",
+    "hintLevel1": "Bantu audiens membaca grafik secara terpandu dalam 20 detik.",
+    "hintLevel2": "Orientasi sumbu -> temuan pokok -> arti temuan.",
+    "explanation": "Penjelasan grafik yang terpandu memastikan seluruh audiens memahami bukti visual secara akurat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Menyajikan Karya Ilmiah",
+    "prompt": "Mengapa presenter tetap perlu mencantumkan keterangan sumber kecil di bagian bawah grafik atau foto pada slide presentasi?",
+    "options": [
+      "Agar slide terlihat penuh di bagian bawah.",
+      "Supaya audiens tidak fokus melihat grafik utama.",
+      "Untuk menggantikan seluruh isi daftar pustaka pada makalah.",
+      "Menjaga etika sitasi, menghormati pemilik data/gambar, dan menunjukkan transparansi rujukan."
+    ],
+    "correctAnswer": "Menjaga etika sitasi, menghormati pemilik data/gambar, dan menunjukkan transparansi rujukan.",
+    "hintLevel1": "Etika kutipan berlaku pada tulisan maupun presentasi visual.",
+    "hintLevel2": "Data hasil olahan sendiri bisa diberi label 'Sumber: Data primer peneliti (tahun)'.",
+    "explanation": "Atribusi pada slide menegaskan kejujuran sumber serta memudahkan verifikasi data oleh penguji atau audiens.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Menyajikan Karya Ilmiah",
+    "prompt": "Manfaat utama melakukan simulasi presentasi dengan pencatat waktu sebelum seminar karya ilmiah adalah...",
+    "options": [
+      "Menghapus kebutuhan membuat slide penutup simpulan.",
+      "Memastikan tidak ada satu pun pertanyaan kritis dari audiens.",
+      "Menghafalkan setiap koma dalam makalah sehingga tidak boleh bergerak.",
+      "Menyesuaikan kepadatan materi agar pas dengan durasi, merapikan transisi antarpenyaji, dan mengurangi gugup."
+    ],
+    "correctAnswer": "Menyesuaikan kepadatan materi agar pas dengan durasi, merapikan transisi antarpenyaji, dan mengurangi gugup.",
+    "hintLevel1": "Presentasi yang melebihi batas waktu sering memotong bagian terpenting.",
+    "hintLevel2": "Latihan berbatas waktu menumbuhkan ketenangan.",
+    "explanation": "Simulasi berwaktu melatih kontrol durasi, koordinasi tim, dan kelancaran penyampaian saat sesi resmi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Menyajikan Karya Ilmiah",
+    "prompt": "Apabila presentasi dilakukan secara berkelompok, pembagian peran paling profesional adalah...",
+    "options": [
+      "Hanya satu orang yang berbicara penuh sementara anggota lain bermain ponsel di belakang.",
+      "Masing-masing anggota hanya membaca bagiannya tanpa tahu topik keseluruhan.",
+      "Setiap anggota memahami keseluruhan isi penelitian dan menyajikan bagiannya dengan transisi mulus.",
+      "Memotong pembicaraan rekan di tengah kalimat di depan penguji."
+    ],
+    "correctAnswer": "Setiap anggota memahami keseluruhan isi penelitian dan menyajikan bagiannya dengan transisi mulus.",
+    "hintLevel1": "Penguji dapat menanyakan bagian mana pun kepada siapa saja.",
+    "hintLevel2": "Kekompakan mencerminkan kerja kolaboratif yang sesungguhnya.",
+    "explanation": "Penguasaan menyeluruh dan transisi rapi memperlihatkan kualitas kolaborasi tim peneliti.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "E. Menyajikan Karya Ilmiah",
+    "prompt": "Hal terbaik yang dicantumkan pada kalimat penutup presentasi karya ilmiah konservasi adalah...",
+    "options": [
+      "Perintah keras agar audiens langsung menyetujui semua saran tanpa diskusi.",
+      "Inti pesan utama, satu ajakan tindak lanjut berbasis bukti, dan apresiasi kepada audiens.",
+      "Permintaan maaf panjang karena presenter merasa makalahnya kurang bagus.",
+      "Penjelasan baru mengenai topik lain yang tidak pernah diteliti."
+    ],
+    "correctAnswer": "Inti pesan utama, satu ajakan tindak lanjut berbasis bukti, dan apresiasi kepada audiens.",
+    "hintLevel1": "Kesan terakhir (takeaway) adalah kalimat yang paling diingat audiens.",
+    "hintLevel2": "Tutup dengan percaya diri, santun, dan terfokus pada temuan.",
+    "explanation": "Penutup yang ringkas, kuat, dan sopan menegaskan nilai kontribusi penelitian sebelum sesi tanya jawab dimulai.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+]

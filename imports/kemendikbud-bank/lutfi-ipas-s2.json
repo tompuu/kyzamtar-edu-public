@@ -1,0 +1,2162 @@
+[
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Cerita Masa Lalu Daerahku",
+    "prompt": "Lutfi berkunjung ke museum daerah dan menemukan sebuah batu bertulis kuno peninggalan kerajaan yang menjelaskan aturan pembangunan bendungan pada masa lampau. Benda tersebut termasuk sumber sejarah berupa ....",
+    "options": [
+      "prasasti",
+      "cerita rakyat",
+      "wawancara lisan",
+      "dongeng pengantar tidur"
+    ],
+    "correctAnswer": "prasasti",
+    "hintLevel1": "Perhatikan benda peninggalan masa lalu yang berupa batu bertulis.",
+    "hintLevel2": "Kerajaan kuno di Nusantara sering memahat maklumat penting pada batu atau lempeng logam yang disebut piagam batu.",
+    "explanation": "Prasasti adalah peninggalan sejarah berupa tulisan yang dipahat pada batu, logam, atau tanah liat untuk mencatat peristiwa penting pada masa lalu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Cerita Masa Lalu Daerahku",
+    "prompt": "Untuk mengetahui bagaimana suasana pasar tradisional di kotanya lima puluh tahun lalu, cara pengumpulan sumber sejarah lisan yang paling tepat adalah ....",
+    "options": [
+      "membaca komik fiksi petualangan di perpustakaan",
+      "mewawancarai kakek, nenek, atau sesepuh yang pernah mengalaminya langsung",
+      "membuat gambar pasar masa depan di buku tulis",
+      "menebak suasana pasar berdasarkan harga jajanan sekarang"
+    ],
+    "correctAnswer": "mewawancarai kakek, nenek, atau sesepuh yang pernah mengalaminya langsung",
+    "hintLevel1": "Sumber sejarah lisan diperoleh dari penuturan langsung orang yang tahu atau mengalami peristiwa.",
+    "hintLevel2": "Bertanya langsung kepada saksi mata atau tokoh sepuh daerah akan menghasilkan keterangan lisan yang autentik.",
+    "explanation": "Sumber sejarah lisan dikumpulkan melalui wawancara dengan pelaku atau saksi sejarah, seperti orang tua dan sesepuh daerah, mengenai peristiwa yang pernah mereka alami.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Cerita Masa Lalu Daerahku",
+    "prompt": "Pasangan yang tepat antara jenis sumber sejarah dan contohnya adalah ....",
+    "options": [
+      "sumber lisan: candi dan benteng peninggalan",
+      "sumber benda: surat kabar lama dan buku catatan harian",
+      "sumber tertulis: naskah kuno, arsip surat, dan catatan perjalanan",
+      "sumber tertulis: keris pusaka dan alat tenun kayu"
+    ],
+    "correctAnswer": "sumber tertulis: naskah kuno, arsip surat, dan catatan perjalanan",
+    "hintLevel1": "Cocokkan wujud sumber sejarah dengan pengelompokannya: benda, tertulis, atau lisan.",
+    "hintLevel2": "Naskah, arsip, dan dokumen berisi aksara serta kalimat termasuk ke dalam sumber tertulis.",
+    "explanation": "Sumber sejarah tertulis berbentuk dokumen atau teks seperti naskah kuno, surat, arsip pemerintahan, koran lama, dan catatan perjalanan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Cerita Masa Lalu Daerahku",
+    "prompt": "Nama Kota Salatiga, Surabaya, dan Banyuwangi masing-masing memiliki kisah asal-usul tersendiri dari masa lampau. Mempelajari asal-usul penamaan suatu daerah membantu kita memahami ....",
+    "options": [
+      "cara membuat peta digital di komputer",
+      "ramalan cuaca harian di daerah tersebut",
+      "jumlah penduduk daerah pada masa depan",
+      "ciri khas alam, budaya, atau peristiwa penting yang pernah terjadi di daerah itu"
+    ],
+    "correctAnswer": "ciri khas alam, budaya, atau peristiwa penting yang pernah terjadi di daerah itu",
+    "hintLevel1": "Banyak nama tempat di Indonesia diambil dari nama tumbuhan, hewan, kondisi air, atau peristiwa sejarah.",
+    "hintLevel2": "Misalnya kata 'Banyu' berarti air dan 'Wangi' berarti harum, yang berkaitan dengan legenda setempat.",
+    "explanation": "Asal-usul nama daerah (toponimi) sering menyimpan petunjuk sejarah, legenda, tokoh penting, maupun ciri geografis lingkungan pada masa lalu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Cerita Masa Lalu Daerahku",
+    "prompt": "Perhatikan daftar peristiwa berikut:\n1) 1945: Proklamasi Kemerdekaan Indonesia\n2) 1908: Berdirinya Budi Utomo\n3) 1928: Ikrar Sumpah Pemuda\n\nJika peristiwa tersebut disusun secara kronologis dalam lini masa dari yang paling awal terjadi, urutannya adalah ....",
+    "options": [
+      "2) - 3) - 1)",
+      "1) - 2) - 3)",
+      "2) - 1) - 3)",
+      "3) - 2) - 1)"
+    ],
+    "correctAnswer": "2) - 3) - 1)",
+    "hintLevel1": "Kronologis berarti berurutan sesuai waktu kejadian dari tahun terkecil ke tahun terbesar.",
+    "hintLevel2": "Bandingkan tahun 1908, 1928, dan 1945 dari yang paling lama menuju yang paling baru.",
+    "explanation": "Urutan kronologis disusun dari waktu paling awal ke paling akhir: berdirinya Budi Utomo (1908), Sumpah Pemuda (1928), lalu Proklamasi Kemerdekaan (1945).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Cerita Masa Lalu Daerahku",
+    "prompt": "Dalam penelitian sejarah daerah, informasi dari cerita turun-temurun sebaiknya diperkuat dengan bukti lain seperti arsip atau benda peninggalan agar ....",
+    "options": [
+      "ceritanya menjadi jauh lebih panjang untuk dihafalkan",
+      "kebenaran peristiwa sejarah lebih dapat dipercaya dan akurat",
+      "benda bersejarah boleh dibawa pulang ke rumah masing-masing",
+      "tokoh sejarah dapat diubah sesuai keinginan penulis"
+    ],
+    "correctAnswer": "kebenaran peristiwa sejarah lebih dapat dipercaya dan akurat",
+    "hintLevel1": "Cerita lisan terkadang berubah sedikit saat diceritakan berulang kali dari satu generasi ke generasi berikutnya.",
+    "hintLevel2": "Membandingkan cerita lisan dengan bukti tertulis atau benda membantu memastikan fakta yang sebenarnya terjadi.",
+    "explanation": "Sejarah harus disusun berdasarkan fakta yang dapat dibuktikan. Memadukan beberapa sumber sejarah membuat informasi lebih akurat dan dapat dipercaya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Cerita Masa Lalu Daerahku",
+    "prompt": "Dulu masyarakat di tepi sungai menggunakan perahu kayu untuk pergi ke pasar dan bertukar barang secara langsung. Kini banyak jembatan beton dan pembayaran digital tersedia. Hal tersebut menunjukkan bahwa dalam sejarah daerah terjadi ....",
+    "options": [
+      "penghapusan seluruh budaya masyarakat lokal",
+      "kemunduran dalam cara masyarakat saling membantu",
+      "perubahan kehidupan manusia dari masa ke masa",
+      "kesamaan alat transportasi di setiap zaman"
+    ],
+    "correctAnswer": "perubahan kehidupan manusia dari masa ke masa",
+    "hintLevel1": "Bandingkan alat transportasi dan cara transaksi pada masa dahulu dengan masa sekarang.",
+    "hintLevel2": "Perkembangan ilmu pengetahuan dan kebutuhan membuat cara hidup masyarakat terus berkembang.",
+    "explanation": "Salah satu konsep penting sejarah adalah perubahan. Cara hidup, alat transportasi, dan teknologi masyarakat berkembang mengikuti waktu dan kebutuhan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Cerita Masa Lalu Daerahku",
+    "prompt": "Kerajaan Sriwijaya yang berpusat di Sumatra pada masa lampau terkenal sebagai kerajaan maritim besar karena ....",
+    "options": [
+      "menutup semua pelabuhan bagi pedagang dari luar daerah",
+      "terletak di puncak gunung yang sangat tinggi dan terpencil",
+      "tidak memiliki jalur sungai maupun laut di wilayahnya",
+      "menguasai jalur perdagangan laut dan memiliki armada pelayaran yang kuat"
+    ],
+    "correctAnswer": "menguasai jalur perdagangan laut dan memiliki armada pelayaran yang kuat",
+    "hintLevel1": "Ingat arti istilah 'maritim' dalam sejarah dan geografi Indonesia.",
+    "hintLevel2": "Maritim berkaitan erat dengan laut, pelayaran, pelabuhan, dan perdagangan antarpulau maupun antarbangsa.",
+    "explanation": "Sriwijaya dikenal sebagai kerajaan maritim yang makmur karena letaknya strategis di jalur pelayaran Selat Malaka serta didukung armada laut yang kuat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Cerita Masa Lalu Daerahku",
+    "prompt": "Seorang siswa kelas 5 ingin menelusuri kisah berdirinya sekolah dasarnya yang sudah berdiri sejak tahun 1965. Urutan sumber yang paling relevan untuk ia cari adalah ....",
+    "options": [
+      "buku induk/arsip sekolah, foto lama, dan wawancara guru atau alumni angkatan awal",
+      "jadwal piket kelas minggu ini dan daftar jajanan kantin",
+      "majalah sepak bola terbaru dan iklan televisi nasional",
+      "buku dongeng hewan dan peta benua Afrika"
+    ],
+    "correctAnswer": "buku induk/arsip sekolah, foto lama, dan wawancara guru atau alumni angkatan awal",
+    "hintLevel1": "Pilih bukti yang langsung berkaitan dengan riwayat sekolah sejak awal berdiri.",
+    "hintLevel2": "Arsip tertulis, dokumentasi foto, serta kesaksian alumni adalah kombinasi sumber sejarah yang kuat.",
+    "explanation": "Arsip sekolah, foto dokumentasi lama, dan kesaksian alumni atau guru sepuh merupakan sumber tertulis, benda/visual, dan lisan yang relevan untuk menyusun sejarah sekolah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Cerita Masa Lalu Daerahku",
+    "prompt": "Manfaat utama adanya museum daerah bagi generasi muda saat ini adalah ....",
+    "options": [
+      "menjadi tempat bermain sepak bola saat hujan turun",
+      "menyimpan, merawat, dan memperkenalkan bukti sejarah daerah kepada masyarakat",
+      "menjual seluruh barang kuno daerah ke kolektor luar negeri",
+      "menggantikan fungsi pasar modern sebagai pusat belanja"
+    ],
+    "correctAnswer": "menyimpan, merawat, dan memperkenalkan bukti sejarah daerah kepada masyarakat",
+    "hintLevel1": "Museum memajang benda-benda peninggalan masa lalu lengkap dengan papan informasinya.",
+    "hintLevel2": "Dengan melihat koleksi museum, pengunjung dapat belajar tentang perjalanan daerah secara langsung.",
+    "explanation": "Museum berfungsi melestarikan benda peninggalan bersejarah serta menjadi sarana edukasi agar masyarakat, terutama pelajar, mengenal cerita masa lalu daerahnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Warisan Budaya, Kekayaan Daerahku",
+    "prompt": "Di bawah ini yang termasuk contoh warisan budaya benda adalah ....",
+    "options": [
+      "lagu daerah dan cerita rakyat",
+      "tarian tradisional dan bahasa daerah",
+      "candi, rumah adat, dan keris tradisional",
+      "upacara adat dan tata krama bertamu"
+    ],
+    "correctAnswer": "candi, rumah adat, dan keris tradisional",
+    "hintLevel1": "Warisan budaya benda (tangible) berwujud fisik sehingga dapat dilihat dan diraba.",
+    "hintLevel2": "Bandingkan tarian atau lagu yang tidak bisa dipegang dengan bangunan atau benda kerajinan.",
+    "explanation": "Warisan budaya benda adalah peninggalan budaya berwujud fisik yang bisa dilihat dan diraba, seperti candi, rumah adat, kain tenun, dan senjata tradisional.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Warisan Budaya, Kekayaan Daerahku",
+    "prompt": "Tari Saman dari Aceh, sistem pengairan Subak di Bali, dan tradisi lisan pantun merupakan contoh warisan budaya tak benda karena ....",
+    "options": [
+      "hanya boleh disimpan di lemari kaca museum",
+      "terbuat dari batu dan logam yang sangat berat",
+      "selalu hilang jika tidak dijual ke wisatawan",
+      "berupa keterampilan, tradisi, dan ekspresi yang tidak berwujud fisik benda"
+    ],
+    "correctAnswer": "berupa keterampilan, tradisi, dan ekspresi yang tidak berwujud fisik benda",
+    "hintLevel1": "Apakah tarian, nyanyian, atau kebiasaan adat memiliki bentuk fisik seperti meja atau batu?",
+    "hintLevel2": "Warisan tak benda diwariskan melalui praktik, pertunjukan, cerita, dan pengetahuan turun-temurun.",
+    "explanation": "Warisan budaya tak benda mencakup praktik, pengetahuan, keterampilan, seni pertunjukan, bahasa, dan tradisi yang hidup di masyarakat tanpa berwujud satu benda fisik tunggal.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Warisan Budaya, Kekayaan Daerahku",
+    "prompt": "Rumah adat Honai di pegunungan Papua berbentuk bulat kecil dengan atap jerami tebal dan pintu rendah. Bentuk arsitektur tersebut merupakan hasil adaptasi budaya terhadap ....",
+    "options": [
+      "suhu udara pegunungan yang sangat dingin sehingga panas tetap terjaga di dalam rumah",
+      "banjir rob air laut yang terjadi setiap pagi hari",
+      "iklim gurun pasir yang panas menyengat sepanjang tahun",
+      "kebiasaan menyimpan kapal layar berukuran besar di dalam rumah"
+    ],
+    "correctAnswer": "suhu udara pegunungan yang sangat dingin sehingga panas tetap terjaga di dalam rumah",
+    "hintLevel1": "Pikirkan keadaan udara di daerah dataran tinggi atau pegunungan tengah Papua.",
+    "hintLevel2": "Dinding tertutup rapat dan atap tebal membantu menahan udara dingin dari luar agar ruangan tetap hangat.",
+    "explanation": "Rumah Honai dirancang bulat, berpintu kecil, dan beratap jerami tebal untuk memerangkap udara hangat agar penghuninya terlindung dari dinginnya suhu pegunungan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Warisan Budaya, Kekayaan Daerahku",
+    "prompt": "Alat musik tradisional dari Jawa Barat yang terbuat dari bambu dan dimainkan dengan cara digoyangkan sehingga diakui UNESCO sebagai warisan budaya dunia adalah ....",
+    "options": [
+      "kolintang",
+      "angklung",
+      "sasando",
+      "tifa"
+    ],
+    "correctAnswer": "angklung",
+    "hintLevel1": "Alat musik ini sering dimainkan bersama-sama oleh satu kelompok, setiap orang memegang satu atau dua nada.",
+    "hintLevel2": "Bentuknya berupa tabung-tabung bambu yang digantung dalam rangka bambu dan berbunyi saat digetarkan.",
+    "explanation": "Angklung adalah alat musik bambu khas Jawa Barat yang menghasilkan nada saat digoyangkan dan telah diakui UNESCO sebagai Warisan Budaya Takbenda Dunia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Warisan Budaya, Kekayaan Daerahku",
+    "prompt": "Akulturasi budaya terjadi ketika dua kebudayaan berbeda bertemu dan saling memengaruhi tanpa menghilangkan ciri khas budaya asli. Contoh nyata akulturasi di Indonesia adalah ....",
+    "options": [
+      "semua bangunan tua dirobohkan lalu diganti gedung kaca",
+      "penduduk berhenti memakai bahasa Indonesia di sekolah",
+      "Menara Masjid Kudus yang memadukan arsitektur candi bercorak Hindu-Buddha dengan fungsi masjid Islam",
+      "seseorang membeli pakaian olahraga impor dari toko daring"
+    ],
+    "correctAnswer": "Menara Masjid Kudus yang memadukan arsitektur candi bercorak Hindu-Buddha dengan fungsi masjid Islam",
+    "hintLevel1": "Cari contoh yang menggabungkan dua unsur budaya berbeda secara harmonis dalam satu karya.",
+    "hintLevel2": "Perhatikan bentuk menara masjid di Jawa Tengah yang menyerupai bangunan bata merah zaman Majapahit.",
+    "explanation": "Menara Masjid Kudus adalah bukti akulturasi karena bentuk arsitekturnya menyerupai candi Hindu-Buddha, tetapi digunakan sebagai menara tempat ibadah umat Islam.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Warisan Budaya, Kekayaan Daerahku",
+    "prompt": "Sebagai pelajar kelas 5 SD, tindakan sederhana yang dapat dilakukan untuk melestarikan warisan budaya daerah adalah ....",
+    "options": [
+      "mengejek teman yang berbicara menggunakan logat daerahnya",
+      "merasa malu ketika diminta memakai batik atau kain tradisional",
+      "menghapus semua lagu daerah dari daftar putar musik",
+      "ikut mempelajari tari atau lagu daerah dan bangga mengenakan pakaian tradisional"
+    ],
+    "correctAnswer": "ikut mempelajari tari atau lagu daerah dan bangga mengenakan pakaian tradisional",
+    "hintLevel1": "Budaya akan tetap lestari jika dikenal, dipelajari, dan dipraktikkan oleh generasi muda.",
+    "hintLevel2": "Pilih perilaku yang menunjukkan rasa bangga serta kemauan ikut menjaga tradisi lokal.",
+    "explanation": "Pelestarian budaya dapat dimulai dari hal sederhana seperti mempelajari kesenian daerah, menggunakan bahasa daerah secara santun, dan bangga memakai produk budaya lokal.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Warisan Budaya, Kekayaan Daerahku",
+    "prompt": "Perhatikan daftar berikut:\n1) Wayang kulit\n2) Kapal Pinisi\n3) Candi Borobudur\n4) Batik tulis\n\nWarisan budaya yang merupakan tradisi dan keterampilan pembuatan perahu layar tangguh dari Sulawesi Selatan ditunjukkan oleh nomor ....",
+    "options": [
+      "2)",
+      "1)",
+      "3)",
+      "4)"
+    ],
+    "correctAnswer": "2)",
+    "hintLevel1": "Masyarakat Bugis-Makassar sejak dahulu terkenal sebagai pelaut ulung Nusantara.",
+    "hintLevel2": "Perahu layar kayu legendaris dari Bulukumba tersebut diakui UNESCO karena keahlian pembuatannya.",
+    "explanation": "Kapal Pinisi adalah mahakarya perahu layar tradisional buatan masyarakat Sulawesi Selatan (khususnya Bugis-Makassar) yang mencerminkan kejayaan maritim Indonesia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Warisan Budaya, Kekayaan Daerahku",
+    "prompt": "Mengapa makanan tradisional daerah seperti rendang, papeda, dan gudeg dapat berbeda-beda bahan utamanya?",
+    "options": [
+      "karena setiap daerah dilarang menanam bahan pangan yang sama",
+      "karena dipengaruhi ketersediaan sumber daya alam dan kebiasaan setempat",
+      "karena bumbu masak tidak bisa dibawa ke daerah lain",
+      "karena resep masakan ditentukan berdasarkan ukuran rumah adat"
+    ],
+    "correctAnswer": "karena dipengaruhi ketersediaan sumber daya alam dan kebiasaan setempat",
+    "hintLevel1": "Misalnya sagu banyak tumbuh di rawa-rawa Papua dan Maluku, sedangkan kelapa dan rempah melimpah di Sumatra.",
+    "hintLevel2": "Lingkungan alam sekitar memengaruhi jenis bahan makanan utama yang diolah masyarakat.",
+    "explanation": "Keragaman kuliner tradisional tumbuh dari hasil alam yang tersedia di lingkungan sekitar serta kreativitas masyarakat setempat dalam mengolah bahan pangan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Warisan Budaya, Kekayaan Daerahku",
+    "prompt": "Saat berwisata ke kawasan Candi Prambanan, sikap yang TIDAK mencerminkan pelestarian warisan budaya benda adalah ....",
+    "options": [
+      "mengikuti jalur jalan yang telah disediakan pengelola",
+      "membuang sampah pada tempatnya di area taman candi",
+      "mencoret-coret atau memanjat batu candi untuk berfoto",
+      "mendengarkan penjelasan pemandu wisata dengan tertib"
+    ],
+    "correctAnswer": "mencoret-coret atau memanjat batu candi untuk berfoto",
+    "hintLevel1": "Soal menanyakan tindakan yang merusak dan tidak pantas dilakukan di situs bersejarah.",
+    "hintLevel2": "Batu candi sudah berusia ratusan tahun sehingga mudah retak, aus, atau rusak jika diinjak dan dicoret.",
+    "explanation": "Tindakan vandalisme seperti mencoret-coret atau memanjat batu candi dapat merusak struktur bangunan bersejarah dan mengurangi keasliannya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Warisan Budaya, Kekayaan Daerahku",
+    "prompt": "Noken merupakan tas tradisional Papua yang dirajut dari serat kulit kayu atau anggrek. Salah satu alasan UNESCO menetapkan Noken sebagai warisan budaya yang perlu dijaga segera adalah ....",
+    "options": [
+      "tas tersebut tidak pernah dipakai dalam kehidupan sehari-hari",
+      "terbuat dari bahan plastik sekali pakai yang murah",
+      "hanya boleh dibuat oleh wisatawan mancanegara",
+      "jumlah perajin tradisional yang menguasai cara merajutnya semakin berkurang"
+    ],
+    "correctAnswer": "jumlah perajin tradisional yang menguasai cara merajutnya semakin berkurang",
+    "hintLevel1": "Keterampilan tradisional bisa punah apabila generasi penerus tidak mempelajarinya.",
+    "hintLevel2": "Persaingan dengan tas pabrikan modern membuat makin sedikit anak muda belajar merajut Noken asli.",
+    "explanation": "Noken masuk daftar warisan budaya yang memerlukan perlindungan mendesak karena regenerasi perajin tradisional dan ketersediaan bahan alaminya mulai menurun.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Sejarah Akan Membuat Kita Maju!",
+    "prompt": "Pada masa dahulu, beberapa daerah sering mengalami banjir besar ketika hutan di hulu ditebangi tanpa reboisasi. Pelajaran sejarah tersebut dapat digunakan masyarakat hari ini untuk ....",
+    "options": [
+      "menebang lebih banyak pohon agar air semakin cepat turun",
+      "merencanakan pembangunan dengan tetap menjaga hutan dan daerah resapan air",
+      "mengabaikan peristiwa banjir karena sudah terjadi di masa lalu",
+      "pindah ke daerah lain tanpa pernah menanam pohon kembali"
+    ],
+    "correctAnswer": "merencanakan pembangunan dengan tetap menjaga hutan dan daerah resapan air",
+    "hintLevel1": "Sejarah membantu manusia mengambil keputusan lebih bijak agar kesalahan serupa tidak terulang.",
+    "hintLevel2": "Pilih tindakan pencegahan berdasarkan pengalaman buruk yang pernah terjadi sebelumnya.",
+    "explanation": "Salah satu manfaat sejarah adalah menjadi cermin kehidupan. Dengan belajar dari kesalahan masa lalu, masyarakat dapat membuat kebijakan pembangunan yang ramah lingkungan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Sejarah Akan Membuat Kita Maju!",
+    "prompt": "Kota Lama di Semarang dan kawasan Kota Tua di Jakarta direvitalisasi menjadi ruang publik yang bersih, aman, serta penuh kafe tematik dan galeri. Dampak positif pengelolaan warisan sejarah tersebut bagi daerah adalah ....",
+    "options": [
+      "menghapus nilai sejarah bangunan kuno secara keseluruhan",
+      "membuat warga sekitar kehilangan tempat tinggalnya",
+      "meningkatkan kunjungan wisata dan membuka peluang ekonomi kreatif bagi warga",
+      "mengurangi minat pelajar untuk belajar sejarah Indonesia"
+    ],
+    "correctAnswer": "meningkatkan kunjungan wisata dan membuka peluang ekonomi kreatif bagi warga",
+    "hintLevel1": "Revitalisasi menjaga bangunan lama tetap terawat sambil membuatnya bermanfaat untuk masa kini.",
+    "hintLevel2": "Banyak wisatawan yang datang akan menggerakkan usaha kuliner, suvenir, dan jasa pemandu wisata lokal.",
+    "explanation": "Pengelolaan kawasan bersejarah secara bijak sekaligus melestarikan warisan masa lalu dan mendorong pertumbuhan pariwisata serta ekonomi kreatif daerah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Sejarah Akan Membuat Kita Maju!",
+    "prompt": "Sebuah daerah memiliki tradisi membuat tenun ikat sejak ratusan tahun lalu. Agar tradisi ini tetap maju mengikuti perkembangan zaman, inovasi yang tepat dilakukan pengrajin adalah ....",
+    "options": [
+      "berhenti menenun dan mengganti semua motif dengan gambar luar negeri",
+      "menyimpan kain tenun di gudang agar tidak dilihat siapa pun",
+      "menjual alat tenun tua untuk membeli mesin fotokopi",
+      "membuat variasi produk modern seperti tas, dompet, atau sepatu bermotif tenun lokal dan memasarkannya secara daring"
+    ],
+    "correctAnswer": "membuat variasi produk modern seperti tas, dompet, atau sepatu bermotif tenun lokal dan memasarkannya secara daring",
+    "hintLevel1": "Inovasi menggabungkan nilai budaya asli dengan kebutuhan serta teknologi masa kini.",
+    "hintLevel2": "Produk tradisional akan lebih diminati generasi muda jika hadir dalam bentuk praktis dan promosi kreatif.",
+    "explanation": "Mengadaptasi motif tenun tradisional ke produk modern dan memanfaatkan pemasaran digital memperluas pasar tanpa menghilangkan jati diri budaya daerah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Sejarah Akan Membuat Kita Maju!",
+    "prompt": "Ketika membaca kisah perjuangan para pahlawan kemerdekaan yang berasal dari berbagai suku dan agama, sikap yang seharusnya tumbuh dalam diri kita adalah ....",
+    "options": [
+      "menghargai keberagaman dan menjaga persatuan bangsa",
+      "merasa hanya suku sendiri yang paling berjasa bagi Indonesia",
+      "menganggap perjuangan masa lalu tidak lagi penting diingat",
+      "menghindari kerja sama dengan teman yang berbeda daerah asal"
+    ],
+    "correctAnswer": "menghargai keberagaman dan menjaga persatuan bangsa",
+    "hintLevel1": "Kemerdekaan Indonesia diraih melalui kerja sama seluruh daerah tanpa memandang perbedaan.",
+    "hintLevel2": "Teladan persatuan para pahlawan patut diterapkan dalam pergaulan sehari-hari di sekolah.",
+    "explanation": "Sejarah perjuangan bangsa mengajarkan bahwa persatuan dalam keberagaman menjadi kunci kekuatan untuk memajukan Indonesia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Sejarah Akan Membuat Kita Maju!",
+    "prompt": "Pernyataan yang paling tepat menggambarkan hubungan antara sejarah masa lalu dan kemajuan masa depan adalah ....",
+    "options": [
+      "masa depan tidak perlu belajar apa pun dari pengalaman masa lalu",
+      "pengalaman masa lalu menjadi pijakan untuk berinovasi dan memperbaiki kehidupan di masa depan",
+      "sejarah hanya berguna untuk dihafalkan tanggal dan tahunnya saja",
+      "bangsa yang maju harus meniru negara lain dan melupakan tradisinya sendiri"
+    ],
+    "correctAnswer": "pengalaman masa lalu menjadi pijakan untuk berinovasi dan memperbaiki kehidupan di masa depan",
+    "hintLevel1": "Mengapa pepatah mengatakan jangan melupakan sejarah?",
+    "hintLevel2": "Dengan memahami asal-usul serta keberhasilan dan kegagalan terdahulu, kita lebih siap melangkah maju.",
+    "explanation": "Sejarah bukan sekadar kumpulan tanggal, melainkan sumber pelajaran, identitas, dan inspirasi bagi masyarakat untuk menciptakan masa depan yang lebih baik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Sejarah Akan Membuat Kita Maju!",
+    "prompt": "Kelompok pelajar membuat video pendek kreatif di media sosial tentang asal-usul jembatan bersejarah di kota mereka agar semakin banyak anak muda mengenalnya. Kegiatan tersebut menunjukkan bahwa ....",
+    "options": [
+      "sejarah hanya boleh diceritakan lewat buku tebal berdebu",
+      "media sosial selalu merusak pengetahuan sejarah lokal",
+      "teknologi masa kini dapat dimanfaatkan untuk mengenalkan dan melestarikan sejarah",
+      "jembatan bersejarah sebaiknya segera diganti dengan iklan digital"
+    ],
+    "correctAnswer": "teknologi masa kini dapat dimanfaatkan untuk mengenalkan dan melestarikan sejarah",
+    "hintLevel1": "Lihat bagaimana alat digital digunakan secara positif untuk tujuan edukasi budaya.",
+    "hintLevel2": "Konten video kreatif membuat kisah masa lalu terasa dekat dan menarik bagi pelajar.",
+    "explanation": "Pemanfaatan teknologi digital seperti video pendek dan media sosial memudahkan generasi muda mendokumentasikan serta menyebarkan kisah sejarah daerah secara luas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Sejarah Akan Membuat Kita Maju!",
+    "prompt": "Gotong royong memperbaiki jalan kampung dan membersihkan saluran air merupakan tradisi luhur masyarakat Indonesia sejak dahulu. Dampak jika tradisi ini terus dijaga di era modern adalah ....",
+    "options": [
+      "warga menjadi saling curiga dan enggan bertegur sapa",
+      "lingkungan tetap bersih sementara seluruh biaya dibebankan pada satu orang saja",
+      "pekerjaan berat terasa lebih lama selesai",
+      "pekerjaan menjadi lebih ringan, cepat selesai, dan mempererat kebersamaan warga"
+    ],
+    "correctAnswer": "pekerjaan menjadi lebih ringan, cepat selesai, dan mempererat kebersamaan warga",
+    "hintLevel1": "Ingat nilai utama yang terkandung dalam budaya gotong royong.",
+    "hintLevel2": "Saat banyak warga bekerja bersama dengan sukarela, beban kerja berkurang dan kerukunan meningkat.",
+    "explanation": "Gotong royong adalah kearifan lokal yang memperkuat solidaritas sosial dan mempercepat penyelesaian kebutuhan bersama di lingkungan masyarakat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Sejarah Akan Membuat Kita Maju!",
+    "prompt": "Di sebuah desa terdapat mata air kuno yang dijaga kelestarian pohon sekitarnya berdasarkan pesan leluhur. Nilai positif kearifan lokal tersebut bagi kemajuan desa modern adalah ....",
+    "options": [
+      "menjamin ketersediaan air bersih berkelanjutan dan melindungi ekosistem desa",
+      "menghambat pembangunan saluran pipa bagi warga sekitar",
+      "membuat lahan pertanian desa selalu kering sepanjang tahun",
+      "mendorong warga menebang seluruh pohon di sekitar mata air"
+    ],
+    "correctAnswer": "menjamin ketersediaan air bersih berkelanjutan dan melindungi ekosistem desa",
+    "hintLevel1": "Pohon di sekitar mata air berfungsi mengikat tanah dan menyimpan cadangan air hujan.",
+    "hintLevel2": "Tradisi leluhur menjaga alam sering selaras dengan prinsip kelestarian lingkungan masa kini.",
+    "explanation": "Banyak kearifan lokal berisi ajaran menjaga keseimbangan alam sehingga tetap sangat relevan untuk menjamin ketersediaan air bersih di masa modern.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Sejarah Akan Membuat Kita Maju!",
+    "prompt": "Lutfi melihat sebuah monumen perjuangan di alun-alun kota tampak kusam dan dikelilingi sampah plastik. Langkah paling bijak yang dapat dilakukan siswa kelas 5 bersama teman sekolahnya adalah ....",
+    "options": [
+      "membiarkannya saja karena monumen tidak berhubungan dengan pelajar",
+      "ikut membuang bungkus makanan di dekat tangga monumen",
+      "mengajak kerja bakti membersihkan area monumen dan memasang imbauan menjaga kebersihan",
+      "mengecat ulang monumen sendiri tanpa izin pengelola kota"
+    ],
+    "correctAnswer": "mengajak kerja bakti membersihkan area monumen dan memasang imbauan menjaga kebersihan",
+    "hintLevel1": "Pilih tindakan nyata yang aman, sopan, dan sesuai kemampuan anak sekolah.",
+    "hintLevel2": "Membersihkan sampah dan mengkampanyekan kepedulian dapat dilakukan bersama guru atau warga sekitar.",
+    "explanation": "Generasi muda berperan aktif merawat peninggalan sejarah melalui aksi sederhana seperti menjaga kebersihan lingkungan sekitar monumen dan mengajak orang lain peduli.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Sejarah Akan Membuat Kita Maju!",
+    "prompt": "Mengenal tokoh pahlawan daerah yang berhasil memajukan pendidikan pada masa lalu dapat menumbuhkan karakter pelajar berupa ....",
+    "options": [
+      "rasa malas karena merasa zaman sekarang sudah canggih",
+      "semangat belajar, pantang menyerah, dan keinginan berkontribusi bagi daerah",
+      "kebiasaan menyalahkan orang lain ketika menghadapi kesulitan",
+      "keengganan untuk membantu teman yang membutuhkan"
+    ],
+    "correctAnswer": "semangat belajar, pantang menyerah, dan keinginan berkontribusi bagi daerah",
+    "hintLevel1": "Kisah perjuangan tokoh hebat biasanya penuh rintangan yang dihadapi dengan tekun.",
+    "hintLevel2": "Meneladani tokoh pendidikan mendorong siswa untuk giat belajar dan berguna bagi masyarakat.",
+    "explanation": "Keteladanan tokoh sejarah daerah menginspirasi pelajar untuk memiliki semangat juang, disiplin belajar, dan kepedulian terhadap kemajuan lingkungannya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Bersiap Menghadapi Masa Puber",
+    "prompt": "Tahapan perkembangan manusia ketika tubuh mengalami peralihan dari masa anak-anak menuju remaja atau dewasa serta organ reproduksi mulai matang disebut ....",
+    "options": [
+      "masa balita",
+      "masa lanjut usia",
+      "masa bayi",
+      "masa pubertas"
+    ],
+    "correctAnswer": "masa pubertas",
+    "hintLevel1": "Tahap ini biasanya mulai dialami anak pada kisaran usia 9 hingga 15 tahun.",
+    "hintLevel2": "Perubahan fisik, suara, serta emosi mulai tampak lebih cepat pada masa peralihan ini.",
+    "explanation": "Pubertas adalah masa peralihan dari anak-anak menuju dewasa yang ditandai dengan pematangan organ reproduksi serta perubahan fisik dan emosional.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Bersiap Menghadapi Masa Puber",
+    "prompt": "Salah satu ciri perubahan fisik sekunder yang umumnya dialami anak laki-laki saat memasuki masa pubertas adalah ....",
+    "options": [
+      "suara menjadi lebih berat atau besar, tumbuh jakun, dan bahu membidang",
+      "pinggul melebar dan payudara mulai membesar",
+      "suara menjadi jauh lebih nyaring dan melengking",
+      "berhenti mengalami pertumbuhan tinggi badan secara tiba-tiba"
+    ],
+    "correctAnswer": "suara menjadi lebih berat atau besar, tumbuh jakun, dan bahu membidang",
+    "hintLevel1": "Bedakan perubahan yang tampak pada bentuk tubuh laki-laki dan perempuan saat remaja.",
+    "hintLevel2": "Pada anak laki-laki, perubahan hormon testosteron memengaruhi pita suara, bahu, serta tumbuhnya jakun.",
+    "explanation": "Ciri sekunder pubertas pada laki-laki meliputi dada dan bahu membidang, tumbuh jakun, suara membesar/berat, serta tumbuhnya kumis atau rambut halus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Bersiap Menghadapi Masa Puber",
+    "prompt": "Pada anak perempuan, salah satu ciri fisik sekunder yang menandai datangnya masa pubertas adalah ....",
+    "options": [
+      "tumbuhnya jakun yang menonjol di leher",
+      "pinggul mulai melebar dan payudara berkembang",
+      "tumbuhnya jenggot lebat di dagu",
+      "suara berubah menjadi sangat berat dan rendah"
+    ],
+    "correctAnswer": "pinggul mulai melebar dan payudara berkembang",
+    "hintLevel1": "Ingat ciri perubahan tubuh khusus yang dialami anak perempuan pada awal masa remaja.",
+    "hintLevel2": "Perubahan hormon estrogen memengaruhi perkembangan pinggul dan payudara perempuan.",
+    "explanation": "Ciri fisik sekunder pubertas pada perempuan antara lain pinggul melebar, payudara membesar, dan suara cenderung lebih halus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Bersiap Menghadapi Masa Puber",
+    "prompt": "Tanda perubahan fisik yang dapat dialami BAIK oleh anak laki-laki MAUPUN anak perempuan saat memasuki masa pubertas adalah ....",
+    "options": [
+      "terjadinya menstruasi setiap bulan",
+      "tumbuhnya jakun besar di bagian leher",
+      "kulit lebih berminyak sehingga mudah berjerawat dan tubuh bertambah tinggi dengan cepat",
+      "mengalami mimpi basah pada malam hari"
+    ],
+    "correctAnswer": "kulit lebih berminyak sehingga mudah berjerawat dan tubuh bertambah tinggi dengan cepat",
+    "hintLevel1": "Pilih perubahan umum yang tidak membedakan jenis kelamin.",
+    "hintLevel2": "Kelenjar keringat dan minyak aktif lebih kuat pada semua remaja sehingga memicu jerawat dan bau badan.",
+    "explanation": "Ciri pubertas yang dialami laki-laki maupun perempuan meliputi pertambahan tinggi badan pesat, keringat berlebih, kulit lebih berminyak, mudah berjerawat, dan tumbuhnya rambut di ketiak serta sekitar kemaluan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Bersiap Menghadapi Masa Puber",
+    "prompt": "Perubahan utama (primer) yang menandai matangnya organ reproduksi anak laki-laki dan anak perempuan pada masa pubertas berturut-turut adalah ....",
+    "options": [
+      "tumbuh kumis dan suara menjadi lebih halus",
+      "berkeringat banyak dan muncul jerawat di dahi",
+      "tumbuh tinggi badan dan pinggul melebar",
+      "mimpi basah dan menstruasi"
+    ],
+    "correctAnswer": "mimpi basah dan menstruasi",
+    "hintLevel1": "Ciri primer berkaitan langsung dengan mulai berfungsinya organ reproduksi di dalam tubuh.",
+    "hintLevel2": "Perhatikan urutan pertanyaannya: anak laki-laki terlebih dahulu, kemudian anak perempuan.",
+    "explanation": "Ciri primer pubertas pada laki-laki adalah mengalami mimpi basah (mulai diproduksinya sperma), sedangkan pada perempuan adalah mengalami menstruasi (mulai matangnya sel telur).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Bersiap Menghadapi Masa Puber",
+    "prompt": "Raka merasa cemas karena tinggi badannya belum secepat dua temannya yang sudah berusia sama-sama 11 tahun. Penjelasan yang tepat untuk menenangkan Raka adalah ....",
+    "options": [
+      "waktu dan kecepatan dimulainya masa pubertas setiap anak berbeda-beda sehingga hal tersebut wajar",
+      "ia pasti tidak akan pernah bertambah tinggi lagi",
+      "ia harus minum obat sembarangan agar segera tumbuh tinggi",
+      "semua anak di dunia wajib mengalami pubertas di tanggal ulang tahun yang sama"
+    ],
+    "correctAnswer": "waktu dan kecepatan dimulainya masa pubertas setiap anak berbeda-beda sehingga hal tersebut wajar",
+    "hintLevel1": "Apakah semua teman sekelasmu memiliki perubahan tubuh pada waktu yang persis bersamaan?",
+    "hintLevel2": "Faktor keturunan, gizi, istirahat, dan kesehatan membuat jadwal pubertas tiap individu unik.",
+    "explanation": "Setiap anak memiliki waktu mulai dan laju perubahan pubertas yang berbeda-beda. Perbedaan tersebut normal dan tidak perlu dibandingkan secara berlebihan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Bersiap Menghadapi Masa Puber",
+    "prompt": "Selain perubahan fisik, anak yang memasuki masa pubertas juga sering mengalami perubahan emosional dan sosial seperti ....",
+    "options": [
+      "kembali berbicara seperti bayi yang baru belajar mengucap kata",
+      "perasaan lebih sensitif atau mudah berubah serta mulai ingin lebih mandiri",
+      "kehilangan seluruh kemampuan memahami perasaan teman",
+      "sama sekali tidak membutuhkan bimbingan orang tua"
+    ],
+    "correctAnswer": "perasaan lebih sensitif atau mudah berubah serta mulai ingin lebih mandiri",
+    "hintLevel1": "Perubahan hormon tidak hanya memengaruhi tubuh luar, tetapi juga suasana hati.",
+    "hintLevel2": "Remaja awal biasanya lebih memperhatikan penampilan dan senang bertukar cerita dengan teman sebaya.",
+    "explanation": "Perubahan hormon pada masa pubertas membuat suasana hati lebih cepat berubah, keingintahuan meningkat, serta muncul keinginan lebih mandiri dan diakui teman sebaya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Bersiap Menghadapi Masa Puber",
+    "prompt": "Ketika merasa bingung atau khawatir menghadapi perubahan tubuh pada masa pubertas, tempat paling aman dan tepat untuk bertanya adalah ....",
+    "options": [
+      "orang asing di kolom komentar media sosial",
+      "tebakan acak bersama teman yang juga belum mengerti",
+      "orang tua, guru UKS, atau tenaga kesehatan yang tepercaya",
+      "iklan produk kesehatan yang belum jelas kebenarannya"
+    ],
+    "correctAnswer": "orang tua, guru UKS, atau tenaga kesehatan yang tepercaya",
+    "hintLevel1": "Pilih sumber informasi yang peduli terhadap kesehatanmu dan memiliki pengetahuan benar.",
+    "hintLevel2": "Orang dewasa tepercaya dan dokter dapat memberikan penjelasan yang ilmiah serta aman.",
+    "explanation": "Berdiskusi dengan orang tua, guru, atau tenaga kesehatan memastikan anak mendapatkan informasi pubertas yang akurat, aman, dan sesuai usianya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Bersiap Menghadapi Masa Puber",
+    "prompt": "Zat alami di dalam tubuh yang berperan memicu berbagai perubahan fisik dan emosional saat seseorang memasuki masa pubertas adalah ....",
+    "options": [
+      "oksigen",
+      "klorofil",
+      "vitamin C",
+      "hormon"
+    ],
+    "correctAnswer": "hormon",
+    "hintLevel1": "Zat kimia pengatur ini diproduksi oleh kelenjar di dalam tubuh manusia.",
+    "hintLevel2": "Klorofil ada pada tumbuhan, sedangkan zat pengatur pertumbuhan serta kematangan tubuh disebut ...",
+    "explanation": "Perubahan pubertas dipicu oleh meningkatnya produksi hormon reproduksi dan hormon pertumbuhan di dalam tubuh.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Bersiap Menghadapi Masa Puber",
+    "prompt": "Sikap yang paling baik ketika melihat teman sekelas suaranya mulai pecah atau wajahnya muncul jerawat saat pubertas adalah ....",
+    "options": [
+      "tetap menghormati dan tidak mengejek karena hal itu merupakan proses tumbuh kembang yang wajar",
+      "menertawakan suaranya setiap kali ia membaca di depan kelas",
+      "memberinya julukan buruk berdasarkan kondisi kulit wajahnya",
+      "menjauhinya karena menganggap jerawat sebagai penyakit menular berbahaya"
+    ],
+    "correctAnswer": "tetap menghormati dan tidak mengejek karena hal itu merupakan proses tumbuh kembang yang wajar",
+    "hintLevel1": "Bagaimana perasaanmu jika perubahan alami tubuhmu dijadikan bahan candaan?",
+    "hintLevel2": "Perubahan pubertas dialami semua orang sebagai bagian normal dari proses menuju dewasa.",
+    "explanation": "Saling menghargai dan tidak mengejek perubahan fisik teman membantu menciptakan lingkungan belajar yang nyaman selama masa pubertas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Sehat Tubuh dan Pikiranku",
+    "prompt": "Pada masa pubertas, kelenjar keringat dan minyak bekerja lebih aktif. Kebiasaan menjaga kebersihan tubuh yang paling tepat dilakukan setiap hari adalah ....",
+    "options": [
+      "mandi teratur dua kali sehari dengan sabun dan mengganti pakaian yang sudah berkeringat",
+      "menggunakan pakaian lembap berulang kali tanpa dicuci",
+      "menghindari mandi agar kulit tetap terasa kering",
+      "memencet jerawat dengan tangan yang kotor"
+    ],
+    "correctAnswer": "mandi teratur dua kali sehari dengan sabun dan mengganti pakaian yang sudah berkeringat",
+    "hintLevel1": "Keringat dan minyak berlebih yang menumpuk memudahkan bakteri berkembang dan menimbulkan bau badan.",
+    "hintLevel2": "Pilih kebiasaan bersih yang dilakukan secara rutin untuk tubuh dan pakaian.",
+    "explanation": "Mandi dua kali sehari memakai sabun, mencuci wajah dengan lembut, serta mengganti pakaian bersih membantu mencegah bau badan, biang keringat, dan masalah kulit.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Sehat Tubuh dan Pikiranku",
+    "prompt": "Pakaian dalam yang paling dianjurkan digunakan pada masa pubertas agar area pribadi tetap kering, nyaman, dan tidak mudah iritasi adalah pakaian berbahan ....",
+    "options": [
+      "plastik kedap udara",
+      "nilon tebal yang ketat",
+      "katun yang mudah menyerap keringat",
+      "wol kasar yang memerangkap panas"
+    ],
+    "correctAnswer": "katun yang mudah menyerap keringat",
+    "hintLevel1": "Pilih bahan kain yang lembut dan memungkinkan udara tetap mengalir.",
+    "hintLevel2": "Lingkungan yang terlalu lembap mudah memicu pertumbuhan jamur dan rasa gatal pada kulit.",
+    "explanation": "Bahan katun bersifat lembut, memiliki sirkulasi udara baik, dan mudah menyerap keringat sehingga menjaga kesehatan kulit dan area reproduksi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Sehat Tubuh dan Pikiranku",
+    "prompt": "Saat tubuh mengalami percepatan pertumbuhan pada masa pubertas, pola makan bergizi seimbang yang perlu diterapkan adalah ....",
+    "options": [
+      "hanya makan mi instan dan minuman manis setiap hari",
+      "mengonsumsi makanan beragam berisi karbohidrat, protein, sayur, buah, serta cukup air putih",
+      "menghindari sayuran dan buah agar berat badan cepat turun",
+      "melewatkan sarapan pagi setiap berangkat sekolah"
+    ],
+    "correctAnswer": "mengonsumsi makanan beragam berisi karbohidrat, protein, sayur, buah, serta cukup air putih",
+    "hintLevel1": "Tubuh yang tumbuh pesat memerlukan zat tenaga, zat pembangun, vitamin, mineral, dan cairan.",
+    "hintLevel2": "Prinsip Isi Piringku menyeimbangkan makanan pokok, lauk-pauk, sayur, buah, dan air putih.",
+    "explanation": "Gizi seimbang memasok energi, protein pembangun jaringan, serta vitamin dan mineral penting untuk mendukung pertumbuhan fisik dan daya tahan tubuh remaja.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Sehat Tubuh dan Pikiranku",
+    "prompt": "Rina merasa sangat kesal dan mudah marah karena nilai ulangannya turun dan tugas sekolah menumpuk. Cara mengelola emosi yang paling sehat adalah ....",
+    "options": [
+      "membentak adik dan membanting buku tulis di rumah",
+      "menghindari semua teman dan tidak mau belajar lagi selamanya",
+      "memendam masalah sambil begadang bermain gim hingga pagi",
+      "menarik napas dalam untuk menenangkan diri lalu bercerita kepada orang tua atau guru"
+    ],
+    "correctAnswer": "menarik napas dalam untuk menenangkan diri lalu bercerita kepada orang tua atau guru",
+    "hintLevel1": "Kesehatan pikiran juga penting dijaga seperti halnya kesehatan fisik.",
+    "hintLevel2": "Mengungkapkan perasaan dengan tenang kepada orang tepercaya membantu mengurangi stres.",
+    "explanation": "Teknik relaksasi seperti mengatur napas dan berbagi cerita dengan orang tepercaya merupakan cara sehat mengelola emosi tanpa merugikan diri sendiri maupun orang lain.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Sehat Tubuh dan Pikiranku",
+    "prompt": "Manfaat utama tidur cukup selama sekitar 8 hingga 10 jam setiap malam bagi pelajar kelas 5 SD yang sedang bertumbuh adalah ....",
+    "options": [
+      "membuat tubuh menjadi sangat lemas sepanjang hari",
+      "menghambat kemampuan mengingat pelajaran di kelas",
+      "membantu pemulihan energi, pertumbuhan tubuh, dan menjaga konsentrasi belajar",
+      "membuat siswa selalu datang terlambat ke sekolah"
+    ],
+    "correctAnswer": "membantu pemulihan energi, pertumbuhan tubuh, dan menjaga konsentrasi belajar",
+    "hintLevel1": "Hormon pertumbuhan aktif bekerja saat tubuh beristirahat lelap di malam hari.",
+    "hintLevel2": "Kurang tidur biasanya membuat kepala pusing, mudah marah, dan sulit fokus saat belajar.",
+    "explanation": "Istirahat yang cukup mendukung kerja hormon pertumbuhan, memulihkan kebugaran tubuh, menstabilkan emosi, dan meningkatkan daya ingat serta fokus belajar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Sehat Tubuh dan Pikiranku",
+    "prompt": "Jika sedang mengalami menstruasi, tindakan menjaga kebersihan diri yang tepat dilakukan anak perempuan adalah ....",
+    "options": [
+      "mengganti pembalut secara berkala setiap beberapa jam dan membungkus pembalut bekas dengan rapi sebelum dibuang ke tempat sampah",
+      "mengenakan satu pembalut saja sejak pagi sampai keesokan paginya",
+      "membuang pembalut bekas ke dalam lubang kloset",
+      "berhenti membersihkan diri dengan air bersih selama beberapa hari"
+    ],
+    "correctAnswer": "mengganti pembalut secara berkala setiap beberapa jam dan membungkus pembalut bekas dengan rapi sebelum dibuang ke tempat sampah",
+    "hintLevel1": "Pembalut yang terlalu lama dipakai menjadi lembap dan berisiko menimbulkan iritasi atau infeksi.",
+    "hintLevel2": "Pastikan juga pembalut bekas dibuang di tempat sampah agar tidak menyumbat saluran air.",
+    "explanation": "Mengganti pembalut secara rutin (sekitar 4 sampai 6 jam sekali atau saat penuh) serta membuangnya dengan rapi ke tempat sampah menjaga kebersihan dan mencegah infeksi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Sehat Tubuh dan Pikiranku",
+    "prompt": "Bermain gawai terlalu lama hingga larut malam tidak baik bagi kesehatan tubuh dan pikiran anak karena dapat menyebabkan ....",
+    "options": [
+      "otot tubuh menjadi sekuat atlet nasional",
+      "mata menjadi jauh lebih tajam dalam ruangan gelap",
+      "nafsu makan sayur meningkat pesat",
+      "gangguan tidur, mata cepat lelah, dan kurangnya aktivitas fisik"
+    ],
+    "correctAnswer": "gangguan tidur, mata cepat lelah, dan kurangnya aktivitas fisik",
+    "hintLevel1": "Cahaya layar gawai sebelum tidur dapat membuat otak sulit merasa mengantuk.",
+    "hintLevel2": "Duduk terlalu lama menatap layar juga membuat tubuh jarang bergerak.",
+    "explanation": "Penggunaan gawai berlebihan terutama menjelang tidur mengganggu kualitas istirahat, membuat mata lelah, serta mengurangi waktu bergerak dan berinteraksi nyata.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Sehat Tubuh dan Pikiranku",
+    "prompt": "Rutin melakukan olahraga seperti bersepeda, berenang, atau senam pagi bersama teman memberikan manfaat berupa ....",
+    "options": [
+      "membuat tulang semakin rapuh dan mudah lelah",
+      "memperkuat jantung, tulang, dan otot sekaligus membuat suasana hati lebih gembira",
+      "menyebabkan tubuh tidak pernah membutuhkan air minum",
+      "menghambat perkembangan tinggi badan anak"
+    ],
+    "correctAnswer": "memperkuat jantung, tulang, dan otot sekaligus membuat suasana hati lebih gembira",
+    "hintLevel1": "Aktivitas fisik yang teratur menyehatkan raga dan merangsang perasaan senang.",
+    "hintLevel2": "Berolahraga bersama teman juga menjadi cara positif untuk menyegarkan pikiran.",
+    "explanation": "Olahraga rutin melatih kebugaran jantung, kekuatan otot dan tulang, memperlancar peredaran darah, serta membantu mengurangi stres.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Sehat Tubuh dan Pikiranku",
+    "prompt": "Teman-teman baru mengajak Budi membolos sekolah dan mencoba hal berbahaya yang tidak disetujui orang tuanya. Tindakan yang menunjukkan pikiran sehat dan pergaulan positif adalah ....",
+    "options": [
+      "menolak dengan tegas secara sopan dan tetap memilih aktivitas yang aman serta bermanfaat",
+      "ikut saja agar tidak dikatakan pengecut oleh teman-teman",
+      "berbohong kepada orang tua agar bisa ikut membolos",
+      "mengajak teman lain yang lebih kecil untuk ikut melakukan hal tersebut"
+    ],
+    "correctAnswer": "menolak dengan tegas secara sopan dan tetap memilih aktivitas yang aman serta bermanfaat",
+    "hintLevel1": "Menghadapi tekanan teman sebaya membutuhkan keberanian mengambil keputusan yang baik.",
+    "hintLevel2": "Teman sejati tidak akan memaksa melakukan hal yang membahayakan masa depanmu.",
+    "explanation": "Kemampuan menolak ajakan negatif secara tegas adalah bagian dari menjaga kesehatan mental, keselamatan diri, dan membangun pergaulan yang sehat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Sehat Tubuh dan Pikiranku",
+    "prompt": "Agar rambut di kulit kepala yang mudah berminyak saat pubertas tetap sehat dan tidak berketombe, hal yang perlu dilakukan adalah ....",
+    "options": [
+      "menyemprotkan parfum pakaian ke kulit kepala",
+      "menutup rambut basah dengan topi sepanjang hari",
+      "tidak pernah menyisir rambut selama satu bulan",
+      "keramas secara teratur dengan sampo yang sesuai lalu mengeringkannya dengan handuk bersih"
+    ],
+    "correctAnswer": "keramas secara teratur dengan sampo yang sesuai lalu mengeringkannya dengan handuk bersih",
+    "hintLevel1": "Sama seperti wajah, kulit kepala juga memproduksi minyak berlebih saat remaja.",
+    "hintLevel2": "Membersihkan rambut secara teratur mengangkat kotoran dan keringat yang menempel.",
+    "explanation": "Keramas teratur menjaga kulit kepala bersih dari minyak berlebih, debu, dan keringat sehingga mencegah ketombe serta rasa gatal.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Aku Punya Privasi",
+    "prompt": "Bagian tubuh pribadi yang tertutup oleh pakaian dalam serta area mulut dan dada tidak boleh disentuh atau dilihat sembarangan oleh orang lain. Pengertian privasi tubuh tersebut penting agar anak mampu ....",
+    "options": [
+      "menjauhi semua pelajaran olahraga di sekolah",
+      "melindungi diri sendiri dan menghormati batasan tubuh orang lain",
+      "menolak diperiksa dokter meskipun sedang sakit ditemani orang tua",
+      "merahasiakan semua kejadian berbahaya dari keluarga"
+    ],
+    "correctAnswer": "melindungi diri sendiri dan menghormati batasan tubuh orang lain",
+    "hintLevel1": "Setiap orang berhak atas rasa aman dan dihormati tubuhnya.",
+    "hintLevel2": "Memahami batasan tubuh melindungi diri dari perlakuan yang tidak pantas.",
+    "explanation": "Mengenal bagian tubuh pribadi dan batasannya membantu anak menjaga keselamatan diri serta membiasakan diri menghargai privasi orang lain.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Aku Punya Privasi",
+    "prompt": "Pemeriksaan bagian tubuh pribadi oleh orang lain hanya diperbolehkan dalam kondisi tertentu yang aman, yaitu ....",
+    "options": [
+      "diminta oleh orang yang baru dikenal di pinggir jalan",
+      "saat diminta mengirim foto lewat aplikasi percakapan gim",
+      "diajak bermain rahasia di ruangan tertutup tanpa izin keluarga",
+      "saat pemeriksaan kesehatan oleh dokter dengan didampingi orang tua atau wali"
+    ],
+    "correctAnswer": "saat pemeriksaan kesehatan oleh dokter dengan didampingi orang tua atau wali",
+    "hintLevel1": "Dalam situasi medis, tetap ada aturan pendampingan demi keamanan anak.",
+    "hintLevel2": "Pilih situasi yang bertujuan untuk kesehatan dan selalu diketahui oleh orang tua.",
+    "explanation": "Bagian tubuh pribadi hanya boleh diperiksa demi alasan medis oleh dokter atau tenaga kesehatan yang didampingi orang tua atau wali.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Aku Punya Privasi",
+    "prompt": "Jika ada seseorang membuatmu merasa tidak nyaman dengan menyentuh bagian tubuh yang tidak seharusnya, langkah perlindungan diri yang benar adalah ....",
+    "options": [
+      "diam saja dan menyembunyikan kejadian tersebut selamanya",
+      "menurutinya karena merasa takut dimarahi",
+      "berkata \"Tidak!\" dengan tegas, segera menjauh ke tempat ramai, dan melapor pada orang dewasa tepercaya",
+      "mengunggah cerita pribadi tersebut ke grup publik bersama orang asing"
+    ],
+    "correctAnswer": "berkata \"Tidak!\" dengan tegas, segera menjauh ke tempat ramai, dan melapor pada orang dewasa tepercaya",
+    "hintLevel1": "Ingat tiga langkah aman: tolak, menjauh, dan laporkan.",
+    "hintLevel2": "Jangan pernah menyimpan rahasia yang membuatmu merasa takut atau tidak nyaman.",
+    "explanation": "Saat menghadapi sentuhan tidak aman, anak harus berani menolak dengan tegas, segera pergi mencari tempat aman, dan menceritakan kejadian itu kepada orang tua atau guru tepercaya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Aku Punya Privasi",
+    "prompt": "Contoh sikap menghormati privasi anggota keluarga di rumah adalah ....",
+    "options": [
+      "mengetuk pintu terlebih dahulu sebelum masuk kamar tidur atau kamar mandi yang tertutup",
+      "membuka paksa pintu kamar mandi ketika ada orang di dalamnya",
+      "membaca buku harian milik kakak tanpa meminta izin",
+      "mengambil foto anggota keluarga saat sedang berganti pakaian"
+    ],
+    "correctAnswer": "mengetuk pintu terlebih dahulu sebelum masuk kamar tidur atau kamar mandi yang tertutup",
+    "hintLevel1": "Privasi tidak hanya berlaku di luar rumah, tetapi juga di antara anggota keluarga sendiri.",
+    "hintLevel2": "Mengetuk pintu dan menunggu izin adalah sopan santun menjaga ruang pribadi.",
+    "explanation": "Mengetuk pintu sebelum masuk kamar atau kamar mandi yang tertutup merupakan bentuk nyata menghormati ruang privasi orang lain di rumah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Aku Punya Privasi",
+    "prompt": "Di sebuah gim daring, seorang pemain tak dikenal meminta Lutfi menyebutkan alamat lengkap rumah, nama sekolah, serta nomor telepon orang tua. Sikap yang paling tepat adalah ....",
+    "options": [
+      "menyebutkan seluruh datanya supaya mendapatkan hadiah koin gim",
+      "meminta teman sekelas menuliskan alamat rumah mereka juga",
+      "mengirim foto seragam sekolah agar terlihat lebih meyakinkan",
+      "menolak memberikan data pribadi, tidak melanjutkan percakapan, dan melapor pada orang tua"
+    ],
+    "correctAnswer": "menolak memberikan data pribadi, tidak melanjutkan percakapan, dan melapor pada orang tua",
+    "hintLevel1": "Alamat rumah, lokasi sekolah, kata sandi, dan nomor telepon adalah informasi pribadi sensitif.",
+    "hintLevel2": "Jangan mudah percaya pada iming-iming hadiah dari orang asing di internet.",
+    "explanation": "Menjaga privasi digital berarti tidak membagikan informasi pribadi kepada orang asing di internet untuk mencegah penyalahgunaan data dan bahaya kejahatan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Aku Punya Privasi",
+    "prompt": "Manakah di bawah ini yang merupakan contoh sentuhan yang AMAN dan wajar dalam kehidupan sehari-hari?",
+    "options": [
+      "tos atau tepukan ringan di pundak dari guru sebagai ucapan selamat atas keberhasilan",
+      "sentuhan di area tertutup pakaian dalam oleh orang tak dikenal",
+      "paksaan memeluk erat meskipun kita sudah merasa takut dan meminta berhenti",
+      "ajakan menutup pintu ruangan sambil diminta merahasiakannya dari orang tua"
+    ],
+    "correctAnswer": "tos atau tepukan ringan di pundak dari guru sebagai ucapan selamat atas keberhasilan",
+    "hintLevel1": "Sentuhan aman membuat seseorang merasa nyaman, dihargai, dan tidak menimbulkan rasa takut.",
+    "hintLevel2": "Sentuhan aman tidak meminta untuk dirahasiakan dari orang tua.",
+    "explanation": "Sentuhan aman seperti tos, jabat tangan, atau tepukan ringan penyemangat di pundak tidak melanggar batasan tubuh pribadi dan tidak membuat merasa tidak nyaman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Aku Punya Privasi",
+    "prompt": "Salah satu kebiasaan menjaga privasi milik teman di sekolah adalah ....",
+    "options": [
+      "tidak menggeledah tas teman atau membaca pesan pribadi di gawainya tanpa izin",
+      "membuka kotak pensil dan tas teman saat ia sedang ke kamar mandi",
+      "menyebarkan foto lucu teman tanpa izin ke banyak grup",
+      "menceritakan rahasia pribadi teman di depan seluruh kelas"
+    ],
+    "correctAnswer": "tidak menggeledah tas teman atau membaca pesan pribadi di gawainya tanpa izin",
+    "hintLevel1": "Sebagaimana kamu ingin dihargai, temanmu juga memiliki barang dan urusan pribadi.",
+    "hintLevel2": "Selalu minta izin sebelum melihat atau meminjam barang milik orang lain.",
+    "explanation": "Menghormati privasi di sekolah berarti tidak menyentuh barang pribadi, tidak membaca pesan orang lain tanpa izin, dan tidak menyebarkan rahasia teman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Aku Punya Privasi",
+    "prompt": "Kata sandi (password) akun belajar atau email milik pribadi sebaiknya dijaga kerahasiaannya agar ....",
+    "options": [
+      "teman-teman mudah masuk untuk mengubah tugas kita",
+      "akun terlihat lebih keren saat dipamerkan ke publik",
+      "akun pribadi tetap aman dan tidak disalahgunakan oleh orang yang tidak bertanggung jawab",
+      "kita lupa kata sandi sendiri lebih cepat"
+    ],
+    "correctAnswer": "akun pribadi tetap aman dan tidak disalahgunakan oleh orang yang tidak bertanggung jawab",
+    "hintLevel1": "Kata sandi ibarat kunci rumah digital milikmu.",
+    "hintLevel2": "Hanya dirimu dan orang tua yang perlu mengetahui kata sandi akun belajarmu.",
+    "explanation": "Menjaga kerahasiaan kata sandi melindungi akun, dokumen, dan identitas digital dari akses atau penyalahgunaan oleh pihak lain.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Aku Punya Privasi",
+    "prompt": "Apa perbedaan antara kejutan yang baik dan rahasia yang tidak aman?",
+    "options": [
+      "kejutan baik membuat kita merasa takut dan terancam setiap hari",
+      "kejutan baik akhirnya membuat gembira seperti pesta ulang tahun, sedangkan rahasia tidak aman menimbulkan rasa takut atau menyakiti seseorang",
+      "semua rahasia wajib disembunyikan dari orang tua tanpa kecuali",
+      "tidak ada perbedaan sama sekali antara keduanya"
+    ],
+    "correctAnswer": "kejutan baik akhirnya membuat gembira seperti pesta ulang tahun, sedangkan rahasia tidak aman menimbulkan rasa takut atau menyakiti seseorang",
+    "hintLevel1": "Rasakan perbedaan perasaan di hati saat merencanakan hadiah ulang tahun dibanding saat diancam.",
+    "hintLevel2": "Rahasia yang membuat gelisah atau meminta menutupi kesalahan serius harus segera diceritakan.",
+    "explanation": "Kejutan positif bersifat sementara dan membawa kebahagiaan, sedangkan rahasia tidak aman menimbulkan tekanan, ketakutan, dan wajib segera dilaporkan kepada orang dewasa tepercaya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Aku Punya Privasi",
+    "prompt": "Apabila ada teman menceritakan bahwa ia pernah mengalami kejadian tidak aman dan merasa sangat ketakutan, sikap paling tepat yang harus kita lakukan adalah ....",
+    "options": [
+      "menertawakan ceritanya karena menganggap ia terlalu penakut",
+      "menyebarkan cerita tersebut ke seluruh sekolah untuk bahan gosip",
+      "mendengarkan dengan empati dan menemaninya melapor kepada guru BK atau orang dewasa tepercaya",
+      "menyuruhnya diam dan tidak perlu memberi tahu siapa pun"
+    ],
+    "correctAnswer": "mendengarkan dengan empati dan menemaninya melapor kepada guru BK atau orang dewasa tepercaya",
+    "hintLevel1": "Teman yang sedang takut membutuhkan dukungan, bukan ejekan atau gosip.",
+    "hintLevel2": "Orang dewasa tepercaya seperti guru dan orang tua dapat membantu memberikan perlindungan yang tepat.",
+    "explanation": "Mendukung teman dengan empati dan membantu menghubungkannya kepada guru atau orang dewasa tepercaya adalah tindakan peduli agar ia segera mendapat perlindungan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Melihat karena Cahaya",
+    "prompt": "Lutfi dapat melihat buku tulis yang diletakkan di atas meja saat lampu kamar dinyalakan. Peristiwa tersebut terjadi karena ....",
+    "options": [
+      "buku tulis memancarkan cahaya sendiri seperti matahari",
+      "mata manusia memancarkan sinar terang ke arah buku",
+      "cahaya lampu mengenai buku lalu dipantulkan masuk ke mata",
+      "udara di dalam kamar mengubah buku menjadi sumber cahaya"
+    ],
+    "correctAnswer": "cahaya lampu mengenai buku lalu dipantulkan masuk ke mata",
+    "hintLevel1": "Apakah buku termasuk benda yang dapat menghasilkan cahaya sendiri?",
+    "hintLevel2": "Benda mati yang tidak bercahaya baru tampak saat memantulkan cahaya ke mata kita.",
+    "explanation": "Kita dapat melihat benda karena cahaya dari sumber cahaya mengenai permukaan benda tersebut, lalu dipantulkan menuju mata kita.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Melihat karena Cahaya",
+    "prompt": "Di bawah ini yang seluruhnya merupakan sumber cahaya alami adalah ....",
+    "options": [
+      "matahari, bintang, dan kunang-kunang",
+      "senter, lampu neon, dan matahari",
+      "lilin, api unggun, dan lampu belajar",
+      "layar televisi, bintang, dan obor"
+    ],
+    "correctAnswer": "matahari, bintang, dan kunang-kunang",
+    "hintLevel1": "Sumber cahaya alami memancarkan cahaya sendiri dari alam tanpa dibuat manusia.",
+    "hintLevel2": "Perhatikan benda seperti lampu, senter, atau televisi yang merupakan buatan manusia.",
+    "explanation": "Matahari, bintang, petir, dan kunang-kunang adalah contoh sumber cahaya alami karena menghasilkan cahaya sendiri tanpa campur tangan manusia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Melihat karena Cahaya",
+    "prompt": "Cahaya senter di dalam ruangan gelap tampak membentuk berkas lurus memanjang. Jika berkas cahaya tersebut diarahkan ke tiga karton berlubang yang sejajar, cahaya dapat dilihat di belakang karton terakhir. Percobaan ini membuktikan bahwa sifat cahaya adalah ....",
+    "options": [
+      "selalu berbelok mengelilingi tembok",
+      "tidak dapat melewati udara di ruangan tertutup",
+      "berubah menjadi bunyi saat mengenai lubang",
+      "merambat lurus"
+    ],
+    "correctAnswer": "merambat lurus",
+    "hintLevel1": "Apa yang terjadi bila salah satu karton berlubang digeser sedikit ke samping?",
+    "hintLevel2": "Berkas cahaya hanya bisa menembus deretan lubang yang berada pada satu garis.",
+    "explanation": "Cahaya merambat lurus dalam satu medium yang seragam, sehingga cahaya hanya melewati lubang-lubang yang tersusun sejajar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Melihat karena Cahaya",
+    "prompt": "Bagian mata yang berfungsi mengatur banyak sedikitnya cahaya yang masuk dengan cara mengecil saat terang dan membesar saat redup adalah ....",
+    "options": [
+      "retina",
+      "pupil",
+      "saraf optik",
+      "kelopak mata luar"
+    ],
+    "correctAnswer": "pupil",
+    "hintLevel1": "Bagian ini terlihat seperti lingkaran hitam di tengah bagian mata yang berwarna.",
+    "hintLevel2": "Iris menggerakkan bukaan kecil ini agar mata tidak silau di tempat terang.",
+    "explanation": "Pupil adalah celah lingkaran hitam di tengah iris yang dapat mengecil saat cahaya terang dan melebar saat redup untuk mengatur jumlah cahaya yang masuk ke mata.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Melihat karena Cahaya",
+    "prompt": "Pemantulan teratur sehingga menghasilkan bayangan yang jelas seperti pada cermin datar terjadi apabila cahaya mengenai permukaan yang ....",
+    "options": [
+      "halus, rata, dan mengilap",
+      "kasar, berlubang, dan berdebu",
+      "gelap, lunak, dan berpori",
+      "berkerut seperti kulit kayu tua"
+    ],
+    "correctAnswer": "halus, rata, dan mengilap",
+    "hintLevel1": "Bandingkan pantulan wajahmu di cermin kaca dengan di permukaan tembok batu.",
+    "hintLevel2": "Permukaan rata memantulkan sinar datang ke arah yang teratur dan seragam.",
+    "explanation": "Cahaya yang mengenai permukaan rata, halus, dan mengilap seperti cermin mengalami pemantulan teratur sehingga terbentuk bayangan yang jelas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Melihat karena Cahaya",
+    "prompt": "Pada proses melihat, bagian mata bagian belakang yang berfungsi menangkap bayangan benda lalu diteruskan ke otak melalui saraf optik adalah ....",
+    "options": [
+      "bulu mata",
+      "alis mata",
+      "kornea",
+      "retina"
+    ],
+    "correctAnswer": "retina",
+    "hintLevel1": "Bagian ini berperan seperti layar tipis tempat jatuhnya fokus cahaya dari lensa mata.",
+    "hintLevel2": "Di dalam lapisan ini terdapat sel peka cahaya yang meneruskan informasi ke saraf penglihatan.",
+    "explanation": "Retina berfungsi sebagai layar penerima cahaya di bagian belakang bola mata; sinyal bayangan dari retina dikirimkan saraf optik ke otak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Melihat karena Cahaya",
+    "prompt": "Perhatikan pernyataan berikut:\n1) Bulan tampak bersinar terang di malam hari karena memancarkan cahaya sendiri.\n2) Cermin cembung di tikungan jalan dimanfaatkan untuk memperluas sudut pandang pengemudi.\n3) Cahaya dapat menembus benda bening seperti kaca jendela.\n\nPernyataan yang benar ditunjukkan oleh nomor ....",
+    "options": [
+      "1) dan 2)",
+      "2) dan 3)",
+      "1) dan 3)",
+      "1), 2), dan 3)"
+    ],
+    "correctAnswer": "2) dan 3)",
+    "hintLevel1": "Periksa kembali pernyataan pertama: apakah Bulan benar-benar sumber cahaya?",
+    "hintLevel2": "Bulan sebenarnya hanya memantulkan cahaya dari Matahari.",
+    "explanation": "Bulan bukan sumber cahaya melainkan memantulkan cahaya Matahari. Pernyataan 2) dan 3) benar sesuai sifat dan pemanfaatan cermin serta cahaya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Melihat karena Cahaya",
+    "prompt": "Kebiasaan berikut yang PALING baik untuk menjaga kesehatan mata saat belajar di rumah adalah ....",
+    "options": [
+      "membaca buku sambil tiduran di kamar yang remang-remang",
+      "menatap layar tablet sangat dekat selama tiga jam tanpa henti",
+      "membaca di tempat cukup terang dengan jarak pandang sekitar 30 cm serta rutin mengistirahatkan mata",
+      "menatap langsung ke arah matahari siang tanpa pelindung"
+    ],
+    "correctAnswer": "membaca di tempat cukup terang dengan jarak pandang sekitar 30 cm serta rutin mengistirahatkan mata",
+    "hintLevel1": "Mata mudah lelah apabila cahaya terlalu redup atau jarak baca terlalu dekat.",
+    "hintLevel2": "Pencahayaan nyaman dan istirahat berkala melindungi lensa serta otot mata.",
+    "explanation": "Membaca dengan pencahayaan memadai, jarak aman sekitar 30 cm, dan jeda istirahat mata membantu mencegah ketegangan dan gangguan penglihatan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Melihat karena Cahaya",
+    "prompt": "Ketika kita mengarahkan senter ke dinding yang permukaannya kasar, cahaya tetap terpantul ke berbagai arah sehingga seluruh dinding terlihat terang namun tidak membentuk bayangan wajah. Jenis pemantulan ini disebut ....",
+    "options": [
+      "pemantulan teratur",
+      "penyerapan sempurna",
+      "pemantulan baur atau difus",
+      "pembiasan cahaya"
+    ],
+    "correctAnswer": "pemantulan baur atau difus",
+    "hintLevel1": "Permukaan yang tidak rata membuat arah sinar pantul menyebar ke segala penjuru.",
+    "hintLevel2": "Nama lain dari pemantulan menyebar adalah pemantulan baur.",
+    "explanation": "Pemantulan baur (difus) terjadi ketika cahaya mengenai permukaan kasar atau tidak rata sehingga sinar terpantul ke berbagai arah secara tidak beraturan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Melihat karena Cahaya",
+    "prompt": "Spion pada sepeda motor dan mobil menggunakan cermin cembung dengan tujuan utama agar ....",
+    "options": [
+      "pengemudi memperoleh jangkauan bayangan belakang yang lebih luas",
+      "cahaya matahari dipantulkan lurus menjadi sinar laser",
+      "benda yang jauh terlihat terbalik atas dan bawah",
+      "kaca spion menjadi sangat gelap di malam hari"
+    ],
+    "correctAnswer": "pengemudi memperoleh jangkauan bayangan belakang yang lebih luas",
+    "hintLevel1": "Bayangan pada cermin cembung bersifat tegak dan diperkecil.",
+    "hintLevel2": "Ukuran bayangan yang lebih kecil memungkinkan area jalan lebih lebar tampak dalam satu kaca.",
+    "explanation": "Cermin cembung membentuk bayangan tegak, maya, dan diperkecil sehingga cakupan pemandangan di belakang kendaraan menjadi lebih luas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Misteri Bayangan",
+    "prompt": "Bayangan hitam dapat terbentuk di lantai ketika sinar senter diarahkan ke sebuah boneka kayu. Penyebab utama terbentuknya bayangan adalah ....",
+    "options": [
+      "boneka kayu menyerap seluruh udara di sekitarnya",
+      "cahaya senter berbelok ke belakang boneka secara otomatis",
+      "cahaya yang merambat lurus tidak dapat diteruskan ke belakang benda tersebut karena terhalang",
+      "boneka kayu memancarkan warna hitam ke arah lantai"
+    ],
+    "correctAnswer": "cahaya yang merambat lurus tidak dapat diteruskan ke belakang benda tersebut karena terhalang",
+    "hintLevel1": "Apakah kayu termasuk benda tembus cahaya atau tidak tembus cahaya?",
+    "hintLevel2": "Bagian belakang benda gelap tidak menerima sinar lurus sehingga tampak lebih gelap dari sekelilingnya.",
+    "explanation": "Bayangan terbentuk ketika rambatan cahaya lurus terhalang oleh benda tidak tembus cahaya (opak), menciptakan area gelap di belakang benda tersebut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Misteri Bayangan",
+    "prompt": "Pasangan kelompok benda dan sifatnya terhadap cahaya yang paling tepat adalah ....",
+    "options": [
+      "papan kayu: benda bening (transparan)",
+      "kertas minyak dan kaca buram: benda tembus cahaya sebagian (translusen)",
+      "kaca jendela bening: benda gelap (opak)",
+      "dinding bata: benda bening (transparan)"
+    ],
+    "correctAnswer": "kertas minyak dan kaca buram: benda tembus cahaya sebagian (translusen)",
+    "hintLevel1": "Benda translusen hanya meneruskan sebagian cahaya sehingga benda di belakangnya tampak samar.",
+    "hintLevel2": "Pikirkan jendela kamar mandi yang berkaca buram atau kertas minyak pembungkus.",
+    "explanation": "Kertas minyak dan kaca buram termasuk benda translusen karena meneruskan sebagian cahaya saja sehingga bayangan yang tampak di baliknya menjadi buram.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Misteri Bayangan",
+    "prompt": "Dalam pertunjukan wayang kulit, dalang menggeser posisi wayang mendekati lampu blencong di belakang kelir (layar). Akibatnya, bayangan wayang pada layar akan tampak ....",
+    "options": [
+      "semakin besar",
+      "semakin kecil dan tajam",
+      "hilang seluruhnya",
+      "berubah menjadi berwarna-warni"
+    ],
+    "correctAnswer": "semakin besar",
+    "hintLevel1": "Cobalah bayangkan tanganmu diletakkan sangat dekat ke lampu senter dibanding dekat ke tembok.",
+    "hintLevel2": "Makin dekat benda ke sumber cahaya, makin banyak sinar yang terhalang sehingga bayangan melebar.",
+    "explanation": "Semakin dekat jarak benda tidak tembus cahaya ke sumber cahaya, semakin besar pula ukuran bayangan yang terbentuk pada layar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Misteri Bayangan",
+    "prompt": "Pada pagi hari sekitar pukul 07.00, matahari berada di sebelah timur. Jika Lutfi berdiri tegak di lapangan sekolah, maka bayangan tubuhnya akan jatuh memanjang ke arah ....",
+    "options": [
+      "timur",
+      "utara",
+      "barat",
+      "tepat di bawah telapak kakinya"
+    ],
+    "correctAnswer": "barat",
+    "hintLevel1": "Bayangan selalu terbentuk di sisi yang berlawanan dengan arah datangnya sumber cahaya.",
+    "hintLevel2": "Arah mata angin yang berlawanan dengan timur adalah ....",
+    "explanation": "Karena sinar matahari pagi datang dari timur, bayangan benda terbentuk di sisi berlawanan yaitu ke arah barat dengan ukuran yang cukup panjang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Misteri Bayangan",
+    "prompt": "Waktu dalam sehari ketika bayangan sebuah tiang bendera di halaman sekolah menjadi paling pendek adalah ....",
+    "options": [
+      "pagi hari saat matahari baru terbit",
+      "siang hari sekitar pukul 12.00 saat matahari berada hampir tepat di atas kepala",
+      "sore hari menjelang matahari terbenam",
+      "pukul 06.30 sebelum jam pelajaran dimulai"
+    ],
+    "correctAnswer": "siang hari sekitar pukul 12.00 saat matahari berada hampir tepat di atas kepala",
+    "hintLevel1": "Posisi tinggi matahari menentukan sudut jatuhnya sinar ke permukaan tanah.",
+    "hintLevel2": "Semakin tegak posisi sumber cahaya di atas benda, semakin pendek bayangannya.",
+    "explanation": "Saat tengah hari, posisi matahari berada paling tinggi mendekati tegak lurus di atas kepala sehingga bayangan benda menjadi paling pendek.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Misteri Bayangan",
+    "prompt": "Jika sebuah bola lampu dinyalakan tepat di belakang tiga benda berikut: botol kaca bening kosong, karton tebal hitam, dan lembaran plastik bening tipis. Benda yang akan menghasilkan bayangan paling gelap dan tegas adalah ....",
+    "options": [
+      "botol kaca bening kosong",
+      "lembaran plastik bening tipis",
+      "karton tebal hitam",
+      "ketiganya menghasilkan bayangan yang sama gelap"
+    ],
+    "correctAnswer": "karton tebal hitam",
+    "hintLevel1": "Bayangan paling tegas dibentuk oleh benda yang sama sekali tidak ditembus cahaya.",
+    "hintLevel2": "Benda kaca dan plastik bening meneruskan hampir seluruh cahaya.",
+    "explanation": "Karton tebal termasuk benda gelap (opak) yang menghalangi cahaya secara penuh sehingga menghasilkan bayangan paling gelap dan jelas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Misteri Bayangan",
+    "prompt": "Pada zaman dahulu sebelum ditemukannya jam dinding mekanik maupun digital, masyarakat memanfaatkan perubahan arah dan panjang bayangan tongkat oleh sinar matahari untuk mengetahui waktu. Alat tersebut dikenal sebagai ....",
+    "options": [
+      "kompas magnet",
+      "termometer raksa",
+      "mikroskop cahaya",
+      "jam matahari (gnomon)"
+    ],
+    "correctAnswer": "jam matahari (gnomon)",
+    "hintLevel1": "Alat ini memiliki batang tegak di atas bidang yang diberi penanda angka jam.",
+    "hintLevel2": "Seiring gerak semu matahari dari timur ke barat, bayangan batang berpindah menunjuk waktu.",
+    "explanation": "Jam matahari memanfaatkan pergerakan bayangan sebuah batang penunjuk (gnomon) akibat perubahan posisi matahari di langit untuk memperkirakan waktu siang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Misteri Bayangan",
+    "prompt": "Saat ingin mengecilkan ukuran bayangan mainan di dinding tanpa memindahkan lampu senter, langkah yang harus dilakukan adalah ....",
+    "options": [
+      "menggeser mainan menjauhi senter dan mendekati dinding",
+      "menggeser mainan semakin dekat ke lampu senter",
+      "menambahkan senter kedua di tempat yang sama",
+      "mengganti mainan dengan lembaran kaca bening"
+    ],
+    "correctAnswer": "menggeser mainan menjauhi senter dan mendekati dinding",
+    "hintLevel1": "Jika mendekat ke sumber cahaya bayangan membesar, maka agar mengecil lakukan kebalikannya.",
+    "hintLevel2": "Makin dekat benda ke layar atau dinding, bayangannya makin mendekati ukuran asli benda.",
+    "explanation": "Menjauhkan benda dari sumber cahaya dan mendekatkannya ke layar (dinding) memperkecil ukuran bayangan dan membuatnya lebih tajam.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Misteri Bayangan",
+    "prompt": "Mengapa bayangan benda tetap memiliki garis luar yang mirip dengan bentuk benda aslinya, meskipun tampak gelap?",
+    "options": [
+      "karena cahaya berubah warna menjadi hitam saat menyentuh pinggiran benda",
+      "karena dinding menyalin gambar benda dengan sendirinya",
+      "karena hanya bagian yang tidak terhalang benda yang dilewati sinar lurus",
+      "karena semua benda selalu memancarkan bayangan walaupun di ruang gelap total"
+    ],
+    "correctAnswer": "karena hanya bagian yang tidak terhalang benda yang dilewati sinar lurus",
+    "hintLevel1": "Ingat bahwa cahaya merambat dalam garis lurus di sekeliling tepian benda.",
+    "hintLevel2": "Tepian gelap yang terhalang mengikuti bentuk tubuh benda penghalangnya.",
+    "explanation": "Karena cahaya merambat lurus, bagian tepi benda membatasi area terang dan gelap sehingga bentuk bayangan menyerupai siluet benda penghalangnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Misteri Bayangan",
+    "prompt": "Pohon berdaun rindang di tepi halaman rumah membuat suasana di bawahnya terasa sejuk untuk berteduh saat siang hari karena ....",
+    "options": [
+      "daun pohon mengeluarkan angin dingin dari tanah",
+      "daun dan ranting pohon menghalangi sebagian besar sinar matahari langsung sehingga terbentuk bayangan teduh",
+      "tanah di bawah pohon tidak terkena gravitasi bumi",
+      "batang pohon memantulkan cahaya kembali ke bawah tanah"
+    ],
+    "correctAnswer": "daun dan ranting pohon menghalangi sebagian besar sinar matahari langsung sehingga terbentuk bayangan teduh",
+    "hintLevel1": "Dedaunan tebal berperan sebagai benda penghalang cahaya matahari langsung.",
+    "hintLevel2": "Area bayangan tidak menerima panas radiasi matahari secara langsung seperti tanah terbuka.",
+    "explanation": "Tajuk pohon yang rimbun bertindak sebagai penghalang cahaya matahari sehingga menghasilkan area bayangan yang lebih sejuk untuk berteduh.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Duniaku Penuh Warna",
+    "prompt": "Ketika sebuah pensil dimasukkan sebagian ke dalam gelas bening berisi air, pensil tersebut tampak seperti patah atau bengkok. Fenomena ini menunjukkan sifat cahaya yaitu ....",
+    "options": [
+      "dapat dibiaskan saat melewati dua medium berbeda kerapatan",
+      "selalu dipantulkan lurus oleh air jernih",
+      "berubah menjadi listrik di dalam gelas",
+      "tidak dapat menembus air dan kaca"
+    ],
+    "correctAnswer": "dapat dibiaskan saat melewati dua medium berbeda kerapatan",
+    "hintLevel1": "Cahaya berpindah dari medium udara ke medium air sebelum mengenai bagian bawah pensil.",
+    "hintLevel2": "Perubahan kecepatan rambat cahaya di dua medium berbeda menyebabkan arah cahaya membelok.",
+    "explanation": "Pembiasan (refraksi) adalah pembelokan arah rambat cahaya saat berpindah melalui dua medium berbeda kerapatan, misalnya dari udara ke air.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Duniaku Penuh Warna",
+    "prompt": "Urutan warna spektrum pelangi hasil penguraian cahaya putih matahari dari panjang gelombang terbesar hingga terkecil (dari luar ke dalam) adalah ....",
+    "options": [
+      "ungu, biru, merah, hijau, kuning, nila, jingga",
+      "putih, abu-abu, cokelat, merah, biru, kuning, hitam",
+      "kuning, merah, biru, ungu, hijau, nila, jingga",
+      "merah, jingga, kuning, hijau, biru, nila, ungu"
+    ],
+    "correctAnswer": "merah, jingga, kuning, hijau, biru, nila, ungu",
+    "hintLevel1": "Gunakan jembatan keledai singkatan huruf awal warna pelangi: Me-Ji-Ku-Hi-Bi-Ni-U.",
+    "hintLevel2": "Warna terluar dimulai dari merah dan berakhir di ungu.",
+    "explanation": "Cahaya putih matahari dapat diuraikan menjadi tujuh warna spektrum pelangi berurutan: merah, jingga, kuning, hijau, biru, nila, dan ungu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Duniaku Penuh Warna",
+    "prompt": "Terbentuknya pelangi di langit setelah hujan reda ketika matahari mulai bersinar disebabkan oleh peristiwa ....",
+    "options": [
+      "pemantulan cahaya oleh awan gelap pada malam hari",
+      "penguraian (dispersi) dan pembiasan cahaya matahari oleh titik-titik air hujan di udara",
+      "penyerapan warna biru oleh tanah basah di permukaan bumi",
+      "pembakaran uap air oleh panas sinar matahari"
+    ],
+    "correctAnswer": "penguraian (dispersi) dan pembiasan cahaya matahari oleh titik-titik air hujan di udara",
+    "hintLevel1": "Tetesan air hujan di udara bekerja mirip seperti prisma kaca kecil.",
+    "hintLevel2": "Saat cahaya putih matahari menembus tetesan air hujan, cahaya terurai menjadi warna-warni.",
+    "explanation": "Pelangi terjadi ketika cahaya matahari dibiaskan dan diuraikan menjadi spektrum warna oleh jutaan titik air hujan yang melayang di udara.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Duniaku Penuh Warna",
+    "prompt": "Daun pohon di taman terlihat berwarna hijau pada siang hari karena daun tersebut ....",
+    "options": [
+      "menyerap warna hijau dan memantulkan semua warna lain",
+      "memancarkan cahaya hijau sendiri saat terkena angin",
+      "memantulkan cahaya warna hijau ke mata dan menyerap sebagian besar warna lainnya",
+      "mengubah seluruh warna pelangi menjadi warna hitam"
+    ],
+    "correctAnswer": "memantulkan cahaya warna hijau ke mata dan menyerap sebagian besar warna lainnya",
+    "hintLevel1": "Warna benda yang kita lihat berasal dari warna cahaya yang dipantulkan menuju mata kita.",
+    "hintLevel2": "Benda berwarna merah memantulkan cahaya merah, maka benda hijau memantulkan cahaya ....",
+    "explanation": "Permukaan daun memantulkan spektrum cahaya hijau ke mata kita dan menyerap sebagian besar spektrum warna cahaya lainnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Duniaku Penuh Warna",
+    "prompt": "Mengapa mengenakan baju berwarna hitam di bawah terik matahari siang terasa lebih cepat panas dibandingkan memakai baju berwarna putih?",
+    "options": [
+      "karena warna hitam memantulkan seluruh sinar matahari kembali ke udara",
+      "karena warna putih menyerap panas lebih kuat daripada warna hitam",
+      "karena warna hitam tidak dapat terkena hembusan angin",
+      "karena warna hitam menyerap hampir semua warna cahaya matahari dan mengubahnya menjadi panas"
+    ],
+    "correctAnswer": "karena warna hitam menyerap hampir semua warna cahaya matahari dan mengubahnya menjadi panas",
+    "hintLevel1": "Bandingkan sifat pemantulan warna putih dengan penyerapan warna hitam.",
+    "hintLevel2": "Warna putih memantulkan sebagian besar cahaya sehingga terasa lebih sejuk.",
+    "explanation": "Benda berwarna hitam menyerap hampir seluruh spektrum cahaya yang mengenainya sehingga energi cahaya banyak berubah menjadi panas, sedangkan putih memantulkannya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Duniaku Penuh Warna",
+    "prompt": "Alat berbentuk segitiga dari kaca bening yang dapat digunakan di laboratorium IPA untuk menguraikan berkas cahaya putih menjadi warna pelangi adalah ....",
+    "options": [
+      "prisma kaca",
+      "cermin datar",
+      "papan kayu hitam",
+      "kaca pembesar buram"
+    ],
+    "correctAnswer": "prisma kaca",
+    "hintLevel1": "Cahaya putih masuk dari satu sisi kaca segitiga lalu keluar terurai menjadi beberapa pita warna.",
+    "hintLevel2": "Alat ini sering dipakai Isaac Newton untuk membuktikan komponen warna cahaya putih.",
+    "explanation": "Prisma kaca membiaskan tiap warna cahaya dengan sudut berbeda sehingga menguraikan cahaya putih menjadi spektrum pelangi (dispersi).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Duniaku Penuh Warna",
+    "prompt": "Jika sebuah cakram karton yang dibagi tujuh juring warna pelangi (cakram Newton) diputar dengan sangat cepat, warna yang tampak oleh mata kita adalah ....",
+    "options": [
+      "hitam pekat",
+      "biru gelap",
+      "putih keabu-abuan",
+      "merah menyala"
+    ],
+    "correctAnswer": "putih keabu-abuan",
+    "hintLevel1": "Ini adalah kebalikan dari penguraian cahaya putih menjadi warna pelangi.",
+    "hintLevel2": "Saat berputar cepat, ketujuh warna spektrum tampak menyatu di penglihatan kita.",
+    "explanation": "Percobaan cakram Newton menunjukkan bahwa gabungan seluruh warna spektrum pelangi secara cepat tampak sebagai warna putih (atau putih keabu-abuan).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Duniaku Penuh Warna",
+    "prompt": "Dasar kolam renang yang airnya sangat jernih tampak lebih dangkal daripada kedalaman aslinya. Peristiwa ini disebabkan oleh ....",
+    "options": [
+      "pemantulan baur oleh keramik kolam",
+      "pembiasan cahaya dari air menuju udara ke mata pengamat",
+      "penguraian cahaya menjadi sinar hijau",
+      "penyerapan penuh cahaya oleh dasar kolam"
+    ],
+    "correctAnswer": "pembiasan cahaya dari air menuju udara ke mata pengamat",
+    "hintLevel1": "Gejala ini satu prinsip dengan pensil yang terlihat bengkok di dalam gelas berisi air.",
+    "hintLevel2": "Cahaya dari dasar kolam dibelokkan saat keluar dari air ke udara sehingga posisi semu dasar kolam tampak lebih dekat.",
+    "explanation": "Pembiasan cahaya yang keluar dari air ke udara membuat dasar kolam tampak lebih tinggi (dangkal) dari posisi sebenarnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Duniaku Penuh Warna",
+    "prompt": "Selain pelangi di langit, contoh peristiwa sehari-hari lain yang menunjukkan penguraian cahaya putih menjadi warna-warni adalah ....",
+    "options": [
+      "bayangan tiang bendera di lapangan rumput",
+      "tampilan kilau warna-warni pada permukaan gelembung sabun atau kepingan CD saat terkena cahaya",
+      "munculnya gambar wajah pada cermin kamar mandi",
+      "hilangnya cahaya lampu saat listrik padam"
+    ],
+    "correctAnswer": "tampilan kilau warna-warni pada permukaan gelembung sabun atau kepingan CD saat terkena cahaya",
+    "hintLevel1": "Cari benda tipis atau beralur halus yang memunculkan kilau merah-kuning-hijau-biru ketika disinari.",
+    "hintLevel2": "Kamu mungkin pernah melihat warna seperti pelangi pada tiupan gelembung sabun di siang hari.",
+    "explanation": "Permukaan gelembung sabun dan kepingan CD dapat memisahkan komponen cahaya putih sehingga terlihat berkilau warna-warni seperti pelangi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Duniaku Penuh Warna",
+    "prompt": "Saat berada di dalam ruangan yang benar-benar gelap tanpa sedikit pun sumber cahaya, kita tidak dapat melihat warna baju yang kita kenakan karena ....",
+    "options": [
+      "warna baju menghilang lalu terbang ke langit",
+      "mata manusia hanya bekerja pada siang hari",
+      "tidak ada cahaya yang dapat dipantulkan oleh baju menuju mata kita",
+      "udara gelap menyerap indra pendengaran"
+    ],
+    "correctAnswer": "tidak ada cahaya yang dapat dipantulkan oleh baju menuju mata kita",
+    "hintLevel1": "Warna adalah hasil pantulan cahaya tertentu yang ditangkap oleh mata.",
+    "hintLevel2": "Tanpa cahaya datang, tidak ada pula cahaya pantul yang bisa dikenali warnanya oleh retina.",
+    "explanation": "Warna hanya bisa dilihat jika ada cahaya yang mengenai benda dan dipantulkan ke mata. Tanpa cahaya, semua benda tampak gelap.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Mendengar karena Bunyi",
+    "prompt": "Ketika Lutfi memetik senar gitar atau mengetuk penggaris plastik yang ujungnya dijepit di meja, terdengar suara. Hal tersebut membuktikan bahwa bunyi dihasilkan oleh benda yang ....",
+    "options": [
+      "memanas dengan cepat",
+      "bergetar",
+      "memantulkan warna gelap",
+      "berpindah dari air ke udara"
+    ],
+    "correctAnswer": "bergetar",
+    "hintLevel1": "Coba sentuh perlahan senar gitar saat masih berbunyi, apa yang kamu rasakan di jari?",
+    "hintLevel2": "Begitu senar ditahan sehingga berhenti bergerak bolak-balik, bunyinya ikut hilang.",
+    "explanation": "Semua sumber bunyi menghasilkan suara karena bergetar. Getaran tersebut menggetarkan udara di sekitarnya hingga sampai ke telinga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Mendengar karena Bunyi",
+    "prompt": "Pada alat musik gitar, senar yang ukurannya lebih tipis, lebih pendek, dan ditegangkan lebih kencang akan menghasilkan bunyi yang ....",
+    "options": [
+      "lebih rendah nadanya",
+      "tidak dapat terdengar sama sekali",
+      "lebih tinggi nadanya",
+      "selalu terdengar lebih lambat"
+    ],
+    "correctAnswer": "lebih tinggi nadanya",
+    "hintLevel1": "Tinggi-rendah nada dipengaruhi oleh cepat atau banyaknya getaran per detik (frekuensi).",
+    "hintLevel2": "Senar kecil dan kencang bergetar jauh lebih cepat daripada senar tebal dan kendur.",
+    "explanation": "Makin tinggi frekuensi getaran suatu benda, makin tinggi pula nada yang dihasilkan. Senar tipis, pendek, dan kencang memiliki frekuensi getaran tinggi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Mendengar karena Bunyi",
+    "prompt": "Perbedaan antara memukul gendang dengan pelan dan memukulnya dengan kuat terletak pada kuat-lemahnya bunyi. Memukul lebih kuat membuat bunyi terdengar lebih keras karena ....",
+    "options": [
+      "kulit gendang berhenti bergetar",
+      "getaran berubah menjadi cahaya terang",
+      "suara merambat keluar angkasa",
+      "simpangan getaran (amplitudo) yang dihasilkan menjadi lebih besar"
+    ],
+    "correctAnswer": "simpangan getaran (amplitudo) yang dihasilkan menjadi lebih besar",
+    "hintLevel1": "Kuat-lemah bunyi tidak sama dengan tinggi-rendah nada.",
+    "hintLevel2": "Pukulan lebih kuat menghasilkan energi getaran lebih besar sehingga simpangannya melebar.",
+    "explanation": "Keras atau lemahnya bunyi dipengaruhi oleh besar kecilnya amplitudo (simpangan getaran). Makin besar amplitudo, makin keras bunyi yang terdengar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Mendengar karena Bunyi",
+    "prompt": "Urutan perjalanan bunyi pada telinga manusia hingga akhirnya terdengar di otak adalah ....",
+    "options": [
+      "daun telinga -> saluran telinga -> gendang telinga -> tulang pendengaran -> koklea (rumah siput) -> saraf pendengaran -> otak",
+      "otak -> koklea -> daun telinga -> gendang telinga",
+      "gendang telinga -> daun telinga -> tulang pendengaran -> saluran telinga -> otak",
+      "daun telinga -> pupil -> lensa -> retina -> saraf pendengaran"
+    ],
+    "correctAnswer": "daun telinga -> saluran telinga -> gendang telinga -> tulang pendengaran -> koklea (rumah siput) -> saraf pendengaran -> otak",
+    "hintLevel1": "Bagian terluar yang menangkap gelombang suara adalah daun telinga.",
+    "hintLevel2": "Setelah melalui saluran, getaran diterima gendang telinga lalu diteruskan tulang pendengaran ke rumah siput.",
+    "explanation": "Gelombang bunyi ditangkap daun telinga, melewati saluran telinga, menggetarkan gendang telinga dan tulang pendengaran, diubah menjadi sinyal di koklea, lalu dikirim saraf pendengaran ke otak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Mendengar karena Bunyi",
+    "prompt": "Bagian telinga tengah yang berupa selaput tipis dan langsung bergetar ketika menerima gelombang bunyi dari saluran telinga adalah ....",
+    "options": [
+      "daun telinga",
+      "koklea",
+      "gendang telinga",
+      "kelopak telinga"
+    ],
+    "correctAnswer": "gendang telinga",
+    "hintLevel1": "Bentuknya mirip permukaan tipis alat musik perkusi yang menerima ketukan getaran.",
+    "hintLevel2": "Bagian ini rentan pecah atau rusak jika mendengar ledakan terlalu keras atau dikorek terlalu dalam.",
+    "explanation": "Gendang telinga adalah selaput tipis elastis yang bergetar saat terkena gelombang bunyi lalu meneruskan getaran ke tulang pendengaran.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Mendengar karena Bunyi",
+    "prompt": "Telinga manusia normal hanya mampu mendengar bunyi pada rentang frekuensi audiosonik, yaitu sekitar ....",
+    "options": [
+      "0 Hz sampai 10 Hz",
+      "500 Hz sampai 1.000 Hz saja",
+      "lebih dari 50.000 Hz",
+      "20 Hz sampai 20.000 Hz"
+    ],
+    "correctAnswer": "20 Hz sampai 20.000 Hz",
+    "hintLevel1": "Frekuensi di bawah batas ini disebut infrasonik, sedangkan di atasnya disebut ultrasonik.",
+    "hintLevel2": "Rentang pendengaran manusia cukup lebar, mulai dari puluhan getaran hingga dua puluh ribu getaran per detik.",
+    "explanation": "Manusia normal dapat mendengar bunyi audiosonik dengan frekuensi antara 20 Hz hingga 20.000 Hz.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Mendengar karena Bunyi",
+    "prompt": "Hewan seperti kelelawar dan lumba-lumba dapat mendengar serta memancarkan bunyi berfrekuensi di atas 20.000 Hz yang tidak terdengar telinga manusia. Bunyi tersebut disebut bunyi ....",
+    "options": [
+      "ultrasonik",
+      "infrasonik",
+      "audiosonik",
+      "supersonik"
+    ],
+    "correctAnswer": "ultrasonik",
+    "hintLevel1": "Awalan kata 'ultra-' berarti melebihi batas atas.",
+    "hintLevel2": "Bunyi ini dimanfaatkan juga pada alat USG di rumah sakit.",
+    "explanation": "Bunyi ultrasonik adalah bunyi dengan frekuensi lebih dari 20.000 Hz yang mampu didengar oleh kelelawar, lumba-lumba, dan paus tertentu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Mendengar karena Bunyi",
+    "prompt": "Cara tepat merawat kesehatan indra pendengaran dalam kehidupan sehari-hari adalah ....",
+    "options": [
+      "menyetel volume earphone setinggi mungkin selama berjam-jam",
+      "menghindari suara bising berlebihan, menjaga telinga tetap kering, dan tidak mengorek telinga terlalu dalam dengan benda tajam",
+      "membersihkan lubang telinga bagian dalam menggunakan peniti atau batang lidi",
+      "mendekatkan telinga tepat ke dekat petasan yang akan dinyalakan"
+    ],
+    "correctAnswer": "menghindari suara bising berlebihan, menjaga telinga tetap kering, dan tidak mengorek telinga terlalu dalam dengan benda tajam",
+    "hintLevel1": "Benda tajam atau volume suara terlalu keras dapat melukai gendang telinga.",
+    "hintLevel2": "Cukup bersihkan bagian luar daun telinga dengan kain lembut yang bersih.",
+    "explanation": "Melindungi telinga dari kebisingan berlebih dan tidak memasukkan benda tajam ke saluran telinga mencegah kerusakan gendang telinga serta gangguan pendengaran.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Mendengar karena Bunyi",
+    "prompt": "Ketika kita memegang leher depan secara perlahan sambil bersenandung atau menyebutkan huruf 'a' panjang, terasa adanya getaran halus. Sumber getaran yang menghasilkan suara manusia tersebut adalah ....",
+    "options": [
+      "pita suara",
+      "tulang rahang bawah",
+      "daun telinga",
+      "gigi seri"
+    ],
+    "correctAnswer": "pita suara",
+    "hintLevel1": "Organ penghasil suara ini terletak di bagian tenggorokan (laring).",
+    "hintLevel2": "Udara dari paru-paru melewati organ tipis ini sehingga bergetar mengeluarkan suara.",
+    "explanation": "Suara manusia berasal dari bergetarnya pita suara di laring saat udara diembuskan dari paru-paru.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Mendengar karena Bunyi",
+    "prompt": "Gajah dapat berkomunikasi jarak jauh melalui suara getaran sangat rendah di bawah 20 Hz yang tidak terdengar manusia. Jenis bunyi tersebut disebut ....",
+    "options": [
+      "audiosonik",
+      "ultrasonik",
+      "cahaya tampak",
+      "infrasonik"
+    ],
+    "correctAnswer": "infrasonik",
+    "hintLevel1": "Awalan kata 'infra-' berarti di bawah batas bawah.",
+    "hintLevel2": "Gajah dan beberapa hewan besar dapat merasakan getaran berfrekuensi sangat rendah melalui tanah dan telinga.",
+    "explanation": "Bunyi infrasonik memiliki frekuensi di bawah 20 Hz sehingga tidak tertangkap pendengaran manusia, namun dapat dirasakan oleh hewan seperti gajah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Tempat Merambat Bunyi",
+    "prompt": "Dua anak bermain telepon sederhana dari dua kaleng bekas yang dihubungkan dengan benang kasur yang diregangkan kencang. Saat satu anak berbisik di kalengnya, anak lain dapat mendengarnya jelas karena bunyi merambat melalui ....",
+    "options": [
+      "ruang hampa udara",
+      "zat cair di dalam tanah",
+      "cahaya matahari siang",
+      "zat padat (benang dan kaleng)"
+    ],
+    "correctAnswer": "zat padat (benang dan kaleng)",
+    "hintLevel1": "Perhatikan wujud benda benang kasur dan kaleng logam yang menyambungkan suara.",
+    "hintLevel2": "Partikel pada zat padat sangat rapat sehingga getaran cepat merambat sepanjang benang yang tegang.",
+    "explanation": "Percobaan telepon kaleng membuktikan bahwa bunyi dapat merambat melalui zat padat, yaitu getaran diteruskan melalui kaleng dan benang yang tegang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Tempat Merambat Bunyi",
+    "prompt": "Urutan kecepatan perambatan bunyi pada medium yang berbeda, dari yang PALING CEPAT ke yang paling lambat, adalah ....",
+    "options": [
+      "zat padat -> zat cair -> zat gas (udara)",
+      "zat gas -> zat cair -> zat padat",
+      "zat cair -> zat gas -> zat padat",
+      "ruang hampa -> zat gas -> zat padat"
+    ],
+    "correctAnswer": "zat padat -> zat cair -> zat gas (udara)",
+    "hintLevel1": "Makin rapat susunan partikel dalam suatu zat, makin mudah getaran diteruskan.",
+    "hintLevel2": "Bandingkan kerapatan partikel pada besi, air, dan udara.",
+    "explanation": "Bunyi merambat paling cepat melalui zat padat karena partikelnya sangat rapat, diikuti zat cair, dan paling lambat melalui zat gas (udara).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Tempat Merambat Bunyi",
+    "prompt": "Ketika Lutfi menempelkan telinganya pada meja kayu sambil temannya mengetuk ujung meja yang lain pelan, bunyi ketukan terdengar jauh lebih nyaring dibandingkan saat didengar melalui udara. Hal ini membuktikan bahwa ....",
+    "options": [
+      "udara tidak bisa menghantarkan bunyi sama sekali",
+      "meja kayu menghasilkan bunyi yang berbeda warna",
+      "bunyi merambat lebih kuat dan cepat melalui zat padat daripada melalui udara",
+      "telinga manusia hanya bekerja bila menyentuh kayu"
+    ],
+    "correctAnswer": "bunyi merambat lebih kuat dan cepat melalui zat padat daripada melalui udara",
+    "hintLevel1": "Bandingkan dua medium pada kejadian tersebut: meja kayu dan udara.",
+    "hintLevel2": "Susunan partikel kayu jauh lebih rapat dibandingkan udara sehingga energi getaran lebih terjaga.",
+    "explanation": "Zat padat seperti kayu meneruskan getaran bunyi lebih efisien dan lebih cepat dibandingkan zat gas seperti udara.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Tempat Merambat Bunyi",
+    "prompt": "Seorang astronot di luar angkasa tidak dapat mendengar langsung suara teriakan astronot lain di dekatnya tanpa bantuan alat komunikasi radio karena ....",
+    "options": [
+      "jarak mereka terlalu dekat satu sama lain",
+      "di luar angkasa merupakan ruang hampa udara sehingga tidak ada medium perambat bunyi",
+      "suara manusia selalu membeku di tempat dingin",
+      "telinga astronot selalu tertutup kacamata gelap"
+    ],
+    "correctAnswer": "di luar angkasa merupakan ruang hampa udara sehingga tidak ada medium perambat bunyi",
+    "hintLevel1": "Ingat syarat utama agar gelombang bunyi bisa berpindah dari sumber ke pendengar.",
+    "hintLevel2": "Berbeda dengan cahaya dan gelombang radio, bunyi wajib memiliki zat perantara.",
+    "explanation": "Bunyi merupakan gelombang mekanik yang memerlukan medium (padat, cair, atau gas) untuk merambat. Di ruang hampa luar angkasa tidak ada partikel udara sehingga bunyi tidak dapat merambat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Tempat Merambat Bunyi",
+    "prompt": "Lumba-lumba dan paus biru mampu saling berkomunikasi di bawah laut dari jarak yang sangat jauh karena bunyi dapat merambat melalui ....",
+    "options": [
+      "zat cair (air laut)",
+      "api bawah laut",
+      "ruang hampa",
+      "pasir kering saja"
+    ],
+    "correctAnswer": "zat cair (air laut)",
+    "hintLevel1": "Di mana habitat tempat lumba-lumba dan paus hidup?",
+    "hintLevel2": "Bunyi merambat sekitar empat kali lebih cepat di dalam air dibanding di udara.",
+    "explanation": "Air laut adalah zat cair yang menjadi medium perambatan bunyi sehingga hewan laut seperti paus dan lumba-lumba dapat berkomunikasi jarak jauh.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Tempat Merambat Bunyi",
+    "prompt": "Ketika kita mengobrol dengan teman di kelas atau mendengar suara bel sekolah berbunyi dari lapangan, zat perantara yang paling utama merambatkan bunyi ke telinga adalah ....",
+    "options": [
+      "dinding beton",
+      "air minum di botol",
+      "udara (zat gas)",
+      "ruang hampa"
+    ],
+    "correctAnswer": "udara (zat gas)",
+    "hintLevel1": "Apa yang mengisi ruang kosong antara bel sekolah dan daun telingamu?",
+    "hintLevel2": "Sebagian besar bunyi yang kita dengar sehari-hari merambat lewat atmosfer sekitar.",
+    "explanation": "Di lingkungan sekitar sehari-hari, gelombang bunyi dari pembicaraan atau bel sekolah terutama merambat melalui udara yang berwujud gas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Tempat Merambat Bunyi",
+    "prompt": "Jika benang pada mainan telepon kaleng dibiarkan kendor dan melengkung, suara teman dari ujung seberang akan terdengar sangat pelan atau bahkan tidak jelas karena ....",
+    "options": [
+      "suara berubah menjadi pantulan warna",
+      "getaran tidak dapat diteruskan dengan baik sepanjang benang yang kendur",
+      "kaleng bekas otomatis berubah menjadi kaca",
+      "benang yang kendur menghisap cahaya ruangan"
+    ],
+    "correctAnswer": "getaran tidak dapat diteruskan dengan baik sepanjang benang yang kendur",
+    "hintLevel1": "Agar getaran diteruskan sepanjang tali dari satu kaleng ke kaleng lain, tali harus ditarik seperti apa?",
+    "hintLevel2": "Tali yang tegang memudahkan getaran berpindah tanpa banyak terhenti di tengah jalan.",
+    "explanation": "Benang harus diregangkan agar getaran suara dari dasar kaleng pertama diteruskan secara optimal ke dasar kaleng kedua.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Tempat Merambat Bunyi",
+    "prompt": "Saat berenang dan menyelam di kolam, kita masih bisa mendengar suara batu yang saling dibenturkan di dalam air. Percobaan yang sama jika dilakukan dengan menempelkan telinga ke ember berisi air saat dua sendok diketukkan di dalam air membuktikan ....",
+    "options": [
+      "sendok logam larut di dalam air",
+      "air hanya dapat memantulkan cahaya saja",
+      "suara tidak bisa terdengar dari luar ember",
+      "bunyi dapat merambat melalui zat cair"
+    ],
+    "correctAnswer": "bunyi dapat merambat melalui zat cair",
+    "hintLevel1": "Media penghubung utama antara dua sendok yang beradu dengan telinga adalah air.",
+    "hintLevel2": "Air berwujud cair dan meneruskan getaran ketukan sendok ke dinding ember dan telinga.",
+    "explanation": "Ketukan dua benda di dalam air yang masih terdengar jelas membuktikan sifat bunyi dapat merambat melalui medium zat cair.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Tempat Merambat Bunyi",
+    "prompt": "Saat terjadi badai petir, kita selalu melihat kilatan cahaya terlebih dahulu baru beberapa detik kemudian mendengar suara guntur. Hal tersebut terjadi karena ....",
+    "options": [
+      "guntur selalu terjadi beberapa menit setelah kilat padam",
+      "cahaya tidak memerlukan waktu untuk merambat sama sekali",
+      "kecepatan rambat cahaya jauh lebih cepat daripada kecepatan rambat bunyi di udara",
+      "telinga manusia letaknya lebih jauh dari langit daripada mata"
+    ],
+    "correctAnswer": "kecepatan rambat cahaya jauh lebih cepat daripada kecepatan rambat bunyi di udara",
+    "hintLevel1": "Kilat dan suara guntur sebenarnya terjadi pada saat yang bersamaan di awan.",
+    "hintLevel2": "Cahaya melaju sangat cepat (~300.000 km/detik), sedangkan bunyi di udara hanya sekitar 340 m/detik.",
+    "explanation": "Kilat dan guntur muncul bersamaan, tetapi cahaya merambat jauh lebih cepat daripada bunyi di udara sehingga mata melihat kilat lebih dulu sebelum telinga mendengar guntur.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Tempat Merambat Bunyi",
+    "prompt": "Salah satu alasan bunyi dapat menempuh jarak merambat melalui udara adalah karena udara tersusun atas ....",
+    "options": [
+      "serat kapas yang saling mengikat",
+      "partikel-partikel gas yang saling menyalurkan getaran hingga ke telinga",
+      "ruang hampa kosong tanpa zat apa pun",
+      "balok kayu kecil yang tidak tampak"
+    ],
+    "correctAnswer": "partikel-partikel gas yang saling menyalurkan getaran hingga ke telinga",
+    "hintLevel1": "Getaran dari sumber bunyi menekan partikel di sebelahnya secara berantai.",
+    "hintLevel2": "Gelombang getaran merambat dari satu partikel gas ke partikel berikutnya.",
+    "explanation": "Udara terdiri atas partikel-partikel gas yang saling bergetar dan merapatkan energi bunyi secara berantai menuju gendang telinga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Memantulkan dan Meredam Bunyi",
+    "prompt": "Pemantulan bunyi akan terjadi dengan baik apabila gelombang bunyi mengenai permukaan benda yang ....",
+    "options": [
+      "lunak, berbusa, dan berpori besar",
+      "lembut seperti karpet bulu tebal",
+      "keras, padat, dan rata seperti dinding beton atau tebing batu",
+      "berongga tipis seperti lembaran spons"
+    ],
+    "correctAnswer": "keras, padat, dan rata seperti dinding beton atau tebing batu",
+    "hintLevel1": "Pikirkan suara nyaring berulang yang biasa terdengar di ruangan kosong berdinding tembok atau di gua batu.",
+    "hintLevel2": "Bahan lunak menyerap energi bunyi, sedangkan bahan keras memantulkannya.",
+    "explanation": "Bunyi dipantulkan oleh permukaan yang keras, padat, dan rata seperti tembok beton, kaca, batu tebing, serta logam.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Memantulkan dan Meredam Bunyi",
+    "prompt": "Ketika Lutfi berteriak di tepi lembah pegunungan yang luas lalu beberapa saat setelah suaranya selesai terdengar tiruan suaranya yang sama jelas, bunyi pantul tersebut disebut ....",
+    "options": [
+      "gaung (kerdam)",
+      "gema",
+      "ultrasonik",
+      "infrasonik"
+    ],
+    "correctAnswer": "gema",
+    "hintLevel1": "Bunyi pantul ini terdengar lengkap SESUDAH bunyi asli selesai diucapkan.",
+    "hintLevel2": "Biasanya terjadi apabila jarak bidang pantul seperti tebing atau bukit cukup jauh.",
+    "explanation": "Gema adalah bunyi pantul yang terdengar lengkap setelah bunyi asli selesai diucapkan karena jarak dinding pemantul cukup jauh.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Memantulkan dan Meredam Bunyi",
+    "prompt": "Di dalam gedung aula yang besar dan kosong, suara pembicara terdengar kurang jelas karena bagian akhir kata bertumpuk dengan bunyi pantul yang datang terlalu cepat. Fenomena bunyi pantul ini disebut ....",
+    "options": [
+      "gaung (kerdam)",
+      "gema",
+      "resonansi air",
+      "pembiasan bunyi"
+    ],
+    "correctAnswer": "gaung (kerdam)",
+    "hintLevel1": "Bunyi pantul ini mengganggu kejelasan bunyi asli karena terdengar hampir bersamaan.",
+    "hintLevel2": "Terjadi bila jarak dinding pemantul relatif sedang, tidak sejauh tebing lembah.",
+    "explanation": "Gaung (kerdam) adalah bunyi pantul yang terdengar sebagian bersamaan dengan bunyi asli sehingga suara menjadi tumpang tindih dan kurang jelas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Memantulkan dan Meredam Bunyi",
+    "prompt": "Untuk mencegah terjadinya gaung yang mengganggu kualitas suara, dinding ruang studio rekaman dan bioskop biasanya dilapisi oleh kelompok bahan berikut, yaitu ....",
+    "options": [
+      "pelat besi tipis, kaca datar, dan marmer",
+      "dinding beton polos tanpa pelapis apa pun",
+      "keramik lantai yang sangat licin dan keras",
+      "busa akustik, karpet tebal, wol, atau tirai kain berpori"
+    ],
+    "correctAnswer": "busa akustik, karpet tebal, wol, atau tirai kain berpori",
+    "hintLevel1": "Bahan peredam bunyi memiliki ciri permukaan lunak, berserat, atau berpori.",
+    "hintLevel2": "Bahan tersebut menyerap sebagian energi getaran bunyi agar tidak memantul kembali.",
+    "explanation": "Bahan berpori dan lunak seperti busa akustik, karpet, gabus, wol, serta tirai tebal efektif meredam bunyi untuk mencegah gaung di bioskop dan studio musik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Memantulkan dan Meredam Bunyi",
+    "prompt": "Kapal riset kelautan memancarkan gelombang bunyi ke dasar laut lalu mencatat waktu yang dibutuhkan hingga bunyi pantul kembali diterima. Pemanfaatan bunyi pantul tersebut dikenal dengan teknologi ....",
+    "options": [
+      "prisma optik",
+      "sonar",
+      "kompas jarum",
+      "termometer digital"
+    ],
+    "correctAnswer": "sonar",
+    "hintLevel1": "Teknologi ini digunakan untuk mengukur kedalaman laut atau mendeteksi bangkai kapal di dasar samudra.",
+    "hintLevel2": "Prinsip kerjanya meniru cara lumba-lumba dan kelelawar mendeteksi objek dengan pantulan bunyi.",
+    "explanation": "Sonar (Sound Navigation and Ranging) memanfaatkan pemantulan gelombang bunyi di dalam air untuk mengukur kedalaman laut dan memetakan objek bawah laut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Memantulkan dan Meredam Bunyi",
+    "prompt": "Kelelawar dapat terbang lincah pada malam hari yang gelap gulita tanpa menabrak pohon atau dinding gua karena memiliki kemampuan ....",
+    "options": [
+      "ekolokasi, yaitu memancarkan bunyi ultrasonik lalu mendeteksi pantulannya",
+      "menyalakan cahaya terang dari kedua sayapnya",
+      "menyerap semua suara di dalam gua menjadi warna",
+      "mematahkan ranting menggunakan getaran tanah"
+    ],
+    "correctAnswer": "ekolokasi, yaitu memancarkan bunyi ultrasonik lalu mendeteksi pantulannya",
+    "hintLevel1": "Kemampuan ini menggunakan bunyi pantul untuk memperkirakan jarak dan letak benda.",
+    "hintLevel2": "Sinyal bunyi berfrekuensi tinggi yang memantul dari serangga atau dinding membantu kelelawar bernavigasi.",
+    "explanation": "Ekolokasi adalah kemampuan kelelawar dan lumba-lumba memancarkan bunyi ultrasonik serta menganalisis pantulannya untuk mengetahui letak rintangan dan mangsa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Memantulkan dan Meredam Bunyi",
+    "prompt": "Ketika seseorang bernyanyi di dalam kamar mandi yang berdinding keramik kecil, suaranya terasa lebih nyaring dan kuat. Hal ini merupakan manfaat bunyi pantul berupa ....",
+    "options": [
+      "meredam suara hingga tidak terdengar ke dalam kamar mandi",
+      "menghilangkan nada tinggi sepenuhnya",
+      "menghasilkan gema lengkap setelah beberapa detik",
+      "memperkuat bunyi asli karena dinding pemantul sangat dekat"
+    ],
+    "correctAnswer": "memperkuat bunyi asli karena dinding pemantul sangat dekat",
+    "hintLevel1": "Ruangan kamar mandi berukuran kecil dan dinding keramiknya keras.",
+    "hintLevel2": "Pantulan yang datang hampir seketika bergabung sehingga bunyi asli terdengar lebih keras.",
+    "explanation": "Pada ruangan kecil berdinding keras, bunyi pantul tiba hampir bersamaan dengan bunyi asli sehingga justru memperkuat suara.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Memantulkan dan Meredam Bunyi",
+    "prompt": "Mengapa ruangan rumah yang masih kosong tanpa perabot terdengar lebih bergaung dibandingkan setelah diisi sofa kain, gorden, dan karpet?",
+    "options": [
+      "karena udara di ruangan kosong jauh lebih berat daripada ruangan berisi sofa",
+      "karena dinding kosong memantulkan suara, sedangkan sofa kain, gorden, dan karpet menyerap energi bunyi",
+      "karena sofa dan gorden menghasilkan cahaya pelangi",
+      "karena perabot rumah selalu menutup jalan keluar suara ke atap"
+    ],
+    "correctAnswer": "karena dinding kosong memantulkan suara, sedangkan sofa kain, gorden, dan karpet menyerap energi bunyi",
+    "hintLevel1": "Bandingkan permukaan keras dinding kosong dengan bahan tekstil pada perabot rumah.",
+    "hintLevel2": "Sofa dan karpet bertindak layaknya peredam bunyi alami di dalam ruangan.",
+    "explanation": "Perabot berbahan lunak dan berserat seperti sofa, gorden, serta karpet menyerap sebagian gelombang bunyi sehingga mengurangi pantulan gaung di ruangan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Memantulkan dan Meredam Bunyi",
+    "prompt": "Dalam bidang kesehatan, dokter menggunakan alat USG (Ultrasonografi) untuk melihat kondisi organ dalam tubuh atau janin secara aman. Alat ini bekerja dengan prinsip ....",
+    "options": [
+      "pemantulan gelombang bunyi ultrasonik",
+      "pembiasan cahaya matahari melalui prisma kaca",
+      "penguraian udara menjadi suara gema",
+      "penyerapan total bunyi oleh cermin datar"
+    ],
+    "correctAnswer": "pemantulan gelombang bunyi ultrasonik",
+    "hintLevel1": "Perhatikan nama alatnya: Ultrasonografi.",
+    "hintLevel2": "Gelombang bunyi frekuensi tinggi dipancarkan lalu pantulannya diolah komputer menjadi gambar.",
+    "explanation": "Alat USG memanfaatkan pemantulan gelombang bunyi ultrasonik pada jaringan tubuh manusia untuk menampilkan gambaran bagian dalam tubuh.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "C. Memantulkan dan Meredam Bunyi",
+    "prompt": "Lutfi tinggal di dekat jalan raya yang cukup ramai. Salah satu cara sederhana di rumah untuk membantu meredam kebisingan suara kendaraan dari luar adalah ....",
+    "options": [
+      "membuka seluruh jendela kaca lebar-lebar sepanjang hari",
+      "mengganti semua tirai kain dengan papan logam tipis",
+      "mengosongkan seluruh perabot ruang tamu agar terasa lapang",
+      "memasang tirai kain tebal di jendela dan menambahkan karpet atau rak buku di dekat dinding"
+    ],
+    "correctAnswer": "memasang tirai kain tebal di jendela dan menambahkan karpet atau rak buku di dekat dinding",
+    "hintLevel1": "Pilih benda rumah tangga yang berbahan lunak, tebal, atau berpori.",
+    "hintLevel2": "Tirai tebal serta karpet mampu menyerap sebagian energi bunyi yang masuk dari jalan.",
+    "explanation": "Penambahan material penyerap bunyi seperti tirai tebal, karpet, atau pelapis dinding berpori membantu meredam kebisingan dari luar ruangan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+]

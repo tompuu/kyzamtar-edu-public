@@ -1,0 +1,193 @@
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "debian-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model ChildProfile {
+  id               String           @id @default(cuid())
+  slug             String           @unique
+  name             String
+  gradeLabel       String
+  phaseLabel       String
+  uiMode           String           // "JUNIOR" | "SCHOLAR"
+  avatarInitial    String
+  accentColor      String
+  stars            Int              @default(0)
+  streakDays       Int              @default(0)
+  activeSemester   String           @default("2") // "1" | "2" | "all"
+  lastActiveDate   String?
+  weakConceptsJson String           @default("[]")
+  createdAt        DateTime         @default(now())
+  updatedAt        DateTime         @updatedAt
+  subjects         Subject[]
+  schedules        WeeklySchedule[]
+  missions         DailyMission[]
+  tutorMessages    TutorMessage[]
+  comprehensionPasses ComprehensionPass[]
+}
+
+model Subject {
+  id        String           @id @default(cuid())
+  childId   String
+  child     ChildProfile     @relation(fields: [childId], references: [id], onDelete: Cascade)
+  code      String
+  name      String
+  isEnabled Boolean          @default(true)
+  sortOrder Int              @default(0)
+  chapters  Chapter[]
+  schedules WeeklySchedule[]
+
+  @@unique([childId, code])
+}
+
+model Chapter {
+  id               String           @id @default(cuid())
+  subjectId        String
+  subject          Subject          @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  orderIndex       Int              @default(1)
+  semester         Int              @default(1)
+  title            String
+  goalSummary      String
+  coreConceptsMd   String
+  flashcardsJson   String           @default("[]")
+  isActiveThisWeek Boolean          @default(false)
+  createdAt        DateTime         @default(now())
+  updatedAt        DateTime         @updatedAt
+  materials        MaterialSource[]
+  subChapters      SubChapter[]
+  missions         DailyMission[]
+}
+
+model SubChapter {
+  id            String   @id @default(cuid())
+  chapterId     String
+  chapter       Chapter  @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+  orderIndex    Int      @default(1)
+  title         String
+  summary       String   @default("")
+  videosJson    String   @default("[]")
+  modulesJson   String   @default("[]")
+  questionCount Int      @default(0)
+  createdAt     DateTime @default(now())
+
+  @@unique([chapterId, title])
+}
+
+model WeeklySchedule {
+  id        String       @id @default(cuid())
+  childId   String
+  child     ChildProfile @relation(fields: [childId], references: [id], onDelete: Cascade)
+  dayOfWeek Int          // 0 = Minggu, 1 = Senin, ..., 6 = Sabtu
+  subjectId String
+  subject   Subject      @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+
+  @@unique([childId, dayOfWeek, subjectId])
+}
+
+model MaterialSource {
+  id            String   @id @default(cuid())
+  chapterId     String
+  chapter       Chapter  @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+  type          String   // "KEMENDIKBUD" | "YOUTUBE" | "PHOTO_EXTRACT"
+  title         String
+  youtubeId     String?
+  sourceRef     String?
+  extractedText String
+  allowShorts   Boolean  @default(false)
+  createdAt     DateTime @default(now())
+}
+
+model DailyMission {
+  id            String            @id @default(cuid())
+  childId       String
+  child         ChildProfile      @relation(fields: [childId], references: [id], onDelete: Cascade)
+  chapterId     String
+  chapter       Chapter           @relation(fields: [chapterId], references: [id], onDelete: Cascade)
+  missionDate   String            // YYYY-MM-DD (Asia/Jakarta)
+  title         String
+  status        String            @default("READY") // "READY" | "IN_PROGRESS" | "COMPLETED"
+  sourceMode    String            @default("NINEROUTER") // "NINEROUTER" | "LOCAL_FALLBACK"
+  estimatedMins   Int               @default(12)
+  subChapterTitle String?
+  createdAt       DateTime          @default(now())
+  updatedAt     DateTime          @updatedAt
+  questions     MissionQuestion[]
+
+  @@unique([childId, chapterId, missionDate])
+}
+
+model MissionQuestion {
+  id            String            @id @default(cuid())
+  missionId     String
+  mission       DailyMission      @relation(fields: [missionId], references: [id], onDelete: Cascade)
+  orderIndex    Int
+  prompt        String
+  visualHint    String?
+  optionsJson   String            // JSON string[]
+  correctAnswer String
+  hintLevel1    String
+  hintLevel2    String
+  explanation   String
+  conceptTag    String
+  attempts      QuestionAttempt[]
+}
+
+model QuestionAttempt {
+  id             String          @id @default(cuid())
+  questionId     String
+  question       MissionQuestion @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  selectedAnswer String
+  isCorrect      Boolean
+  createdAt      DateTime        @default(now())
+}
+
+model TutorMessage {
+  id        String       @id @default(cuid())
+  childId   String
+  child     ChildProfile @relation(fields: [childId], references: [id], onDelete: Cascade)
+  context   String       // "MISSION:<questionId>" | "HOMEWORK_TEMP" | "GENERAL"
+  role      String       // "user" | "assistant"
+  content   String
+  createdAt DateTime     @default(now())
+}
+
+model QuestionBank {
+  id            String   @id @default(cuid())
+  childSlug     String
+  subjectCode   String
+  semester      Int      @default(2)
+  prompt        String
+  optionsJson   String
+  correctAnswer String
+  hintLevel1    String
+  hintLevel2    String
+  explanation   String
+  sourceLabel   String
+  chapterTag    String?
+  usedCount     Int      @default(0)
+  createdAt     DateTime @default(now())
+
+  @@unique([childSlug, subjectCode, prompt])
+}
+
+model ComprehensionPass {
+  id            String       @id @default(cuid())
+  childId       String
+  child         ChildProfile @relation(fields: [childId], references: [id], onDelete: Cascade)
+  chapterId     String
+  subChapterKey String       @default("all")
+  passedAt      DateTime     @default(now())
+
+  @@unique([childId, chapterId, subChapterKey])
+}
+
+model AppSetting {
+  key       String   @id
+  value     String
+  updatedAt DateTime @updatedAt
+}

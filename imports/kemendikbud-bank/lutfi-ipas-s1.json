@@ -1,0 +1,2162 @@
+[
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Daratan dan Lautan di Indonesia",
+    "prompt": "Saat membuka peta Indonesia di kelas, Lutfi melihat sebagian besar wilayah Pulau Kalimantan dan bagian timur Sumatra diberi warna hijau. Arti warna hijau pada peta kenampakan alam tersebut adalah ....",
+    "options": [
+      "dataran rendah",
+      "perairan laut dalam",
+      "pegunungan tinggi",
+      "padang pasir yang kering"
+    ],
+    "correctAnswer": "dataran rendah",
+    "hintLevel1": "Ingat arti simbol warna pada peta fisik atau topografi untuk daratan dan perairan.",
+    "hintLevel2": "Biru menunjukkan perairan, cokelat menunjukkan pegunungan tinggi, sedangkan hijau berada di ketinggian rendah.",
+    "explanation": "Pada peta kenampakan alam, warna hijau melambangkan dataran rendah yang memiliki ketinggian sekitar 0 hingga 200 meter di atas permukaan laut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Daratan dan Lautan di Indonesia",
+    "prompt": "Komponen peta yang berfungsi menjelaskan arti berbagai simbol, seperti tanda segitiga merah untuk gunung berapi dan garis biru untuk sungai, disebut ....",
+    "options": [
+      "skala peta",
+      "legenda",
+      "arah mata angin",
+      "garis astronomis"
+    ],
+    "correctAnswer": "legenda",
+    "hintLevel1": "Bagian ini biasanya berada di kotak kecil di pojok peta berisi daftar gambar simbol dan keterangannya.",
+    "hintLevel2": "Skala menunjukkan perbandingan jarak, sedangkan bagian yang berisi keterangan simbol sering disebut juga keterangan peta.",
+    "explanation": "Legenda adalah bagian peta yang memuat daftar simbol beserta penjelasannya agar pembaca mudah memahami informasi di dalam peta.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Daratan dan Lautan di Indonesia",
+    "prompt": "Perairan sempit yang memisahkan Pulau Jawa dan Pulau Sumatra disebut ....",
+    "options": [
+      "Teluk Jakarta",
+      "Selat Malaka",
+      "Selat Sunda",
+      "Laut Jawa"
+    ],
+    "correctAnswer": "Selat Sunda",
+    "hintLevel1": "Pikirkan nama perairan sempit di antara dua pulau besar di bagian barat Indonesia.",
+    "hintLevel2": "Selat Malaka terletak di antara Sumatra dan Semenanjung Malaysia, sedangkan selat di ujung barat Jawa menghubungkan Laut Jawa dan Samudra Hindia.",
+    "explanation": "Selat Sunda adalah perairan sempit yang memisahkan Pulau Jawa dan Pulau Sumatra serta menjadi jalur penyeberangan antara Pelabuhan Merak dan Bakauheni.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Daratan dan Lautan di Indonesia",
+    "prompt": "Nadia sedang berwisata ke daerah yang udara sejuknya terasa sepanjang hari, memiliki banyak kebun teh, dan berada di ketinggian lebih dari 600 meter di atas permukaan laut. Kenampakan alam yang dikunjungi Nadia adalah ....",
+    "options": [
+      "pantai landai",
+      "dataran rendah",
+      "muara sungai",
+      "dataran tinggi"
+    ],
+    "correctAnswer": "dataran tinggi",
+    "hintLevel1": "Perhatikan ciri udara sejuk, perkebunan teh, dan ketinggian lebih dari 600 mdpl.",
+    "hintLevel2": "Contoh tempat seperti ini di Indonesia adalah Puncak di Jawa Barat dan Dieng di Jawa Tengah.",
+    "explanation": "Dataran tinggi adalah wilayah daratan luas yang terletak pada ketinggian di atas 500 hingga 600 meter di atas permukaan laut dengan udara sejuk, cocok untuk kebun teh dan sayuran.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Daratan dan Lautan di Indonesia",
+    "prompt": "Pada sebuah peta provinsi tertulis skala 1 : 500.000. Jika jarak Kota A dan Kota B pada peta adalah 4 cm, jarak sebenarnya kedua kota tersebut adalah ....",
+    "options": [
+      "20 km",
+      "2 km",
+      "50 km",
+      "200 km"
+    ],
+    "correctAnswer": "20 km",
+    "hintLevel1": "Skala 1 : 500.000 artinya 1 cm pada peta sama dengan 500.000 cm jarak sebenarnya.",
+    "hintLevel2": "Ubah 500.000 cm menjadi km terlebih dahulu (1 km = 100.000 cm), lalu kalikan dengan 4 cm.",
+    "explanation": "500.000 cm sama dengan 5 km. Karena jarak pada peta 4 cm, maka jarak sebenarnya adalah 4 x 5 km = 20 km.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Daratan dan Lautan di Indonesia",
+    "prompt": "Perbedaan yang tepat antara selat dan teluk adalah ....",
+    "options": [
+      "selat adalah daratan yang menjorok ke laut, sedangkan teluk adalah laut yang menjorok ke darat",
+      "selat adalah laut sempit di antara dua pulau, sedangkan teluk adalah laut yang menjorok masuk ke daratan",
+      "selat adalah danau yang terbentuk di kawah gunung, sedangkan teluk adalah sungai besar",
+      "selat adalah perairan dalam yang luas sekali, sedangkan teluk adalah aliran air tawar di daratan"
+    ],
+    "correctAnswer": "selat adalah laut sempit di antara dua pulau, sedangkan teluk adalah laut yang menjorok masuk ke daratan",
+    "hintLevel1": "Keduanya termasuk kenampakan alam perairan, bukan daratan.",
+    "hintLevel2": "Bayangkan sebuah pulau yang terpisah pulau lain (di tengahnya ada jalur air sempit) dan pesisir yang melengkung masuk ke dalam.",
+    "explanation": "Selat adalah perairan sempit yang memisahkan dua pulau (contoh: Selat Bali), sedangkan teluk adalah bagian laut yang menjorok masuk ke daratan (contoh: Teluk Cenderawasih).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Daratan dan Lautan di Indonesia",
+    "prompt": "Daratan yang menjorok jauh ke arah laut disebut tanjung. Dalam peta Indonesia, ujung barat atau ujung pulau yang runcing ke arah laut sering menjadi lokasi ....",
+    "options": [
+      "pegunungan bersalju abadi",
+      "danau kawah di tengah hutan hujan",
+      "mercusuar dan pelabuhan atau tempat wisata pantai",
+      "hulu sungai yang berbatu"
+    ],
+    "correctAnswer": "mercusuar dan pelabuhan atau tempat wisata pantai",
+    "hintLevel1": "Karena letaknya menonjol ke laut, bagian ini mudah terlihat dari kapal di tengah perairan.",
+    "hintLevel2": "Kapal yang melintas membutuhkan penanda cahaya agar tidak menabrak karang di ujung daratan.",
+    "explanation": "Tanjung yang menjorok ke laut sangat strategis untuk mendirikan mercusuar sebagai pemandu kapal, serta sering dimanfaatkan sebagai wisata bahari.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Daratan dan Lautan di Indonesia",
+    "prompt": "Rangkaian pegunungan atau deretan gunung yang saling berdekatan di suatu wilayah disebut ....",
+    "options": [
+      "lembah",
+      "rawa",
+      "delta",
+      "pegunungan"
+    ],
+    "correctAnswer": "pegunungan",
+    "hintLevel1": "Perhatikan kata kuncinya: deretan beberapa gunung yang sambung-menyambung.",
+    "hintLevel2": "Contohnya adalah Bukit Barisan yang memanjang di Pulau Sumatra.",
+    "explanation": "Pegunungan adalah rangkaian gunung yang berdekatan dan memanjang, seperti Pegunungan Bukit Barisan di Sumatra dan Pegunungan Jayawijaya di Papua.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Daratan dan Lautan di Indonesia",
+    "prompt": "Perhatikan daftar kenampakan alam berikut: (1) Danau Toba, (2) Sungai Kapuas, (3) Gunung Rinjani, (4) Selat Makassar. Kenampakan alam yang termasuk wilayah perairan tawar di daratan ditunjukkan oleh nomor ....",
+    "options": [
+      "(1) dan (2)",
+      "(1) dan (3)",
+      "(2) dan (4)",
+      "(3) dan (4)"
+    ],
+    "correctAnswer": "(1) dan (2)",
+    "hintLevel1": "Cari kenampakan air yang berada di dalam daratan, bukan air laut asin.",
+    "hintLevel2": "Gunung adalah kenampakan daratan, sedangkan selat berisi air laut asin.",
+    "explanation": "Danau Toba dan Sungai Kapuas merupakan kenampakan perairan darat yang berisi air tawar. Gunung Rinjani adalah daratan dan Selat Makassar adalah perairan laut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Daratan dan Lautan di Indonesia",
+    "prompt": "Pada peta, arah utara biasanya ditunjukkan dengan tanda panah mengarah ke atas. Jika sebuah pulau terletak di sebelah kanan pulau lain pada peta standar, arah posisi pulau tersebut adalah ....",
+    "options": [
+      "barat",
+      "timur",
+      "selatan",
+      "utara"
+    ],
+    "correctAnswer": "timur",
+    "hintLevel1": "Gunakan urutan mata angin standar: atas utara, bawah selatan.",
+    "hintLevel2": "Saat menghadap ke utara pada peta, tangan kiri menunjuk ke barat dan tangan kanan menunjuk ke arah matahari terbit.",
+    "explanation": "Pada peta standar dengan utara di atas, arah selatan di bawah, barat di kiri, dan timur di kanan. Jadi posisi di sebelah kanan adalah arah timur.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Indonesia, Zamrud di Khatulistiwa",
+    "prompt": "Letak astronomis Indonesia berada pada koordinat ....",
+    "options": [
+      "6 derajat LS - 11 derajat LU dan 95 derajat BB - 141 derajat BB",
+      "11 derajat LU - 6 derajat LS dan 41 derajat BT - 95 derajat BT",
+      "6 derajat LU - 11 derajat LS dan 95 derajat BT - 141 derajat BT",
+      "0 derajat LU - 23 derajat LS dan 90 derajat BT - 150 derajat BT"
+    ],
+    "correctAnswer": "6 derajat LU - 11 derajat LS dan 95 derajat BT - 141 derajat BT",
+    "hintLevel1": "Ingat Indonesia dilalui garis khatulistiwa sehingga memiliki lintang utara dan lintang selatan, serta seluruh wilayahnya ada di belahan Bumi timur.",
+    "hintLevel2": "Bagian paling utara (Pulau Weh) sekitar 6 derajat LU, bagian paling selatan (Pulau Rote) sekitar 11 derajat LS.",
+    "explanation": "Secara astronomis, Indonesia terletak di antara 6 derajat LU - 11 derajat LS dan 95 derajat BT - 141 derajat BT.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Indonesia, Zamrud di Khatulistiwa",
+    "prompt": "Secara geografis, posisi Indonesia sangat strategis karena diapit oleh dua benua dan dua samudra, yaitu ....",
+    "options": [
+      "Benua Asia dan Benua Afrika, serta Samudra Atlantik dan Samudra Pasifik",
+      "Benua Eropa dan Benua Australia, serta Samudra Hindia dan Samudra Arktik",
+      "Benua Amerika dan Benua Asia, serta Samudra Atlantik dan Samudra Hindia",
+      "Benua Asia dan Benua Australia, serta Samudra Hindia dan Samudra Pasifik"
+    ],
+    "correctAnswer": "Benua Asia dan Benua Australia, serta Samudra Hindia dan Samudra Pasifik",
+    "hintLevel1": "Lihat peta dunia: Indonesia berada di bagian selatan benua terbesar dan di utara negara kanguru.",
+    "hintLevel2": "Samudra di sebelah barat daya Sumatra adalah Hindia, sedangkan di utara Papua adalah Pasifik.",
+    "explanation": "Letak geografis Indonesia berada di antara Benua Asia dan Benua Australia, serta di antara Samudra Hindia dan Samudra Pasifik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Indonesia, Zamrud di Khatulistiwa",
+    "prompt": "Indonesia dijuluki 'Zamrud di Khatulistiwa' karena ....",
+    "options": [
+      "gugusan pulau-pulaunya hijau subur bagaikan batu zamrud yang terbentang di sepanjang garis khatulistiwa",
+      "seluruh pulau di Indonesia ditutupi salju putih yang berkilau sepanjang tahun",
+      "hanya memiliki satu musim dingin dan satu musim gugur setiap tahunnya",
+      "memiliki banyak gurun pasir yang bercahaya seperti batu permata di siang hari"
+    ],
+    "correctAnswer": "gugusan pulau-pulaunya hijau subur bagaikan batu zamrud yang terbentang di sepanjang garis khatulistiwa",
+    "hintLevel1": "Pikirkan warna batu zamrud dan posisi Indonesia di garis 0 derajat Bumi.",
+    "hintLevel2": "Zamrud berwarna hijau berkilau, menggambarkan hutan tropis Indonesia yang lebat di sekitar ekuator.",
+    "explanation": "Julukan Zamrud di Khatulistiwa diberikan karena ribuan pulau Indonesia yang hijau subur tampak seperti untaian permata zamrud di sepanjang garis khatulistiwa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Indonesia, Zamrud di Khatulistiwa",
+    "prompt": "Ayah Lutfi yang berada di Jakarta (WIB) menelepon nenek di Makassar (WITA) pada pukul 19.00 WIB. Pukul berapakah saat itu di Makassar?",
+    "options": [
+      "18.00 WITA",
+      "20.00 WITA",
+      "19.00 WITA",
+      "21.00 WITA"
+    ],
+    "correctAnswer": "20.00 WITA",
+    "hintLevel1": "Wilayah timur di Indonesia mengalami pagi dan malam lebih dulu dibandingkan wilayah barat.",
+    "hintLevel2": "Selisih waktu antara WIB dan WITA adalah 1 jam lebih cepat di WITA.",
+    "explanation": "WITA lebih cepat 1 jam daripada WIB. Jadi ketika di Jakarta pukul 19.00 WIB, di Makassar menunjukkan pukul 20.00 WITA.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Indonesia, Zamrud di Khatulistiwa",
+    "prompt": "Jika di Jayapura (WIT) waktu menunjukkan pukul 09.30 WIT, siswa sekolah di Bandung (WIB) pada saat yang sama sedang berada pada pukul ....",
+    "options": [
+      "10.30 WIB",
+      "08.30 WIB",
+      "07.30 WIB",
+      "11.30 WIB"
+    ],
+    "correctAnswer": "07.30 WIB",
+    "hintLevel1": "Ingat urutan tiga zona waktu Indonesia dari barat ke timur: WIB, WITA, WIT.",
+    "hintLevel2": "Selisih waktu antara WIT dan WIB adalah 2 jam, dengan WIB lebih lambat 2 jam dari WIT.",
+    "explanation": "WIT lebih cepat 2 jam daripada WIB. Oleh karena itu, 09.30 WIT dikurangi 2 jam sama dengan pukul 07.30 WIB.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Indonesia, Zamrud di Khatulistiwa",
+    "prompt": "Salah satu akibat utama dari posisi Indonesia yang dilalui garis khatulistiwa dan berada di daerah tropis adalah ....",
+    "options": [
+      "mengalami empat musim yang berbeda drastis setiap tahun",
+      "seluruh perairan lautnya membeku setiap akhir tahun",
+      "mengalami malam hari selama enam bulan berturut-turut",
+      "memiliki dua musim, yaitu musim hujan dan musim kemarau, dengan sinar matahari sepanjang tahun"
+    ],
+    "correctAnswer": "memiliki dua musim, yaitu musim hujan dan musim kemarau, dengan sinar matahari sepanjang tahun",
+    "hintLevel1": "Negara di sekitar garis khatulistiwa menerima panas matahari cukup merata sepanjang tahun.",
+    "hintLevel2": "Bandingkan musim di Indonesia dengan negara empat musim seperti Jepang atau negara di Eropa.",
+    "explanation": "Karena beriklim tropis di sekitar khatulistiwa, Indonesia mendapatkan sinar matahari sepanjang tahun dan hanya memiliki dua musim utama, yaitu kemarau dan hujan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Indonesia, Zamrud di Khatulistiwa",
+    "prompt": "Salah satu keuntungan Indonesia memiliki banyak gunung berapi aktif adalah tanah di sekitarnya menjadi sangat subur untuk pertanian. Namun, masyarakat yang tinggal di dekat gunung berapi juga harus waspada terhadap bencana ....",
+    "options": [
+      "erupsi gunung api dan gempa vulkanik",
+      "angin puting beliung kutub",
+      "badai salju tebal",
+      "kemarau abadi tanpa hujan"
+    ],
+    "correctAnswer": "erupsi gunung api dan gempa vulkanik",
+    "hintLevel1": "Hubungkan dengan aktivitas magma dan abu di dalam gunung berapi.",
+    "hintLevel2": "Saat gunung berapi meletus, keluar abu vulkanik, lahar, dan getaran tanah di sekitarnya.",
+    "explanation": "Indonesia terletak di jalur gunung api aktif (Ring of Fire). Selain menyuburkan tanah, keberadaan gunung api menimbulkan potensi bahaya erupsi dan gempa vulkanik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Indonesia, Zamrud di Khatulistiwa",
+    "prompt": "Fauna Indonesia terbagi menjadi tiga tipe (Asiatis, peralihan, dan Australis). Contoh hewan khas tipe peralihan yang hanya hidup di wilayah Indonesia bagian tengah adalah ....",
+    "options": [
+      "gajah sumatra dan orangutan",
+      "komodo dan anoa",
+      "harimau sumatra dan badak bercula satu",
+      "kanguru pohon dan cenderawasih"
+    ],
+    "correctAnswer": "komodo dan anoa",
+    "hintLevel1": "Ingat fauna peralihan banyak ditemukan di Sulawesi, Nusa Tenggara, dan Kepulauan Maluku.",
+    "hintLevel2": "Gajah, harimau, dan badak adalah tipe Asiatis. Cenderawasih dan kanguru pohon adalah tipe Australis.",
+    "explanation": "Komodo (di Nusa Tenggara Timur) dan anoa (di Sulawesi) merupakan contoh hewan endemik Indonesia tipe peralihan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Indonesia, Zamrud di Khatulistiwa",
+    "prompt": "Karena berada di persimpangan jalur pelayaran dunia antara Samudra Hindia dan Samudra Pasifik, dampak positif bagi kehidupan bangsa Indonesia sejak dahulu adalah ....",
+    "options": [
+      "tertutupnya pengaruh seni, bahasa, dan teknologi dari luar",
+      "sulitnya kapal asing melintasi perairan Indonesia",
+      "menjadi pusat perdagangan internasional dan memperkaya keragaman budaya",
+      "tidak adanya hubungan dagang dengan negara tetangga"
+    ],
+    "correctAnswer": "menjadi pusat perdagangan internasional dan memperkaya keragaman budaya",
+    "hintLevel1": "Banyak pedagang dari berbagai negara singgah di pelabuhan Nusantara sejak zaman kerajaan.",
+    "hintLevel2": "Interaksi dengan bangsa lain membuka peluang perdagangan sekaligus pertukaran budaya.",
+    "explanation": "Letak strategis di jalur silang dunia menjadikan Indonesia ramai disinggahi pedagang internasional, sehingga mendorong kegiatan ekonomi dan memperkaya budaya bangsa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Indonesia, Zamrud di Khatulistiwa",
+    "prompt": "Kota di Indonesia yang secara tepat dilintasi oleh garis khatulistiwa (garis lintang 0 derajat) dan memiliki Tugu Khatulistiwa adalah ....",
+    "options": [
+      "Surabaya",
+      "Yogyakarta",
+      "Denpasar",
+      "Pontianak"
+    ],
+    "correctAnswer": "Pontianak",
+    "hintLevel1": "Kota ini adalah ibu kota Provinsi Kalimantan Barat.",
+    "hintLevel2": "Di sana matahari tepat berada di atas kepala dua kali setahun tanpa bayangan pada titik kulminasi.",
+    "explanation": "Kota Pontianak di Kalimantan Barat dilalui tepat oleh garis khatulistiwa (0 derajat lintang) dan memiliki ikon terkenal berupa Tugu Khatulistiwa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Kehidupan Sebagai Negara Maritim dan Agraris",
+    "prompt": "Indonesia disebut sebagai negara maritim karena ....",
+    "options": [
+      "luas wilayah perairan lautnya jauh lebih luas daripada daratan",
+      "seluruh penduduknya hanya makan hasil pertanian",
+      "tidak memiliki pulau yang dihuni oleh manusia",
+      "berada jauh di tengah benua tanpa batas pantai"
+    ],
+    "correctAnswer": "luas wilayah perairan lautnya jauh lebih luas daripada daratan",
+    "hintLevel1": "Perhatikan arti kata 'maritim' yang berkaitan erat dengan laut dan pelayaran.",
+    "hintLevel2": "Sekitar dua pertiga wilayah Indonesia berupa lautan yang menghubungkan ribuan pulau.",
+    "explanation": "Indonesia disebut negara maritim karena memiliki wilayah laut yang sangat luas (sekitar dua pertiga dari total wilayah) dan banyak aktivitas ekonomi berbasis kelautan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Kehidupan Sebagai Negara Maritim dan Agraris",
+    "prompt": "Sementara itu, Indonesia juga dijuluki sebagai negara agraris karena ....",
+    "options": [
+      "sebagian besar wilayah lautnya tidak bisa dilayari",
+      "cuacanya selalu dingin dan tidak cocok untuk tanaman",
+      "sebagian besar penduduknya menggantungkan hidup pada sektor pertanian dan perkebunan",
+      "seluruh bahan makanan pokok diimpor dari negara lain"
+    ],
+    "correctAnswer": "sebagian besar penduduknya menggantungkan hidup pada sektor pertanian dan perkebunan",
+    "hintLevel1": "Kata 'agraris' berhubungan dengan pengolahan tanah dan bercocok tanam.",
+    "hintLevel2": "Tanah subur, air cukup, dan sinar matahari sepanjang tahun mendukung usaha tani masyarakat Indonesia.",
+    "explanation": "Indonesia disebut negara agraris karena tanahnya subur dan sebagian besar masyarakat bekerja di bidang pertanian, perkebunan, serta peternakan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Kehidupan Sebagai Negara Maritim dan Agraris",
+    "prompt": "Kegiatan ekonomi berikut ini yang seluruhnya memanfaatkan potensi negara maritim adalah ....",
+    "options": [
+      "perkebunan teh, pertanian padi sawah, dan peternakan sapi perah",
+      "tambak garam, budidaya rumput laut, dan penangkapan ikan tuna",
+      "penyadapan karet, kebun kopi, dan pembuatan gula aren",
+      "penanaman stroberi, sayur kol, dan bunga krisan"
+    ],
+    "correctAnswer": "tambak garam, budidaya rumput laut, dan penangkapan ikan tuna",
+    "hintLevel1": "Pilih kelompok kegiatan yang berlangsung di laut atau pesisir pantai.",
+    "hintLevel2": "Teh, kopi, karet, dan stroberi merupakan kegiatan sektor agraris di daratan.",
+    "explanation": "Tambak garam, budidaya rumput laut, dan penangkapan ikan merupakan contoh nyata pemanfaatan sumber daya laut sebagai negara maritim.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Kehidupan Sebagai Negara Maritim dan Agraris",
+    "prompt": "Masyarakat di daerah dataran tinggi seperti Dieng dan Lembang banyak menanam kentang, wortel, dan teh karena ....",
+    "options": [
+      "air laut di sana sangat asin dan mudah diolah",
+      "terletak tepat di pinggir pelabuhan besar",
+      "tanahnya berpasir tandus dan jarang turun hujan",
+      "memiliki suhu udara sejuk serta tanah vulkanik yang subur"
+    ],
+    "correctAnswer": "memiliki suhu udara sejuk serta tanah vulkanik yang subur",
+    "hintLevel1": "Pikirkan syarat tumbuh tanaman sayuran daun dan teh.",
+    "hintLevel2": "Tanaman seperti teh dan wortel lebih subur di daerah dingin dan subur.",
+    "explanation": "Dataran tinggi memiliki udara sejuk dan umumnya tanah subur dari abu vulkanik sehingga sangat cocok untuk tanaman teh serta hortikultura seperti kentang dan wortel.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Kehidupan Sebagai Negara Maritim dan Agraris",
+    "prompt": "Sebagai negara kepulauan maritim, keberadaan kapal barang dan program tol laut sangat penting bagi masyarakat Indonesia karena ....",
+    "options": [
+      "memperlancar pengiriman barang pokok antarpulau sehingga harga lebih merata",
+      "membuat jarak geografis antarprovinsi menjadi lebih jauh",
+      "menghentikan seluruh perdagangan di pasar tradisional",
+      "menggantikan seluruh kebutuhan bahan bakar kendaraan darat"
+    ],
+    "correctAnswer": "memperlancar pengiriman barang pokok antarpulau sehingga harga lebih merata",
+    "hintLevel1": "Bayangkan bagaimana barang dari Jawa atau Sulawesi sampai ke pulau kecil di Maluku atau Papua.",
+    "hintLevel2": "Pengiriman lewat kapal laut mampu mengangkut muatan besar dalam sekali jalan dengan biaya lebih terjangkau.",
+    "explanation": "Kapal barang dan tol laut menghubungkan pulau-pulau di Indonesia agar distribusi kebutuhan pokok lancar dan kesenjangan harga antarwilayah berkurang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Kehidupan Sebagai Negara Maritim dan Agraris",
+    "prompt": "Berikut ini adalah salah satu contoh perilaku yang dapat merusak potensi kelautan Indonesia sebagai negara maritim, yaitu ....",
+    "options": [
+      "menangkap ikan dengan jaring ramah lingkungan",
+      "menanam bibit mangrove di sepanjang pesisir pantai",
+      "menangkap ikan menggunakan bom atau bahan peledak",
+      "mengembangkan wisata terumbu karang yang tertib"
+    ],
+    "correctAnswer": "menangkap ikan menggunakan bom atau bahan peledak",
+    "hintLevel1": "Cari tindakan yang menghancurkan tempat tinggal ikan di bawah laut.",
+    "hintLevel2": "Ledakan di dasar laut tidak hanya membunuh ikan kecil tetapi juga menghancurkan terumbu karang.",
+    "explanation": "Penggunaan bom ikan merusak ekosistem terumbu karang dan membunuh benih ikan sehingga mengurangi hasil tangkapan laut di masa depan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Kehidupan Sebagai Negara Maritim dan Agraris",
+    "prompt": "Desa Sukamaju terletak di dataran rendah dengan sungai yang mengalir tenang di dekat sawah luas. Komoditas pertanian yang paling cocok dikembangkan warga Desa Sukamaju adalah ....",
+    "options": [
+      "rumput laut dan kerang mutiara",
+      "padi dan jagung",
+      "teh dan apel dataran tinggi",
+      "garam laut tradisional"
+    ],
+    "correctAnswer": "padi dan jagung",
+    "hintLevel1": "Dataran rendah bersuhu hangat dengan irigasi sungai sangat ideal untuk tanaman pangan pokok.",
+    "hintLevel2": "Beras berasal dari tanaman yang butuh pengairan teratur dan cuaca hangat.",
+    "explanation": "Padi dan jagung tumbuh subur di dataran rendah yang memiliki sistem pengairan baik dari sungai serta sinar matahari cukup.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Kehidupan Sebagai Negara Maritim dan Agraris",
+    "prompt": "Hutan bakau (mangrove) yang banyak tumbuh di daerah pesisir Indonesia memiliki manfaat penting bagi masyarakat maritim, yaitu ....",
+    "options": [
+      "menghasilkan kopi dan cengkeh untuk ekspor",
+      "mengeringkan air tambak agar cepat menjadi garam",
+      "mempercepat gelombang tsunami masuk ke daratan",
+      "mencegah abrasi pantai dan menjadi tempat berkembang biak ikan serta udang"
+    ],
+    "correctAnswer": "mencegah abrasi pantai dan menjadi tempat berkembang biak ikan serta udang",
+    "hintLevel1": "Perhatikan bentuk akar bakau yang rapat dan tumbuh di perbatasan darat dan laut.",
+    "hintLevel2": "Akar bakau mampu memecah ombak sekaligus melindungi anak-anak ikan dari pemangsa besar.",
+    "explanation": "Hutan mangrove berfungsi menahan abrasi (pengikisan pantai oleh ombak) dan menjadi habitat penting bagi kepiting, udang, serta benih ikan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Kehidupan Sebagai Negara Maritim dan Agraris",
+    "prompt": "Tantangan besar yang dihadapi Indonesia sebagai negara agraris saat banyak sawah subur diubah menjadi perumahan atau pabrik adalah ....",
+    "options": [
+      "luas wilayah lautan Indonesia langsung menyusut tajam",
+      "produksi pangan dalam negeri bisa menurun dan mengurangi ketersediaan beras",
+      "jumlah gunung berapi aktif otomatis berkurang",
+      "musim hujan berhenti selamanya di seluruh pulau"
+    ],
+    "correctAnswer": "produksi pangan dalam negeri bisa menurun dan mengurangi ketersediaan beras",
+    "hintLevel1": "Hubungkan luas lahan pertanian dengan jumlah panen makanan pokok penduduk.",
+    "hintLevel2": "Semakin sempit lahan sawah, semakin sedikit padi yang dapat ditanam petani.",
+    "explanation": "Alih fungsi lahan sawah yang berlebihan mengancam ketahanan pangan karena mengurangi luas area produksi beras dan hasil pertanian lainnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Kehidupan Sebagai Negara Maritim dan Agraris",
+    "prompt": "Warga pesisir di Madura memanfaatkan panas matahari terik dan air laut untuk menghasilkan suatu komoditas dapur penting yang disebut ....",
+    "options": [
+      "garam",
+      "minyak goreng sawit",
+      "gula pasir",
+      "tepung terigu"
+    ],
+    "correctAnswer": "garam",
+    "hintLevel1": "Air laut yang diuapkan di petak-petak tambak akan meninggalkan kristal putih.",
+    "hintLevel2": "Rasanya asin dan digunakan di hampir semua masakan.",
+    "explanation": "Air laut mengandung garam terlarut. Saat dijemur di tambak di bawah terik matahari, air menguap dan menyisakan kristal garam yang dipanen petani garam.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Bagaimana Aku Memenuhi Kebutuhanku?",
+    "prompt": "Perbedaan paling mendasar antara kebutuhan dan keinginan adalah ....",
+    "options": [
+      "kebutuhan selalu berharga mahal, sedangkan keinginan selalu berharga murah",
+      "kebutuhan bersifat hiburan, sedangkan keinginan berupa makanan dan minuman",
+      "kebutuhan hanya dimiliki orang dewasa, sedangkan keinginan hanya dimiliki anak-anak",
+      "kebutuhan harus dipenuhi agar hidup berjalan baik, sedangkan keinginan adalah tambahan yang boleh ditunda"
+    ],
+    "correctAnswer": "kebutuhan harus dipenuhi agar hidup berjalan baik, sedangkan keinginan adalah tambahan yang boleh ditunda",
+    "hintLevel1": "Tanyakan pada dirimu: apa yang terjadi jika barang tersebut tidak dibeli hari ini?",
+    "hintLevel2": "Makan dan buku pelajaran penting bagi hidup dan sekolah, sedangkan mainan koleksi terbaru masih bisa ditunggu.",
+    "explanation": "Kebutuhan bersifat wajib dipenuhi untuk kelangsungan hidup dan aktivitas utama, sedangkan keinginan merupakan pelengkap yang bisa ditunda tanpa mengganggu kelangsungan hidup.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Bagaimana Aku Memenuhi Kebutuhanku?",
+    "prompt": "Lutfi baru saja mendapat uang hadiah ulang tahun. Daftar yang ia buat adalah: (1) sepatu sekolah baru karena solnya lepas, (2) mainan robot edisi terbatas, (3) buku tulis untuk semester baru, (4) stiker karakter untuk tas. Urutan skala prioritas yang paling bijak adalah ....",
+    "options": [
+      "(2) dan (4) lebih dulu karena sedang tren",
+      "(1) dan (3) lebih dulu karena penting untuk belajar di sekolah",
+      "(1) dan (4) lebih dulu supaya tasnya tampak keren",
+      "(3) dan (2) lebih dulu agar bisa langsung bermain"
+    ],
+    "correctAnswer": "(1) dan (3) lebih dulu karena penting untuk belajar di sekolah",
+    "hintLevel1": "Dahulukan barang yang penting dan mendesak untuk aktivitas utama sehari-hari.",
+    "hintLevel2": "Lutfi adalah seorang pelajar yang sepatunya rusak dan perlu buku tulis.",
+    "explanation": "Menyusun skala prioritas berarti mendahulukan kebutuhan utama dan mendesak, yaitu sepatu sekolah yang rusak dan buku tulis sebelum membeli mainan atau stiker.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Bagaimana Aku Memenuhi Kebutuhanku?",
+    "prompt": "Tiga jenis kebutuhan primer manusia agar dapat hidup layak adalah ....",
+    "options": [
+      "mobil pribadi, televisi pintar, dan wisata luar negeri",
+      "sepeda, komputer, dan lemari es",
+      "makanan (pangan), pakaian (sandang), dan tempat tinggal (papan)",
+      "perhiasan emas, jam tangan mewah, dan tas bermerek"
+    ],
+    "correctAnswer": "makanan (pangan), pakaian (sandang), dan tempat tinggal (papan)",
+    "hintLevel1": "Kebutuhan primer adalah kebutuhan paling dasar manusia.",
+    "hintLevel2": "Ingat istilah pangan, sandang, dan papan.",
+    "explanation": "Kebutuhan primer terdiri atas pangan (makanan/minuman), sandang (pakaian), dan papan (rumah atau tempat berlindung).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Bagaimana Aku Memenuhi Kebutuhanku?",
+    "prompt": "Dina memakai kacamata baca karena matanya minus, sedangkan temannya Raka sangat ingin membeli kacamata hitam mahal agar tampil gaya saat berfoto. Berdasarkan hal tersebut, kacamata baca bagi Dina termasuk kebutuhan, sedangkan kacamata hitam mahal bagi Raka termasuk ....",
+    "options": [
+      "keinginan atau kebutuhan tersier",
+      "kebutuhan primer yang wajib segera dibeli",
+      "kebutuhan jasmani mendesak",
+      "kebutuhan dasar pelajar"
+    ],
+    "correctAnswer": "keinginan atau kebutuhan tersier",
+    "hintLevel1": "Kacamata baca membantu Dina melihat papan tulis, sedangkan kacamata gaya hanya untuk tampilan.",
+    "hintLevel2": "Barang yang tidak mengganggu kesehatan atau aktivitas utama jika ditunda tidak termasuk kebutuhan mendesak.",
+    "explanation": "Kebutuhan dan keinginan bisa berbeda pada tiap orang. Bagi Dina kacamata baca adalah kebutuhan penting, sedangkan kacamata hitam mahal bagi Raka adalah keinginan atau kebutuhan tersier.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Bagaimana Aku Memenuhi Kebutuhanku?",
+    "prompt": "Faktor yang menyebabkan seorang nelayan lebih membutuhkan jaring ikan dan perahu, sementara seorang guru lebih membutuhkan buku ajar dan spidol papan tulis, adalah faktor ....",
+    "options": [
+      "warna kesukaan",
+      "makanan favorit",
+      "jumlah saudara kandung",
+      "pekerjaan atau profesi"
+    ],
+    "correctAnswer": "pekerjaan atau profesi",
+    "hintLevel1": "Lihat perbedaan aktivitas sehari-hari antara nelayan dan guru.",
+    "hintLevel2": "Setiap profesi memerlukan alat kerja yang berbeda.",
+    "explanation": "Jenis pekerjaan memengaruhi kebutuhan seseorang karena setiap profesi membutuhkan peralatan khusus untuk mendukung pekerjaannya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Bagaimana Aku Memenuhi Kebutuhanku?",
+    "prompt": "Masyarakat di daerah pegunungan Dieng cenderung membutuhkan jaket tebal dan selimut, sedangkan warga di kota pesisir lebih banyak memilih pakaian tipis dari katun. Perbedaan kebutuhan ini dipengaruhi oleh faktor ....",
+    "options": [
+      "hobi olahraga",
+      "kondisi geografis dan cuaca tempat tinggal",
+      "usia penduduk",
+      "jumlah toko pakaian"
+    ],
+    "correctAnswer": "kondisi geografis dan cuaca tempat tinggal",
+    "hintLevel1": "Bandingkan suhu udara di pegunungan yang dingin dengan pesisir pantai yang panas.",
+    "hintLevel2": "Lingkungan alam menentukan jenis pakaian yang nyaman dipakai sehari-hari.",
+    "explanation": "Kondisi geografis dan iklim tempat tinggal memengaruhi kebutuhan sandang masyarakat, seperti jaket tebal di tempat dingin dan pakaian ringan di daerah panas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Bagaimana Aku Memenuhi Kebutuhanku?",
+    "prompt": "Berolahraga di pagi hari dan makan makanan bergizi merupakan contoh kebutuhan jasmani, sedangkan beribadah, mendapat kasih sayang keluarga, dan berekreasi bersama teman merupakan contoh kebutuhan ....",
+    "options": [
+      "masa depan",
+      "tersier",
+      "rohani",
+      "dagang"
+    ],
+    "correctAnswer": "rohani",
+    "hintLevel1": "Kebutuhan jasmani berkaitan dengan fisik/tubuh, sedangkan pasangannya berkaitan dengan ketenangan jiwa dan pikiran.",
+    "hintLevel2": "Bahagia, tenang, dan beriman adalah kebutuhan batin.",
+    "explanation": "Kebutuhan rohani adalah kebutuhan yang berkaitan dengan jiwa, perasaan, pikiran, dan ketenangan batin seperti beribadah, kasih sayang, serta hiburan sehat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Bagaimana Aku Memenuhi Kebutuhanku?",
+    "prompt": "Seorang ayah menyisihkan sebagian uang setiap bulan ke tabungan pendidikan untuk biaya sekolah anaknya tiga tahun lagi. Tindakan ini termasuk pemenuhan kebutuhan berdasarkan waktu, yaitu kebutuhan ....",
+    "options": [
+      "masa yang akan datang",
+      "sekarang yang sangat mendesak",
+      "tersier mewah",
+      "hiburan mingguan"
+    ],
+    "correctAnswer": "masa yang akan datang",
+    "hintLevel1": "Biaya sekolah itu belum dibayarkan hari ini, melainkan dipersiapkan untuk beberapa tahun lagi.",
+    "hintLevel2": "Menabung adalah contoh perencanaan agar siap menghadapi kebutuhan nanti.",
+    "explanation": "Menabung untuk pendidikan atau keadaan darurat termasuk pemenuhan kebutuhan masa depan karena belum harus digunakan saat ini.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Bagaimana Aku Memenuhi Kebutuhanku?",
+    "prompt": "Di antara hal-hal berikut ini, yang merupakan contoh pemenuhan kebutuhan dalam bentuk JASA (bukan barang) adalah ....",
+    "options": [
+      "membeli sekarung beras di warung",
+      "membeli seragam merah putih di toko",
+      "membeli tas sekolah di pasar",
+      "memotong rambut di pangkas rambut"
+    ],
+    "correctAnswer": "memotong rambut di pangkas rambut",
+    "hintLevel1": "Barang dapat dipegang dan dibawa pulang bentuk fisiknya, sedangkan jasa berupa layanan atau keterampilan.",
+    "hintLevel2": "Saat kamu sakit gigi ke dokter atau potong rambut, kamu membayar keahlian orang lain.",
+    "explanation": "Layanan potong rambut merupakan jasa karena konsumen menerima hasil pelayanan dan keterampilan tenaga kerja, bukan membeli benda fisik dari toko.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Bagaimana Aku Memenuhi Kebutuhanku?",
+    "prompt": "Daerah pantai menghasilkan banyak ikan segar tetapi tidak mampu menanam sayuran kol dan wortel. Sementara itu, daerah pegunungan menghasilkan banyak sayur tetapi jauh dari laut. Cara terbaik kedua daerah saling memenuhi kebutuhannya adalah ....",
+    "options": [
+      "masing-masing daerah berhenti makan ikan atau sayur",
+      "menutup semua jalan penghubung antardaerah",
+      "melakukan perdagangan dan pengiriman barang antardaerah",
+      "memaksa warga pantai menanam wortel di atas pasir laut"
+    ],
+    "correctAnswer": "melakukan perdagangan dan pengiriman barang antardaerah",
+    "hintLevel1": "Setiap daerah memiliki keunggulan sumber daya alam yang berbeda.",
+    "hintLevel2": "Truk pengangkut barang dapat membawa ikan ke gunung dan membawa sayur ke pantai.",
+    "explanation": "Melalui kegiatan perdagangan dan distribusi antardaerah, wilayah yang memiliki kelebihan suatu komoditas dapat memenuhi kekurangan wilayah lain.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Kegiatan Ekonomi di Daerahku",
+    "prompt": "Kegiatan mengolah bahan mentah menjadi barang setengah jadi atau barang jadi yang memiliki nilai guna lebih tinggi disebut kegiatan ....",
+    "options": [
+      "konsumsi",
+      "produksi",
+      "distribusi",
+      "tabungan"
+    ],
+    "correctAnswer": "produksi",
+    "hintLevel1": "Ingat tiga kegiatan ekonomi utama: membuat barang, menyalurkan barang, dan memakai barang.",
+    "hintLevel2": "Contohnya adalah pengrajin mengubah kayu menjadi meja dan kursi.",
+    "explanation": "Produksi adalah kegiatan ekonomi yang menciptakan atau mengolah barang dan jasa untuk meningkatkan nilai gunanya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Kegiatan Ekonomi di Daerahku",
+    "prompt": "Perhatikan alur perjalanan kopi berikut: Petani memetik biji kopi -> Pabrik menyangrai dan mengemas kopi -> Kurir mengantar kopi ke minimarket -> Ayah membeli dan menyeduh kopi di rumah. Dalam alur tersebut, pihak yang berperan sebagai distributor adalah ....",
+    "options": [
+      "kurir dan minimarket",
+      "pabrik pengemas kopi",
+      "petani kopi",
+      "ayah yang menyeduh kopi"
+    ],
+    "correctAnswer": "kurir dan minimarket",
+    "hintLevel1": "Distributor adalah pihak yang menyalurkan barang dari produsen hingga ke tangan pembeli.",
+    "hintLevel2": "Siapa yang bertugas membawa dan menjual kopi sampai ayah bisa membelinya?",
+    "explanation": "Kurir dan minimarket berperan dalam distribusi karena menyalurkan kopi dari produsen agar mudah dibeli oleh konsumen (ayah).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Kegiatan Ekonomi di Daerahku",
+    "prompt": "Siswa kelas 5 makan siang di kantin menggunakan nasi, sayur, dan tempe yang dibeli dari ibu kantin. Kegiatan siswa tersebut dalam ekonomi disebut ....",
+    "options": [
+      "produksi",
+      "distribusi",
+      "investasi",
+      "konsumsi"
+    ],
+    "correctAnswer": "konsumsi",
+    "hintLevel1": "Mereka menggunakan atau menghabiskan barang/makanan untuk memenuhi rasa lapar.",
+    "hintLevel2": "Pelaku kegiatan ini disebut konsumen.",
+    "explanation": "Konsumsi adalah kegiatan menggunakan atau menghabiskan nilai guna barang atau jasa untuk memenuhi kebutuhan, seperti makan siang di kantin.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Kegiatan Ekonomi di Daerahku",
+    "prompt": "Kota Pekalongan dan Yogyakarta terkenal di Indonesia maupun dunia sebagai sentra kegiatan ekonomi produksi berupa ....",
+    "options": [
+      "penangkapan paus di samudra",
+      "pertambangan emas bawah laut",
+      "kerajinan kain batik",
+      "perkebunan kurma gurun"
+    ],
+    "correctAnswer": "kerajinan kain batik",
+    "hintLevel1": "Keduanya sangat dikenal dengan motif kain tradisional khas Jawa yang dibuat dengan canting atau cap.",
+    "hintLevel2": "Hasil produksi ini ditetapkan sebagai warisan budaya tak benda oleh UNESCO.",
+    "explanation": "Pekalongan dan Yogyakarta terkenal dengan industri kreatif dan kerajinan kain batik yang menjadi penggerak ekonomi daerahnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Kegiatan Ekonomi di Daerahku",
+    "prompt": "Berikut ini adalah kelompok pekerjaan yang seluruhnya menghasilkan JASA bagi masyarakat, yaitu ....",
+    "options": [
+      "petani padi, pengrajin gerabah, dan penjahit baju",
+      "guru, dokter, dan sopir angkutan umum",
+      "nelayan, peternak ayam, dan pembuat tempe",
+      "tukang kayu, penambang pasir, dan pembuat roti"
+    ],
+    "correctAnswer": "guru, dokter, dan sopir angkutan umum",
+    "hintLevel1": "Pilih kelompok profesi yang memberikan layanan, pengajaran, pengobatan, atau pengantaran.",
+    "hintLevel2": "Petani, pembuat roti, dan pengrajin menghasilkan benda nyata yang bisa dibeli.",
+    "explanation": "Guru memberikan jasa pendidikan, dokter memberikan jasa kesehatan, dan sopir memberikan jasa transportasi bagi masyarakat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Kegiatan Ekonomi di Daerahku",
+    "prompt": "Sebuah koperasi sekolah menyediakan alat tulis, buku, dan seragam dengan harga terjangkau bagi para siswa serta membagikan keuntungan kepada anggotanya. Kegiatan utama yang dijalankan koperasi sekolah tersebut adalah ....",
+    "options": [
+      "distribusi dan penjualan kebutuhan sekolah",
+      "penambangan batu bara",
+      "penangkapan ikan laut lepas",
+      "pembangunan jembatan tol"
+    ],
+    "correctAnswer": "distribusi dan penjualan kebutuhan sekolah",
+    "hintLevel1": "Koperasi sekolah menjadi penghubung antara pabrik buku/alat tulis dengan siswa yang membelinya.",
+    "hintLevel2": "Dengan membeli di koperasi sekolah, kebutuhan belajar siswa lebih mudah diperoleh.",
+    "explanation": "Koperasi sekolah berperan menyalurkan (distribusi) berbagai perlengkapan belajar kepada siswa sekaligus melatih semangat kebersamaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Kegiatan Ekonomi di Daerahku",
+    "prompt": "Peternak di daerah pegunungan seperti Boyolali dan Pengalengan banyak mengembangkan sapi perah karena susu segar yang dihasilkan dapat diolah menjadi ....",
+    "options": [
+      "garam dapur dan terasi",
+      "kertas tulis dan pensil",
+      "minyak kelapa sawit",
+      "keju, yoghurt, dan susu kemasan"
+    ],
+    "correctAnswer": "keju, yoghurt, dan susu kemasan",
+    "hintLevel1": "Pikirkan produk olahan makanan dan minuman dari bahan baku susu sapi.",
+    "hintLevel2": "Produk olahan meningkatkan nilai jual susu dibandingkan hanya menjual susu mentah.",
+    "explanation": "Susu sapi perah merupakan bahan baku yang dapat diolah produsen menjadi keju, yoghurt, mentega, dan susu kemasan sehingga bernilai ekonomi lebih tinggi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Kegiatan Ekonomi di Daerahku",
+    "prompt": "Penggunaan aplikasi pengiriman dan jalan tol antarkota sangat membantu kemajuan ekonomi daerah karena ....",
+    "options": [
+      "membuat proses produksi tidak lagi membutuhkan bahan baku",
+      "menghilangkan seluruh kebutuhan masyarakat akan makanan",
+      "mempercepat proses distribusi barang dari produsen ke konsumen",
+      "menghambat barang lokal masuk ke pasar luar daerah"
+    ],
+    "correctAnswer": "mempercepat proses distribusi barang dari produsen ke konsumen",
+    "hintLevel1": "Jalan tol mengurangi kemacetan dan waktu tempuh truk pengangkut barang.",
+    "hintLevel2": "Barang segar seperti sayur dan ikan tidak cepat busuk saat cepat sampai di tujuan.",
+    "explanation": "Sarana transportasi dan teknologi yang baik memperlancar distribusi barang sehingga produk daerah lebih cepat dan aman sampai ke konsumen.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Kegiatan Ekonomi di Daerahku",
+    "prompt": "Sebuah kampung di tepi Sungai Barito banyak dihuni warga yang membuka usaha anyaman tikar purun untuk dijual ke pasar terapung dan toko oleh-oleh. Kegiatan masyarakat menganyam tikar purun termasuk tahap ....",
+    "options": [
+      "produksi",
+      "konsumsi",
+      "pengiriman",
+      "impor"
+    ],
+    "correctAnswer": "produksi",
+    "hintLevel1": "Mereka mengubah tanaman purun menjadi tikar yang siap dipakai.",
+    "hintLevel2": "Orang yang menciptakan barang baru disebut produsen.",
+    "explanation": "Menganyam tanaman purun menjadi tikar merupakan kegiatan produksi karena mengolah bahan alam menjadi barang kerajinan yang berguna.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Kegiatan Ekonomi di Daerahku",
+    "prompt": "Jika sebuah wilayah merupakan kawasan perkotaan dengan banyak gedung perkantoran, pusat perbelanjaan, dan sekolah, jenis kegiatan ekonomi yang paling dominan di sana biasanya bergerak di bidang ....",
+    "options": [
+      "pertanian padi sawah luas dan tambak garam",
+      "perdagangan, perkantoran, perbankan, dan layanan jasa",
+      "penebangan kayu hutan alami",
+      "pencarian ikan tuna di tengah samudra"
+    ],
+    "correctAnswer": "perdagangan, perkantoran, perbankan, dan layanan jasa",
+    "hintLevel1": "Lahan kosong di kota besar terbatas sehingga jarang ada sawah luas atau tambak.",
+    "hintLevel2": "Kegiatan kota berfokus pada jual beli, pendidikan, kesehatan, keuangan, dan teknologi.",
+    "explanation": "Kawasan perkotaan memiliki kepadatan penduduk tinggi dan akses infrastruktur lengkap sehingga kegiatan ekonominya didominasi perdagangan dan jasa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Aku Pelaku Ekonomi yang Bijak",
+    "prompt": "Ibu mengajak Lutfi ke supermarket untuk membeli susu kotak. Hal penting yang sebaiknya selalu diperiksa konsumen bijak sebelum memasukkan produk makanan atau minuman ke keranjang belanja adalah ....",
+    "options": [
+      "hanya melihat warna kemasannya yang paling terang",
+      "langsung membeli merek termahal tanpa membandingkan isi",
+      "memeriksa tanggal kedaluwarsa, kondisi kemasan, dan harga",
+      "memilih kemasan yang sudah penyok dan terbuka sedikit"
+    ],
+    "correctAnswer": "memeriksa tanggal kedaluwarsa, kondisi kemasan, dan harga",
+    "hintLevel1": "Kesehatan dan keamanan tubuh adalah prioritas utama saat membeli makanan.",
+    "hintLevel2": "Jangan sampai membeli susu yang sudah basi atau kemasannya bocor.",
+    "explanation": "Konsumen yang bijak selalu memeriksa tanggal kedaluwarsa, memastikan kemasan utuh dan higienis, serta membandingkan harga dan kualitas barang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Aku Pelaku Ekonomi yang Bijak",
+    "prompt": "Lutfi mendapat uang saku Rp15.000 per hari. Ia mengeluarkan Rp7.000 untuk makan siang dan Rp3.000 untuk membeli penghapus yang hilang. Sisa uang yang dapat ia sisihkan ke celengan hari itu adalah ....",
+    "options": [
+      "Rp3.000",
+      "Rp4.000",
+      "Rp6.000",
+      "Rp5.000"
+    ],
+    "correctAnswer": "Rp5.000",
+    "hintLevel1": "Jumlahkan seluruh pengeluaran Lutfi hari ini terlebih dahulu.",
+    "hintLevel2": "Rp15.000 dikurangi (Rp7.000 + Rp3.000).",
+    "explanation": "Total pengeluaran Lutfi adalah Rp7.000 + Rp3.000 = Rp10.000. Maka sisa uang yang bisa ditabung adalah Rp15.000 - Rp10.000 = Rp5.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Aku Pelaku Ekonomi yang Bijak",
+    "prompt": "Saat melewati toko mainan, Sinta melihat tulisan 'Diskon 50% Hari Ini!'. Padahal Sinta sudah punya tiga mainan serupa di rumah dan ia sedang menabung untuk membeli kamus bahasa Inggris. Sikap pelaku ekonomi yang bijak bagi Sinta adalah ....",
+    "options": [
+      "langsung membeli dua mainan karena takut diskonnya habis",
+      "tetap menahan diri dan fokus menabung untuk membeli kamus yang dibutuhkan",
+      "meminjam uang temannya agar bisa ikut promo diskon",
+      "menjual buku pelajarannya agar bisa membeli mainan diskon"
+    ],
+    "correctAnswer": "tetap menahan diri dan fokus menabung untuk membeli kamus yang dibutuhkan",
+    "hintLevel1": "Tanyakan apakah barang diskon itu memang dibutuhkan atau hanya karena tergiur harga murah.",
+    "hintLevel2": "Pelaku ekonomi yang bijak tidak mudah terbawa arus iklan atau promo.",
+    "explanation": "Membeli barang hanya karena diskon padahal belum dibutuhkan termasuk perilaku konsumtif. Menahan diri dan memprioritaskan kamus adalah sikap bijak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Aku Pelaku Ekonomi yang Bijak",
+    "prompt": "Seorang pedagang buah di pasar menimbang 1 kg mangga dengan timbangan yang jujur dan tidak mencampur mangga busuk di bagian bawah kantong. Sikap pedagang tersebut mencerminkan ....",
+    "options": [
+      "produsen/distributor yang jujur dan bertanggung jawab",
+      "konsumen yang boros",
+      "pembeli yang mudah tertipu",
+      "penjual yang hanya mengejar untung sesaat"
+    ],
+    "correctAnswer": "produsen/distributor yang jujur dan bertanggung jawab",
+    "hintLevel1": "Perhatikan bagaimana kejujuran membangun kepercayaan jangka panjang antara penjual dan pembeli.",
+    "hintLevel2": "Pedagang yang curang bisa kehilangan pelanggan tetap.",
+    "explanation": "Jujur dalam timbangan dan menjaga mutu barang dagangan adalah ciri pelaku ekonomi (distributor/penjual) yang bijak dan tepercaya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Aku Pelaku Ekonomi yang Bijak",
+    "prompt": "Manfaat utama membeli hasil kerajinan atau makanan buatan UMKM lokal di daerah kita sendiri adalah ....",
+    "options": [
+      "membuat produk buatan negara lain langsung hilang dari bumi",
+      "menyebabkan harga semua barang di pasar menjadi sepuluh kali lipat",
+      "membantu meningkatkan pendapatan warga lokal dan memajukan ekonomi daerah",
+      "mengurangi lapangan pekerjaan di lingkungan sekitar"
+    ],
+    "correctAnswer": "membantu meningkatkan pendapatan warga lokal dan memajukan ekonomi daerah",
+    "hintLevel1": "Bayangkan ke mana uang yang kita belanjakan akan mengalir jika membeli dari pengrajin tetangga.",
+    "hintLevel2": "Jika usaha lokal laku, pemilik usaha bisa terus berproduksi dan mempekerjakan warga sekitar.",
+    "explanation": "Membeli dan menggunakan produk lokal membantu pertumbuhan UMKM, membuka lapangan kerja, serta menggerakkan perekonomian daerah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Aku Pelaku Ekonomi yang Bijak",
+    "prompt": "Salah satu contoh sikap produsen kue rumahan yang bijak dan peduli lingkungan adalah ....",
+    "options": [
+      "menggunakan pewarna tekstil berbahaya agar warna kue mencolok",
+      "membuang seluruh sisa adonan dan minyak goreng ke selokan depan rumah",
+      "menyembunyikan bahan pembuat kue dari label kemasan",
+      "memakai bahan makanan aman dan memilih kemasan yang mudah didaur ulang"
+    ],
+    "correctAnswer": "memakai bahan makanan aman dan memilih kemasan yang mudah didaur ulang",
+    "hintLevel1": "Produsen bijak tidak hanya memikirkan untung, tetapi juga kesehatan pembeli dan kebersihan lingkungan.",
+    "hintLevel2": "Kemasan kertas ramah lingkungan lebih baik daripada plastik sekali pakai yang berlebihan.",
+    "explanation": "Menggunakan bahan aman bagi konsumen dan kemasan yang ramah lingkungan merupakan wujud tanggung jawab produsen yang bijak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Aku Pelaku Ekonomi yang Bijak",
+    "prompt": "Dampak negatif dari perilaku hidup boros dan terlalu konsumtif adalah ....",
+    "options": [
+      "uang tabungan cepat bertambah banyak",
+      "kesulitan memenuhi kebutuhan penting karena uang habis untuk hal kurang perlu",
+      "lebih siap menghadapi kebutuhan mendadak di masa depan",
+      "sampah rumah tangga berkurang drastis"
+    ],
+    "correctAnswer": "kesulitan memenuhi kebutuhan penting karena uang habis untuk hal kurang perlu",
+    "hintLevel1": "Jika semua uang dibelanjakan tanpa perencanaan, apa yang terjadi saat ada kebutuhan mendadak?",
+    "hintLevel2": "Selain membuat keuangan terganggu, membeli barang berlebih juga menambah sampah.",
+    "explanation": "Perilaku konsumtif membuat seseorang kehabisan uang untuk kebutuhan prioritas, tidak memiliki tabungan darurat, dan berpotensi menghasilkan lebih banyak sampah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Aku Pelaku Ekonomi yang Bijak",
+    "prompt": "Kelas 5 mengadakan bazar makanan sehat untuk melatih jiwa wirausaha. Agar dagangan laris sekaligus tetap adil bagi teman-teman pembeli, tindakan yang paling tepat adalah ....",
+    "options": [
+      "menetapkan harga yang wajar sesuai biaya bahan serta menjaga kebersihan makanan",
+      "menjual makanan yang sudah dingin dan berjamur dengan harga tinggi",
+      "menyembunyikan daftar harga agar pembeli tidak bisa bertanya",
+      "membungkus satu potong kue dengan lima lapis kantong plastik"
+    ],
+    "correctAnswer": "menetapkan harga yang wajar sesuai biaya bahan serta menjaga kebersihan makanan",
+    "hintLevel1": "Pembeli senang jika kualitas makanan terjamin dan harganya jelas serta masuk akal.",
+    "hintLevel2": "Kebersihan dan keterbukaan harga adalah bagian dari etika berjualan.",
+    "explanation": "Menjaga kebersihan makanan dan menetapkan harga secara wajar merupakan praktik ekonomi yang jujur, sehat, dan bijaksana.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Aku Pelaku Ekonomi yang Bijak",
+    "prompt": "Membawa botol minum isi ulang (tumbler) dan kotak bekal dari rumah ke sekolah merupakan contoh perilaku konsumen bijak karena ....",
+    "options": [
+      "menambah berat tas sehingga sulit berjalan",
+      "membuat kantin sekolah tidak pernah dikunjungi guru",
+      "menghemat uang jajan sekaligus mengurangi sampah plastik sekali pakai",
+      "menghabiskan lebih banyak air minum daripada biasanya"
+    ],
+    "correctAnswer": "menghemat uang jajan sekaligus mengurangi sampah plastik sekali pakai",
+    "hintLevel1": "Ada dua manfaat sekaligus: manfaat bagi dompet/tabungan dan manfaat bagi lingkungan.",
+    "hintLevel2": "Kita tidak perlu terus-menerus membeli minuman dalam botol plastik sekali pakai.",
+    "explanation": "Membawa bekal dan tumbler sendiri membantu menghemat pengeluaran sekaligus menekan jumlah sampah plastik dan kemasan sekali pakai di sekolah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Aku Pelaku Ekonomi yang Bijak",
+    "prompt": "Jika seorang distributor buah menunda pengiriman pisang matang selama berhari-hari di tempat yang panas tanpa pendingin, akibat yang terjadi adalah ....",
+    "options": [
+      "pisang menjadi semakin segar dan manis saat tiba di toko",
+      "harga pisang di pasaran otomatis menjadi dua kali lipat lebih murah",
+      "jumlah buah pisang di dalam kotak bertambah banyak",
+      "pisang cepat membusuk sehingga merugikan distributor maupun pembeli"
+    ],
+    "correctAnswer": "pisang cepat membusuk sehingga merugikan distributor maupun pembeli",
+    "hintLevel1": "Produk segar seperti buah sangat bergantung pada kecepatan dan cara penyimpanan saat dikirim.",
+    "hintLevel2": "Kerusakan barang di jalan mengurangi kualitas dan menyebabkan kerugian.",
+    "explanation": "Distributor yang bijak harus menjaga kualitas barang dan ketepatan waktu pengiriman agar produk tidak rusak atau membusuk sebelum sampai ke konsumen.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Berkenalan dengan Ekosistem",
+    "prompt": "Pengertian ekosistem yang paling tepat adalah ....",
+    "options": [
+      "hubungan timbal balik antara makhluk hidup (biotik) dan benda tak hidup (abiotik) di suatu lingkungan",
+      "sekumpulan hewan dari satu jenis yang tinggal di kandang yang sama",
+      "kumpulan batu, pasir, dan tanah kering tanpa adanya makhluk hidup",
+      "tempat tinggal manusia di perkotaan saja"
+    ],
+    "correctAnswer": "hubungan timbal balik antara makhluk hidup (biotik) dan benda tak hidup (abiotik) di suatu lingkungan",
+    "hintLevel1": "Ekosistem selalu melibatkan dua kelompok utama yang saling berinteraksi.",
+    "hintLevel2": "Satu kelompok terdiri atas makhluk hidup dan kelompok lain terdiri atas unsur tak hidup seperti air, cahaya, dan tanah.",
+    "explanation": "Ekosistem adalah kesatuan interaksi timbal balik antara komponen biotik (makhluk hidup) dan komponen abiotik (benda tak hidup) di suatu lingkungan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Berkenalan dengan Ekosistem",
+    "prompt": "Di halaman belakang sekolah terdapat rumput, kupu-kupu, tanah, cahaya matahari, cacing, dan air kolam. Kelompok yang seluruhnya termasuk komponen ABIOTIK adalah ....",
+    "options": [
+      "rumput, kupu-kupu, dan cacing",
+      "kupu-kupu, cahaya matahari, dan rumput",
+      "cacing, tanah, dan air kolam",
+      "tanah, cahaya matahari, dan air kolam"
+    ],
+    "correctAnswer": "tanah, cahaya matahari, dan air kolam",
+    "hintLevel1": "Kata 'abiotik' berarti komponen tak hidup.",
+    "hintLevel2": "Pilih tiga hal yang tidak bernapas, tidak berkembang biak, dan tidak tumbuh.",
+    "explanation": "Tanah, cahaya matahari, dan air kolam adalah komponen abiotik (benda tak hidup). Rumput, kupu-kupu, dan cacing termasuk komponen biotik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Berkenalan dengan Ekosistem",
+    "prompt": "Di sebuah kolam ikan sekolah hidup seekor katak, lima ekor ikan mas, dua belas batang teratai, dan beberapa ekor capung. Lima ekor ikan mas yang tinggal bersama di kolam tersebut membentuk tingkatan ....",
+    "options": [
+      "individu",
+      "komunitas",
+      "populasi",
+      "biosfer"
+    ],
+    "correctAnswer": "populasi",
+    "hintLevel1": "Perhatikan jumlahnya: ada lima ekor dari satu jenis yang sama di tempat yang sama.",
+    "hintLevel2": "Satu ekor katak disebut individu, sedangkan banyak makhluk hidup berbeda jenis disebut komunitas; cari istilah yang berada di antara keduanya.",
+    "explanation": "Sekumpulan individu dari jenis yang sama yang hidup di suatu tempat dan waktu tertentu disebut populasi. Lima ekor ikan mas adalah satu populasi ikan mas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Berkenalan dengan Ekosistem",
+    "prompt": "Kelompok ekosistem di bawah ini yang seluruhnya merupakan ekosistem BUATAN manusia adalah ....",
+    "options": [
+      "hutan hujan tropis, laut, dan padang rumput",
+      "sawah, akuarium, dan waduk",
+      "sungai, danau alami, dan terumbu karang",
+      "hutan mangrove, gua, dan sabana"
+    ],
+    "correctAnswer": "sawah, akuarium, dan waduk",
+    "hintLevel1": "Cari lingkungan yang sengaja dibuat dan dikelola manusia untuk kebutuhan tertentu.",
+    "hintLevel2": "Manusia menanam padi di sawah, menampung air di waduk, dan memelihara ikan hias di akuarium.",
+    "explanation": "Sawah, akuarium, dan waduk merupakan ekosistem buatan karena dibentuk dan dirawat oleh manusia, berbeda dengan laut atau hutan hujan yang terbentuk alami.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Berkenalan dengan Ekosistem",
+    "prompt": "Sumber energi utama yang menopang hampir seluruh kehidupan di dalam ekosistem darat maupun air adalah ....",
+    "options": [
+      "cahaya matahari",
+      "batu kerikil",
+      "angin malam",
+      "suara petir"
+    ],
+    "correctAnswer": "cahaya matahari",
+    "hintLevel1": "Tumbuhan hijau membutuhkan unsur ini untuk membuat makanan sendiri melalui fotosintesis.",
+    "hintLevel2": "Tanpa energi ini, tumbuhan tidak bisa menghasilkan makanan dan suhu Bumi menjadi terlalu dingin.",
+    "explanation": "Cahaya matahari merupakan sumber energi utama ekosistem karena digunakan tumbuhan (produsen) untuk melakukan fotosintesis dan menghasilkan makanan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Berkenalan dengan Ekosistem",
+    "prompt": "Cacing tanah lebih senang hidup di dalam tanah yang lembap dan gembur, sedangkan kaktus mampu bertahan hidup di daerah kering dan berpasir. Hal ini membuktikan bahwa ....",
+    "options": [
+      "komponen biotik dan abiotik tidak pernah saling berhubungan",
+      "semua tumbuhan membutuhkan tanah yang tergenang air sepanjang hari",
+      "cacing tanah dan kaktus merupakan makhluk hidup sejenis",
+      "komponen abiotik memengaruhi jenis makhluk hidup yang dapat tinggal di suatu lingkungan"
+    ],
+    "correctAnswer": "komponen abiotik memengaruhi jenis makhluk hidup yang dapat tinggal di suatu lingkungan",
+    "hintLevel1": "Perhatikan perbedaan kelembapan tanah tempat cacing dan kaktus hidup.",
+    "hintLevel2": "Sifat lingkungan fisik (kelembapan, suhu, air) menentukan makhluk hidup yang cocok bertahan di sana.",
+    "explanation": "Keadaan komponen abiotik seperti air, tanah, dan cahaya sangat memengaruhi persebaran dan adaptasi komponen biotik dalam ekosistem.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Berkenalan dengan Ekosistem",
+    "prompt": "Urutan tingkatan satuan makhluk hidup penyusun ekosistem dari yang paling kecil ke yang lebih besar adalah ....",
+    "options": [
+      "populasi -> individu -> komunitas -> ekosistem",
+      "individu -> komunitas -> populasi -> ekosistem",
+      "individu -> populasi -> komunitas -> ekosistem",
+      "ekosistem -> komunitas -> populasi -> individu"
+    ],
+    "correctAnswer": "individu -> populasi -> komunitas -> ekosistem",
+    "hintLevel1": "Mulai dari satu makhluk hidup tunggal hingga bergabung dengan lingkungan tak hidupnya.",
+    "hintLevel2": "Satu ikan -> sekumpulan ikan -> ikan + teratai + katak -> semua makhluk hidup + air & batu.",
+    "explanation": "Urutan yang tepat dari terkecil ke terbesar adalah individu, populasi, komunitas, dan ekosistem.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Berkenalan dengan Ekosistem",
+    "prompt": "Ekosistem terumbu karang di perairan Indonesia seperti Raja Ampat dan Bunaken dikenal sangat penting karena ....",
+    "options": [
+      "hanya dihuni oleh satu jenis ikan saja",
+      "menjadi tempat tinggal, mencari makan, dan berlindung bagi ribuan jenis hewan laut",
+      "membuat air laut menjadi tidak asin lagi",
+      "menghalangi cahaya matahari masuk ke permukaan laut"
+    ],
+    "correctAnswer": "menjadi tempat tinggal, mencari makan, dan berlindung bagi ribuan jenis hewan laut",
+    "hintLevel1": "Terumbu karang sering dijuluki sebagai 'hutan hujan di dalam lautan'.",
+    "hintLevel2": "Banyak ikan kecil, kepiting, dan penyu bergantung pada kesehatan karang.",
+    "explanation": "Ekosistem terumbu karang memiliki keanekaragaman hayati sangat tinggi karena menyediakan tempat berlindung dan sumber makanan bagi banyak biota laut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Berkenalan dengan Ekosistem",
+    "prompt": "Dalam ekosistem akuarium, tumbuhan air seperti Hydrilla dan aerator gelembung udara sangat diperlukan ikan karena ....",
+    "options": [
+      "membuat air akuarium cepat keruh dan kotor",
+      "menghasilkan oksigen yang dibutuhkan ikan untuk bernapas di dalam air",
+      "menurunkan suhu air hingga membeku",
+      "mengubah air tawar menjadi air laut asin"
+    ],
+    "correctAnswer": "menghasilkan oksigen yang dibutuhkan ikan untuk bernapas di dalam air",
+    "hintLevel1": "Seperti makhluk hidup darat, ikan juga membutuhkan gas penting terlarut dalam air untuk bernapas.",
+    "hintLevel2": "Tumbuhan air berfotosintesis dan melepaskan gas yang dipakai ikan.",
+    "explanation": "Tumbuhan air berfotosintesis dan menghasilkan oksigen, sedangkan aerator membantu melarutkan oksigen dari udara ke dalam air untuk pernapasan ikan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Berkenalan dengan Ekosistem",
+    "prompt": "Jamur dan bakteri yang hidup di tanah hutan yang dipenuhi daun gugur tetap berperan penting sebagai komponen biotik ekosistem karena ....",
+    "options": [
+      "menguraikan sisa-sisa daun dan bangkai menjadi zat hara penyubur tanah",
+      "mengubah air hujan menjadi cahaya matahari",
+      "memakan tumbuhan hijau agar hutan gundul",
+      "menghentikan seluruh proses daur ulang alami di hutan"
+    ],
+    "correctAnswer": "menguraikan sisa-sisa daun dan bangkai menjadi zat hara penyubur tanah",
+    "hintLevel1": "Apa yang terjadi pada daun-daun kering yang jatuh jika tidak ada organisme pengurai?",
+    "hintLevel2": "Hasil penguraian ini nantinya diserap kembali oleh akar pohon sebagai nutrisi.",
+    "explanation": "Jamur dan bakteri berfungsi sebagai dekomposer (pengurai) yang memecah sisa makhluk hidup menjadi zat hara sehingga tanah hutan tetap subur.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Interaksi Antarkomponen dalam Ekosistem",
+    "prompt": "Urutan rantai makanan yang tepat pada ekosistem sawah adalah ....",
+    "options": [
+      "tikus -> padi -> elang -> ular",
+      "ular -> tikus -> padi -> elang",
+      "padi -> elang -> ular -> tikus",
+      "padi -> tikus -> ular -> elang"
+    ],
+    "correctAnswer": "padi -> tikus -> ular -> elang",
+    "hintLevel1": "Rantai makanan selalu dimulai dari produsen (tumbuhan hijau).",
+    "hintLevel2": "Padi dimakan oleh pemakan tumbuhan, lalu pemakan tumbuhan dimakan predator yang lebih besar.",
+    "explanation": "Rantai makanan sawah yang benar dimulai dari padi (produsen), dimakan tikus (konsumen I), lalu ular (konsumen II), dan elang (konsumen puncak).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Interaksi Antarkomponen dalam Ekosistem",
+    "prompt": "Pada rantai makanan sawah: padi -> belalang -> katak -> ular -> elang. Jika populasi ular tiba-tiba menurun drastis karena perburuan liar, dampak jangka pendek yang paling mungkin terjadi adalah ....",
+    "options": [
+      "populasi padi otomatis berhenti berfotosintesis",
+      "populasi katak langsung punah bersama elang dalam sehari",
+      "populasi katak meningkat pesat, sementara populasi belalang menurun",
+      "populasi belalang meningkat sepuluh kali lipat karena katak berkurang"
+    ],
+    "correctAnswer": "populasi katak meningkat pesat, sementara populasi belalang menurun",
+    "hintLevel1": "Perhatikan siapa yang dimangsa ular dan siapa mangsanya katak.",
+    "hintLevel2": "Jika pemangsa katak (ular) berkurang, jumlah katak akan lebih banyak; semakin banyak katak berarti semakin banyak belalang yang dimakan.",
+    "explanation": "Ular memakan katak. Jika ular berkurang, populasi katak cenderung meningkat sehingga belalang yang menjadi makanan katak akan berkurang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Interaksi Antarkomponen dalam Ekosistem",
+    "prompt": "Sekumpulan beberapa rantai makanan yang saling berhubungan dan tumpang tindih dalam suatu ekosistem disebut ....",
+    "options": [
+      "jaring-jaring makanan",
+      "populasi",
+      "simbiosis",
+      "siklus air"
+    ],
+    "correctAnswer": "jaring-jaring makanan",
+    "hintLevel1": "Di alam nyata, satu hewan biasanya bisa memakan lebih dari satu jenis makanan.",
+    "hintLevel2": "Saat digambar dengan tanda panah, pola rantai makanan ini tampak menyilang seperti jaring laba-laba.",
+    "explanation": "Jaring-jaring makanan terbentuk dari beberapa rantai makanan yang saling berkaitan dalam satu ekosistem.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Interaksi Antarkomponen dalam Ekosistem",
+    "prompt": "Hubungan antara lebah madu dan bunga yang sedang mekar merupakan contoh simbiosis mutualisme karena ....",
+    "options": [
+      "lebah mendapat nektar, sementara bunga dirugikan karena rusak",
+      "lebah mendapat nektar, sedangkan bunga terbantu proses penyerbukannya",
+      "bunga mendapat untung, sedangkan lebah tidak mendapat apa-apa",
+      "keduanya saling berebut cahaya matahari"
+    ],
+    "correctAnswer": "lebah mendapat nektar, sedangkan bunga terbantu proses penyerbukannya",
+    "hintLevel1": "Simbiosis mutualisme berarti kedua makhluk hidup sama-sama diuntungkan.",
+    "hintLevel2": "Saat lebah mengisap nektar, serbuk sari menempel di tubuhnya dan terbawa ke bunga lain.",
+    "explanation": "Pada simbiosis mutualisme, keduanya untung: lebah memperoleh nektar sebagai makanan dan bunga dibantu dalam proses penyerbukan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Interaksi Antarkomponen dalam Ekosistem",
+    "prompt": "Tumbuhan benalu yang hidup menempel pada dahan pohon mangga dan mengisap air serta zat makanan dari pohon mangga termasuk contoh simbiosis ....",
+    "options": [
+      "mutualisme",
+      "komensalisme",
+      "kompetisi",
+      "parasitisme"
+    ],
+    "correctAnswer": "parasitisme",
+    "hintLevel1": "Periksa apakah pohon mangga mendapat keuntungan, tidak terpengaruh, atau dirugikan.",
+    "hintLevel2": "Karena makanannya diambil terus-menerus, lama-kelamaan pertumbuhan pohon mangga terganggu.",
+    "explanation": "Simbiosis parasitisme terjadi ketika satu pihak diuntungkan (benalu) dan pihak lain dirugikan (pohon mangga).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Interaksi Antarkomponen dalam Ekosistem",
+    "prompt": "Ikan remora yang berenang di dekat tubuh hiu memperoleh sisa makanan dan perlindungan dari pemangsa, sedangkan ikan hiu tidak dirugikan maupun diuntungkan. Hubungan kedua hewan ini disebut simbiosis ....",
+    "options": [
+      "parasitisme",
+      "mutualisme",
+      "komensalisme",
+      "predasi"
+    ],
+    "correctAnswer": "komensalisme",
+    "hintLevel1": "Ingat istilah untuk hubungan 'satu untung, satu netral (tidak untung dan tidak rugi)'.",
+    "hintLevel2": "Contoh lain yang serupa adalah anggrek yang menempel di batang pohon besar.",
+    "explanation": "Simbiosis komensalisme terjadi saat satu pihak diuntungkan (ikan remora) dan pihak lainnya tidak merasa dirugikan maupun diuntungkan (hiu).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Interaksi Antarkomponen dalam Ekosistem",
+    "prompt": "Pada piramida makanan suatu ekosistem padang rumput, kelompok makhluk hidup yang seharusnya memiliki jumlah populasi paling banyak dan menempati bagian dasar piramida adalah ....",
+    "options": [
+      "rumput sebagai produsen",
+      "rubah sebagai konsumen tingkat II",
+      "singa sebagai konsumen puncak",
+      "zebra sebagai konsumen tingkat I"
+    ],
+    "correctAnswer": "rumput sebagai produsen",
+    "hintLevel1": "Dasar piramida harus jauh lebih besar agar cukup untuk memberi makan tingkat di atasnya.",
+    "hintLevel2": "Energi di dalam ekosistem selalu dimulai dari tumbuhan hijau yang jumlahnya melimpah.",
+    "explanation": "Produsen (seperti rumput) menempati dasar piramida makanan dengan jumlah dan energi paling besar untuk menopang konsumen di tingkat atasnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Interaksi Antarkomponen dalam Ekosistem",
+    "prompt": "Perhatikan pernyataan berikut tentang peran dalam rantai makanan laut: Fitoplankton -> Udang kecil -> Ikan tongkol -> Ikan hiu. Pada rantai makanan tersebut, peran ikan tongkol adalah sebagai ....",
+    "options": [
+      "produsen",
+      "konsumen tingkat II",
+      "konsumen tingkat I",
+      "pengurai (dekomposer)"
+    ],
+    "correctAnswer": "konsumen tingkat II",
+    "hintLevel1": "Hitung urutannya mulai dari fitoplankton sebagai produsen.",
+    "hintLevel2": "Udang kecil memakan fitoplankton (konsumen I), lalu ikan tongkol memakan udang kecil.",
+    "explanation": "Fitoplankton adalah produsen, udang kecil konsumen tingkat I, ikan tongkol konsumen tingkat II, dan ikan hiu konsumen tingkat III (puncak).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Interaksi Antarkomponen dalam Ekosistem",
+    "prompt": "Ayam dapat memakan biji-bijian jagung sekaligus memakan cacing dan serangga kecil. Berdasarkan jenis makanannya, ayam digolongkan sebagai hewan ....",
+    "options": [
+      "herbivora",
+      "karnivora",
+      "omnivora",
+      "dekomposer"
+    ],
+    "correctAnswer": "omnivora",
+    "hintLevel1": "Herbivora memakan tumbuhan saja, karnivora memakan daging saja.",
+    "hintLevel2": "Hewan yang memakan tumbuhan sekaligus hewan punya nama khusus berawalan 'omni-'.",
+    "explanation": "Ayam termasuk hewan omnivora karena memakan sumber makanan baik dari tumbuhan (biji-bijian) maupun hewan (serangga dan cacing).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Interaksi Antarkomponen dalam Ekosistem",
+    "prompt": "Dua ekor kambing di sebuah lapangan rumput kecil saling berdesakan dan berebut memakan rumput yang mulai menipis. Interaksi antara kedua kambing tersebut disebut ....",
+    "options": [
+      "fotosintesis",
+      "mutualisme",
+      "komensalisme",
+      "kompetisi"
+    ],
+    "correctAnswer": "kompetisi",
+    "hintLevel1": "Keduanya menginginkan sumber makanan yang sama yang jumlahnya terbatas.",
+    "hintLevel2": "Dalam olahraga maupun ekologi, saling bersaing disebut istilah yang sama.",
+    "explanation": "Kompetisi (persaingan) terjadi ketika dua atau lebih makhluk hidup bersaing memperebutkan sumber daya yang sama dan terbatas, seperti makanan atau ruang hidup.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Peran Manusia dalam Ekosistem",
+    "prompt": "Penebangan pohon secara liar dan besar-besaran di hutan daerah pegunungan dapat menyebabkan banjir dan tanah longsor di daerah bawahnya karena ....",
+    "options": [
+      "air hujan tidak lagi bisa jatuh mengenai tanah pegunungan",
+      "akar pohon yang seharusnya menyerap dan menahan air hujan berkurang drastis",
+      "batu-batu besar di sungai berubah menjadi tanah pasir",
+      "pohon yang ditebang selalu mengeluarkan air banjir dari batangnya"
+    ],
+    "correctAnswer": "akar pohon yang seharusnya menyerap dan menahan air hujan berkurang drastis",
+    "hintLevel1": "Pikirkan fungsi akar pohon saat hujan deras turun di lereng bukit.",
+    "hintLevel2": "Tanpa tutupan pohon, air hujan langsung meluncur cepat membawa lapisan tanah ke bawah.",
+    "explanation": "Hutan yang gundul kehilangan akar pohon untuk menyerap air dan mencengkeram tanah, sehingga memicu limpasan banjir bandang dan tanah longsor.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Peran Manusia dalam Ekosistem",
+    "prompt": "Salah satu contoh tindakan manusia yang dapat MEMULIHKAN dan menjaga keseimbangan ekosistem hutan adalah ....",
+    "options": [
+      "membakar lahan gambut untuk membuka perkebunan secara cepat",
+      "menebang seluruh pohon muda bersama pohon tua tanpa batas",
+      "melakukan reboisasi atau penanaman kembali lahan hutan yang gundul",
+      "memburu satwa langka untuk dijadikan hiasan dinding"
+    ],
+    "correctAnswer": "melakukan reboisasi atau penanaman kembali lahan hutan yang gundul",
+    "hintLevel1": "Cari kegiatan yang menambah kembali jumlah pohon dan rumah bagi satwa hutan.",
+    "hintLevel2": "Kata 're-' berarti kembali, mengembalikan fungsi hutan yang hilang.",
+    "explanation": "Reboisasi adalah upaya menanami kembali hutan yang gundul agar fungsi resapan air, penghasil oksigen, dan habitat satwa kembali pulih.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Peran Manusia dalam Ekosistem",
+    "prompt": "Pembuangan sampah plastik secara sembarangan ke sungai akhirnya terbawa hingga ke laut dan sangat berbahaya bagi penyu karena ....",
+    "options": [
+      "penyu dapat mengira kantong plastik yang melayang sebagai ubur-ubur dan memakannya",
+      "sampah plastik membuat kulit penyu menjadi kebal terhadap ombak",
+      "plastik langsung berubah menjadi makanan bergizi bagi ikan kecil",
+      "plastik membantu terumbu karang tumbuh lebih cepat"
+    ],
+    "correctAnswer": "penyu dapat mengira kantong plastik yang melayang sebagai ubur-ubur dan memakannya",
+    "hintLevel1": "Bayangkan tampilan kantong plastik bening yang melayang di dalam air laut.",
+    "hintLevel2": "Salah satu makanan favorit penyu berbentuk mirip kantong plastik bening.",
+    "explanation": "Penyu sering salah mengira kantong plastik transparan sebagai ubur-ubur. Jika tertelan, plastik menyumbat saluran pencernaan penyu dan bisa menyebabkan kematian.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Peran Manusia dalam Ekosistem",
+    "prompt": "Beberapa petani di Jawa mulai mendirikan rumah burung hantu (tyto alba) di area persawahan sebagai cara alami mengendalikan hama tikus. Keunggulan cara ini dibandingkan penggunaan racun atau pestisida kimia berlebihan adalah ....",
+    "options": [
+      "mencemari air sawah dan membunuh cacing tanah",
+      "menghabiskan seluruh populasi ular dan katak dalam sehari",
+      "membuat burung hantu memakan seluruh tanaman padi petani",
+      "tidak mencemari lingkungan serta menjaga keseimbangan rantai makanan"
+    ],
+    "correctAnswer": "tidak mencemari lingkungan serta menjaga keseimbangan rantai makanan",
+    "hintLevel1": "Burung hantu adalah predator alami tikus di malam hari.",
+    "hintLevel2": "Pengendalian hayati tidak meninggalkan racun berbahaya di tanah maupun pada beras.",
+    "explanation": "Memanfaatkan predator alami seperti burung hantu menjaga keseimbangan rantai makanan dan mencegah pencemaran tanah serta air akibat bahan kimia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Peran Manusia dalam Ekosistem",
+    "prompt": "Dalam pengelolaan sampah ramah lingkungan dikenal prinsip 3R (Reduce, Reuse, Recycle). Contoh kegiatan REUSE (menggunakan kembali) yang tepat adalah ....",
+    "options": [
+      "membakar sampah plastik kering di halaman belakang setiap sore",
+      "memakai kembali toples kaca bekas selai untuk menyimpan pensil warna atau bumbu dapur",
+      "membuang botol air mineral ke selokan sekolah setelah sekali minum",
+      "membeli tas belanja plastik baru setiap kali pergi ke warung"
+    ],
+    "correctAnswer": "memakai kembali toples kaca bekas selai untuk menyimpan pensil warna atau bumbu dapur",
+    "hintLevel1": "Reuse artinya memakai ulang barang bekas yang masih layak tanpa mengubah bentuknya secara besar.",
+    "hintLevel2": "Reduce mengurangi penggunaan, Recycle mengolah menjadi barang baru, sedangkan Reuse memakai lagi.",
+    "explanation": "Memanfaatkan toples bekas selai sebagai wadah alat tulis atau bumbu dapur adalah contoh Reuse karena memperpanjang umur pakai barang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Peran Manusia dalam Ekosistem",
+    "prompt": "Pemerintah Indonesia menetapkan kawasan khusus seperti Taman Nasional Komodo dan Taman Nasional Ujung Kulon dengan tujuan utama ....",
+    "options": [
+      "menjadi lokasi penambangan batu bara terbuka",
+      "tempat membuang limbah pabrik dari kota besar",
+      "melindungi habitat asli dan melestarikan satwa langka dari kepunahan",
+      "membuka lahan perburuan bebas bagi wisatawan"
+    ],
+    "correctAnswer": "melindungi habitat asli dan melestarikan satwa langka dari kepunahan",
+    "hintLevel1": "Badak jawa di Ujung Kulon dan komodo di NTT adalah satwa langka yang terancam punah.",
+    "hintLevel2": "Kawasan konservasi menjaga agar manusia tidak merusak tempat tinggal alami satwa.",
+    "explanation": "Taman nasional bertujuan melindungi keanekaragaman hayati, menjaga ekosistem alami, dan mencegah kepunahan flora maupun fauna langka.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Peran Manusia dalam Ekosistem",
+    "prompt": "Penggunaan pukat harimau (jaring besar bermata sangat kecil yang ditarik hingga dasar laut) dilarang karena ....",
+    "options": [
+      "ikut menjaring ikan-ikan kecil dan merusak terumbu karang di dasar laut",
+      "hanya mampu menangkap ikan berukuran besar saja",
+      "membuat kapal nelayan tidak bisa bergerak di permukaan air",
+      "menyebabkan air laut menguap lebih lambat"
+    ],
+    "correctAnswer": "ikut menjaring ikan-ikan kecil dan merusak terumbu karang di dasar laut",
+    "hintLevel1": "Pikirkan nasib anak-anak ikan yang belum sempat berkembang biak jika ikut terjaring.",
+    "hintLevel2": "Selain itu, bagian pemberat jaring menyeret dan mematahkan karang di dasar laut.",
+    "explanation": "Pukat harimau merusak ekosistem dasar laut dan menghabiskan benih ikan sehingga mengancam kelestarian populasi ikan di masa depan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Peran Manusia dalam Ekosistem",
+    "prompt": "Tumpahan oli, deterjen, dan limbah cair pabrik yang dibuang tanpa diolah ke sungai dapat menurunkan kadar oksigen terlarut dan meracuni air. Akibat langsung terhadap ekosistem sungai tersebut adalah ....",
+    "options": [
+      "ikan dan tumbuhan air menjadi lebih sehat dan cepat bertelur",
+      "populasi burung pemakan ikan meningkat pesat",
+      "air sungai berubah menjadi air minum yang siap diminum",
+      "kematian ikan serta terganggunya keseimbangan makhluk hidup air"
+    ],
+    "correctAnswer": "kematian ikan serta terganggunya keseimbangan makhluk hidup air",
+    "hintLevel1": "Pencemaran air merusak komponen abiotik yang dibutuhkan seluruh organisme sungai.",
+    "hintLevel2": "Jika ikan mati, maka rantai makanan di sungai ikut terganggu.",
+    "explanation": "Limbah kimia beracun mencemari air sungai dan menurunkan oksigen sehingga membunuh ikan serta merusak rantai makanan perairan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Peran Manusia dalam Ekosistem",
+    "prompt": "Siswa kelas 5 melakukan kegiatan kerja bakti menanam tanaman toga di taman sekolah, memilah sampah organik untuk dijadikan kompos, dan tidak menginjak tanaman. Kegiatan tersebut menunjukkan bahwa ....",
+    "options": [
+      "tindakan kecil manusia setiap hari dapat berperan positif menjaga ekosistem",
+      "manusia hanya berperan sebagai konsumen tanpa kewajiban menjaga lingkungan",
+      "manusia selalu menjadi penyebab kerusakan alam",
+      "ekosistem sekolah tidak membutuhkan bantuan manusia sama sekali"
+    ],
+    "correctAnswer": "tindakan kecil manusia setiap hari dapat berperan positif menjaga ekosistem",
+    "hintLevel1": "Lihat dampak positif dari kebiasaan baik merawat taman dan membuat kompos.",
+    "hintLevel2": "Sampah organik yang menjadi kompos kembali menyuburkan tanah tanaman.",
+    "explanation": "Manusia memegang peran penting dalam menjaga harmoni ekosistem, termasuk melalui langkah nyata sehari-hari seperti menanam pohon dan mengolah sampah organik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Peran Manusia dalam Ekosistem",
+    "prompt": "Seorang nelayan memutuskan menerapkan aturan penangkapan ikan hanya menggunakan pancing dan melepaskan kembali ikan kecil yang masih anakan. Manfaat jangka panjang dari sikap tersebut adalah ....",
+    "options": [
+      "nelayan tidak akan pernah mendapat ikan sama sekali",
+      "ikan di laut tetap dapat berkembang biak sehingga stok ikan tidak habis",
+      "laut menjadi kering karena dipancing terus-menerus",
+      "ikan besar berubah menjadi pemakan rumput laut"
+    ],
+    "correctAnswer": "ikan di laut tetap dapat berkembang biak sehingga stok ikan tidak habis",
+    "hintLevel1": "Jika ikan kecil dibiarkan tumbuh besar, mereka akan bertelur dan menghasilkan generasi ikan baru.",
+    "hintLevel2": "Prinsip ini disebut pemanfaatan sumber daya secara berkelanjutan.",
+    "explanation": "Melepaskan ikan kecil memberi kesempatan bagi mereka untuk tumbuh dan berkembang biak, sehingga populasi ikan tetap lestari untuk generasi mendatang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Ke mana Air Mengalir",
+    "prompt": "Secara alami, air di permukaan Bumi selalu mengalir dari ....",
+    "options": [
+      "laut menuju puncak gunung yang tinggi",
+      "arah barat selalu menuju ke arah timur",
+      "tempat yang tinggi menuju tempat yang lebih rendah",
+      "danau yang dingin menuju tempat yang lebih panas"
+    ],
+    "correctAnswer": "tempat yang tinggi menuju tempat yang lebih rendah",
+    "hintLevel1": "Ingat sifat benda cair yang dipengaruhi oleh gaya gravitasi Bumi.",
+    "hintLevel2": "Perhatikan arah aliran air hujan di atap rumah atau aliran air sungai dari pegunungan.",
+    "explanation": "Akibat pengaruh gaya gravitasi Bumi, air selalu mengalir dari tempat yang lebih tinggi (seperti pegunungan) menuju tempat yang lebih rendah (seperti laut).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Ke mana Air Mengalir",
+    "prompt": "Bagian aliran sungai yang berada di daerah pegunungan, memiliki lebar sempit, dasar berbatu, dan arus air yang sangat deras disebut bagian ....",
+    "options": [
+      "hulu sungai",
+      "muara sungai",
+      "hilir sungai",
+      "delta sungai"
+    ],
+    "correctAnswer": "hulu sungai",
+    "hintLevel1": "Ini adalah bagian awal tempat sungai bermula dari mata air pegunungan.",
+    "hintLevel2": "Karena lerengnya curam, air melaju cepat di antara bebatuan.",
+    "explanation": "Hulu sungai adalah bagian awal sungai di dataran tinggi atau pegunungan yang bercirikan aliran deras, sempit, dan umumnya berair jernih.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Ke mana Air Mengalir",
+    "prompt": "Sebagian besar sungai di Indonesia berakhir dan bertemu dengan perairan laut di bagian yang disebut ....",
+    "options": [
+      "mata air",
+      "hulu",
+      "puncak gunung",
+      "muara"
+    ],
+    "correctAnswer": "muara",
+    "hintLevel1": "Bagian hilir ini biasanya lebar, alirannya tenang, dan airnya mulai terasa payau.",
+    "hintLevel2": "Contohnya Sungai Kapuas mengalir hingga berakhir ke Laut Natuna di daerah ini.",
+    "explanation": "Muara adalah ujung akhir aliran sungai di bagian hilir tempat bertemunya air tawar sungai dengan air laut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Ke mana Air Mengalir",
+    "prompt": "Perhatikan fakta persentase air di Bumi: sekitar 97% air di Bumi berada di lautan sebagai air asin, dan hanya sekitar 3% berupa air tawar (sebagian besar pun tersimpan sebagai es di kutub atau air tanah dalam). Kesimpulan penting dari fakta tersebut adalah ....",
+    "options": [
+      "persediaan air tawar bersih sangat melimpah sehingga bebas diboroskan",
+      "jumlah air tawar siap pakai untuk manusia sangat terbatas sehingga wajib dihemat",
+      "air laut dapat langsung diminum setiap hari tanpa pengolahan",
+      "semua danau di dunia berisi air asin"
+    ],
+    "correctAnswer": "jumlah air tawar siap pakai untuk manusia sangat terbatas sehingga wajib dihemat",
+    "hintLevel1": "Bandingkan angka 97% air asin dengan sangat kecilnya porsi air tawar yang bisa langsung dipakai.",
+    "hintLevel2": "Sebagian besar air tawar pun membeku di gletser dan kutub.",
+    "explanation": "Meskipun Bumi tampak biru penuh air, air tawar yang mudah dijangkau manusia sangat sedikit sehingga kita harus menjaga dan menghematnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Ke mana Air Mengalir",
+    "prompt": "Ketika hujan turun di sebuah taman berumput yang memiliki banyak pohon, sebagian besar air hujan tidak langsung mengalir pergi melainkan masuk ke dalam tanah menjadi ....",
+    "options": [
+      "air laut asin",
+      "awan gelap",
+      "air tanah",
+      "salju abadi"
+    ],
+    "correctAnswer": "air tanah",
+    "hintLevel1": "Celah di antara tanah gembur dan akar pohon membantu air meresap ke bawah.",
+    "hintLevel2": "Air ini yang nantinya mengisi sumur-sumur penduduk dan keluar sebagai mata air.",
+    "explanation": "Air hujan yang meresap melalui pori-pori tanah dan akar tumbuhan tersimpan sebagai cadangan air tanah yang sangat bermanfaat saat musim kemarau.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Ke mana Air Mengalir",
+    "prompt": "Mengapa jalanan kota yang seluruhnya ditutup aspal dan beton sering mengalami genangan atau banjir saat hujan deras?",
+    "options": [
+      "karena aspal dan beton menghalangi air hujan meresap ke tanah sehingga air menumpuk di permukaan",
+      "karena aspal dan beton menyerap air jauh lebih cepat daripada tanah",
+      "karena air hujan tidak bisa mengalir turun ke saluran air di atas aspal",
+      "karena jalan beton memicu munculnya mata air baru dari bawah tanah"
+    ],
+    "correctAnswer": "karena aspal dan beton menghalangi air hujan meresap ke tanah sehingga air menumpuk di permukaan",
+    "hintLevel1": "Bandingkan tetesan air yang jatuh ke tanah kebun dengan yang jatuh ke lantai beton.",
+    "hintLevel2": "Jika tidak bisa masuk ke tanah, air akan terus menggenang dan mengalir di permukaan.",
+    "explanation": "Permukaan kedap air seperti aspal dan beton menghambat penyerapan air ke tanah sehingga limpasan permukaan meningkat dan memicu genangan atau banjir.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Ke mana Air Mengalir",
+    "prompt": "Ciri-ciri utama aliran sungai pada bagian tengah (di antara hulu dan hilir) biasanya adalah ....",
+    "options": [
+      "berbentuk cekungan tertutup tanpa aliran keluar",
+      "selalu membeku menjadi gletser es sepanjang tahun",
+      "penuh dengan ombak besar laut dan terumbu karang",
+      "berkelok-kelok (meander) dengan kecepatan arus sedang dan lebar lebih besar dari hulu"
+    ],
+    "correctAnswer": "berkelok-kelok (meander) dengan kecepatan arus sedang dan lebar lebih besar dari hulu",
+    "hintLevel1": "Kemiringan tanah di bagian tengah mulai melandai dibandingkan pegunungan.",
+    "hintLevel2": "Alirannya tidak sederas di hulu, tetapi juga belum setenang dan selebar di muara.",
+    "explanation": "Bagian tengah sungai memiliki kemiringan landai, arus sedang, tubuh sungai mulai melebar, dan sering membentuk kelokan sungai.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Ke mana Air Mengalir",
+    "prompt": "Manakah di antara tempat-tempat berikut ini yang merupakan contoh penampungan air TAWAR alami di daratan?",
+    "options": [
+      "samudra dan selat",
+      "danau dan sungai",
+      "teluk dan laut dalam",
+      "laut dangkal dan selat sempit"
+    ],
+    "correctAnswer": "danau dan sungai",
+    "hintLevel1": "Pilih wadah air yang berada di daratan dan tidak terhubung sebagai air asin.",
+    "hintLevel2": "Danau Toba dan Sungai Musi adalah contoh terkenalnya di Indonesia.",
+    "explanation": "Danau, sungai, rawa tawar, dan air tanah merupakan penampungan air tawar alami di daratan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Ke mana Air Mengalir",
+    "prompt": "Daerah aliran sungai (DAS) yang terjaga kelestarian hutannya di bagian hulu memiliki manfaat besar saat musim kemarau, yaitu ....",
+    "options": [
+      "menghentikan seluruh aliran sungai menuju laut",
+      "membuat suhu di daerah pegunungan menjadi panas menyengat",
+      "mengubah air sungai menjadi terasa asin seperti air laut",
+      "menyimpan cadangan air hujan di dalam tanah sehingga mata air tidak cepat mengering"
+    ],
+    "correctAnswer": "menyimpan cadangan air hujan di dalam tanah sehingga mata air tidak cepat mengering",
+    "hintLevel1": "Hutan di hulu bekerja seperti spons raksasa yang menyerap air saat hujan.",
+    "hintLevel2": "Air yang tersimpan akan dilepaskan perlahan ke sungai sepanjang tahun.",
+    "explanation": "Hutan di kawasan hulu DAS menyerap dan menyimpan air hujan sebagai air tanah sehingga menjaga aliran sungai dan mata air tetap hidup saat kemarau.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Ke mana Air Mengalir",
+    "prompt": "Saat menuangkan air ke atas papan mainan yang dimiringkan di atas nampan, air mengalir cepat ke ujung bawah nampan. Percobaan sederhana ini memodelkan cara kerja ....",
+    "options": [
+      "terjadinya gerhana bulan",
+      "perubahan air tawar menjadi es batu",
+      "aliran air sungai dari dataran tinggi menuju lautan",
+      "proses angin bertiup dari hutan"
+    ],
+    "correctAnswer": "aliran air sungai dari dataran tinggi menuju lautan",
+    "hintLevel1": "Ujung atas papan menggambarkan pegunungan, sedangkan nampan di bawah menggambarkan laut.",
+    "hintLevel2": "Kemiringan membuat air mengalir menuruni permukaan.",
+    "explanation": "Percobaan papan miring menunjukkan model sederhana aliran sungai dari tempat tinggi (pegunungan) menuju tempat rendah (laut atau dataran rendah).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Beginilah Terjadinya Siklus Air",
+    "prompt": "Perputaran air secara terus-menerus dari permukaan Bumi ke atmosfer lalu kembali lagi ke permukaan Bumi disebut ....",
+    "options": [
+      "siklus batuan",
+      "siklus air (daur hidrologi)",
+      "abrasi pantai",
+      "fotosintesis"
+    ],
+    "correctAnswer": "siklus air (daur hidrologi)",
+    "hintLevel1": "Proses ini berulang seperti lingkaran tanpa henti sehingga air terus tersedia di Bumi.",
+    "hintLevel2": "Dimulai dari penguapan, pembentukan awan, turun hujan, lalu mengalir kembali ke laut.",
+    "explanation": "Siklus air adalah rangkaian perputaran air yang tidak pernah berhenti dari Bumi ke udara dan turun kembali ke Bumi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Beginilah Terjadinya Siklus Air",
+    "prompt": "Proses menguapnya air dari laut, sungai, dan danau menjadi uap air akibat panas matahari disebut ....",
+    "options": [
+      "kondensasi",
+      "presipitasi",
+      "infiltrasi",
+      "evaporasi"
+    ],
+    "correctAnswer": "evaporasi",
+    "hintLevel1": "Pikirkan istilah ilmiah yang mirip dengan kata 'evaporate' (menguap).",
+    "hintLevel2": "Proses ini mengubah wujud air cair menjadi gas (uap air).",
+    "explanation": "Evaporasi adalah tahap penguapan air dari permukaan perairan seperti laut, sungai, dan danau akibat paparan energi panas matahari.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Beginilah Terjadinya Siklus Air",
+    "prompt": "Perbedaan antara evaporasi dan transpirasi dalam siklus air adalah ....",
+    "options": [
+      "evaporasi terjadi pada air sungai/laut, sedangkan transpirasi adalah penguapan air melalui daun tumbuhan",
+      "evaporasi menghasilkan hujan es, sedangkan transpirasi menghasilkan batu sungai",
+      "evaporasi terjadi di dalam tanah, sedangkan transpirasi terjadi di dasar laut",
+      "evaporasi hanya terjadi malam hari, sedangkan transpirasi terjadi saat tidak ada tumbuhan"
+    ],
+    "correctAnswer": "evaporasi terjadi pada air sungai/laut, sedangkan transpirasi adalah penguapan air melalui daun tumbuhan",
+    "hintLevel1": "Keduanya sama-sama proses penguapan air ke udara, hanya berbeda sumbernya.",
+    "hintLevel2": "Ingat tumbuhan juga melepaskan uap air lewat pori-pori daunnya (stomata).",
+    "explanation": "Evaporasi adalah penguapan dari permukaan air/tanah, sedangkan transpirasi adalah pelepasan uap air ke udara dari jaringan tumbuhan melalui daun.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Beginilah Terjadinya Siklus Air",
+    "prompt": "Ketika uap air naik semakin tinggi ke atmosfer yang bersuhu dingin, uap air tersebut berubah kembali menjadi titik-titik air kecil yang berkumpul membentuk awan. Tahap ini dinamakan ....",
+    "options": [
+      "evaporasi",
+      "infiltrasi",
+      "kondensasi",
+      "limpasan"
+    ],
+    "correctAnswer": "kondensasi",
+    "hintLevel1": "Mirip seperti titik-titik air yang muncul di bagian luar gelas berisi es.",
+    "hintLevel2": "Dalam bahasa sehari-hari, proses perubahan gas menjadi cair ini disebut pengembunan.",
+    "explanation": "Kondensasi (pengembunan) terjadi saat uap air di udara dingin berubah menjadi titik-titik air yang bergabung membentuk awan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Beginilah Terjadinya Siklus Air",
+    "prompt": "Sumber energi utama yang memicu proses penguapan air sehingga siklus air dapat terus berjalan adalah ....",
+    "options": [
+      "gelombang suara di pantai",
+      "panas sinar matahari",
+      "arus listrik dari pembangkit",
+      "gaya tarik bulan"
+    ],
+    "correctAnswer": "panas sinar matahari",
+    "hintLevel1": "Tanpa panas dari benda langit ini, air di laut dan danau tidak akan menguap dalam jumlah besar.",
+    "hintLevel2": "Air butuh kalor untuk berubah menjadi uap air.",
+    "explanation": "Energi panas matahari memanaskan air di permukaan Bumi sehingga mengalami penguapan (evaporasi dan transpirasi) yang menggerakkan seluruh siklus air.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Beginilah Terjadinya Siklus Air",
+    "prompt": "Ketika titik-titik air di dalam awan sudah terlalu banyak dan berat sehingga tidak mampu lagi ditahan udara, air tersebut jatuh ke permukaan Bumi sebagai hujan. Tahap turunnya hujan disebut ....",
+    "options": [
+      "transpirasi",
+      "evaporasi",
+      "kondensasi",
+      "presipitasi"
+    ],
+    "correctAnswer": "presipitasi",
+    "hintLevel1": "Tahap ini bisa berupa hujan air, maupun salju atau hujan es di daerah sangat dingin.",
+    "hintLevel2": "Hujan membasahi daratan, mengisi sungai, dan meresap ke tanah.",
+    "explanation": "Presipitasi adalah peristiwa turunnya air dari awan ke permukaan Bumi dalam bentuk hujan, salju, atau hujan es.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Beginilah Terjadinya Siklus Air",
+    "prompt": "Meskipun sebagian besar penguapan berasal dari air laut yang rasanya asin, air hujan yang turun di daratan rasanya tawar. Mengapa hal itu terjadi?",
+    "options": [
+      "karena saat air laut menguap, hanya air murni yang berubah menjadi uap sementara garamnya tertinggal di laut",
+      "karena awan mencampur air hujan dengan gula dari udara",
+      "karena petir di langit selalu menghancurkan rasa asin di awan",
+      "karena air laut berubah warna saat berada di atas gunung"
+    ],
+    "correctAnswer": "karena saat air laut menguap, hanya air murni yang berubah menjadi uap sementara garamnya tertinggal di laut",
+    "hintLevel1": "Pikirkan percobaan petani garam saat menjemur air laut.",
+    "hintLevel2": "Yang menguap hanyalah molekul airnya saja, bukan kristal garamnya.",
+    "explanation": "Pada proses evaporasi air laut, zat garam tidak ikut menguap bersama uap air. Oleh karena itu, awan dan air hujan yang terbentuk bersifat tawar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Beginilah Terjadinya Siklus Air",
+    "prompt": "Urutan tahapan utama siklus air yang paling tepat dimulai dari laut hingga kembali ke tanah adalah ....",
+    "options": [
+      "presipitasi -> kondensasi -> evaporasi -> infiltrasi",
+      "infiltrasi -> presipitasi -> kondensasi -> evaporasi",
+      "evaporasi -> kondensasi -> presipitasi -> infiltrasi",
+      "kondensasi -> infiltrasi -> evaporasi -> presipitasi"
+    ],
+    "correctAnswer": "evaporasi -> kondensasi -> presipitasi -> infiltrasi",
+    "hintLevel1": "Mulai dari air menguap -> membentuk awan -> turun hujan -> meresap ke tanah.",
+    "hintLevel2": "Gunakan urutan: menguap, mengembun, hujan, lalu meresap.",
+    "explanation": "Urutan siklus air yang benar adalah evaporasi (penguapan), kondensasi (pengembunan membentuk awan), presipitasi (hujan), lalu infiltrasi (penyerapan ke tanah).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Beginilah Terjadinya Siklus Air",
+    "prompt": "Jumlah total air di planet Bumi dari dahulu hingga sekarang relatif tetap (tidak benar-benar habis maupun bertambah banyak). Hal tersebut terjadi karena ....",
+    "options": [
+      "air terus berputar melewati siklus air sehingga kembali ke Bumi",
+      "manusia berhenti memakai air selama musim hujan",
+      "air dari luar angkasa dikirim setiap minggu ke lautan",
+      "air sungai tidak pernah menguap saat terkena matahari"
+    ],
+    "correctAnswer": "air terus berputar melewati siklus air sehingga kembali ke Bumi",
+    "hintLevel1": "Yang sering berubah adalah kualitas kebersihan dan sebaran lokasi air, bukan jumlah totalnya di Bumi.",
+    "hintLevel2": "Air yang menguap pada akhirnya akan turun kembali sebagai hujan.",
+    "explanation": "Jumlah total air di Bumi relatif tetap berkat siklus air yang terus mendaur ulang air dari daratan, lautan, dan atmosfer.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Beginilah Terjadinya Siklus Air",
+    "prompt": "Tahap infiltrasi dalam siklus air, yaitu masuknya air hujan ke dalam pori-pori tanah untuk menjadi cadangan air tanah, sangat terganggu apabila ....",
+    "options": [
+      "hutan kota dan taman terbuka semakin diperluas",
+      "lahan hijau banyak ditebang dan ditutup lapisan beton atau aspal",
+      "masyarakat membuat lubang biopori di halaman rumah",
+      "petani rajin menanam pohon peneduh di pinggir bukit"
+    ],
+    "correctAnswer": "lahan hijau banyak ditebang dan ditutup lapisan beton atau aspal",
+    "hintLevel1": "Cari aktivitas yang menutup pori-pori tanah agar air sulit meresap.",
+    "hintLevel2": "Beton dan aspal bersifat kedap air.",
+    "explanation": "Penebangan pohon dan penutupan lahan dengan beton menghambat infiltrasi sehingga air hujan lebih banyak menjadi limpasan permukaan penyebab banjir.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Ke mana Air Bersih di Lingkunganku?",
+    "prompt": "Tiga ciri fisik utama air bersih yang sehat untuk kebutuhan sehari-hari adalah ....",
+    "options": [
+      "berwarna kecokelatan, berbau tanah, dan terasa asin",
+      "berwarna hijau lumut, jernih di atas, dan meninggalkan endapan tebal",
+      "berbusa banyak, berbau wangi sabun, dan agak keruh",
+      "tidak berwarna (jernih), tidak berbau, dan tidak berasa"
+    ],
+    "correctAnswer": "tidak berwarna (jernih), tidak berbau, dan tidak berasa",
+    "hintLevel1": "Bandingkan air minum yang layak dengan air selokan yang kotor.",
+    "hintLevel2": "Air yang bersih seharusnya bening tanpa bau aneh dan rasanya tawar alami.",
+    "explanation": "Secara fisik, air bersih memiliki ciri jernih (tidak berwarna/keruh), tidak berbau, tidak berasa, serta bebas dari kotoran atau kuman penyakit.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Ke mana Air Bersih di Lingkunganku?",
+    "prompt": "Salah satu dampak buruk bagi kesehatan manusia jika terpaksa menggunakan air sungai yang tercemar sampah dan limbah rumah tangga untuk mandi atau mencuci adalah ....",
+    "options": [
+      "risiko terserang penyakit kulit (gatal-gatal) dan gangguan pencernaan seperti diare",
+      "kulit menjadi lebih kebal terhadap panas matahari",
+      "tubuh menjadi lebih tinggi dan bertenaga",
+      "mata menjadi lebih tajam saat melihat di kegelapan"
+    ],
+    "correctAnswer": "risiko terserang penyakit kulit (gatal-gatal) dan gangguan pencernaan seperti diare",
+    "hintLevel1": "Air kotor mengandung bakteri, virus, dan bahan kimia yang berbahaya bagi tubuh.",
+    "hintLevel2": "Penyakit yang sering muncul akibat air tercemar terjadi di kulit dan perut.",
+    "explanation": "Air yang tercemar mengandung kuman penyakit dan zat berbahaya yang dapat memicu diare, tifus, serta penyakit kulit seperti gatal-gatal.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Ke mana Air Bersih di Lingkunganku?",
+    "prompt": "Tindakan berikut ini yang merupakan cara paling tepat menghemat penggunaan air bersih di rumah setiap hari adalah ....",
+    "options": [
+      "membiarkan keran terus mengalir kencang saat sedang menyikat gigi",
+      "mematikan keran saat menyikat gigi atau menyabuni tangan, serta memperbaiki keran bocor",
+      "mencuci satu buah baju setiap hari menggunakan mesin cuci penuh air",
+      "menyiram jalanan beraspal menggunakan air minum kemasan setiap pagi"
+    ],
+    "correctAnswer": "mematikan keran saat menyikat gigi atau menyabuni tangan, serta memperbaiki keran bocor",
+    "hintLevel1": "Cari kebiasaan sederhana yang mencegah air terbuang percuma tanpa digunakan.",
+    "hintLevel2": "Keran yang menetes terus-menerus dalam sehari bisa membuang berliter-liter air.",
+    "explanation": "Menutup keran saat tidak dipakai dan segera memperbaiki kebocoran pipa atau keran adalah langkah nyata menghemat persediaan air bersih.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Ke mana Air Bersih di Lingkunganku?",
+    "prompt": "Di sekolah, Lutfi dan teman-temannya melihat air bekas mencuci beras dan sayuran dari kantin langsung dibuang ke selokan. Agar lebih hemat air bersih, pemanfaatan ulang air bekas cucian tersebut yang paling baik adalah untuk ....",
+    "options": [
+      "langsung diminum oleh siswa saat jam olahraga",
+      "dimasukkan kembali ke dalam galon air minum",
+      "menyiram tanaman di taman sekolah",
+      "menggosok gigi di kamar mandi"
+    ],
+    "correctAnswer": "menyiram tanaman di taman sekolah",
+    "hintLevel1": "Air cucian beras dan sayur aman bagi tanaman dan bahkan mengandung sedikit nutrisi organik.",
+    "hintLevel2": "Namun air ini tidak boleh digunakan lagi untuk minum atau mandi.",
+    "explanation": "Air bekas cucian beras atau sayuran tidak layak diminum, tetapi sangat bermanfaat digunakan kembali untuk menyiram tanaman agar menghemat air bersih.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Ke mana Air Bersih di Lingkunganku?",
+    "prompt": "Untuk membuat alat penjernih air sederhana di kelas, siswa menyusun bahan seperti kerikil, pasir halus, arang aktif, ijuk, dan kapas di dalam botol bekas. Fungsi utama arang aktif di dalam alat tersebut adalah ....",
+    "options": [
+      "membuat air berubah menjadi sangat manis",
+      "menghancurkan semua botol plastik di sekitarnya",
+      "menambah kadar garam di dalam air tawar",
+      "membantu menyerap bau tidak sedap dan sebagian warna keruh pada air"
+    ],
+    "correctAnswer": "membantu menyerap bau tidak sedap dan sebagian warna keruh pada air",
+    "hintLevel1": "Ingat arang memiliki pori-pori halus yang juga sering dipakai untuk menghilangkan bau di kulkas.",
+    "hintLevel2": "Kerikil dan pasir menyaring kotoran besar, sedangkan arang berperan mengatasi bau.",
+    "explanation": "Dalam filtrasi sederhana, arang aktif berfungsi menyerap zat penyebab bau tidak sedap dan membantu menjernihkan warna air.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Ke mana Air Bersih di Lingkunganku?",
+    "prompt": "Setelah air keruh disaring memakai alat penjernih sederhana hingga tampak jernih, apakah air tersebut boleh langsung diminum?",
+    "options": [
+      "tidak boleh langsung diminum karena masih perlu dimasak hingga mendidih untuk membunuh kuman",
+      "boleh langsung diminum karena semua kuman tidak terlihat oleh mata",
+      "boleh langsung diminum asalkan diberi es batu terlebih dahulu",
+      "tidak boleh diminum bahkan setelah dimasak dan disterilkan"
+    ],
+    "correctAnswer": "tidak boleh langsung diminum karena masih perlu dimasak hingga mendidih untuk membunuh kuman",
+    "hintLevel1": "Saringan pasir dan kerikil menahan kotoran fisik, tetapi tidak mampu menyaring bakteri berukuran sangat kecil.",
+    "hintLevel2": "Apa cara paling umum di rumah untuk memastikan air bebas kuman sebelum diminum?",
+    "explanation": "Air hasil penyaringan sederhana baru terlihat jernih secara fisik, tetapi belum tentu bebas bakteri dan kuman. Air minum tetap wajib dimasak hingga mendidih terlebih dahulu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Ke mana Air Bersih di Lingkunganku?",
+    "prompt": "Salah satu penyebab utama banyak sumur warga di perkotaan mulai mengering saat musim kemarau adalah ....",
+    "options": [
+      "terlalu banyak taman hijau dan sumur resapan di halaman rumah",
+      "berkurangnya daerah resapan air karena lahan tanah tertutup bangunan dan beton",
+      "penduduk terlalu rajin menampung air hujan di tandon",
+      "hujan yang turun langsung masuk ke dalam sumur warga"
+    ],
+    "correctAnswer": "berkurangnya daerah resapan air karena lahan tanah tertutup bangunan dan beton",
+    "hintLevel1": "Sumur mendapatkan pasokan dari air tanah yang seharusnya terisi selama musim hujan.",
+    "hintLevel2": "Jika air hujan langsung terbuang lewat selokan, cadangan air tanah berkurang.",
+    "explanation": "Menyempitnya area resapan air menyebabkan air hujan tidak tertampung dalam tanah sehingga persediaan air sumur cepat menurun saat kemarau.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Ke mana Air Bersih di Lingkunganku?",
+    "prompt": "Membuat lubang resapan biopori di halaman rumah atau sekolah memberikan manfaat ganda bagi lingkungan, yaitu ....",
+    "options": [
+      "menghambat pertumbuhan akar pohon dan menampung plastik bekas",
+      "mempercepat genangan banjir di depan pintu kelas",
+      "membantu meresapkan air hujan ke dalam tanah sekaligus mengolah sampah organik daun menjadi kompos",
+      "menurunkan kelembapan tanah agar tanah menjadi keras seperti batu"
+    ],
+    "correctAnswer": "membantu meresapkan air hujan ke dalam tanah sekaligus mengolah sampah organik daun menjadi kompos",
+    "hintLevel1": "Lubang kecil tegak lurus di tanah ini biasanya diisi daun-daun kering.",
+    "hintLevel2": "Organisme tanah akan mengolah daun sambil membentuk pori-pori resapan air.",
+    "explanation": "Biopori membantu meningkatkan daya serap tanah terhadap air hujan untuk mencegah genangan sekaligus menghasilkan kompos alami dari sampah organik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Ke mana Air Bersih di Lingkunganku?",
+    "prompt": "Sebuah desa di dataran kapur selalu kesulitan air bersih saat musim kemarau tiba, padahal curah hujan cukup tinggi saat musim penghujan. Solusi jangka panjang yang paling tepat diterapkan warga desa adalah ....",
+    "options": [
+      "menggunakan air sumur yang tersisa tanpa aturan bersama",
+      "menebang seluruh pohon yang tersisa di sekitar sumber mata air desa",
+      "membuang sampah ke dalam cekungan sungai yang kering",
+      "membangun tempat penampungan air hujan (embung atau tandon) dan menjaga vegetasi resapan"
+    ],
+    "correctAnswer": "membangun tempat penampungan air hujan (embung atau tandon) dan menjaga vegetasi resapan",
+    "hintLevel1": "Bagaimana cara agar kelebihan air saat musim hujan tidak terbuang sia-sia?",
+    "hintLevel2": "Menyimpan air hujan secara terkelola akan menjadi cadangan berharga saat kemarau panjang.",
+    "explanation": "Pembangunan embung atau tandon penampungan air hujan serta pelestarian pohon di daerah resapan membantu menyediakan cadangan air bersih saat musim kemarau.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "C. Ke mana Air Bersih di Lingkunganku?",
+    "prompt": "Kebiasaan berikut ini di rumah yang dapat mencemari sumber air bersih di bawah tanah adalah ....",
+    "options": [
+      "memasang paving block berpori di halaman rumah",
+      "menutup tandon air bersih agar tidak dimasuki debu dan nyamuk",
+      "membuat tangki septik terlalu dekat dengan jarak sumur air minum",
+      "membersihkan saluran air secara rutin setiap akhir pekan"
+    ],
+    "correctAnswer": "membuat tangki septik terlalu dekat dengan jarak sumur air minum",
+    "hintLevel1": "Kotoran dari saluran limbah dapat merembes melalui pori-pori tanah menuju air sumur di dekatnya.",
+    "hintLevel2": "Biasanya ada jarak aman minimal sekitar 10 meter antara tangki limbah dan sumur.",
+    "explanation": "Tangki septik yang terlalu dekat dengan sumur berisiko merembeskan bakteri dan limbah ke sumber air bersih bawah tanah sehingga mencemari air sumur.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+]

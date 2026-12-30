@@ -1,0 +1,2882 @@
+[
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Kosakata Permainan dan Cerita",
+    "prompt": "Saat bermain lompat tali, Raka melompat sangat lincah. Arti kata 'lincah' adalah ...",
+    "options": [
+      "Mudah marah kepada teman",
+      "Sangat lambat dan mengantuk",
+      "Cepat dan mudah bergerak",
+      "Diam di satu tempat saja"
+    ],
+    "correctAnswer": "Cepat dan mudah bergerak",
+    "hintLevel1": "Bayangkan gerak tubuh anak yang gesit saat melompati tali yang berputar.",
+    "hintLevel2": "Kucing kecil yang berlari kencang dan melompat ke sana kemari disebut lincah.",
+    "explanation": "Lincah artinya selalu bergerak cepat dan tidak kaku. Jadi saat Raka melompat dengan cepat dan mudah, ia bergerak lincah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Kosakata Permainan dan Cerita",
+    "prompt": "Dalam permainan petak umpet, anak yang bertugas mencari teman yang bersembunyi disebut ...",
+    "options": [
+      "Pelatih",
+      "Penjaga",
+      "Juri lomba",
+      "Penonton"
+    ],
+    "correctAnswer": "Penjaga",
+    "hintLevel1": "Ia biasanya menutup mata sambil berhitung di dekat pohon atau dinding.",
+    "hintLevel2": "Dalam bermain petak umpet, ada teman yang bersembunyi dan ada satu anak yang menjaga benteng sambil mencari.",
+    "explanation": "Anak yang menutup mata, berhitung, lalu mencari teman-teman yang bersembunyi disebut penjaga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Kosakata Permainan dan Cerita",
+    "prompt": "Sebelum mulai bermain congklak, Dita dan Sari menyepakati aturan main. Arti kata 'aturan' adalah ...",
+    "options": [
+      "Ketentuan yang harus diikuti bersama",
+      "Nama tempat bermain di halaman",
+      "Lagu yang dinyanyikan bersama",
+      "Hadiah untuk pemenang permainan"
+    ],
+    "correctAnswer": "Ketentuan yang harus diikuti bersama",
+    "hintLevel1": "Pikirkan hal apa yang membuat permainan berjalan adil dan tertib.",
+    "hintLevel2": "Contoh di sekolah: datang tepat waktu dan antre saat masuk kelas termasuk aturan.",
+    "explanation": "Aturan adalah ketentuan atau tata tertib yang harus ditaati agar permainan berjalan lancar dan adil.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Kosakata Permainan dan Cerita",
+    "prompt": "Beni bermain engklek di halaman menggunakan gaco. Benda apakah 'gaco' itu?",
+    "options": [
+      "Garis kotak di tanah",
+      "Tali panjang dari karet",
+      "Batu pipih atau pecahan genting untuk dilempar",
+      "Lagu penutup permainan"
+    ],
+    "correctAnswer": "Batu pipih atau pecahan genting untuk dilempar",
+    "hintLevel1": "Benda kecil ini dilempar ke dalam kotak engklek sebelum pemain melompat.",
+    "hintLevel2": "Bentuknya pipih dan ringan agar tidak mudah berguling keluar dari kotak gambar.",
+    "explanation": "Gaco adalah penanda berupa batu pipih atau pecahan genting yang dilempar ke kotak engklek saat bermain.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Kosakata Permainan dan Cerita",
+    "prompt": "Di cerita fabel, ada tokoh kancil yang cerdik. Lawan kata dari 'cerdik' adalah ...",
+    "options": [
+      "Bodoh atau kurang pintar",
+      "Cepat berlari di hutan",
+      "Ramah kepada semua hewan",
+      "Rajin membaca buku"
+    ],
+    "correctAnswer": "Bodoh atau kurang pintar",
+    "hintLevel1": "Cerdik berarti pintar mencari akal. Carilah arti yang kebalikannya.",
+    "hintLevel2": "Jika lawan kata 'tinggi' adalah 'rendah', maka lawan kata 'cerdik' adalah sifat yang tidak pandai.",
+    "explanation": "Cerdik artinya cepat mengerti dan pandai mencari jalan keluar. Lawan katanya adalah bodoh atau kurang pintar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Kosakata Permainan dan Cerita",
+    "prompt": "Permainan tradisional egrang dimainkan dengan berjalan di atas sepasang ...",
+    "options": [
+      "Batang bambu bertumpuan kaki",
+      "Bola plastik besar",
+      "Ban sepeda bekas",
+      "Papan kayu beroda empat"
+    ],
+    "correctAnswer": "Batang bambu bertumpuan kaki",
+    "hintLevel1": "Alat ini membuat pemain terlihat jauh lebih tinggi saat berjalan.",
+    "hintLevel2": "Di beberapa daerah, alat ini dibuat dari bambu panjang dengan pijakan di bagian bawahnya.",
+    "explanation": "Egrang dimainkan dengan berdiri di atas tumpuan kaki pada sepasang batang bambu panjang sambil menjaga keseimbangan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Kosakata Permainan dan Cerita",
+    "prompt": "Mila bersorak gembira saat timnya menang tarik tambang. Arti kata 'gembira' sama dengan ...",
+    "options": [
+      "Sedih",
+      "Senang",
+      "Takut",
+      "Lelah"
+    ],
+    "correctAnswer": "Senang",
+    "hintLevel1": "Bayangkan perasaanmu ketika mendapat kabar baik atau menang bermain.",
+    "hintLevel2": "Wajah orang yang gembira biasanya tersenyum lebar dan tertawa ceria.",
+    "explanation": "Gembira memiliki arti yang sama (sinonim) dengan senang, bahagia, atau riang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Kosakata Permainan dan Cerita",
+    "prompt": "Agar tidak mudah jatuh saat bermain balap karung, kita harus menjaga ... tubuh.",
+    "options": [
+      "Kebersihan",
+      "Ketinggian",
+      "Keheningan",
+      "Keseimbangan"
+    ],
+    "correctAnswer": "Keseimbangan",
+    "hintLevel1": "Kata ini berarti kemampuan tubuh agar tetap tegak dan tidak miring atau jatuh.",
+    "hintLevel2": "Saat berjalan di atas titian sempit, kita merentangkan tangan untuk menjaga hal ini.",
+    "explanation": "Keseimbangan tubuh penting saat melompat di dalam karung agar badan tetap stabil dan tidak mudah jatuh.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Kosakata Permainan dan Cerita",
+    "prompt": "Di dalam sebuah cerita, bagian yang menceritakan masalah yang dihadapi tokoh disebut ...",
+    "options": [
+      "Judul",
+      "Pengarang",
+      "Sampul",
+      "Konflik"
+    ],
+    "correctAnswer": "Konflik",
+    "hintLevel1": "Ini terjadi di tengah cerita saat tokoh mulai bingung atau menghadapi kesulitan.",
+    "hintLevel2": "Misalnya dalam cerita, layang-layang Adi putus dan tersangkut di pohon tinggi. Peristiwa itu adalah bagian masalah cerita.",
+    "explanation": "Konflik adalah permasalahan atau kejadian seru yang harus dihadapi dan diselesaikan oleh tokoh dalam cerita.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Kosakata Permainan dan Cerita",
+    "prompt": "Doni kalah bermain gasing, tetapi ia tetap tersenyum dan memberi selamat kepada Tono. Sikap Doni disebut ...",
+    "options": [
+      "Ceroboh",
+      "Sportif",
+      "Sombong",
+      "Pemalu"
+    ],
+    "correctAnswer": "Sportif",
+    "hintLevel1": "Sikap jujur dan mau menerima kekalahan dengan lapang dada dalam permainan.",
+    "hintLevel2": "Anak yang selalu bersalaman dengan lawan seusai lomba menunjukkan sikap ini.",
+    "explanation": "Sportif berarti jujur, adil, dan lapang dada menerima hasil permainan baik saat menang maupun kalah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Huruf Kapital, Tanda Baca, dan Spasi",
+    "prompt": "Manakah penulisan kalimat dengan huruf kapital yang benar?",
+    "options": [
+      "Ani dan Budi bermain di taman.",
+      "ani dan budi bermain di taman.",
+      "ani dan Budi bermain di taman.",
+      "Ani dan Budi bermain di Taman."
+    ],
+    "correctAnswer": "Ani dan Budi bermain di taman.",
+    "hintLevel1": "Ingat aturan huruf kapital: dipakai di awal kalimat dan huruf pertama nama orang.",
+    "hintLevel2": "Nama tempat umum tanpa nama khusus (seperti taman atau sekolah) ditulis dengan huruf kecil.",
+    "explanation": "Huruf kapital digunakan pada awal kalimat ('Ani') dan nama orang ('Budi'). Kata 'taman' adalah tempat umum sehingga memakai huruf kecil.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Huruf Kapital, Tanda Baca, dan Spasi",
+    "prompt": "Tanda baca yang tepat untuk mengakhiri kalimat 'Di mana bola kasti milikku' adalah ...",
+    "options": [
+      "Tanda koma (,)",
+      "Tanda seru (!)",
+      "Tanda titik (.)",
+      "Tanda tanya (?)"
+    ],
+    "correctAnswer": "Tanda tanya (?)",
+    "hintLevel1": "Perhatikan kata pertama pada kalimat itu: 'Di mana'.",
+    "hintLevel2": "Kalimat yang menanyakan sesuatu selalu diakhiri tanda khusus berbentuk lengkung dengan titik di bawahnya.",
+    "explanation": "Kalimat yang diawali kata tanya 'Di mana' adalah kalimat tanya, sehingga harus diakhiri tanda tanya (?).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Huruf Kapital, Tanda Baca, dan Spasi",
+    "prompt": "Penulisan kalimat perintah 'Ayo, kita rapikan mainan bersama' yang tepat menggunakan tanda baca ...",
+    "options": [
+      "Tanda tanya (?)",
+      "Tanda seru (!)",
+      "Tanda koma (,)",
+      "Tanda titik (.)"
+    ],
+    "correctAnswer": "Tanda seru (!)",
+    "hintLevel1": "Kalimat ini adalah ajakan atau seruan bersemangat.",
+    "hintLevel2": "Contoh serupa: 'Buanglah sampah pada tempatnya!' memakai garis tegak dengan titik di bawahnya.",
+    "explanation": "Kalimat ajakan atau perintah diakhiri dengan tanda seru (!) agar terasa jelas dan tegas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Huruf Kapital, Tanda Baca, dan Spasi",
+    "prompt": "Pilih penulisan nama kota dan hari yang memakai huruf kapital dengan benar!",
+    "options": [
+      "Hari Minggu kami pergi ke bandung.",
+      "Hari minggu kami pergi ke bandung.",
+      "Hari Minggu kami pergi ke Bandung.",
+      "hari minggu kami pergi ke bandung."
+    ],
+    "correctAnswer": "Hari Minggu kami pergi ke Bandung.",
+    "hintLevel1": "Nama hari dan nama kota selalu diawali huruf besar.",
+    "hintLevel2": "Contoh yang benar: 'Pada hari Senin, Paman tiba dari Surabaya.'",
+    "explanation": "Awal kalimat ('Hari'), nama hari ('Minggu'), dan nama kota ('Bandung') wajib ditulis dengan huruf kapital.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Huruf Kapital, Tanda Baca, dan Spasi",
+    "prompt": "Mengapa kita perlu memberi spasi di antara setiap kata saat menulis kalimat?",
+    "options": [
+      "Agar buku cepat penuh dengan tinta",
+      "Supaya tulisan menjadi sangat panjang",
+      "Supaya kalimat mudah dibaca dan dipahami",
+      "Agar semua huruf berubah menjadi besar"
+    ],
+    "correctAnswer": "Supaya kalimat mudah dibaca dan dipahami",
+    "hintLevel1": "Coba bayangkan membaca tulisan 'sayasukamainbola' dibandingkan 'saya suka main bola'.",
+    "hintLevel2": "Jarak kosong kecil memisahkan satu kata dengan kata berikutnya.",
+    "explanation": "Spasi memisahkan antarkata sehingga kalimat terlihat rapi, mudah dibaca, dan maknanya jelas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Huruf Kapital, Tanda Baca, dan Spasi",
+    "prompt": "Penulisan tanda koma yang benar untuk menyebutkan beberapa benda adalah ...",
+    "options": [
+      "Ibu, membeli apel jeruk dan mangga.",
+      "Ibu membeli apel jeruk, dan, mangga.",
+      "Ibu membeli, apel jeruk dan mangga.",
+      "Ibu membeli apel, jeruk, dan mangga."
+    ],
+    "correctAnswer": "Ibu membeli apel, jeruk, dan mangga.",
+    "hintLevel1": "Tanda koma dipakai untuk memisahkan kata-kata dalam sebuah daftar lebih dari dua benda.",
+    "hintLevel2": "Contoh: 'Di tasku ada buku, pensil, dan penggaris.'",
+    "explanation": "Dalam pemerincian tiga benda atau lebih, tanda koma diletakkan setelah tiap benda sebelum kata 'dan'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Huruf Kapital, Tanda Baca, dan Spasi",
+    "prompt": "Manakah kalimat berikut yang memiliki penulisan spasi paling tepat?",
+    "options": [
+      "Kami suka bermain layang-layang.",
+      "Kamisuka bermain layang-layang.",
+      "Kami suka bermainlayang-layang.",
+      "Kami suka  bermain   layang-layang ."
+    ],
+    "correctAnswer": "Kami suka bermain layang-layang.",
+    "hintLevel1": "Setiap kata dipisahkan oleh satu spasi, dan tidak ada spasi sebelum tanda titik.",
+    "hintLevel2": "Kata ulang seperti 'kupu-kupu' ditulis rapat dengan tanda hubung di tengahnya.",
+    "explanation": "Penulisan 'Kami suka bermain layang-layang.' benar karena setiap kata dipisahkan satu spasi rapi tanpa spasi sebelum titik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Huruf Kapital, Tanda Baca, dan Spasi",
+    "prompt": "Tanda baca yang tepat untuk mengakhiri kalimat berita 'Sinta sedang menyiram bunga melati' adalah ...",
+    "options": [
+      "Tanda petik (\")",
+      "Tanda tanya (?)",
+      "Tanda titik (.)",
+      "Tanda seru (!)"
+    ],
+    "correctAnswer": "Tanda titik (.)",
+    "hintLevel1": "Kalimat itu hanya memberi tahu suatu kegiatan, tidak bertanya atau menyuruh.",
+    "hintLevel2": "Setiap kalimat berita selalu ditutup dengan tanda titik kecil di bagian akhir.",
+    "explanation": "Kalimat berita atau pernyataan informasi selalu diakhiri dengan tanda titik (.).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Huruf Kapital, Tanda Baca, dan Spasi",
+    "prompt": "Di antara kalimat langsung berikut, manakah penggunaan tanda petik yang tepat?",
+    "options": [
+      "Ayo kita pulang, kata Edo.",
+      "\"Ayo kita pulang,\" kata Edo.",
+      "Ayo kita pulang,\" kata \"Edo.",
+      "\"Ayo kita pulang, kata Edo.\""
+    ],
+    "correctAnswer": "\"Ayo kita pulang,\" kata Edo.",
+    "hintLevel1": "Tanda petik hanya mengapit ucapan yang langsung keluar dari mulut tokoh.",
+    "hintLevel2": "Contoh yang tepat: \"Selamat pagi, Bu!\" sapa Rani.",
+    "explanation": "Tanda petik ganda mengapit tepat kalimat yang diucapkan oleh Edo saja, tidak termasuk bagian 'kata Edo'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Huruf Kapital, Tanda Baca, dan Spasi",
+    "prompt": "Kalimat 'wah, indah sekali pelangi itu!' belum benar. Perbaikan huruf kapital yang tepat adalah ...",
+    "options": [
+      "wah, indah sekali Pelangi itu!",
+      "Wah, Indah Sekali Pelangi Itu!",
+      "wah, Indah sekali pelangi itu!",
+      "Wah, indah sekali pelangi itu!"
+    ],
+    "correctAnswer": "Wah, indah sekali pelangi itu!",
+    "hintLevel1": "Hanya huruf pertama di awal kalimat yang perlu diubah menjadi kapital.",
+    "hintLevel2": "Kata 'indah', 'sekali', 'pelangi', dan 'itu' bukan nama orang maupun kota.",
+    "explanation": "Huruf pertama awal kalimat ('Wah') harus menggunakan huruf kapital, sementara kata lainnya tetap huruf kecil.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Memahami Cerita Pertemanan",
+    "prompt": "Bacalah cerita singkat ini! 'Lala lupa membawa pensil. Nisa segera meminjamkan pensil cadangannya kepada Lala.' Apa sifat Nisa dalam cerita itu?",
+    "options": [
+      "Suka menyembunyikan barang",
+      "Suka menolong teman",
+      "Pelit dan pemarah",
+      "Penakut dan pendiam"
+    ],
+    "correctAnswer": "Suka menolong teman",
+    "hintLevel1": "Lihat apa yang dilakukan Nisa saat melihat Lala sedang kesulitan.",
+    "hintLevel2": "Anak yang mau berbagi alat tulis dengan teman yang lupa membawa disebut penolong.",
+    "explanation": "Nisa dengan tulus meminjamkan pensil cadangannya kepada Lala. Ini menunjukkan Nisa suka menolong teman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Memahami Cerita Pertemanan",
+    "prompt": "'Fajar dan Dimas selalu berangkat sekolah bersama. Suatu pagi, rantai sepeda Dimas lepas. Fajar berhenti dan membantu memasangkannya.' Mengapa Fajar berhenti?",
+    "options": [
+      "Karena rantai sepeda Dimas lepas",
+      "Karena mereka ingin bermain bola",
+      "Karena hari itu sekolah libur",
+      "Karena Fajar sudah merasa lapar"
+    ],
+    "correctAnswer": "Karena rantai sepeda Dimas lepas",
+    "hintLevel1": "Baca kembali kalimat kedua dalam cerita pendek tersebut.",
+    "hintLevel2": "Carilah alasan sebelum Fajar turun dan membantu Dimas.",
+    "explanation": "Dalam cerita dijelaskan bahwa rantai sepeda Dimas lepas, sehingga Fajar berhenti untuk membantunya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Memahami Cerita Pertemanan",
+    "prompt": "Saat bermain bersama, tanpa sengaja Tika menyenggol menara balok Tari hingga roboh. Apa yang sebaiknya Tika lakukan?",
+    "options": [
+      "Menyalahkan teman lain di dekatnya",
+      "Tertawa keras melihat Tari sedih",
+      "Segera berlari bersembunyi",
+      "Meminta maaf dan membantu menyusun kembali"
+    ],
+    "correctAnswer": "Meminta maaf dan membantu menyusun kembali",
+    "hintLevel1": "Pikirkan tindakan yang membuat Tari tidak merasa sedih lagi dan pertemanan tetap rukun.",
+    "hintLevel2": "Jika kita tidak sengaja berbuat salah, ucapkan kata 'maaf' dan perbaiki bersama.",
+    "explanation": "Meminta maaf dengan tulus dan ikut membantu menyusun kembali balok yang roboh menunjukkan tanggung jawab dan menjaga persahabatan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Memahami Cerita Pertemanan",
+    "prompt": "'Bima dan Rio bekerja sama membersihkan kelas. Ada yang menyapu lantai, ada yang merapikan kursi. Kelas pun cepat bersih.' Pesan baik dari cerita itu adalah ...",
+    "options": [
+      "Kursi sebaiknya dibiarkan berantakan",
+      "Pekerjaan cepat selesai jika dikerjakan bersama",
+      "Membersihkan kelas harus dilakukan sendiri saja",
+      "Menyapu lantai lebih penting dari belajar"
+    ],
+    "correctAnswer": "Pekerjaan cepat selesai jika dikerjakan bersama",
+    "hintLevel1": "Perhatikan kalimat terakhir: apa hasil dari kerja sama Bima dan Rio?",
+    "hintLevel2": "Gotong royong membuat pekerjaan berat terasa lebih ringan.",
+    "explanation": "Cerita tersebut mengajarkan bahwa kerja sama antarteman membuat pekerjaan menjadi ringan dan cepat selesai.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Memahami Cerita Pertemanan",
+    "prompt": "Dalam cerita 'Kawan Seiring', jika teman kita sedang merasa sedih karena mainannya rusak, sikap terbaik kita adalah ...",
+    "options": [
+      "Menertawakan mainannya yang rusak",
+      "Pergi meninggalkannya sendirian",
+      "Menghiburnya dan mengajak bermain lain",
+      "Menceritakan keburukannya pada kelas lain"
+    ],
+    "correctAnswer": "Menghiburnya dan mengajak bermain lain",
+    "hintLevel1": "Bayangkan apa yang ingin kamu rasakan dari sahabat jika kamu sedang bersedih.",
+    "hintLevel2": "Sahabat sejati hadir untuk menghibur dan menemani saat suka maupun duka.",
+    "explanation": "Menghibur teman yang sedang sedih dan mengajaknya bermain bersama menunjukkan sikap peduli dan empati.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Memahami Cerita Pertemanan",
+    "prompt": "'Sore itu hujan deras. Payung Citra cukup besar sehingga ia mengajak Wina berjalan bersama di bawah satu payung.' Di mana latar waktu kejadian itu?",
+    "options": [
+      "Siang hari",
+      "Sore hari",
+      "Pagi hari",
+      "Malam hari"
+    ],
+    "correctAnswer": "Sore hari",
+    "hintLevel1": "Perhatikan dua kata pertama pada cerita pendek itu.",
+    "hintLevel2": "Latar waktu menjawab pertanyaan 'kapan peristiwa itu terjadi?'.",
+    "explanation": "Cerita diawali dengan kalimat 'Sore itu hujan deras', jadi latar waktu kejadian tersebut adalah sore hari.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Memahami Cerita Pertemanan",
+    "prompt": "'Ayu membawa bekal kue buatan ibu. Ia membagi kue itu rata dengan Dewi dan Santi.' Perasaan Dewi dan Santi menerima kue itu tentu ...",
+    "options": [
+      "Senang",
+      "Takut",
+      "Marah",
+      "Bingung"
+    ],
+    "correctAnswer": "Senang",
+    "hintLevel1": "Bagaimana perasaanmu saat sahabat baik berbagi makanan lezat?",
+    "hintLevel2": "Berbagi membuat hati semua teman menjadi gembira dan akrab.",
+    "explanation": "Mendapat perhatian dan kue dari sahabat tentu membuat Dewi dan Santi merasa senang serta bersyukur.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Memahami Cerita Pertemanan",
+    "prompt": "'Dafa dan Gilang ingin bermain berbeda. Dafa ingin sepak bola, Gilang ingin bulu tangkis. Akhirnya mereka sepakat bermain bola pagi ini dan bulu tangkis besok.' Cara mereka menyelesaikan perbedaan adalah ...",
+    "options": [
+      "Bertengkar sampai lelah",
+      "Tidak pernah bermain lagi",
+      "Pulang ke rumah masing-masing",
+      "Berdiskusi dan bergantian"
+    ],
+    "correctAnswer": "Berdiskusi dan bergantian",
+    "hintLevel1": "Lihat keputusan yang diambil di kalimat terakhir cerita.",
+    "hintLevel2": "Keduanya sama-sama mendapat giliran memainkan permainan favoritnya.",
+    "explanation": "Dafa dan Gilang menyelesaikan perbedaan dengan sepakat bergantian sehingga keduanya tetap senang dan rukun.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Memahami Cerita Pertemanan",
+    "prompt": "Kata ajaib yang sebaiknya diucapkan saat teman telah meminjamkan buku cerita kepada kita adalah ...",
+    "options": [
+      "Terima kasih",
+      "Permisi",
+      "Maaf",
+      "Tolong"
+    ],
+    "correctAnswer": "Terima kasih",
+    "hintLevel1": "Kata sopan ini diucapkan setelah seseorang berbuat baik kepada kita.",
+    "hintLevel2": "Jika kita meminta bantuan kita bilang 'tolong', lalu setelah dibantu kita mengucapkan apa?",
+    "explanation": "Mengucapkan 'terima kasih' menunjukkan kita menghargai kebaikan teman yang telah meminjamkan buku.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Memahami Cerita Pertemanan",
+    "prompt": "'Meskipun memiliki hobi yang berbeda, Rara dan Maya tetap bermain bersama setiap akhir pekan.' Arti kata 'hobi' adalah ...",
+    "options": [
+      "Makanan kesukaan keluarga",
+      "Tugas dari guru kelas",
+      "Kegemaran atau kesukaan",
+      "Pekerjaan rumah tangga"
+    ],
+    "correctAnswer": "Kegemaran atau kesukaan",
+    "hintLevel1": "Contoh hobi adalah menggambar, berenang, atau membaca cerita.",
+    "hintLevel2": "Hobi adalah kegiatan menyenangkan yang sering dilakukan di waktu luang.",
+    "explanation": "Hobi berarti kegemaran atau kegiatan istimewa yang disukai seseorang pada waktu senggang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Unsur Kalimat Tunggal (S-P-O-K)",
+    "prompt": "Pada kalimat 'Rani membaca buku di perpustakaan', kata yang berperan sebagai Subjek (S) adalah ...",
+    "options": [
+      "buku",
+      "di perpustakaan",
+      "membaca",
+      "Rani"
+    ],
+    "correctAnswer": "Rani",
+    "hintLevel1": "Subjek adalah pelaku atau siapa yang melakukan kegiatan dalam kalimat.",
+    "hintLevel2": "Tanyakan 'Siapa yang membaca buku?'. Jawabannya adalah subjek.",
+    "explanation": "'Rani' adalah pelaku yang melakukan tindakan membaca, sehingga 'Rani' berfungsi sebagai Subjek (S).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Unsur Kalimat Tunggal (S-P-O-K)",
+    "prompt": "Pada kalimat 'Adik menendang bola di lapangan', kata yang merupakan Predikat (P) adalah ...",
+    "options": [
+      "bola",
+      "di lapangan",
+      "menendang",
+      "Adik"
+    ],
+    "correctAnswer": "menendang",
+    "hintLevel1": "Predikat menunjukkan kegiatan atau perbuatan yang dilakukan subjek.",
+    "hintLevel2": "Tanyakan 'Apa yang dilakukan adik?'. Jawaban berupa kata kerja itu adalah predikat.",
+    "explanation": "'Menendang' adalah kata kerja yang menjelaskan aktivitas adik, sehingga berperan sebagai Predikat (P).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Unsur Kalimat Tunggal (S-P-O-K)",
+    "prompt": "Pada kalimat 'Ibu menggoreng pisang di dapur', bagian yang berfungsi sebagai Objek (O) adalah ...",
+    "options": [
+      "di dapur",
+      "menggoreng",
+      "Ibu",
+      "pisang"
+    ],
+    "correctAnswer": "pisang",
+    "hintLevel1": "Objek adalah benda yang dikenai tindakan oleh predikat.",
+    "hintLevel2": "Tanyakan 'Apa yang digoreng ibu?'. Itulah objeknya.",
+    "explanation": "'Pisang' adalah benda yang digoreng oleh ibu, sehingga berfungsi sebagai Objek (O).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Unsur Kalimat Tunggal (S-P-O-K)",
+    "prompt": "Pada kalimat 'Tono menyiram bunga pada pagi hari', bagian 'pada pagi hari' termasuk unsur ...",
+    "options": [
+      "Predikat (P)",
+      "Keterangan waktu (K)",
+      "Subjek (S)",
+      "Objek (O)"
+    ],
+    "correctAnswer": "Keterangan waktu (K)",
+    "hintLevel1": "Bagian kalimat ini menjawab pertanyaan 'Kapan Tono menyiram bunga?'.",
+    "hintLevel2": "Kata 'pagi hari', 'sore hari', atau 'kemarin' selalu menunjukkan waktu.",
+    "explanation": "'Pada pagi hari' menjelaskan kapan kegiatan menyiram terjadi, sehingga termasuk Keterangan waktu (K).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Unsur Kalimat Tunggal (S-P-O-K)",
+    "prompt": "Manakah kalimat yang memiliki pola lengkap S - P - O - K?",
+    "options": [
+      "Kakak bernyanyi merdu.",
+      "Budi tidur.",
+      "Siti membeli roti kemarin.",
+      "Kucing itu sangat lucu."
+    ],
+    "correctAnswer": "Siti membeli roti kemarin.",
+    "hintLevel1": "Cari kalimat yang punya pelaku, kegiatan, benda yang dikenai kegiatan, dan keterangan waktu atau tempat.",
+    "hintLevel2": "Contoh S-P-O-K: 'Ayah (S) mencuci (P) sepeda (O) di halaman (K).'",
+    "explanation": "Kalimat 'Siti (S) membeli (P) roti (O) kemarin (K)' memiliki keempat unsur S-P-O-K secara lengkap.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Unsur Kalimat Tunggal (S-P-O-K)",
+    "prompt": "Dalam kalimat 'Burung bertengger di dahan pohon', frasa 'di dahan pohon' adalah ...",
+    "options": [
+      "Subjek (S)",
+      "Keterangan tempat (K)",
+      "Objek (O)",
+      "Predikat (P)"
+    ],
+    "correctAnswer": "Keterangan tempat (K)",
+    "hintLevel1": "Bagian ini diawali kata depan 'di' dan menjawab pertanyaan 'di mana?'.",
+    "hintLevel2": "Contoh keterangan tempat lain: 'di sekolah', 'di rumah', 'di halaman'.",
+    "explanation": "'Di dahan pohon' menunjukkan lokasi burung bertengger, sehingga disebut Keterangan tempat (K).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Unsur Kalimat Tunggal (S-P-O-K)",
+    "prompt": "Pada kalimat 'Dina menulis surat untuk nenek', kata 'Dina' dan 'menulis' berturut-turut adalah ...",
+    "options": [
+      "Keterangan dan Subjek",
+      "Objek dan Subjek",
+      "Predikat dan Objek",
+      "Subjek dan Predikat"
+    ],
+    "correctAnswer": "Subjek dan Predikat",
+    "hintLevel1": "Tentukan siapa pelakunya dulu, lalu apa kegiatan yang dilakukannya.",
+    "hintLevel2": "Pola dasar kalimat bahasa Indonesia selalu dimulai dari pelaku (S) lalu tindakan (P).",
+    "explanation": "'Dina' adalah pelaku (Subjek) dan 'menulis' adalah tindakan yang dilakukan (Predikat).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Unsur Kalimat Tunggal (S-P-O-K)",
+    "prompt": "Pilih kata yang tepat untuk melengkapi bagian Predikat (P) dalam kalimat: 'Paman ... ikan di kolam.'",
+    "options": [
+      "memancing",
+      "kemarin",
+      "kandang",
+      "merah"
+    ],
+    "correctAnswer": "memancing",
+    "hintLevel1": "Predikat diisi oleh kata kerja atau kegiatan yang cocok dilakukan terhadap ikan.",
+    "hintLevel2": "Paman sedang memegang pancingan di tepi kolam.",
+    "explanation": "'Memancing' adalah kata kerja yang tepat untuk melengkapi Predikat dalam kalimat tersebut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Unsur Kalimat Tunggal (S-P-O-K)",
+    "prompt": "Perhatikan kalimat 'Siska makan kue di teras.' Susunan pola kalimat tersebut adalah ...",
+    "options": [
+      "P - S - O - K",
+      "S - O - P - K",
+      "S - P - O - K",
+      "S - P - K"
+    ],
+    "correctAnswer": "S - P - O - K",
+    "hintLevel1": "Pisahkan menjadi empat bagian: Siska / makan / kue / di teras.",
+    "hintLevel2": "Pelaku (Siska) + kegiatan (makan) + benda (kue) + tempat (di teras).",
+    "explanation": "'Siska' (S), 'makan' (P), 'kue' (O), 'di teras' (K). Jadi polanya adalah S - P - O - K.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Unsur Kalimat Tunggal (S-P-O-K)",
+    "prompt": "Pada kalimat 'Kakek memanen mangga', unsur kalimat yang belum ada adalah ...",
+    "options": [
+      "Keterangan (K)",
+      "Predikat (P)",
+      "Objek (O)",
+      "Subjek (S)"
+    ],
+    "correctAnswer": "Keterangan (K)",
+    "hintLevel1": "Periksa apakah sudah ada pelaku, kegiatan, dan benda yang dipanen.",
+    "hintLevel2": "Kalimat ini belum menjelaskan kapan atau di mana kakek memanen mangga.",
+    "explanation": "'Kakek' (S), 'memanen' (P), dan 'mangga' (O) sudah ada. Unsur yang belum ada adalah Keterangan (K), misalnya 'di kebun'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Menemukan Ide Pokok dan Informasi Penting",
+    "prompt": "Bacalah paragraf ini! 'Setiap pagi, Danu selalu berolahraga ringan. Ia berlari kecil di sekitar rumah lalu melakukan peregangan. Kebiasaan itu membuat badan Danu sehat dan bugar.' Ide pokok paragraf tersebut adalah ...",
+    "options": [
+      "Makanan kesukaan Danu setelah berlari",
+      "Kebiasaan Danu berolahraga setiap pagi",
+      "Nama jalan di sekitar rumah Danu",
+      "Danu suka bermain bola di sore hari"
+    ],
+    "correctAnswer": "Kebiasaan Danu berolahraga setiap pagi",
+    "hintLevel1": "Ide pokok adalah inti utama yang dibicarakan seluruh kalimat dalam paragraf.",
+    "hintLevel2": "Baca lagi kalimat pertama paragraf. Biasanya inti bacaan ada di sana.",
+    "explanation": "Seluruh kalimat dalam paragraf membahas olahraga pagi yang dilakukan Danu dan manfaatnya bagi tubuh.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Menemukan Ide Pokok dan Informasi Penting",
+    "prompt": "Bacalah teks singkat ini! 'Pohon bakau tumbuh di tepi pantai. Akarnya yang kuat menahan ombak agar tanah tidak terkikis. Selain itu, akar bakau menjadi tempat tinggal ikan kecil.' Salah satu manfaat pohon bakau pada teks adalah ...",
+    "options": [
+      "Membuat air laut berubah menjadi tawar",
+      "Menjadi tempat bermain layang-layang",
+      "Menghasilkan buah manis berwarna merah",
+      "Menahan ombak agar pantai tidak terkikis"
+    ],
+    "correctAnswer": "Menahan ombak agar pantai tidak terkikis",
+    "hintLevel1": "Perhatikan kalimat kedua dalam bacaan tentang fungsi akar bakau.",
+    "hintLevel2": "Carilah informasi yang memang benar-benar tertulis di dalam teks.",
+    "explanation": "Teks menyebutkan bahwa akar bakau menahan ombak agar tanah pantai tidak terkikis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Menemukan Ide Pokok dan Informasi Penting",
+    "prompt": "Kalimat yang berisi inti permasalahan atau gagasan utama dalam sebuah paragraf disebut ...",
+    "options": [
+      "Kalimat tanya",
+      "Kalimat utama",
+      "Kalimat penutup",
+      "Kalimat ajakan"
+    ],
+    "correctAnswer": "Kalimat utama",
+    "hintLevel1": "Kalimat ini kemudian dijelaskan lebih lanjut oleh kalimat-kalimat pendukung.",
+    "hintLevel2": "Namanya mengandung kata yang berarti paling penting atau pokok.",
+    "explanation": "Kalimat utama adalah kalimat yang memuat ide pokok paragraf, lalu dilengkapi oleh kalimat penjelas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Menemukan Ide Pokok dan Informasi Penting",
+    "prompt": "'Lebah adalah serangga yang rajin. Mereka terbang dari bunga ke bunga untuk mencari nektar. Dari nektar itulah lebah membuat madu yang manis.' Di mana lebah mendapatkan bahan pembuat madu?",
+    "options": [
+      "Dari daun pisang kering",
+      "Dari nektar di bunga",
+      "Dari tanah yang basah",
+      "Dari air sungai jernih"
+    ],
+    "correctAnswer": "Dari nektar di bunga",
+    "hintLevel1": "Lihat kalimat kedua dan ketiga dalam bacaan tersebut.",
+    "hintLevel2": "Lebah terbang hinggap ke bunga untuk mengambil cairan manis bernama nektar.",
+    "explanation": "Menurut bacaan, lebah mengumpulkan nektar dari bunga lalu mengolahnya menjadi madu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Menemukan Ide Pokok dan Informasi Penting",
+    "prompt": "'Perpustakaan sekolahku sangat nyaman. Banyak buku cerita berwarna-warni tersusun rapi di rak. Ruangannya sejuk dan terang sehingga aku betah membaca.' Ide pokok paragraf itu adalah ...",
+    "options": [
+      "Kenyamanan perpustakaan sekolah",
+      "Cara membuat rak buku dari kayu",
+      "Harga buku di toko buku kota",
+      "Jadwal pelajaran hari Senin"
+    ],
+    "correctAnswer": "Kenyamanan perpustakaan sekolah",
+    "hintLevel1": "Semua kalimat menggambarkan betapa enaknya berada di perpustakaan sekolah.",
+    "hintLevel2": "Perhatikan kalimat pertama yang merangkum keseluruhan isi paragraf.",
+    "explanation": "Paragraf ini berfokus menceritakan perpustakaan sekolah yang nyaman karena rapi, sejuk, dan terang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Menemukan Ide Pokok dan Informasi Penting",
+    "prompt": "Apa langkah pertama yang baik saat kita ingin menemukan ide pokok sebuah paragraf?",
+    "options": [
+      "Menutup buku dan langsung menebak",
+      "Membaca judulnya saja lalu berhenti",
+      "Membaca seluruh paragraf dengan teliti",
+      "Menghitung jumlah huruf pada halaman"
+    ],
+    "correctAnswer": "Membaca seluruh paragraf dengan teliti",
+    "hintLevel1": "Agar tahu isi cerita, kita harus benar-benar menyimak bacaannya dari awal sampai akhir.",
+    "hintLevel2": "Kita tidak boleh hanya menebak tanpa membaca kalimat-kalimat di dalam paragraf.",
+    "explanation": "Membaca seluruh paragraf dengan cermat membantu kita memahami gagasan utama yang dibahas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Menemukan Ide Pokok dan Informasi Penting",
+    "prompt": "'Tari Saman berasal dari Aceh. Tarian ini dilakukan secara berkelompok dengan posisi duduk berjajar. Gerakan tangan penari sangat kompak dan cepat.' Informasi penting yang benar tentang Tari Saman adalah ...",
+    "options": [
+      "Tari Saman berasal dari Pulau Bali",
+      "Tari Saman hanya boleh ditarikan satu orang saja",
+      "Tari Saman ditarikan sambil berlari",
+      "Tari Saman dilakukan duduk berjajar dengan gerak tangan kompak"
+    ],
+    "correctAnswer": "Tari Saman dilakukan duduk berjajar dengan gerak tangan kompak",
+    "hintLevel1": "Cocokkan setiap pilihan dengan kalimat yang ada pada bacaan.",
+    "hintLevel2": "Perhatikan kalimat kedua dan ketiga tentang cara penari menari.",
+    "explanation": "Bacaan menyatakan Tari Saman berasal dari Aceh, dilakukan berkelompok sambil duduk berjajar, dan gerak tangannya kompak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Menemukan Ide Pokok dan Informasi Penting",
+    "prompt": "'Ayah mengajakku menanam bibit cabai di pot. Kami menyiramnya setiap sore agar tidak layu. Sebulan kemudian, tunas hijau mulai tumbuh.' Kapan mereka menyiram bibit cabai?",
+    "options": [
+      "Setiap siang",
+      "Setiap minggu",
+      "Setiap sore",
+      "Setiap malam"
+    ],
+    "correctAnswer": "Setiap sore",
+    "hintLevel1": "Baca kembali kalimat kedua dengan saksama.",
+    "hintLevel2": "Carilah kata yang menunjukkan waktu kegiatan menyiram.",
+    "explanation": "Pada kalimat kedua tertulis jelas: 'Kami menyiramnya setiap sore agar tidak layu.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Menemukan Ide Pokok dan Informasi Penting",
+    "prompt": "Kalimat yang menjelaskan atau memberi contoh tambahan bagi ide pokok disebut kalimat ...",
+    "options": [
+      "Penjelas",
+      "Larangan",
+      "Seruan",
+      "Perintah"
+    ],
+    "correctAnswer": "Penjelas",
+    "hintLevel1": "Sesuai namanya, kalimat ini bertugas menerangkan kalimat utama agar makin jelas.",
+    "hintLevel2": "Satu paragraf biasanya punya satu kalimat utama dan beberapa kalimat pendukung ini.",
+    "explanation": "Kalimat penjelas berfungsi menguraikan rincian, alasan, atau contoh dari kalimat utama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Menemukan Ide Pokok dan Informasi Penting",
+    "prompt": "'Gajah memiliki belalai panjang yang serbaguna. Belalai itu dipakai untuk mengambil makanan, minum air, dan menyemprotkan air ke tubuhnya.' Ide pokok paragraf ini adalah ...",
+    "options": [
+      "Kegunaan belalai gajah yang panjang",
+      "Jumlah kaki gajah yang besar",
+      "Makanan kesukaan anak gajah",
+      "Warna kulit gajah di hutan"
+    ],
+    "correctAnswer": "Kegunaan belalai gajah yang panjang",
+    "hintLevel1": "Lihat bagian tubuh gajah yang selalu disebut di awal dan di tengah paragraf.",
+    "hintLevel2": "Mengambil makan, minum, dan mandi semuanya dilakukan memakai belalai.",
+    "explanation": "Seluruh paragraf menceritakan berbagai kegunaan belalai gajah yang panjang dan serbaguna.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Majas dan Kalimat Penyemangat",
+    "prompt": "Perhatikan kalimat ini: 'Angin pagi menari-nari di antara daun kelapa.' Kalimat itu menggunakan majas yang membuat benda mati seolah-olah bisa bergerak seperti manusia, yaitu ...",
+    "options": [
+      "Kalimat larangan",
+      "Majas personifikasi",
+      "Majas pertanyaan",
+      "Kalimat berita biasa"
+    ],
+    "correctAnswer": "Majas personifikasi",
+    "hintLevel1": "Angin tidak punya kaki, tetapi digambarkan seolah 'menari-nari' seperti orang.",
+    "hintLevel2": "Kata 'person' berarti orang. Majas ini membuat alam atau benda terasa hidup seperti manusia.",
+    "explanation": "Majas personifikasi mengumpamakan benda mati atau gejala alam bertingkah laku seperti manusia, misalnya angin 'menari'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Majas dan Kalimat Penyemangat",
+    "prompt": "Manakah kalimat berikut yang merupakan contoh majas hiperbola (berlebih-lebihan)?",
+    "options": [
+      "Buku ini sangat tebal sekali.",
+      "Adik menyimpan buku di atas meja.",
+      "Tumpukan bukunya setinggi gunung.",
+      "Buku cerita itu bergambar kucing."
+    ],
+    "correctAnswer": "Tumpukan bukunya setinggi gunung.",
+    "hintLevel1": "Majas hiperbola melebih-lebihkan sesuatu agar terdengar sangat hebat atau dramatis.",
+    "hintLevel2": "Mungkinkah tumpukan buku di rumah benar-benar mencapai tinggi gunung?",
+    "explanation": "'Tumpukan bukunya setinggi gunung' adalah majas hiperbola karena melebih-lebihkan banyaknya buku.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Majas dan Kalimat Penyemangat",
+    "prompt": "Temanmu gagal memasukkan bola saat lomba dan mulai sedih. Kalimat penyemangat mana yang paling tepat kamu ucapkan?",
+    "options": [
+      "Jangan menyerah, ayo kita coba lagi bersama!",
+      "Lebih baik kamu pulang saja sekarang.",
+      "Kamu memang tidak pernah bisa main bola.",
+      "Lihat tuh, semua penonton menertawakanmu."
+    ],
+    "correctAnswer": "Jangan menyerah, ayo kita coba lagi bersama!",
+    "hintLevel1": "Pilih ucapan yang membuat hati teman kembali berani dan yakin.",
+    "hintLevel2": "Kalimat penyemangat selalu berisi dukungan positif dan ajakan untuk terus berusaha.",
+    "explanation": "Mengajak teman untuk tidak menyerah dan mencoba lagi memberinya semangat dan rasa percaya diri.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Majas dan Kalimat Penyemangat",
+    "prompt": "'Ombak laut berkejar-kejaran menuju bibir pantai.' Maksud kalimat bermajas tersebut adalah ...",
+    "options": [
+      "Ombak laut sedang beristirahat di tengah laut",
+      "Ada perlombaan lari anak di tepi laut",
+      "Air laut berubah menjadi daratan kering",
+      "Ombak laut datang silih berganti ke tepi pantai"
+    ],
+    "correctAnswer": "Ombak laut datang silih berganti ke tepi pantai",
+    "hintLevel1": "Bayangkan gerakan ombak yang saling susul-menyusul ke arah pasir pantai.",
+    "hintLevel2": "Kata 'berkejar-kejaran' di sini hanya kiasan agar kalimat terdengar indah.",
+    "explanation": "Kalimat tersebut menggambarkan ombak yang datang berturut-turut dan saling menyusul menuju pantai.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Majas dan Kalimat Penyemangat",
+    "prompt": "'Suara teriakan penonton membelah angkasa.' Majas yang digunakan pada kalimat tersebut adalah ...",
+    "options": [
+      "Majas perumpamaan",
+      "Majas hiperbola",
+      "Majas perbandingan biasa",
+      "Majas sapaan"
+    ],
+    "correctAnswer": "Majas hiperbola",
+    "hintLevel1": "Suara penonton tentu tidak bisa benar-benar membelah langit.",
+    "hintLevel2": "Ungkapan ini sengaja dilebih-lebihkan untuk menunjukkan suara yang amat keras.",
+    "explanation": "'Membelah angkasa' adalah contoh majas hiperbola yang melebih-lebihkan kuatnya suara sorakan penonton.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Majas dan Kalimat Penyemangat",
+    "prompt": "Raka sedang takut tampil menyanyi di depan kelas. Ungkapan penyemangat yang tepat adalah ...",
+    "options": [
+      "Mengapa kamu selalu takut begini?",
+      "Aduh, nanti suaramu pasti sumbang.",
+      "Ayo Raka, kamu pasti bisa tampil hebat!",
+      "Cepat duduk lagi kalau malu."
+    ],
+    "correctAnswer": "Ayo Raka, kamu pasti bisa tampil hebat!",
+    "hintLevel1": "Pilih kalimat yang menumbuhkan keberanian dan perasaan dihargai.",
+    "hintLevel2": "Ucapkan keyakinan baik agar teman tidak lagi gugup.",
+    "explanation": "Kalimat 'Ayo Raka, kamu pasti bisa tampil hebat!' memberi dukungan positif dan mengurangi rasa gugup.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Majas dan Kalimat Penyemangat",
+    "prompt": "'Daun-daun kering berbisik tertiup angin sore.' Arti kata kiasan 'berbisik' pada kalimat itu adalah ...",
+    "options": [
+      "Berteriak memanggil burung yang lewat",
+      "Berubah warna menjadi hijau kembali",
+      "Bercerita panjang tentang rahasia hutan",
+      "Mengeluarkan bunyi lembut saat bergesekan"
+    ],
+    "correctAnswer": "Mengeluarkan bunyi lembut saat bergesekan",
+    "hintLevel1": "Dengarkan bunyi 'krasak-kresak' pelan saat daun kering tertiup angin.",
+    "hintLevel2": "Berbisik adalah suara pelan dan halus seperti desiran.",
+    "explanation": "Daun kering yang tertiup angin saling bergesekan sehingga menimbulkan suara pelan seperti berbisik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Majas dan Kalimat Penyemangat",
+    "prompt": "Di bawah ini, kalimat yang termasuk ungkapan 'kutu buku' memiliki arti ...",
+    "options": [
+      "Orang yang sangat gemar membaca buku",
+      "Anak yang tidak suka membawa tas",
+      "Buku pelajaran yang sudah sangat tua",
+      "Hewan kecil yang hidup di halaman buku"
+    ],
+    "correctAnswer": "Orang yang sangat gemar membaca buku",
+    "hintLevel1": "Ini adalah ungkapan kiasan, bukan berarti ada serangga sungguhan.",
+    "hintLevel2": "Bayangkan anak yang hampir setiap waktu luang memegang dan membaca buku.",
+    "explanation": "'Kutu buku' adalah ungkapan yang artinya orang yang sangat suka dan rajin membaca buku.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Majas dan Kalimat Penyemangat",
+    "prompt": "'Keringatnya mengalir deras seperti air terjun.' Kalimat ini menggunakan majas hiperbola untuk menggambarkan bahwa ...",
+    "options": [
+      "Tidak ada setetes pun keringat yang keluar",
+      "Cuaca pada hari itu terasa sangat dingin",
+      "Tubuh tokoh itu berkeringat sangat banyak",
+      "Ia sedang mandi di bawah air terjun asli"
+    ],
+    "correctAnswer": "Tubuh tokoh itu berkeringat sangat banyak",
+    "hintLevel1": "Mengapa keringat dibandingkan dengan derasnya air terjun?",
+    "hintLevel2": "Perbandingan berlebihan dipakai untuk menekankan jumlah yang sangat banyak.",
+    "explanation": "Kalimat tersebut dilebih-lebihkan untuk menegaskan bahwa seseorang berkeringat sangat banyak setelah bekerja keras.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Majas dan Kalimat Penyemangat",
+    "prompt": "Pilihlah kalimat bermajas personifikasi di bawah ini!",
+    "options": [
+      "Kami menjemur pakaian di bawah sinar matahari.",
+      "Matahari terbit di sebelah timur setiap hari.",
+      "Sinar matahari siang hari terasa cukup panas.",
+      "Matahari tersenyum hangat menyapa pagi."
+    ],
+    "correctAnswer": "Matahari tersenyum hangat menyapa pagi.",
+    "hintLevel1": "Cari kalimat yang membuat benda alam bertingkah seperti manusia.",
+    "hintLevel2": "Manusia bisa tersenyum dan menyapa, sedangkan benda langit tidak sungguhan melakukannya.",
+    "explanation": "Kata 'tersenyum' dan 'menyapa' adalah sifat manusia yang diberikan pada matahari, sehingga termasuk majas personifikasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Aktif dan Kalimat Pasif",
+    "prompt": "Perhatikan kalimat: 'Nisa menyiram bunga mawar.' Kalimat tersebut termasuk kalimat aktif karena ...",
+    "options": [
+      "Tidak memiliki kata kerja sama sekali",
+      "Selalu memakai imbuhan di- pada kata kerja",
+      "Subjek (Nisa) melakukan pekerjaan",
+      "Subjek (Nisa) dikenai pekerjaan"
+    ],
+    "correctAnswer": "Subjek (Nisa) melakukan pekerjaan",
+    "hintLevel1": "Siapa yang memegang penyiram air dan bekerja dalam kalimat ini?",
+    "hintLevel2": "Kalimat aktif biasanya memakai kata kerja berawalan me- seperti membaca, menulis, menyiram.",
+    "explanation": "Kalimat aktif adalah kalimat yang subjeknya menjadi pelaku kegiatan. Di sini Nisa aktif menyiram bunga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Aktif dan Kalimat Pasif",
+    "prompt": "Manakah di bawah ini yang merupakan kalimat pasif?",
+    "options": [
+      "Bola ditendang oleh Edo.",
+      "Ayah membaca koran pagi.",
+      "Edo menendang bola.",
+      "Ibu memasak sayur bayam."
+    ],
+    "correctAnswer": "Bola ditendang oleh Edo.",
+    "hintLevel1": "Kalimat pasif sering memiliki kata kerja berawalan di- atau ter-.",
+    "hintLevel2": "Pada kalimat pasif, objek yang dikenai tindakan berpindah ke depan menjadi subjek.",
+    "explanation": "'Bola ditendang oleh Edo.' adalah kalimat pasif karena subjeknya (bola) dikenai tindakan dan kata kerjanya berawalan di-.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Aktif dan Kalimat Pasif",
+    "prompt": "Bentuk kalimat pasif yang benar dari kalimat aktif 'Dita membaca buku cerita.' adalah ...",
+    "options": [
+      "Buku cerita membaca Dita.",
+      "Dita dibaca buku cerita.",
+      "Membaca buku cerita oleh Dita.",
+      "Buku cerita dibaca oleh Dita."
+    ],
+    "correctAnswer": "Buku cerita dibaca oleh Dita.",
+    "hintLevel1": "Pindahkan objek 'buku cerita' ke depan kalimat dan ubah 'membaca' menjadi awalan di-.",
+    "hintLevel2": "Contoh: 'Raka memakan apel.' berubah menjadi 'Apel dimakan oleh Raka.'",
+    "explanation": "Subjek dan objek bertukar posisi serta predikat 'membaca' berubah menjadi 'dibaca', menjadi 'Buku cerita dibaca oleh Dita.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Aktif dan Kalimat Pasif",
+    "prompt": "Bentuk kalimat aktif yang benar dari kalimat pasif 'Pintu ditutup oleh Bayu.' adalah ...",
+    "options": [
+      "Ditutup Bayu oleh pintu.",
+      "Bayu menutup pintu.",
+      "Bayu ditutup oleh pintu.",
+      "Pintu menutup Bayu."
+    ],
+    "correctAnswer": "Bayu menutup pintu.",
+    "hintLevel1": "Kembalikan pelaku 'Bayu' ke awal kalimat, lalu ubah 'ditutup' menjadi kata kerja aktif.",
+    "hintLevel2": "Awalan di- pada kalimat pasif biasanya berubah kembali menjadi awalan me-.",
+    "explanation": "Ketika diubah ke kalimat aktif, pelakunya (Bayu) menjadi subjek dan kata kerja berubah menjadi 'menutup'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Aktif dan Kalimat Pasif",
+    "prompt": "Kalimat 'Kucing memanjat pohon jambu.' memakai kata kerja berawalan me-. Jadi kalimat tersebut adalah ...",
+    "options": [
+      "Kalimat aktif",
+      "Kalimat larangan",
+      "Kalimat pasif",
+      "Kalimat tanya"
+    ],
+    "correctAnswer": "Kalimat aktif",
+    "hintLevel1": "Kucing adalah pelaku yang benar-benar melakukan kegiatan memanjat.",
+    "hintLevel2": "Kalimat ini berlawanan dengan kalimat yang subjeknya dikenai pekerjaan.",
+    "explanation": "Subjek (kucing) melakukan kegiatan memanjat dengan predikat berawalan me-, sehingga ini adalah kalimat aktif.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Aktif dan Kalimat Pasif",
+    "prompt": "Perhatikan kalimat: 'Kue donat ... oleh Kakak di dapur.' Kata kerja pasif yang tepat untuk melengkapinya adalah ...",
+    "options": [
+      "memasak",
+      "makan",
+      "digoreng",
+      "menggoreng"
+    ],
+    "correctAnswer": "digoreng",
+    "hintLevel1": "Kue donat tidak bisa melakukan kegiatan sendiri. Ia dikenai tindakan.",
+    "hintLevel2": "Pilih kata kerja berawalan di- yang sesuai dengan memasak donat.",
+    "explanation": "Kalimat pasif membutuhkan predikat berawalan di-, sehingga 'digoreng' adalah pilihan yang tepat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Aktif dan Kalimat Pasif",
+    "prompt": "Manakah pasangan kata kerja aktif dan pasif yang benar?",
+    "options": [
+      "menyapu - membuang",
+      "memetik - mengupas",
+      "menulis - dituliskan buku",
+      "mencuci - dicuci"
+    ],
+    "correctAnswer": "mencuci - dicuci",
+    "hintLevel1": "Cari dua kata kerja dari kata dasar yang sama, satu berawalan me- dan satu berawalan di-.",
+    "hintLevel2": "Contoh pasangan yang tepat: 'memotong' dan 'dipotong'.",
+    "explanation": "'Mencuci' (aktif) dan 'dicuci' (pasif) sama-sama berasal dari kata dasar 'cuci' dengan awalan me- dan di-.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Aktif dan Kalimat Pasif",
+    "prompt": "'Sampah dipungut oleh petugas kebersihan.' Siapakah yang menjadi pelaku sebenarnya pada kalimat pasif itu?",
+    "options": [
+      "Petugas kebersihan",
+      "Jalan raya",
+      "Keranjang plastik",
+      "Sampah"
+    ],
+    "correctAnswer": "Petugas kebersihan",
+    "hintLevel1": "Cari kata yang berada tepat sesudah kata 'oleh'.",
+    "hintLevel2": "Dalam kalimat pasif, pelaku aksi muncul di belakang kata kerja.",
+    "explanation": "Meskipun berada di bagian belakang kalimat pasif, petugas kebersihanlah yang melakukan kegiatan memungut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Aktif dan Kalimat Pasif",
+    "prompt": "Pilih kalimat aktif yang benar dari daftar berikut!",
+    "options": [
+      "Sepeda diperbaiki oleh paman di teras.",
+      "Paman memperbaiki sepeda di teras.",
+      "Rumah itu dicat berwarna biru.",
+      "Surat ditulis oleh Siska."
+    ],
+    "correctAnswer": "Paman memperbaiki sepeda di teras.",
+    "hintLevel1": "Cari kalimat yang kata kerjanya berawalan me- dan tidak memakai kata 'oleh'.",
+    "hintLevel2": "Pelaku (paman) berada paling depan melakukan kegiatan.",
+    "explanation": "Kalimat 'Paman memperbaiki sepeda di teras.' memiliki subjek pelaku (paman) dan predikat berawalan me-.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "A. Kalimat Aktif dan Kalimat Pasif",
+    "prompt": "'Lantai disapu oleh Rani.' Jika diubah menjadi kalimat aktif, hasilnya adalah ...",
+    "options": [
+      "Menyapu lantai oleh Rani.",
+      "Rani menyapu lantai.",
+      "Lantai menyapu Rani.",
+      "Disapu oleh Rani lantai."
+    ],
+    "correctAnswer": "Rani menyapu lantai.",
+    "hintLevel1": "Letakkan 'Rani' di depan sebagai subjek pelaku.",
+    "hintLevel2": "Ubah 'disapu' menjadi 'menyapu', lalu letakkan benda 'lantai' di belakangnya.",
+    "explanation": "Bentuk aktif dari 'Lantai disapu oleh Rani.' adalah 'Rani menyapu lantai.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Menulis Cerita Pengalaman",
+    "prompt": "Saat mulai menulis cerita pengalaman pribadi, hal pertama yang harus ditentukan adalah ...",
+    "options": [
+      "Pengalaman seru atau berkesan yang ingin diceritakan",
+      "Harga kertas yang dipakai menulis",
+      "Jumlah halaman kamus di perpustakaan",
+      "Nama kota yang belum pernah didengar"
+    ],
+    "correctAnswer": "Pengalaman seru atau berkesan yang ingin diceritakan",
+    "hintLevel1": "Kita perlu tahu dulu topik apa yang akan dituangkan ke dalam tulisan.",
+    "hintLevel2": "Contoh topik: liburan ke rumah nenek, belajar naik sepeda, atau mengikuti lomba.",
+    "explanation": "Menentukan topik atau peristiwa berkesan membantu kita menyusun jalan cerita yang jelas dan menarik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Menulis Cerita Pengalaman",
+    "prompt": "Urutan bagian cerita pengalaman yang runtut dan mudah diikuti adalah ...",
+    "options": [
+      "Awal - Tengah - Akhir",
+      "Tengah - Akhir - Awal",
+      "Akhir - Awal - Tengah",
+      "Judul - Akhir - Judul"
+    ],
+    "correctAnswer": "Awal - Tengah - Akhir",
+    "hintLevel1": "Cerita selalu dimulai dari pengenalan, lalu kejadian inti, dan ditutup dengan kesimpulan.",
+    "hintLevel2": "Sama seperti berangkat sekolah: pagi keluar rumah, siang belajar, sore pulang.",
+    "explanation": "Urutan awal (pembukaan), tengah (isi kejadian utama), dan akhir (penutup dan perasaan) membuat cerita runtut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Menulis Cerita Pengalaman",
+    "prompt": "Kata penghubung waktu yang tepat untuk menceritakan kejadian secara berurutan adalah ...",
+    "options": [
+      "merah, kuning, hijau",
+      "mula-mula, kemudian, akhirnya",
+      "tetapi, namun, melainkan",
+      "tinggi, pendek, lebar"
+    ],
+    "correctAnswer": "mula-mula, kemudian, akhirnya",
+    "hintLevel1": "Pilih kata yang menjelaskan mana kejadian pertama, kedua, dan terakhir.",
+    "hintLevel2": "Contoh: 'Mula-mula aku menyiapkan alat. Kemudian aku melukis. Akhirnya gambarku selesai.'",
+    "explanation": "Kata 'mula-mula', 'kemudian', dan 'akhirnya' adalah kata penghubung urutan waktu dalam cerita pengalaman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Menulis Cerita Pengalaman",
+    "prompt": "Perhatikan kalimat pembuka cerita ini: 'Minggu lalu, aku dan keluargaku pergi berwisata ke pantai.' Unsur yang belum diceritakan untuk membuat cerita makin menarik adalah ...",
+    "options": [
+      "Siapa yang pergi berwisata",
+      "Ke mana mereka berwisata",
+      "Kegiatan apa yang dilakukan di pantai",
+      "Kapan waktu berwisata itu"
+    ],
+    "correctAnswer": "Kegiatan apa yang dilakukan di pantai",
+    "hintLevel1": "Periksa siapa (aku dan keluarga), kapan (Minggu lalu), dan di mana (ke pantai).",
+    "hintLevel2": "Pembaca tentu penasaran apakah mereka bermain pasir, berenang, atau mencari kerang.",
+    "explanation": "Pelaku, waktu, dan tempat sudah jelas; agar cerita lengkap, ceritakan kegiatan seru yang dilakukan di pantai.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Menulis Cerita Pengalaman",
+    "prompt": "Kalimat penutup yang tepat untuk mengakhiri cerita pengalaman belajar naik sepeda adalah ...",
+    "options": [
+      "Besok ayah akan membeli buah jeruk di pasar.",
+      "Aku sangat bangga dan senang karena akhirnya bisa bersepeda.",
+      "Mula-mula aku mengeluarkan sepeda dari gudang.",
+      "Di samping rumahku ada pohon jambu yang tinggi."
+    ],
+    "correctAnswer": "Aku sangat bangga dan senang karena akhirnya bisa bersepeda.",
+    "hintLevel1": "Penutup cerita pengalaman biasanya mengungkapkan perasaan dan kesan akhir.",
+    "hintLevel2": "Cari kalimat yang menyimpulkan hasil dari latihan naik sepeda.",
+    "explanation": "Menyampaikan rasa bangga dan senang setelah berhasil belajar sepeda merupakan penutup cerita yang pas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Menulis Cerita Pengalaman",
+    "prompt": "Urutkan kalimat acak ini agar menjadi cerita pengalaman yang padu:\n1. Kami tiba di kebun binatang pukul delapan pagi.\n2. Sore harinya kami pulang dengan hati gembira.\n3. Di sana kami melihat gajah dan jerapah.",
+    "options": [
+      "2 - 1 - 3",
+      "1 - 2 - 3",
+      "3 - 2 - 1",
+      "1 - 3 - 2"
+    ],
+    "correctAnswer": "1 - 3 - 2",
+    "hintLevel1": "Cari kejadian paling pagi terlebih dahulu, lalu kegiatan di tempat wisata, terakhir pulang.",
+    "hintLevel2": "Kata 'pukul delapan pagi' ada di awal, dan 'sore harinya pulang' pasti di akhir.",
+    "explanation": "Urutan yang runtut: tiba pagi hari (1), melihat hewan (3), lalu pulang sore hari dengan gembira (2).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Menulis Cerita Pengalaman",
+    "prompt": "Saat menulis cerita pengalaman di buku harian, kita biasanya menyebutkan perasaan seperti senang, kagum, atau gugup agar cerita terasa ...",
+    "options": [
+      "Sangat pendek dan tidak jelas",
+      "Sulit dibaca orang lain",
+      "Hidup dan mudah dirasakan pembaca",
+      "Membosankan dan kaku"
+    ],
+    "correctAnswer": "Hidup dan mudah dirasakan pembaca",
+    "hintLevel1": "Membaca perasaan penulis membuat pembaca ikut membayangkan kejadiannya.",
+    "hintLevel2": "Cerita tanpa perasaan terasa datar seperti hanya membaca daftar belanja.",
+    "explanation": "Menuliskan perasaan membuat cerita pengalaman terasa lebih hidup, jujur, dan menyentuh pembaca.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Menulis Cerita Pengalaman",
+    "prompt": "Judul yang paling menarik dan sesuai untuk cerita tentang pengalaman pertama membuat kue bersama ibu adalah ...",
+    "options": [
+      "Cara Membeli Terigu",
+      "Daftar Belanja Bulanan",
+      "Jenis-Jenis Kompor Gas",
+      "Serunya Membuat Kue Bersama Ibu"
+    ],
+    "correctAnswer": "Serunya Membuat Kue Bersama Ibu",
+    "hintLevel1": "Judul cerita pengalaman harus menggambarkan isi cerita dan terasa menyenangkan.",
+    "hintLevel2": "Pilih judul yang menyebutkan kegiatan membuat kue bersama ibu.",
+    "explanation": "'Serunya Membuat Kue Bersama Ibu' singkat, menarik, dan tepat mencerminkan isi cerita pengalaman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Menulis Cerita Pengalaman",
+    "prompt": "Ketika menceritakan pengalaman di rumah nenek, kalimat yang paling jelas dan lengkap adalah ...",
+    "options": [
+      "Nenek mangga desa.",
+      "Aku di sana senang.",
+      "Rumah nenek di desa sangat sejuk, aku membantu memetik mangga di kebun.",
+      "Pergi ke kebun."
+    ],
+    "correctAnswer": "Rumah nenek di desa sangat sejuk, aku membantu memetik mangga di kebun.",
+    "hintLevel1": "Cari kalimat yang memberi tahu suasana tempat dan kegiatan yang dilakukan.",
+    "hintLevel2": "Kalimat lengkap mudah dibayangkan pembaca tanpa membuat bingung.",
+    "explanation": "Kalimat itu lengkap karena menjelaskan suasana (sejuk), tempat (desa, kebun), pelaku (aku), dan kegiatan (memetik mangga).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 1,
+    "chapterTag": "B. Menulis Cerita Pengalaman",
+    "prompt": "Setelah selesai menulis draf cerita pengalaman, langkah terakhir yang baik dilakukan sebelum dikumpulkan adalah ...",
+    "options": [
+      "Merobek halaman pertama buku",
+      "Menyimpan pensil tanpa membaca lagi",
+      "Menghapus seluruh cerita yang sudah ditulis",
+      "Membaca ulang untuk memeriksa ejaan dan tanda baca"
+    ],
+    "correctAnswer": "Membaca ulang untuk memeriksa ejaan dan tanda baca",
+    "hintLevel1": "Kita perlu memastikan tidak ada huruf yang kurang atau titik yang terlupa.",
+    "hintLevel2": "Memeriksa ulang tulisan disebut menyunting.",
+    "explanation": "Membaca ulang hasil tulisan membantu kita memperbaiki kesalahan huruf kapital, ejaan, spasi, dan tanda baca.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan dan Instruksi Sederhana",
+    "prompt": "Bacalah petunjuk membuat bola-bola cokelat ini!\n1. Hancurkan biskuit hingga halus.\n2. Campurkan susu kental manis cokelat, lalu aduk rata.\n3. Bentuk adonan menjadi bulat kecil.\n4. Taburi meses di atasnya.\nApa langkah yang dilakukan tepat setelah biskuit hancur halus?",
+    "options": [
+      "Memasukkan adonan ke dalam kulkas",
+      "Mencampurkan susu kental manis cokelat",
+      "Menaburi meses di atas adonan",
+      "Membungkus bola cokelat dengan kertas"
+    ],
+    "correctAnswer": "Mencampurkan susu kental manis cokelat",
+    "hintLevel1": "Lihat nomor 1, lalu baca nomor tepat sesudahnya.",
+    "hintLevel2": "Sebelum adonan bisa dibentuk bulat, bubuk biskuit harus dicampur bahan basah.",
+    "explanation": "Setelah langkah 1 (menghancurkan biskuit), langkah 2 adalah mencampurkan susu kental manis cokelat lalu mengaduknya rata.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan dan Instruksi Sederhana",
+    "prompt": "Saat membaca teks resep atau instruksi membuat makanan, hal utama yang ditulis di bagian awal adalah ...",
+    "options": [
+      "Harga jual kue di pasar kota",
+      "Nama toko yang menjual piring",
+      "Daftar nama teman yang akan diundang",
+      "Alat dan bahan yang dibutuhkan"
+    ],
+    "correctAnswer": "Alat dan bahan yang dibutuhkan",
+    "hintLevel1": "Sebelum memasak, kita perlu tahu benda dan makanan apa saja yang harus disiapkan.",
+    "hintLevel2": "Contoh: sendok, mangkuk, biskuit, susu, dan meses.",
+    "explanation": "Bagian awal teks instruksi selalu mencantumkan alat dan bahan agar semua siap sebelum mengikuti langkah kerja.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan dan Instruksi Sederhana",
+    "prompt": "'Cuci tangan dengan sabun selama dua puluh detik, lalu bilas dengan air bersih hingga busanya hilang.' Tujuan instruksi itu adalah ...",
+    "options": [
+      "Membersihkan tangan dari kuman dan kotoran",
+      "Mewarnai kulit tangan dengan sabun",
+      "Membuat tangan terasa sangat licin",
+      "Menghemat air di kamar mandi"
+    ],
+    "correctAnswer": "Membersihkan tangan dari kuman dan kotoran",
+    "hintLevel1": "Mengapa kita selalu mencuci tangan memakai sabun sebelum makan?",
+    "hintLevel2": "Sabun dan air bersih membantu menghilangkan kuman yang menempel.",
+    "explanation": "Instruksi mencuci tangan dengan sabun dan membilasnya bertujuan menjaga tangan bersih dari kuman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan dan Instruksi Sederhana",
+    "prompt": "Dalam teks instruksi membuat teh hangat, urutan yang paling tepat adalah ...",
+    "options": [
+      "Siapkan gelas, masukkan teh dan gula, tuang air panas lalu aduk",
+      "Aduk sendok kosong, beli teh di warung, buang ampas",
+      "Minum teh, siapkan cangkir, tuang air panas",
+      "Tuang air panas, siapkan gelas kosong, simpan gula"
+    ],
+    "correctAnswer": "Siapkan gelas, masukkan teh dan gula, tuang air panas lalu aduk",
+    "hintLevel1": "Wadahnya harus disiapkan dulu sebelum diisi bahan dan air.",
+    "hintLevel2": "Mengaduk dilakukan paling akhir supaya gula cepat larut.",
+    "explanation": "Urutan yang logis dan aman adalah menyiapkan gelas, memasukkan teh dan gula, menuang air panas, lalu mengaduk rata.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan dan Instruksi Sederhana",
+    "prompt": "Pada kalimat instruksi 'Lipat kertas menjadi dua bagian sama besar!', arti kata 'sama besar' adalah ...",
+    "options": [
+      "Keduanya memiliki ukuran yang sama",
+      "Ukurannya berbeda jauh",
+      "Kertas harus disobek di tengah",
+      "Bagian kiri lebih kecil sekali"
+    ],
+    "correctAnswer": "Keduanya memiliki ukuran yang sama",
+    "hintLevel1": "Saat melipat kertas origami, kedua ujungnya harus bertemu rapat.",
+    "hintLevel2": "Jika dua bagian sama besar, tidak ada sisi yang lebih panjang atau lebih pendek.",
+    "explanation": "'Sama besar' berarti hasil lipatan membagi kertas menjadi dua sisi dengan ukuran dan bentuk yang persis sama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan dan Instruksi Sederhana",
+    "prompt": "Bacalah bacaan ini! 'Rara dan teman-temannya menjual bola-bola cokelat di bazar sekolah. Mereka menata kue itu di piring bersih yang ditutup plastik bening.' Mengapa piring kue ditutup plastik bening?",
+    "options": [
+      "Supaya warna cokelat berubah menjadi putih",
+      "Supaya harga kue menjadi sangat mahal",
+      "Supaya kue tidak bisa dilihat pembeli",
+      "Supaya kue tetap higienis dari debu dan lalat"
+    ],
+    "correctAnswer": "Supaya kue tetap higienis dari debu dan lalat",
+    "hintLevel1": "Makanan terbuka di luar ruangan mudah dihinggapi serangga atau terkena debu.",
+    "hintLevel2": "Plastik bening melindungi makanan tetapi tetap memperlihatkan tampilan kue yang menarik.",
+    "explanation": "Menutup kue dengan plastik bening menjaga kebersihan makanan dari debu dan serangga sekaligus tetap terlihat menarik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan dan Instruksi Sederhana",
+    "prompt": "Manakah kata kerja perintah yang tepat untuk melengkapi instruksi: '... adonan hingga tercampur rata!'?",
+    "options": [
+      "Bacalah",
+      "Aduklah",
+      "Lompat",
+      "Tidur"
+    ],
+    "correctAnswer": "Aduklah",
+    "hintLevel1": "Kegiatan apa yang dilakukan memakai sendok agar bahan makanan menyatu?",
+    "hintLevel2": "Kata kerja perintah sering diberi akhiran -lah.",
+    "explanation": "'Aduklah' adalah kata kerja perintah yang sesuai untuk mencampur bahan adonan hingga rata.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan dan Instruksi Sederhana",
+    "prompt": "Saat bekerja kelompok membuat makanan ringan, kita wajib memakai sarung tangan plastik atau mencuci tangan bersih agar makanan ...",
+    "options": [
+      "Menjadi cepat basi",
+      "Sehat dan aman dimakan",
+      "Terasa pahit sekali",
+      "Sulit dibentuk bulat"
+    ],
+    "correctAnswer": "Sehat dan aman dimakan",
+    "hintLevel1": "Kebersihan saat membuat makanan sangat penting bagi kesehatan tubuh.",
+    "hintLevel2": "Tangan yang kotor bisa memindahkan kuman ke kue yang sedang dibentuk.",
+    "explanation": "Mencuci tangan atau memakai sarung tangan menjaga kebersihan kue sehingga sehat dan aman dimakan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan dan Instruksi Sederhana",
+    "prompt": "Perhatikan langkah menyikat gigi:\n1. Bilas mulut dengan air bersih.\n2. Oleskan pasta gigi secukupnya pada sikat.\n3. Sikat gigi secara memutar dan merata.\nUrutan yang benar adalah ...",
+    "options": [
+      "3 - 2 - 1",
+      "1 - 2 - 3",
+      "2 - 3 - 1",
+      "2 - 1 - 3"
+    ],
+    "correctAnswer": "2 - 3 - 1",
+    "hintLevel1": "Kita selalu menaruh pasta gigi dulu sebelum mulai menyikat.",
+    "hintLevel2": "Membilas mulut adalah langkah penutup setelah gigi selesai disikat.",
+    "explanation": "Urutan menyikat gigi yang tepat: oleskan pasta gigi (2), sikat merata (3), lalu bilas mulut dengan air bersih (1).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan dan Instruksi Sederhana",
+    "prompt": "Kalimat instruksi sebaiknya ditulis dengan bahasa yang ...",
+    "options": [
+      "Penuh teka-teki yang sulit ditebak",
+      "Sangat panjang dan berbelit-belit",
+      "Singkat, jelas, dan mudah diikuti",
+      "Tanpa tanda baca sama sekali"
+    ],
+    "correctAnswer": "Singkat, jelas, dan mudah diikuti",
+    "hintLevel1": "Bayangkan kamu sedang mencoba resep baru: tulisan seperti apa yang mudah dipraktikkan?",
+    "hintLevel2": "Instruksi yang jelas membuat pembaca tidak salah langkah.",
+    "explanation": "Bahasa instruksi harus singkat, padat, jelas, dan berurutan agar mudah dipahami dan dipraktikkan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Membuat Poster Promosi Sederhana",
+    "prompt": "Apa tujuan utama membuat poster promosi makanan untuk bazar sekolah?",
+    "options": [
+      "Menyembunyikan harga makanan dari pembeli",
+      "Menarik perhatian pembaca agar tertarik membeli",
+      "Menulis cerita dongeng yang sangat panjang",
+      "Mengisi dinding kelas yang sudah penuh"
+    ],
+    "correctAnswer": "Menarik perhatian pembaca agar tertarik membeli",
+    "hintLevel1": "Pikirkan mengapa penjual menempelkan gambar besar kue lezat dan tulisan harga.",
+    "hintLevel2": "Promosi bertujuan memperkenalkan produk agar banyak orang mau mencobanya.",
+    "explanation": "Poster promosi dibuat untuk menarik minat pembaca serta menyampaikan informasi penting tentang barang yang dijual.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Membuat Poster Promosi Sederhana",
+    "prompt": "Informasi penting apa saja yang sebaiknya ada di poster penjualan bola-bola cokelat?",
+    "options": [
+      "Lirik lagu daerah yang terdiri dari lima bait",
+      "Nilai ulangan Matematika dan nama kepala desa",
+      "Daftar nama semua hewan di kebun binatang",
+      "Nama produk, harga, dan tempat atau waktu jual"
+    ],
+    "correctAnswer": "Nama produk, harga, dan tempat atau waktu jual",
+    "hintLevel1": "Jika kamu ingin membeli kue dari poster, info apa yang paling ingin kamu ketahui?",
+    "hintLevel2": "Pembeli perlu tahu apa yang dijual, berapa harganya, dan di mana bisa membelinya.",
+    "explanation": "Poster promosi yang lengkap memuat nama barang, keunggulan singkat, harga, serta lokasi dan waktu penjualan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Membuat Poster Promosi Sederhana",
+    "prompt": "Agar tulisan di poster promosi mudah dibaca dari jarak agak jauh, ukuran huruf judul harus ...",
+    "options": [
+      "Sangat kecil seperti semut",
+      "Ditulis miring rapat tanpa spasi",
+      "Besar, tebal, dan warnanya kontras",
+      "Tipis dan sama warna dengan kertas"
+    ],
+    "correctAnswer": "Besar, tebal, dan warnanya kontras",
+    "hintLevel1": "Poster biasanya ditempel di dinding agar dilihat orang sambil berjalan.",
+    "hintLevel2": "Contoh warna kontras: tulisan biru tua di atas kertas kuning terang.",
+    "explanation": "Huruf besar, tebal, dan warna kontras dengan latar membuat poster langsung terlihat dan mudah dibaca.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Membuat Poster Promosi Sederhana",
+    "prompt": "Manakah kalimat promosi yang paling menarik dan sopan untuk menjual jus jeruk segar?",
+    "options": [
+      "Kami menjual minuman berwarna oranye yang agak asam.",
+      "Jus jeruk ini rasanya biasa saja, terserah mau beli atau tidak.",
+      "Ayo cobain Jus Jeruk Segar! Manis alami, hanya Rp5.000!",
+      "Dilarang keras lewat di depan meja jus jeruk ini."
+    ],
+    "correctAnswer": "Ayo cobain Jus Jeruk Segar! Manis alami, hanya Rp5.000!",
+    "hintLevel1": "Pilih kalimat yang ramah, menyebutkan kelebihan rasa, dan mencantumkan harga jelas.",
+    "hintLevel2": "Kalimat promosi menggunakan kata yang bersemangat dan mengajak.",
+    "explanation": "Kalimat tersebut singkat, menarik, menyebut keunggulan produk (segar dan manis alami), serta memberi tahu harga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Membuat Poster Promosi Sederhana",
+    "prompt": "Gambar apa yang paling cocok ditambahkan pada poster promosi bola-bola cokelat?",
+    "options": [
+      "Gambar papan tulis kosong",
+      "Gambar payung di tengah hujan",
+      "Gambar mobil pemadam kebakaran",
+      "Gambar bola-bola cokelat bertabur meses yang menggugah selera"
+    ],
+    "correctAnswer": "Gambar bola-bola cokelat bertabur meses yang menggugah selera",
+    "hintLevel1": "Gambar pada poster harus sesuai dengan barang yang ditawarkan.",
+    "hintLevel2": "Melihat gambar makanan yang rapi dan lezat membuat orang ingin membelinya.",
+    "explanation": "Ilustrasi harus sesuai dengan isi poster; gambar bola-bola cokelat membuat pembaca langsung mengenal produknya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Membuat Poster Promosi Sederhana",
+    "prompt": "Di dalam poster, kalimat singkat dan padat yang mudah diingat untuk mengajak orang disebut ...",
+    "options": [
+      "Catatan kaki",
+      "Daftar isi",
+      "Slogan",
+      "Paragraf penjelas"
+    ],
+    "correctAnswer": "Slogan",
+    "hintLevel1": "Contohnya: 'Sehat, Manis, Bikin Senang!'",
+    "hintLevel2": "Kalimat ini pendek, unik, dan langsung menempel di ingatan pembaca.",
+    "explanation": "Slogan adalah kalimat pendek yang menarik, kuat, dan mudah diingat dalam poster atau iklan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Membuat Poster Promosi Sederhana",
+    "prompt": "Jika latar kertas poster berwarna hitam atau biru sangat gelap, warna tulisan yang paling mudah terbaca adalah ...",
+    "options": [
+      "Hitam pekat",
+      "Putih atau kuning terang",
+      "Biru tua",
+      "Cokelat sangat gelap"
+    ],
+    "correctAnswer": "Putih atau kuning terang",
+    "hintLevel1": "Pilih warna yang berlawanan (kontras) dengan warna gelap.",
+    "hintLevel2": "Cahaya terang terlihat paling jelas saat berada di ruang gelap.",
+    "explanation": "Warna terang seperti putih atau kuning menghasilkan kontras tinggi di atas latar gelap sehingga tulisan mudah dibaca.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Membuat Poster Promosi Sederhana",
+    "prompt": "Di mana tempat yang paling tepat untuk menempelkan poster promosi bazar kelas agar dibaca banyak siswa?",
+    "options": [
+      "Di dalam laci meja pribadi di rumah",
+      "Di bawah karpet ruang guru",
+      "Di balik pintu gudang yang terkunci",
+      "Di papan pengumuman sekolah atau depan kelas"
+    ],
+    "correctAnswer": "Di papan pengumuman sekolah atau depan kelas",
+    "hintLevel1": "Pilih lokasi yang sering dilewati dan mudah dilihat oleh teman-teman sekolah.",
+    "hintLevel2": "Papan pengumuman memang disediakan agar informasi mudah dibaca semua warga sekolah.",
+    "explanation": "Papan pengumuman sekolah dan area depan kelas ramai dilalui siswa sehingga informasi poster cepat tersampaikan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Membuat Poster Promosi Sederhana",
+    "prompt": "Apa yang terjadi jika sebuah poster dipenuhi tulisan terlalu panjang dan rapat?",
+    "options": [
+      "Pembaca malas membaca dan info penting jadi terlewat",
+      "Pembaca langsung hafal semua isinya",
+      "Poster terlihat sangat rapi dan lapang",
+      "Semua pembeli langsung datang berlarian"
+    ],
+    "correctAnswer": "Pembaca malas membaca dan info penting jadi terlewat",
+    "hintLevel1": "Orang biasanya hanya melirik poster selama beberapa detik saja.",
+    "hintLevel2": "Poster yang baik memakai kalimat singkat dan menyisakan sedikit ruang kosong agar enak dipandang.",
+    "explanation": "Tulisan yang terlalu panjang dan penuh membuat poster membingungkan dan kurang menarik untuk dibaca sekilas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Membuat Poster Promosi Sederhana",
+    "prompt": "Sebelum menyebarluaskan poster buatan kita, hal penting yang harus dicek adalah ...",
+    "options": [
+      "Harga barang dan ejaan kata sudah benar",
+      "Warna sepatu yang dipakai teman sebangku",
+      "Jumlah penghapus di kotak pensil",
+      "Nama-nama bulan pada kalender tahun lalu"
+    ],
+    "correctAnswer": "Harga barang dan ejaan kata sudah benar",
+    "hintLevel1": "Bayangkan jika salah tulis harga, pembeli bisa bingung nanti.",
+    "hintLevel2": "Periksa juga tanggal bazar dan kebenaran huruf kapitalnya.",
+    "explanation": "Memastikan ketepatan informasi harga, lokasi, waktu, dan ejaan membuat poster promosi tepercaya dan profesional.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Menyimak Petunjuk Arah dan Tempat Umum",
+    "prompt": "Bacalah petunjuk arah ini! 'Dari gerbang sekolah, berjalanlah lurus ke depan melewati lapangan. Di ujung lapangan, belok kanan. Perpustakaan ada di sebelah kiri ruang guru.' Di mana letak perpustakaan?",
+    "options": [
+      "Di luar gerbang sekolah",
+      "Di tengah-tengah lapangan",
+      "Di belakang kantin utama",
+      "Di sebelah kiri ruang guru"
+    ],
+    "correctAnswer": "Di sebelah kiri ruang guru",
+    "hintLevel1": "Perhatikan kalimat terakhir dari petunjuk arah tersebut.",
+    "hintLevel2": "Cari kata 'perpustakaan ada di ...'.",
+    "explanation": "Kalimat terakhir menjelaskan dengan jelas bahwa perpustakaan terletak di sebelah kiri ruang guru.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Menyimak Petunjuk Arah dan Tempat Umum",
+    "prompt": "Gambar sederhana yang menunjukkan letak kota, jalan, atau ruangan dari atas disebut ...",
+    "options": [
+      "Puisi",
+      "Denah",
+      "Poster",
+      "Komik"
+    ],
+    "correctAnswer": "Denah",
+    "hintLevel1": "Kita sering melihat gambar ini di kartu undangan untuk menemukan lokasi acara.",
+    "hintLevel2": "Di sekolah biasanya ada gambar ini untuk menunjukkan ruang kelas, UKS, dan perpustakaan.",
+    "explanation": "Denah adalah gambar petunjuk yang menunjukkan letak bangunan, ruangan, atau arah jalan secara sederhana.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Menyimak Petunjuk Arah dan Tempat Umum",
+    "prompt": "Jika kamu tersesat di pasar atau pusat perbelanjaan, kepada siapa sebaiknya kamu meminta bantuan?",
+    "options": [
+      "Petugas keamanan atau satpam berseragam",
+      "Bersembunyi diam di bawah meja toko",
+      "Anak kecil yang juga sedang menangis",
+      "Berlari jauh keluar ke jalan raya sendirian"
+    ],
+    "correctAnswer": "Petugas keamanan atau satpam berseragam",
+    "hintLevel1": "Cari orang dewasa yang memang bertugas menjaga keamanan tempat umum tersebut.",
+    "hintLevel2": "Biasanya petugas berada di pos informasi atau pintu masuk dengan seragam rapi.",
+    "explanation": "Petugas keamanan atau petugas informasi adalah orang yang aman dan siap membantu saat kita tersesat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Menyimak Petunjuk Arah dan Tempat Umum",
+    "prompt": "Pada gambar mata angin, jika arah utara menghadap ke atas, maka arah selatan berada di ...",
+    "options": [
+      "Pojok atas",
+      "Sebelah kanan",
+      "Sebelah bawah",
+      "Sebelah kiri"
+    ],
+    "correctAnswer": "Sebelah bawah",
+    "hintLevel1": "Utara dan selatan adalah dua arah yang saling berlawanan.",
+    "hintLevel2": "Ingat nyanyian: Timur, Tenggara, Selatan, Barat Daya, Barat, Barat Laut, Utara, Timur Laut.",
+    "explanation": "Arah selatan selalu berlawanan dengan utara. Jika utara di atas pada denah, maka selatan di bawah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Menyimak Petunjuk Arah dan Tempat Umum",
+    "prompt": "Tempat umum tempat kita bisa meminjam dan membaca berbagai buku dengan tenang adalah ...",
+    "options": [
+      "Stasiun kereta",
+      "Pasar tradisional",
+      "Terminal bus",
+      "Perpustakaan umum"
+    ],
+    "correctAnswer": "Perpustakaan umum",
+    "hintLevel1": "Di tempat ini tersusun banyak rak buku dan kita tidak boleh berisik.",
+    "hintLevel2": "Namanya berawalan 'per-' dan memiliki kata 'pustaka' (buku).",
+    "explanation": "Perpustakaan adalah fasilitas umum untuk membaca dan meminjam buku dengan suasana yang tenang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Menyimak Petunjuk Arah dan Tempat Umum",
+    "prompt": "Dina sedang menghadap ke arah timur (tempat matahari terbit). Di belakang punggung Dina adalah arah ...",
+    "options": [
+      "Barat",
+      "Selatan",
+      "Tenggara",
+      "Utara"
+    ],
+    "correctAnswer": "Barat",
+    "hintLevel1": "Arah yang berlawanan dengan tempat matahari terbit adalah tempat matahari terbenam.",
+    "hintLevel2": "Jika depan adalah timur, belakang adalah kebalikannya.",
+    "explanation": "Arah timur berlawanan dengan arah barat, sehingga di belakang orang yang menghadap timur adalah barat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Menyimak Petunjuk Arah dan Tempat Umum",
+    "prompt": "Saat bertanya arah jalan kepada orang yang lebih tua, kalimat yang paling sopan adalah ...",
+    "options": [
+      "Hei, di mana toko roti? Cepat kasih tahu!",
+      "Permisi, Bu. Di mana letak toko roti yang terdekat, ya?",
+      "Tunjukkan sekarang juga jalan ke toko roti!",
+      "Aku mau ke toko roti, jangan diam saja."
+    ],
+    "correctAnswer": "Permisi, Bu. Di mana letak toko roti yang terdekat, ya?",
+    "hintLevel1": "Gunakan kata sopan seperti 'permisi' atau 'maaf' dan sapaan hormat.",
+    "hintLevel2": "Jangan lupa ucapkan 'terima kasih' setelah mendapat jawaban.",
+    "explanation": "Membuka pertanyaan dengan 'Permisi, Bu' terdengar santun dan menghormati orang yang diajak bicara.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Menyimak Petunjuk Arah dan Tempat Umum",
+    "prompt": "Apa arti rambu jalan berupa panah melengkung ke kiri?",
+    "options": [
+      "Belok ke kiri",
+      "Belok ke kanan",
+      "Harus lurus terus",
+      "Berhenti di tengah jalan"
+    ],
+    "correctAnswer": "Belok ke kiri",
+    "hintLevel1": "Ikuti arah ujung kepala panah pada rambu tersebut.",
+    "hintLevel2": "Tanda panah dibuat sederhana agar pengemudi dan pejalan kaki cepat mengerti.",
+    "explanation": "Ujung panah yang mengarah ke kiri menjadi petunjuk untuk berbelok ke kiri.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Menyimak Petunjuk Arah dan Tempat Umum",
+    "prompt": "Di sebuah tempat umum, bangunan khusus untuk berobat atau memeriksakan kesehatan ketika sakit adalah ...",
+    "options": [
+      "Lapangan olahraga",
+      "Kantor pos",
+      "Apotek atau puskesmas",
+      "Museum sejarah"
+    ],
+    "correctAnswer": "Apotek atau puskesmas",
+    "hintLevel1": "Di tempat ini biasanya ada dokter, perawat, dan obat-obatan.",
+    "hintLevel2": "Puskesmas adalah singkatan dari Pusat Kesehatan Masyarakat.",
+    "explanation": "Puskesmas adalah tempat berobat dan layanan kesehatan masyarakat, sedangkan apotek tempat membeli obat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Menyimak Petunjuk Arah dan Tempat Umum",
+    "prompt": "Agar tidak mudah terpisah dari orang tua saat berkunjung ke tempat wisata yang ramai, hal terbaik yang harus dilakukan adalah ...",
+    "options": [
+      "Berjalan jauh di depan tanpa melihat belakang",
+      "Berjalan di dekat orang tua dan selalu memberi tahu jika ingin ke suatu tempat",
+      "Langsung pergi membeli es krim sendiri di luar pintu",
+      "Berhenti bermain game di pojok ruangan"
+    ],
+    "correctAnswer": "Berjalan di dekat orang tua dan selalu memberi tahu jika ingin ke suatu tempat",
+    "hintLevel1": "Komunikasi dan berada dalam jangkauan orang tua membuat kita tetap aman.",
+    "hintLevel2": "Jika ingin ke toilet atau melihat sesuatu, selalu minta izin dulu.",
+    "explanation": "Tetap berada di dekat orang tua dan berpamitan saat ingin bergerak mencegah anak tersesat di keramaian.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Kalimat Larangan dan Anjuran",
+    "prompt": "Manakah di bawah ini yang termasuk kalimat larangan?",
+    "options": [
+      "Tolong ambilkan buku di atas meja.",
+      "Sebaiknya kamu membawa payung hari ini.",
+      "Ayo kita menyiram tanaman di kebun!",
+      "Jangan membuang sampah sembarangan!"
+    ],
+    "correctAnswer": "Jangan membuang sampah sembarangan!",
+    "hintLevel1": "Kalimat larangan mencegah seseorang melakukan perbuatan yang tidak baik atau berbahaya.",
+    "hintLevel2": "Kalimat larangan sering diawali kata 'Jangan' atau 'Dilarang'.",
+    "explanation": "'Jangan membuang sampah sembarangan!' adalah kalimat larangan karena melarang tindakan membuang sampah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Kalimat Larangan dan Anjuran",
+    "prompt": "Manakah di bawah ini yang merupakan kalimat anjuran (saran baik)?",
+    "options": [
+      "Dilarang berlari di koridor sekolah!",
+      "Sebaiknya kita menyeberang jalan melalui zebra cross.",
+      "Berhenti di belakang garis kuning!",
+      "Jangan menyentuh kabel listrik dengan tangan basah!"
+    ],
+    "correctAnswer": "Sebaiknya kita menyeberang jalan melalui zebra cross.",
+    "hintLevel1": "Kalimat anjuran memberi saran tindakan baik secara halus dan sopan.",
+    "hintLevel2": "Kata ciri kalimat anjuran antara lain 'sebaiknya', 'hendaknya', atau 'alangkah baiknya'.",
+    "explanation": "Penggunaan kata 'sebaiknya' menunjukkan kalimat anjuran yang menyarankan hal aman saat menyeberang jalan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Kalimat Larangan dan Anjuran",
+    "prompt": "Tanda peringatan yang paling tepat dipasang di tepi kolam renang yang dalam adalah ...",
+    "options": [
+      "Silakan berlari kencang di lantai kolam yang basah!",
+      "Sebaiknya tidur siang di pinggir kolam!",
+      "Dilarang berenang sendirian tanpa pengawasan orang dewasa!",
+      "Ayo melompat ke dalam kolam sambil makan!"
+    ],
+    "correctAnswer": "Dilarang berenang sendirian tanpa pengawasan orang dewasa!",
+    "hintLevel1": "Pikirkan aturan keselamatan agar anak tidak tenggelam atau terpeleset.",
+    "hintLevel2": "Berenang di kolam dalam memerlukan pengawasan orang dewasa.",
+    "explanation": "Larangan berenang sendirian melindungi keselamatan anak dari bahaya di kolam renang dalam.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Kalimat Larangan dan Anjuran",
+    "prompt": "Saat berada di dalam perpustakaan, kalimat larangan yang paling tepat adalah ...",
+    "options": [
+      "Jangan mengembalikan buku ke raknya!",
+      "Dilarang duduk di kursi baca!",
+      "Jangan berisik saat berada di perpustakaan!",
+      "Dilarang membaca buku cerita di sini!"
+    ],
+    "correctAnswer": "Jangan berisik saat berada di perpustakaan!",
+    "hintLevel1": "Perpustakaan membutuhkan suasana tenang agar pengunjung nyaman membaca.",
+    "hintLevel2": "Hal apa yang mengganggu teman yang sedang asyik membaca buku?",
+    "explanation": "Melarang berisik menjaga ketenangan ruang baca agar semua pengunjung dapat berkonsentrasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Kalimat Larangan dan Anjuran",
+    "prompt": "Pilih kata yang tepat untuk melengkapi kalimat anjuran: '... kita mencuci kaki dan tangan sebelum tidur.'",
+    "options": [
+      "Mengapa",
+      "Jangan",
+      "Dilarang",
+      "Sebaiknya"
+    ],
+    "correctAnswer": "Sebaiknya",
+    "hintLevel1": "Mencuci kaki dan tangan sebelum tidur adalah kebiasaan baik yang dianjurkan.",
+    "hintLevel2": "Pilih kata saran yang lembut, bukan kata larangan.",
+    "explanation": "'Sebaiknya' tepat digunakan untuk menyampaikan anjuran melakukan kebiasaan baik sebelum tidur.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Kalimat Larangan dan Anjuran",
+    "prompt": "Di taman kota banyak bunga yang baru mekar. Agar taman tetap indah, kalimat larangan yang pas adalah ...",
+    "options": [
+      "Jangan memetik bunga dan menginjak rumput!",
+      "Jangan duduk di bangku taman yang bersih!",
+      "Dilarang melihat warna bunga di taman!",
+      "Dilarang mengambil foto bersama keluarga!"
+    ],
+    "correctAnswer": "Jangan memetik bunga dan menginjak rumput!",
+    "hintLevel1": "Tindakan apa yang bisa merusak keindahan tanaman di taman?",
+    "hintLevel2": "Memetik bunga sembarangan membuat tanaman layu dan taman tidak indah lagi.",
+    "explanation": "Larangan memetik bunga dan menginjak rumput menjaga keindahan serta kelestarian tanaman taman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Kalimat Larangan dan Anjuran",
+    "prompt": "Kalimat 'Alangkah baiknya jika kita membawa botol minum sendiri ke sekolah.' bertujuan untuk ...",
+    "options": [
+      "Menanyakan harga botol minum di kantin",
+      "Menganjurkan kebiasaan baik dan mengurangi sampah plastik",
+      "Melarang siswa minum air putih",
+      "Memarahi siswa yang lupa membawa bekal"
+    ],
+    "correctAnswer": "Menganjurkan kebiasaan baik dan mengurangi sampah plastik",
+    "hintLevel1": "Perhatikan ungkapan 'Alangkah baiknya jika...'.",
+    "hintLevel2": "Membawa botol minum sendiri baik untuk kesehatan dan menjaga lingkungan.",
+    "explanation": "Kalimat tersebut adalah kalimat anjuran yang mengajak siswa hidup sehat sekaligus mengurangi sampah plastik sekali pakai.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Kalimat Larangan dan Anjuran",
+    "prompt": "Apa perbedaan utama antara kalimat larangan dan kalimat anjuran?",
+    "options": [
+      "Larangan selalu berupa pertanyaan, anjuran selalu berita",
+      "Larangan ditulis dengan huruf kecil semua, anjuran kapital semua",
+      "Larangan mencegah suatu tindakan, anjuran menyarankan hal baik",
+      "Larangan memakai kata 'ayo', anjuran memakai kata 'dilarang'"
+    ],
+    "correctAnswer": "Larangan mencegah suatu tindakan, anjuran menyarankan hal baik",
+    "hintLevel1": "Bandingkan 'Jangan berlari!' dengan 'Sebaiknya berjalan pelan.'",
+    "hintLevel2": "Satu mengatakan 'jangan lakukan', satu lagi mengatakan 'baiknya lakukan'.",
+    "explanation": "Kalimat larangan menegaskan tindakan yang tidak boleh dilakukan, sedangkan kalimat anjuran menyarankan perbuatan baik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Kalimat Larangan dan Anjuran",
+    "prompt": "Tanda baca yang tepat untuk mengakhiri kalimat larangan tegas seperti 'Dilarang bermain api di dalam rumah' adalah ...",
+    "options": [
+      "Tanda seru (!)",
+      "Tanda hubung (-)",
+      "Tanda tanya (?)",
+      "Tanda koma (,)"
+    ],
+    "correctAnswer": "Tanda seru (!)",
+    "hintLevel1": "Larangan tegas termasuk jenis kalimat perintah.",
+    "hintLevel2": "Sama seperti kalimat ajakan, kalimat larangan tegas diakhiri tanda seru.",
+    "explanation": "Kalimat larangan yang tegas diakhiri dengan tanda seru (!) agar pesannya kuat dan jelas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Kalimat Larangan dan Anjuran",
+    "prompt": "Ubah kalimat larangan 'Jangan jajan sembarangan!' menjadi kalimat anjuran yang santun!",
+    "options": [
+      "Jangan pernah makan di jam istirahat!",
+      "Dilarang membeli makanan di luar sekolah!",
+      "Mengapa kamu suka jajan di pinggir jalan?",
+      "Sebaiknya kita membawa bekal makanan sehat dari rumah."
+    ],
+    "correctAnswer": "Sebaiknya kita membawa bekal makanan sehat dari rumah.",
+    "hintLevel1": "Ganti larangan menjadi saran positif memakai kata 'sebaiknya'.",
+    "hintLevel2": "Fokus pada kebiasaan baik yang menggantikan jajan sembarangan.",
+    "explanation": "'Sebaiknya kita membawa bekal makanan sehat dari rumah.' adalah anjuran positif yang sopan dan membangun.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan Informasi Hewan dan Benda",
+    "prompt": "Bacalah teks ini! 'Si Merah adalah kucing peliharaan Dika. Bulunya berwarna oranye kemerahan dan sangat lembut. Setiap sore, Dika memberi Si Merah makanan kucing dan air bersih.' Apa warna bulu Si Merah?",
+    "options": [
+      "Abu-abu belang",
+      "Hitam pekat",
+      "Oranye kemerahan",
+      "Putih bersih"
+    ],
+    "correctAnswer": "Oranye kemerahan",
+    "hintLevel1": "Baca kembali kalimat kedua dalam teks informasi tersebut.",
+    "hintLevel2": "Warna bulunya mirip dengan julukan namanya, Si Merah.",
+    "explanation": "Teks menjelaskan dengan jelas bahwa bulu Si Merah berwarna oranye kemerahan dan sangat lembut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan Informasi Hewan dan Benda",
+    "prompt": "'Bunglon adalah hewan unik yang dapat mengubah warna kulitnya sesuai tempat ia hinggap. Kemampuan ini berguna untuk bersembunyi dari pemangsa.' Mengapa bunglon mengubah warna kulitnya?",
+    "options": [
+      "Supaya tubuhnya terasa sangat berat",
+      "Agar bisa berenang lebih cepat di laut",
+      "Untuk menarik perhatian pemburu",
+      "Untuk bersembunyi dari pemangsa"
+    ],
+    "correctAnswer": "Untuk bersembunyi dari pemangsa",
+    "hintLevel1": "Perhatikan kalimat kedua yang menjelaskan kegunaan kemampuan tersebut.",
+    "hintLevel2": "Menyamarkan warna tubuh membantu hewan tetap aman di alam.",
+    "explanation": "Bunglon mengubah warna kulitnya (mimikri) agar tersembunyi dan aman dari ancaman pemangsa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan Informasi Hewan dan Benda",
+    "prompt": "'Sepeda adalah kendaraan beroda dua yang digerakkan dengan cara dikayuh. Menggunakan sepeda tidak menghasilkan asap sehingga ramah lingkungan.' Informasi yang sesuai dengan teks adalah ...",
+    "options": [
+      "Sepeda ramah lingkungan karena tidak menghasilkan asap",
+      "Sepeda hanya bisa dipakai pada malam hari",
+      "Sepeda memiliki empat roda besar",
+      "Sepeda membutuhkan bensin agar berjalan"
+    ],
+    "correctAnswer": "Sepeda ramah lingkungan karena tidak menghasilkan asap",
+    "hintLevel1": "Cocokkan tiap pilihan jawaban dengan kalimat kedua bacaan.",
+    "hintLevel2": "Kendaraan tanpa asap tidak mengotori udara.",
+    "explanation": "Menurut bacaan, sepeda digerakkan dengan kayuhan tanpa asap sehingga ramah bagi lingkungan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan Informasi Hewan dan Benda",
+    "prompt": "'Kura-kura memiliki tempurung keras di punggungnya. Saat merasa terancam, ia menarik kepala dan kakinya ke dalam tempurung itu.' Fungsi tempurung kura-kura adalah ...",
+    "options": [
+      "Alat untuk terbang di atas pohon",
+      "Penghias agar terlihat seperti kupu-kupu",
+      "Pelindung tubuh dari bahaya",
+      "Tempat menyimpan makanan selama setahun"
+    ],
+    "correctAnswer": "Pelindung tubuh dari bahaya",
+    "hintLevel1": "Pikirkan mengapa kura-kura masuk ke dalam tempurungnya saat ada ancaman.",
+    "hintLevel2": "Tempurung yang keras bekerja seperti perisai atau baju pelindung.",
+    "explanation": "Tempurung keras melindungi bagian tubuh kura-kura yang lunak ketika menghadapi bahaya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan Informasi Hewan dan Benda",
+    "prompt": "Bacaan yang berisi fakta dan penjelasan nyata tentang hewan, tumbuhan, atau benda disebut teks ...",
+    "options": [
+      "Pantun jenaka",
+      "Teks informasi",
+      "Dongeng khayalan",
+      "Lagu anak"
+    ],
+    "correctAnswer": "Teks informasi",
+    "hintLevel1": "Teks ini memberikan pengetahuan nyata berdasarkan kenyataan, bukan cerita ajaib.",
+    "hintLevel2": "Contohnya bacaan tentang ciri-ciri kelinci atau bagian sepeda.",
+    "explanation": "Teks informasi menyajikan fakta dan pengetahuan nyata tentang suatu hal kepada pembaca.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan Informasi Hewan dan Benda",
+    "prompt": "'Komodo adalah kadal terbesar di dunia yang hidup di Indonesia. Hewan ini memiliki indra penciuman tajam dan lidah bercabang.' Di mana habitat alami komodo?",
+    "options": [
+      "Di kutub utara yang penuh es",
+      "Di Indonesia",
+      "Di dasar samudra yang dalam",
+      "Di padang salju Eropa"
+    ],
+    "correctAnswer": "Di Indonesia",
+    "hintLevel1": "Lihat kalimat pertama pada bacaan informasi tentang komodo.",
+    "hintLevel2": "Komodo adalah satwa langka kebanggaan negeri kita.",
+    "explanation": "Teks menyebutkan bahwa komodo adalah kadal terbesar di dunia yang hidup di Indonesia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan Informasi Hewan dan Benda",
+    "prompt": "'Termometer adalah alat pengukur suhu tubuh. Ketika demam, suhu tubuh biasanya lebih tinggi dari normal.' Apa kegunaan termometer?",
+    "options": [
+      "Mengukur suhu tubuh",
+      "Mengukur panjang pita kain",
+      "Menimbang berat buah di pasar",
+      "Mengukur waktu saat berlari"
+    ],
+    "correctAnswer": "Mengukur suhu tubuh",
+    "hintLevel1": "Alat ini sering dipakai orang tua atau dokter saat anak terasa panas badannya.",
+    "hintLevel2": "Baca kembali kalimat pertama teks.",
+    "explanation": "Termometer berfungsi untuk mengetahui tinggi atau rendahnya suhu tubuh seseorang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan Informasi Hewan dan Benda",
+    "prompt": "'Ikan bernapas menggunakan insang. Sirip dan ekornya membantu ikan berenang lincah di dalam air.' Bagian tubuh ikan yang dipakai untuk bernapas adalah ...",
+    "options": [
+      "Insang",
+      "Kumis",
+      "Sirip",
+      "Sisik"
+    ],
+    "correctAnswer": "Insang",
+    "hintLevel1": "Lihat kata terakhir pada kalimat pertama teks.",
+    "hintLevel2": "Sirip dipakai berenang, bukan bernapas.",
+    "explanation": "Sesuai bacaan, ikan bernapas di dalam air dengan menggunakan insang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan Informasi Hewan dan Benda",
+    "prompt": "Untuk merawat hewan peliharaan dengan baik, informasi penting yang perlu kita lakukan adalah ...",
+    "options": [
+      "Membiarkannya lapar selama tiga hari",
+      "Tidak pernah membersihkan tempat tidurnya",
+      "Menempatkannya di ruang gelap tanpa udara",
+      "Memberi makan, minum bersih, dan menjaga kebersihan kandang"
+    ],
+    "correctAnswer": "Memberi makan, minum bersih, dan menjaga kebersihan kandang",
+    "hintLevel1": "Hewan juga makhluk hidup yang butuh makan, minum, dan tempat tinggal bersih.",
+    "hintLevel2": "Merawat hewan dengan sayang membuatnya tetap sehat dan ceria.",
+    "explanation": "Hewan peliharaan perlu diberi makan teratur, air bersih, serta kandang yang bersih agar sehat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Bacaan Informasi Hewan dan Benda",
+    "prompt": "'Payung terbuat dari kain tahan air dan kerangka logam ringan. Benda ini melindungi tubuh kita dari hujan maupun terik matahari.' Arti kata 'tahan air' pada teks adalah ...",
+    "options": [
+      "Menyerap semua air hingga basah kuyup",
+      "Tidak tembus oleh air",
+      "Bisa berubah menjadi es batu",
+      "Mudah sobek bila kena air"
+    ],
+    "correctAnswer": "Tidak tembus oleh air",
+    "hintLevel1": "Bayangkan kenapa tubuh kita tetap kering di bawah payung saat hujan turun.",
+    "hintLevel2": "Air hujan hanya mengalir jatuh di permukaan luar payung.",
+    "explanation": "'Tahan air' artinya bahan tersebut tidak mudah ditembus atau basah oleh air, sehingga melindungi penggunanya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Kata Tanya (Apa, Siapa, Kapan, Di Mana, Mengapa, Bagaimana)",
+    "prompt": "Kata tanya yang tepat untuk menanyakan nama orang atau pelaku adalah ...",
+    "options": [
+      "Kapan",
+      "Siapa",
+      "Mengapa",
+      "Di mana"
+    ],
+    "correctAnswer": "Siapa",
+    "hintLevel1": "Contoh pertanyaan: '... yang memberi makan kelinci pagi ini?'",
+    "hintLevel2": "Jika jawabannya 'Rani' atau 'Ayah', kata tanya yang dipakai merujuk pada orang.",
+    "explanation": "Kata tanya 'Siapa' digunakan untuk menanyakan orang, tokoh, atau pelaku suatu kegiatan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Kata Tanya (Apa, Siapa, Kapan, Di Mana, Mengapa, Bagaimana)",
+    "prompt": "'... kamu merawat ikan hias di akuarium?' Jawaban: 'Aku mengganti airnya seminggu sekali dan memberi makan tiap pagi.' Kata tanya yang tepat adalah ...",
+    "options": [
+      "Di mana",
+      "Siapa",
+      "Bagaimana",
+      "Kapan"
+    ],
+    "correctAnswer": "Bagaimana",
+    "hintLevel1": "Jawaban menjelaskan cara atau langkah melakukan sesuatu.",
+    "hintLevel2": "Untuk menanyakan cara atau proses, kita memakai kata tanya berawalan 'Ba-'.",
+    "explanation": "Kata tanya 'Bagaimana' digunakan untuk menanyakan cara, keadaan, atau langkah melakukan sesuatu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Kata Tanya (Apa, Siapa, Kapan, Di Mana, Mengapa, Bagaimana)",
+    "prompt": "Lengkapi kalimat tanya berikut: '... kucingmu bernama Si Belang tidak mau makan?' Jawaban: 'Karena ia sedang sakit perut.'",
+    "options": [
+      "Kapan",
+      "Di mana",
+      "Mengapa",
+      "Apa"
+    ],
+    "correctAnswer": "Mengapa",
+    "hintLevel1": "Perhatikan kata pertama dalam jawabannya: 'Karena ...'.",
+    "hintLevel2": "Pilih kata tanya khusus untuk menanyakan sebab atau alasan terjadinya sesuatu.",
+    "explanation": "Jawaban diawali kata 'Karena' menunjukkan alasan, jadi kata tanya yang tepat adalah 'Mengapa'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Kata Tanya (Apa, Siapa, Kapan, Di Mana, Mengapa, Bagaimana)",
+    "prompt": "Kalimat tanya yang menanyakan waktu terjadinya suatu peristiwa adalah ...",
+    "options": [
+      "Siapa yang membersihkan kandang itu?",
+      "Di mana kandang kelinci berada?",
+      "Apa warna bulu kelinci itu?",
+      "Kapan kamu membelikan wortel untuk kelinci?"
+    ],
+    "correctAnswer": "Kapan kamu membelikan wortel untuk kelinci?",
+    "hintLevel1": "Cari kata tanya yang jawabannya bisa berupa 'kemarin', 'besok', atau 'pukul tujuh pagi'.",
+    "hintLevel2": "Pilih kalimat yang menanyakan hari, jam, atau tanggal suatu kegiatan.",
+    "explanation": "Kata tanya 'Kapan' berfungsi untuk menanyakan waktu terjadinya sebuah peristiwa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Kata Tanya (Apa, Siapa, Kapan, Di Mana, Mengapa, Bagaimana)",
+    "prompt": "'Di mana kamu menyimpan buku gambar?' Jawaban yang paling sesuai untuk pertanyaan tersebut adalah ...",
+    "options": [
+      "Kakakku yang membelikannya.",
+      "Tadi pagi sebelum berangkat sekolah.",
+      "Karena warnanya sangat bagus.",
+      "Di dalam laci meja belajar."
+    ],
+    "correctAnswer": "Di dalam laci meja belajar.",
+    "hintLevel1": "Kata tanya 'Di mana' selalu meminta jawaban berupa tempat atau lokasi.",
+    "hintLevel2": "Pilih jawaban yang menyebutkan nama tempat benda diletakkan.",
+    "explanation": "Pertanyaan 'Di mana' menanyakan tempat, sehingga jawabannya yang tepat adalah 'Di dalam laci meja belajar.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Kata Tanya (Apa, Siapa, Kapan, Di Mana, Mengapa, Bagaimana)",
+    "prompt": "Kata tanya 'Apa' paling tepat digunakan untuk menanyakan ...",
+    "options": [
+      "Alasan teman terlambat datang",
+      "Waktu berangkat sekolah",
+      "Cara merakit sepeda lipat",
+      "Nama benda, hal, atau peristiwa"
+    ],
+    "correctAnswer": "Nama benda, hal, atau peristiwa",
+    "hintLevel1": "Contoh: 'Apa yang ada di dalam kotak merah itu?'",
+    "hintLevel2": "Jawabannya bisa berupa 'sebuah buku', 'pensil', atau 'kucing'.",
+    "explanation": "Kata tanya 'Apa' dipakai untuk menanyakan benda, pengertian, atau suatu hal/kejadian.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Kata Tanya (Apa, Siapa, Kapan, Di Mana, Mengapa, Bagaimana)",
+    "prompt": "Tentukan kata tanya yang tepat untuk jawaban: 'Kami pergi berkemah di kaki Gunung Salak.'",
+    "options": [
+      "Di mana",
+      "Siapa",
+      "Mengapa",
+      "Kapan"
+    ],
+    "correctAnswer": "Di mana",
+    "hintLevel1": "'Di kaki Gunung Salak' adalah keterangan tempat.",
+    "hintLevel2": "Untuk menanyakan tempat atau lokasi, kita memakai kata tanya dua kata yang dipisah spasi.",
+    "explanation": "Karena jawabannya menunjukkan lokasi ('di kaki Gunung Salak'), kata tanya yang tepat adalah 'Di mana'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Kata Tanya (Apa, Siapa, Kapan, Di Mana, Mengapa, Bagaimana)",
+    "prompt": "Penulisan kata tanya 'di mana' yang benar sesuai aturan ejaan bahasa Indonesia adalah ...",
+    "options": [
+      "di,mana",
+      "di mana",
+      "dimana",
+      "Di-mana"
+    ],
+    "correctAnswer": "di mana",
+    "hintLevel1": "Kata 'di' di depan penunjuk tempat selalu ditulis terpisah.",
+    "hintLevel2": "Sama seperti 'di rumah' dan 'di sekolah', kata ini memakai satu spasi di tengahnya.",
+    "explanation": "'di' adalah kata depan penunjuk tempat sehingga ditulis terpisah dari 'mana' menjadi 'di mana'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Kata Tanya (Apa, Siapa, Kapan, Di Mana, Mengapa, Bagaimana)",
+    "prompt": "Perhatikan jawaban: 'Raka dan Dinda sedang menyusun puzzle.' Kalimat tanya yang tepat adalah ...",
+    "options": [
+      "Bagaimana cara menyusun puzzle?",
+      "Kapan puzzle itu dibeli di toko?",
+      "Siapa yang sedang menyusun puzzle?",
+      "Di mana puzzle itu disimpan?"
+    ],
+    "correctAnswer": "Siapa yang sedang menyusun puzzle?",
+    "hintLevel1": "Informasi penting yang ditonjolkan dalam jawaban adalah nama dua orang pelaku.",
+    "hintLevel2": "Gunakan kata tanya khusus untuk menanyakan pelaku.",
+    "explanation": "Karena jawabannya menyebutkan orang ('Raka dan Dinda'), kalimat tanya yang tepat dimulai dengan 'Siapa'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Kata Tanya (Apa, Siapa, Kapan, Di Mana, Mengapa, Bagaimana)",
+    "prompt": "'... lomba menggambar di sekolah akan dimulai?' Jawaban: 'Pukul delapan pagi.'",
+    "options": [
+      "Kapan",
+      "Siapa",
+      "Bagaimana",
+      "Mengapa"
+    ],
+    "correctAnswer": "Kapan",
+    "hintLevel1": "'Pukul delapan pagi' menunjukkan informasi waktu.",
+    "hintLevel2": "Pilih kata tanya untuk menanyakan jam, hari, atau tanggal.",
+    "explanation": "'Kapan' tepat digunakan untuk menanyakan waktu dimulainya lomba menggambar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Teks Percakapan dan Persahabatan",
+    "prompt": "Bacalah percakapan ini!\nBima: \"Halo, Putu! Bagaimana suasana di Bali sekarang?\"\nPutu: \"Halo, Bima! Di sini cerah. Aku baru saja pulang dari pantai.\"\nDari percakapan itu, apa yang sedang dilakukan Putu sebelum berbicara dengan Bima?",
+    "options": [
+      "Pulang dari pantai",
+      "Berbelanja di pasar pagi",
+      "Berlibur di gunung tinggi",
+      "Belajar di perpustakaan"
+    ],
+    "correctAnswer": "Pulang dari pantai",
+    "hintLevel1": "Baca kalimat terakhir yang diucapkan Putu.",
+    "hintLevel2": "Carilah nama tempat yang baru saja dikunjungi Putu.",
+    "explanation": "Putu mengatakan 'Aku baru saja pulang dari pantai', sehingga kegiatan sebelumnya adalah dari pantai.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Teks Percakapan dan Persahabatan",
+    "prompt": "Dalam teks percakapan, tanda baca yang selalu diletakkan setelah nama tokoh sebelum ucapannya adalah ...",
+    "options": [
+      "Tanda kurung ()",
+      "Tanda titik dua (:)",
+      "Tanda tanya (?)",
+      "Tanda seru (!)"
+    ],
+    "correctAnswer": "Tanda titik dua (:)",
+    "hintLevel1": "Contohnya pada baris: Sari ... \"Selamat pagi, Lala!\"",
+    "hintLevel2": "Tanda ini terdiri dari dua titik kecil tersusun atas dan bawah.",
+    "explanation": "Tanda titik dua (:) dipakai setelah nama tokoh dalam teks dialog untuk memisahkan nama pembicara dari ucapannya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Teks Percakapan dan Persahabatan",
+    "prompt": "Bacalah dialog ini!\nNadia: \"Aku senang sekali bisa berkirim surat denganmu, Loli.\"\nLoli: \"Aku juga senang, Nadia! Kapan-kapan ceritakan lagi makanan khas kotamu, ya.\"\nApa topik yang dibicarakan Nadia dan Loli?",
+    "options": [
+      "Jadwal ulangan akhir semester",
+      "Rasa senang bersahabat lewat surat",
+      "Aturan bermain sepak bola di lapangan",
+      "Cara memperbaiki sepeda rusak"
+    ],
+    "correctAnswer": "Rasa senang bersahabat lewat surat",
+    "hintLevel1": "Perhatikan ucapan kedua tokoh yang sama-sama mengungkapkan kegembiraan berteman.",
+    "hintLevel2": "Mereka saling bertukar cerita meski tinggal berjauhan.",
+    "explanation": "Dialog tersebut memperlihatkan persahabatan jarak jauh yang menyenangkan melalui berkirim surat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Teks Percakapan dan Persahabatan",
+    "prompt": "Jika memiliki sahabat pena dari pulau lain yang berbeda bahasa daerah dan budaya, sikap kita sebaiknya ...",
+    "options": [
+      "Memintanya meninggalkan budayanya sendiri",
+      "Mengejek bahasa daerahnya yang terdengar lucu",
+      "Berhenti berteman karena rumahnya jauh",
+      "Saling menghormati dan senang mengenal budayanya"
+    ],
+    "correctAnswer": "Saling menghormati dan senang mengenal budayanya",
+    "hintLevel1": "Perbedaan suku dan budaya justru membuat Indonesia kaya dan indah.",
+    "hintLevel2": "Sahabat yang baik selalu menghargai perbedaan satu sama lain.",
+    "explanation": "Menghormati perbedaan budaya dan bahasa mempererat persahabatan dari mana pun asalnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Teks Percakapan dan Persahabatan",
+    "prompt": "Bacalah percakapan ini!\nKiki: \"Mengapa suaramu terdengar serak, Tora?\"\nTora: \"Iya, Ki. Aku sedang batuk karena kemarin minum es terlalu banyak.\"\nMengapa Tora batuk?",
+    "options": [
+      "Karena kurang tidur di malam hari",
+      "Karena minum es terlalu banyak",
+      "Karena terlambat berangkat ke sekolah",
+      "Karena kehujanan di taman bermain"
+    ],
+    "correctAnswer": "Karena minum es terlalu banyak",
+    "hintLevel1": "Periksa jawaban Tora pada baris kedua percakapan.",
+    "hintLevel2": "Cari kata setelah 'karena kemarin'.",
+    "explanation": "Tora menjelaskan bahwa ia batuk karena kemarin terlalu banyak minum es.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Teks Percakapan dan Persahabatan",
+    "prompt": "Bahasa yang sebaiknya digunakan agar teman dari daerah lain mudah memahami isi percakapan kita adalah ...",
+    "options": [
+      "Bahasa gaul yang tidak jelas artinya",
+      "Bahasa isyarat rahasia buatan sendiri",
+      "Bahasa Indonesia yang baik dan sopan",
+      "Campuran huruf acak tanpa spasi"
+    ],
+    "correctAnswer": "Bahasa Indonesia yang baik dan sopan",
+    "hintLevel1": "Bahasa apa yang menjadi bahasa persatuan seluruh rakyat Indonesia?",
+    "hintLevel2": "Semua anak Indonesia dari Sabang sampai Merauke mempelajari bahasa ini di sekolah.",
+    "explanation": "Bahasa Indonesia adalah bahasa persatuan yang memudahkan komunikasi antarwarga dari berbagai daerah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Teks Percakapan dan Persahabatan",
+    "prompt": "Saat temanmu sedang berbicara dalam percakapan telepon atau tatap muka, sikap mendengarkan yang baik adalah ...",
+    "options": [
+      "Mendengarkan sampai selesai lalu menanggapi dengan ramah",
+      "Pergi begitu saja tanpa berpamitan",
+      "Langsung memotong pembicaraannya di tengah kalimat",
+      "Melihat ke tempat lain sambil tertawa sendiri"
+    ],
+    "correctAnswer": "Mendengarkan sampai selesai lalu menanggapi dengan ramah",
+    "hintLevel1": "Bagaimana perasaanmu jika saat kamu bercerita, temanmu malah memotongnya?",
+    "hintLevel2": "Bergantian berbicara adalah tanda sopan santun dalam percakapan.",
+    "explanation": "Menyimak hingga teman selesai berbicara menunjukkan rasa hormat dan membuat percakapan nyaman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Teks Percakapan dan Persahabatan",
+    "prompt": "Bacalah dialog ini!\nMira: \"Besok adalah ulang tahunmu, ya? Selamat ulang tahun, Rere!\"\nRere: \"...\"\nJawaban Rere yang paling santun adalah ...",
+    "options": [
+      "Iya, hadiahku mana?",
+      "Ah, aku tidak peduli.",
+      "Terserah kamu saja.",
+      "Terima kasih banyak, Mira!"
+    ],
+    "correctAnswer": "Terima kasih banyak, Mira!",
+    "hintLevel1": "Apa kata sopan yang selalu diucapkan saat diberi ucapan selamat atau pujian?",
+    "hintLevel2": "Menghargai perhatian teman membuat persahabatan semakin hangat.",
+    "explanation": "Mengucapkan 'Terima kasih banyak' adalah tanggapan santun saat sahabat memberi ucapan selamat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Teks Percakapan dan Persahabatan",
+    "prompt": "Dalam percakapan lewat surat atau pesan, cara mengetahui perasaan teman seperti senang atau sedih adalah dengan memperhatikan ...",
+    "options": [
+      "Pilihan kata dan tanda baca yang digunakannya",
+      "Berat kertas yang dipakai menulis surat",
+      "Nama hari saat surat dikirimkan",
+      "Jumlah perangko di pojok amplop"
+    ],
+    "correctAnswer": "Pilihan kata dan tanda baca yang digunakannya",
+    "hintLevel1": "Misalnya kata 'hore!' atau 'wah, aku sedih' menunjukkan emosi penulis.",
+    "hintLevel2": "Tanda seru juga bisa menunjukkan rasa bersemangat atau gembira.",
+    "explanation": "Kata-kata ungkapan perasaan dan tanda baca membantu pembaca memahami suasana hati penulis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "A. Memahami Teks Percakapan dan Persahabatan",
+    "prompt": "Lani berkata: \"Maaf, aku tidak bisa datang ke rumahmu hari ini karena membantu ibu.\" Sikap Lani dalam persahabatan itu menunjukkan ...",
+    "options": [
+      "Pemalas dan suka berbohong",
+      "Pelupa dan ceroboh",
+      "Jujur dan sopan memberi kabar",
+      "Sombong dan tidak suka berteman"
+    ],
+    "correctAnswer": "Jujur dan sopan memberi kabar",
+    "hintLevel1": "Lihat bagaimana Lani meminta maaf dan menjelaskan alasannya dengan jelas.",
+    "hintLevel2": "Memberi tahu teman jika berhalangan membuat teman tidak menunggu lama.",
+    "explanation": "Lani bersikap jujur, sopan, dan menghargai waktu temannya dengan meminta maaf serta memberi kabar jelas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Pesan dan Etika Berkomunikasi",
+    "prompt": "Bagian pertama yang sebaiknya ditulis saat mengirim pesan singkat kepada guru adalah ...",
+    "options": [
+      "Tanda seru yang sangat banyak",
+      "Cerita lucu yang tidak perlu",
+      "Permintaan langsung tanpa nama",
+      "Salam pembuka yang sopan"
+    ],
+    "correctAnswer": "Salam pembuka yang sopan",
+    "hintLevel1": "Contoh: 'Selamat pagi, Bu Guru' atau 'Assalamualaikum, Pak'.",
+    "hintLevel2": "Memulai pesan dengan salam membuat kita terlihat santun.",
+    "explanation": "Etika mengirim pesan dimulai dengan salam pembuka, lalu memperkenalkan diri sebelum menyampaikan maksud.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Pesan dan Etika Berkomunikasi",
+    "prompt": "Manakah contoh pesan singkat yang sopan saat anak ingin memberi tahu guru bahwa ia izin tidak masuk karena sakit?",
+    "options": [
+      "HEY BU SAYA SAKIT!",
+      "Selamat pagi, Bu Rani. Saya Bagas kelas 3A. Hari ini saya izin tidak masuk sekolah karena demam. Terima kasih, Bu.",
+      "Besok aja masuknya ya Bu, soalnya masih capek.",
+      "Bu, aku gak masuk hari ini."
+    ],
+    "correctAnswer": "Selamat pagi, Bu Rani. Saya Bagas kelas 3A. Hari ini saya izin tidak masuk sekolah karena demam. Terima kasih, Bu.",
+    "hintLevel1": "Pesan lengkap memuat salam, nama dan kelas, isi pesan jelas, dan ucapan terima kasih.",
+    "hintLevel2": "Hindari huruf besar semua atau bahasa yang terlalu singkat dan kurang sopan.",
+    "explanation": "Pesan tersebut memuat salam, identitas diri, alasan izin yang jelas, dan salam penutup 'Terima kasih'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Pesan dan Etika Berkomunikasi",
+    "prompt": "Mengapa menulis pesan dengan huruf kapital semua seperti 'CEPAT BALAS YA!' dianggap kurang sopan?",
+    "options": [
+      "Karena ukuran hurufnya jadi terlalu kecil",
+      "Karena menghabiskan baterai ponsel dengan cepat",
+      "Karena tidak bisa dibaca oleh teman laki-laki",
+      "Karena terlihat seperti sedang berteriak atau marah"
+    ],
+    "correctAnswer": "Karena terlihat seperti sedang berteriak atau marah",
+    "hintLevel1": "Dalam tulisan digital, huruf besar semua terasa memiliki nada suara keras.",
+    "hintLevel2": "Gunakan huruf kapital hanya di awal kalimat dan nama orang atau tempat.",
+    "explanation": "Menulis seluruh kalimat dengan huruf kapital memberi kesan nada tinggi seperti berteriak atau membentak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Pesan dan Etika Berkomunikasi",
+    "prompt": "Saat ingin meminjam atau menggunakan ponsel orang tua untuk mengirim pesan kepada teman, hal pertama yang wajib dilakukan anak adalah ...",
+    "options": [
+      "Menghapus semua pesan lain di dalam ponsel",
+      "Mengambil ponsel diam-diam saat orang tua tidur",
+      "Meminta izin kepada orang tua terlebih dahulu",
+      "Membuka aplikasi permainan sampai baterai habis"
+    ],
+    "correctAnswer": "Meminta izin kepada orang tua terlebih dahulu",
+    "hintLevel1": "Aturan aman dan sopan di internet serta rumah selalu melibatkan izin orang tua.",
+    "hintLevel2": "Anak kelas 3 SD perlu pendampingan orang tua saat berkomunikasi digital.",
+    "explanation": "Meminta izin dan didampingi orang tua menjaga keamanan serta menumbuhkan etika baik dalam berkomunikasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Pesan dan Etika Berkomunikasi",
+    "prompt": "Informasi pribadi yang TIDAK BOLEH sembarangan dibagikan kepada orang yang belum dikenal di pesan atau internet adalah ...",
+    "options": [
+      "Alamat rumah lengkap dan nomor telepon pribadi",
+      "Judul cerita dongeng favorit",
+      "Nama buah kesukaan",
+      "Warna pelangi yang disukai"
+    ],
+    "correctAnswer": "Alamat rumah lengkap dan nomor telepon pribadi",
+    "hintLevel1": "Pikirkan data penting yang bisa membahayakan keselamatan jika diketahui orang asing.",
+    "hintLevel2": "Alamat rumah dan kata sandi adalah rahasia keluarga.",
+    "explanation": "Alamat lengkap, nomor telepon, dan kata sandi adalah data pribadi yang harus dijaga dari orang asing.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Pesan dan Etika Berkomunikasi",
+    "prompt": "Apa yang sebaiknya kamu tulis sebagai penutup pesan setelah selesai meminta bantuan teman?",
+    "options": [
+      "Awas kalau lupa!",
+      "Tidak usah membalas.",
+      "Cepat kerjakan!",
+      "Terima kasih banyak, ya."
+    ],
+    "correctAnswer": "Terima kasih banyak, ya.",
+    "hintLevel1": "Ucapan ramah di akhir pesan membuat teman senang membantu kita.",
+    "hintLevel2": "Ini adalah salah satu dari tiga kata ajaib kesopanan.",
+    "explanation": "Menutup pesan dengan 'Terima kasih' menunjukkan sikap sopan dan menghargai bantuan teman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Pesan dan Etika Berkomunikasi",
+    "prompt": "Kapan waktu yang kurang sopan untuk mengirim pesan atau menelepon guru maupun teman?",
+    "options": [
+      "Siang hari sepulang sekolah",
+      "Pukul empat sore hari libur",
+      "Tengah malam saat orang sedang tidur",
+      "Pagi hari menjelang jam sekolah"
+    ],
+    "correctAnswer": "Tengah malam saat orang sedang tidur",
+    "hintLevel1": "Pilih waktu ketika orang lain sedang beristirahat lelap.",
+    "hintLevel2": "Kita perlu menghormati jam istirahat orang yang kita hubungi.",
+    "explanation": "Menghubungi orang lain di tengah malam dapat mengganggu waktu istirahat mereka.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Pesan dan Etika Berkomunikasi",
+    "prompt": "Pada akhir pesan pendek di kertas catatan untuk ibu sebelum berangkat kerja kelompok, informasi penting yang perlu ditulis adalah ...",
+    "options": [
+      "Nama lima negara di benua Asia",
+      "Ke mana tujuan pergi, bersama siapa, dan jam pulang",
+      "Ukuran sepatu milik semua teman di kelas",
+      "Daftar semua mata pelajaran dari hari Senin sampai Jumat"
+    ],
+    "correctAnswer": "Ke mana tujuan pergi, bersama siapa, dan jam pulang",
+    "hintLevel1": "Pikirkan hal apa yang membuat ibu tenang dan tidak khawatir mencarimu.",
+    "hintLevel2": "Orang tua perlu tahu lokasi dan perkiraan waktu kamu kembali ke rumah.",
+    "explanation": "Mencantumkan tempat tujuan, teman bersama, dan perkiraan jam pulang membuat pesan izin jelas dan menenangkan orang tua.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Pesan dan Etika Berkomunikasi",
+    "prompt": "Jika menerima pesan bernada mengejek atau membuat takut dari nomor tak dikenal, tindakan paling bijak adalah ...",
+    "options": [
+      "Bertemu langsung dengan pengirim pesan itu sendirian",
+      "Menyebarkan pesan itu ke semua teman kelas",
+      "Tidak membalas dan segera melapor kepada orang tua",
+      "Membalasnya dengan kata-kata yang lebih kasar"
+    ],
+    "correctAnswer": "Tidak membalas dan segera melapor kepada orang tua",
+    "hintLevel1": "Orang tua dapat melindungi dan membantu menyelesaikan masalah dengan aman.",
+    "hintLevel2": "Jangan terpancing untuk membalas pesan jahat dari orang asing.",
+    "explanation": "Segera melapor kepada orang tua dan tidak membalas pesan asing adalah langkah paling aman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "bindo",
+    "semester": 2,
+    "chapterTag": "B. Menulis Pesan dan Etika Berkomunikasi",
+    "prompt": "Mengapa kita perlu menuliskan nama pengirim saat mengirim pesan pertama kali ke nomor baru milik guru atau teman?",
+    "options": [
+      "Supaya penerima tahu siapa yang sedang mengirim pesan",
+      "Supaya pesan terkirim ke luar negeri",
+      "Agar kuota internet langsung menjadi gratis",
+      "Agar pesan bisa berubah menjadi gambar kartun"
+    ],
+    "correctAnswer": "Supaya penerima tahu siapa yang sedang mengirim pesan",
+    "hintLevel1": "Nomor baru belum tentu tersimpan di buku kontak penerima.",
+    "hintLevel2": "Contoh: 'Halo, Bu. Ini Farid dari kelas 3B.'",
+    "explanation": "Menyebutkan nama sendiri dan kelas membantu penerima mengenali pengirim pesan dengan mudah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+]

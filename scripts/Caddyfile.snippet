@@ -1,0 +1,6 @@
+# Tambahkan blok ini ke /etc/caddy/Caddyfile di VPS <IP_PUBLIK_VPS>
+# (Caddy sudah berjalan di port 80/443 dan otomatis menerbitkan SSL Let's Encrypt)
+edu.example.com {
+    encode gzip
+    reverse_proxy 127.0.0.1:3140
+}

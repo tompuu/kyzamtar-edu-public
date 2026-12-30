@@ -1,0 +1,2882 @@
+[
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Misteri Tubuhku",
+    "prompt": "Saat Ibu memasak rendang di dapur, aroma harumnya langsung tercium dari ruang tamu. Pancaindra yang menangkap aroma tersebut adalah ....",
+    "options": [
+      "lidah",
+      "hidung",
+      "telinga",
+      "kulit"
+    ],
+    "correctAnswer": "hidung",
+    "hintLevel1": "Pikirkan bagian tubuh yang terletak di tengah wajah dan dipakai bernapas.",
+    "hintLevel2": "Bagian tubuh ini juga bisa mengenali bau harum bunga melati atau bau asap.",
+    "explanation": "Hidung adalah indra pembau atau pencium yang membantu kita mengenali berbagai aroma di sekitar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Misteri Tubuhku",
+    "prompt": "Bima menutup matanya, lalu meraba sebuah batu halus dan sebuah kayu kasar. Indra yang membantu Bima membedakan halus dan kasar adalah ....",
+    "options": [
+      "kulit",
+      "telinga",
+      "hidung",
+      "mata"
+    ],
+    "correctAnswer": "kulit",
+    "hintLevel1": "Bagian tubuh ini membungkus seluruh tubuh kita.",
+    "hintLevel2": "Ketika kamu menyentuh air hangat atau es batu, bagian tubuh inilah yang merasakannya.",
+    "explanation": "Kulit adalah indra peraba yang peka terhadap tekstur halus, kasar, panas, dan dingin.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Misteri Tubuhku",
+    "prompt": "Naya mencicipi potongan jeruk yang baru dikupas dan berkata rasanya manis. Pancaindra yang bekerja untuk mengenali rasa manis adalah ....",
+    "options": [
+      "lidah",
+      "bibir",
+      "gigi",
+      "pipi"
+    ],
+    "correctAnswer": "lidah",
+    "hintLevel1": "Bagian tubuh ini berada di dalam mulut dan sangat lentur.",
+    "hintLevel2": "Selain merasakan manis, bagian tubuh ini bisa merasakan asin, asam, dan pahit.",
+    "explanation": "Lidah adalah indra pengecap yang membantu kita mengenali rasa manis, asin, asam, dan pahit.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Misteri Tubuhku",
+    "prompt": "Di pagi hari, Adi mendengar suara kicau burung dari pohon mangga di halaman. Pancaindra yang digunakan Adi adalah ....",
+    "options": [
+      "mata",
+      "kulit",
+      "telinga",
+      "hidung"
+    ],
+    "correctAnswer": "telinga",
+    "hintLevel1": "Bagian tubuh ini ada dua, di sisi kiri dan kanan kepala.",
+    "hintLevel2": "Saat bel sekolah berbunyi, bagian tubuh inilah yang menangkap suaranya.",
+    "explanation": "Telinga adalah indra pendengar yang menangkap bunyi dan suara di sekitar kita.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Misteri Tubuhku",
+    "prompt": "Dita dapat membaca buku cerita dan membedakan warna merah dengan biru. Organ pancaindra yang berperan dalam kegiatan itu adalah ....",
+    "options": [
+      "lidah",
+      "hidung",
+      "telinga",
+      "mata"
+    ],
+    "correctAnswer": "mata",
+    "hintLevel1": "Saat ruangan gelap gulita, indra ini sulit melihat benda dengan jelas.",
+    "hintLevel2": "Organ ini berjumlah sepasang di wajah dan kita menutupnya saat tidur.",
+    "explanation": "Mata adalah indra penglihatan yang membantu kita melihat bentuk, ukuran, dan warna benda.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Misteri Tubuhku",
+    "prompt": "Raka bermain tebak buah dengan mata tertutup. Ia menyentuh permukaan buah yang berduri tajam. Indra yang langsung bekerja memperingatkan Raka adalah ....",
+    "options": [
+      "telinga",
+      "lidah",
+      "hidung",
+      "kulit"
+    ],
+    "correctAnswer": "kulit",
+    "hintLevel1": "Raka belum memakan atau mencium buah itu, hanya menyentuhnya.",
+    "hintLevel2": "Saat jarimu tersentuh duri atau ujung pensil runcing, bagian tubuh ini langsung terasa.",
+    "explanation": "Kulit sebagai indra peraba merasakan sentuhan tajam, halus, panas, dan dingin dari suatu benda.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Misteri Tubuhku",
+    "prompt": "Manakah pasangan pancaindra dan fungsinya yang paling tepat?",
+    "options": [
+      "Mata untuk melihat warna pelangi",
+      "Hidung untuk merasakan air dingin",
+      "Lidah untuk mendengar suara musik",
+      "Telinga untuk mengecap rasa garam"
+    ],
+    "correctAnswer": "Mata untuk melihat warna pelangi",
+    "hintLevel1": "Cocokkan satu per satu alat indra dengan tugasnya.",
+    "hintLevel2": "Pelangi memiliki warna indah yang hanya bisa dinikmati dengan indra penglihatan.",
+    "explanation": "Mata berfungsi sebagai indra penglihatan sehingga kita dapat melihat warna pelangi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Misteri Tubuhku",
+    "prompt": "Bagian mata yang berfungsi mengatur banyak sedikitnya cahaya yang masuk ke dalam mata adalah ....",
+    "options": [
+      "alis",
+      "pupil",
+      "bulu mata",
+      "kelopak mata"
+    ],
+    "correctAnswer": "pupil",
+    "hintLevel1": "Bagian ini berupa bulatan kecil berwarna hitam di tengah mata.",
+    "hintLevel2": "Di tempat terang bulatan kecil itu mengecil, sedangkan di tempat redup melebar.",
+    "explanation": "Pupil adalah celah kecil di tengah mata yang mengecil saat cahaya terang dan melebar saat redup.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Misteri Tubuhku",
+    "prompt": "Saat bel istirahat berbunyi, Edo segera mendengar suaranya lalu melihat ke arah jam dinding. Dua pancaindra yang bekerja berurutan pada cerita Edo adalah ....",
+    "options": [
+      "mata dan lidah",
+      "kulit dan telinga",
+      "telinga dan mata",
+      "hidung dan kulit"
+    ],
+    "correctAnswer": "telinga dan mata",
+    "hintLevel1": "Pertama Edo mendengar bunyi, lalu ia mengamati jam dinding.",
+    "hintLevel2": "Bunyi ditangkap oleh pendengar, sedangkan angka jam ditangkap oleh penglihat.",
+    "explanation": "Edo menggunakan telinga untuk mendengar bel berbunyi dan mata untuk melihat jam dinding.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Misteri Tubuhku",
+    "prompt": "Bagian telinga luar yang berbentuk melengkung dan berfungsi menangkap gelombang suara dari sekitar adalah ....",
+    "options": [
+      "gendang telinga",
+      "daun telinga",
+      "saluran telinga",
+      "tulang pendengaran"
+    ],
+    "correctAnswer": "daun telinga",
+    "hintLevel1": "Bagian ini bisa kamu lihat langsung saat bercermin.",
+    "hintLevel2": "Bentuknya mirip corong kecil yang mengumpulkan suara dari luar.",
+    "explanation": "Daun telinga terletak di bagian luar dan berfungsi menangkap suara agar masuk ke saluran telinga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Tubuhku Unik, Tubuhku Berharga",
+    "prompt": "Bulu mata yang tumbuh di tepi kelopak mata kita memiliki manfaat utama untuk ....",
+    "options": [
+      "membantu mendengar suara pelan",
+      "membuat mata bisa melihat dalam gelap",
+      "mengecap rasa makanan manis",
+      "melindungi mata dari debu dan kotoran"
+    ],
+    "correctAnswer": "melindungi mata dari debu dan kotoran",
+    "hintLevel1": "Ingat apa yang terjadi saat angin kencang menerbangkan debu ke wajahmu.",
+    "hintLevel2": "Bulu mata bekerja seperti tirai kecil di depan mata.",
+    "explanation": "Bulu mata membantu menghalangi debu, keringat, atau kotoran kecil agar tidak langsung masuk ke mata.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Tubuhku Unik, Tubuhku Berharga",
+    "prompt": "Di dalam lubang hidung terdapat rambut-rambut halus. Fungsi rambut hidung tersebut adalah ....",
+    "options": [
+      "menyaring debu yang ikut terbawa udara",
+      "mencicipi rasa udara yang masuk",
+      "menghasilkan suara saat bernapas",
+      "membuat hidung terasa gatal"
+    ],
+    "correctAnswer": "menyaring debu yang ikut terbawa udara",
+    "hintLevel1": "Udara yang kita hirup tidak selalu bersih dari debu.",
+    "hintLevel2": "Rambut hidung bekerja mirip saringan agar kotoran tertahan di hidung.",
+    "explanation": "Rambut halus di dalam hidung berfungsi menyaring debu dan kotoran dari udara sebelum masuk ke tubuh.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Tubuhku Unik, Tubuhku Berharga",
+    "prompt": "Alis mata tumbuh melengkung di atas mata kita. Manfaat alis mata bagi tubuh adalah ....",
+    "options": [
+      "menghangatkan udara saat kita bernapas",
+      "menahan keringat dari dahi agar tidak masuk ke mata",
+      "mengatur suara yang masuk ke kepala",
+      "membantu mata membedakan warna merah dan hijau"
+    ],
+    "correctAnswer": "menahan keringat dari dahi agar tidak masuk ke mata",
+    "hintLevel1": "Bayangkan saat kamu berlari di siang hari lalu dahimu berkeringat.",
+    "hintLevel2": "Alis menjadi penghalang agar cairan dari atas tidak langsung menetes ke mata.",
+    "explanation": "Alis membantu menahan keringat dan air hujan dari dahi supaya tidak mengalir masuk ke mata.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Tubuhku Unik, Tubuhku Berharga",
+    "prompt": "Sari senang bermain gawai di kamar yang gelap sambil berbaring dekat layar. Kebiasaan baik yang seharusnya dilakukan Sari untuk menjaga kesehatan mata adalah ....",
+    "options": [
+      "mengucek mata dengan tangan kotor saat lelah",
+      "menatap layar terus selama berjam-jam tanpa istirahat",
+      "membaca atau melihat layar di tempat cukup terang dengan jarak aman",
+      "mengurangi cahaya lampu kamar sampai gelap"
+    ],
+    "correctAnswer": "membaca atau melihat layar di tempat cukup terang dengan jarak aman",
+    "hintLevel1": "Mata akan cepat lelah jika bekerja terlalu keras di tempat gelap.",
+    "hintLevel2": "Saat belajar, kita perlu penerangan cukup dan jarak pandang yang nyaman.",
+    "explanation": "Menjaga kesehatan mata dilakukan dengan menggunakan cahaya cukup terang, menjaga jarak pandang, dan mengistirahatkan mata.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Tubuhku Unik, Tubuhku Berharga",
+    "prompt": "Telinga Lani terasa kurang bersih setelah bermain di luar. Cara paling aman untuk merawat telinga adalah ....",
+    "options": [
+      "membersihkan daun telinga bagian luar dengan lembut dan meminta bantuan orang tua atau dokter",
+      "mendengarkan musik dengan suara sangat keras",
+      "memasukkan air kotor ke dalam lubang telinga",
+      "menusuk bagian dalam telinga dengan pensil"
+    ],
+    "correctAnswer": "membersihkan daun telinga bagian luar dengan lembut dan meminta bantuan orang tua atau dokter",
+    "hintLevel1": "Bagian dalam telinga sangat peka dan mudah terluka.",
+    "hintLevel2": "Jangan memasukkan benda tajam atau keras ke lubang telinga.",
+    "explanation": "Merawat telinga yang aman adalah membersihkan bagian luarnya dengan lembut dan memeriksa ke dokter bila ada gangguan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Tubuhku Unik, Tubuhku Berharga",
+    "prompt": "Lani berambut keriting dan berkulit cokelat, sedangkan Dita berambut lurus dan berkulit sawo matang. Sikap yang tepat melihat perbedaan fisik tersebut adalah ....",
+    "options": [
+      "hanya mau bermain dengan teman yang mirip wajahnya",
+      "mengejek teman yang bentuk rambutnya berbeda",
+      "merasa malu karena tubuh tidak sama dengan teman",
+      "mensyukuri keunikan diri dan tetap berteman baik"
+    ],
+    "correctAnswer": "mensyukuri keunikan diri dan tetap berteman baik",
+    "hintLevel1": "Setiap anak diciptakan unik dan istimewa.",
+    "hintLevel2": "Perbedaan fisik tidak menghalangi kita untuk bermain bersama.",
+    "explanation": "Setiap manusia memiliki ciri tubuh unik yang patut disyukuri dan dihargai tanpa saling mengejek.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Tubuhku Unik, Tubuhku Berharga",
+    "prompt": "Kebiasaan makan berikut yang membantu menjaga kesehatan lidah dan indra pengecap adalah ....",
+    "options": [
+      "tidak pernah menggosok gigi dan membersihkan lidah",
+      "langsung meminum air yang baru mendidih",
+      "menunggu makanan atau minuman yang terlalu panas agar hangat dulu sebelum dimakan",
+      "selalu makan permen sangat keras tanpa henti"
+    ],
+    "correctAnswer": "menunggu makanan atau minuman yang terlalu panas agar hangat dulu sebelum dimakan",
+    "hintLevel1": "Lidah mudah terasa perih atau melepuh jika terkena suhu ekstrem.",
+    "hintLevel2": "Makanan hangat yang pas lebih aman untuk lidah kita.",
+    "explanation": "Memakan makanan yang tidak terlalu panas dan rutin menjaga kebersihan mulut membantu menjaga kesehatan lidah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Tubuhku Unik, Tubuhku Berharga",
+    "prompt": "Bima bermain bola di lapangan yang panas hingga tubuhnya berkeringat dan berdebu. Hal yang sebaiknya dilakukan Bima setelah pulang adalah ....",
+    "options": [
+      "menggosok kulit dengan batu tajam",
+      "mandi dengan sabun agar kulit bersih dan sehat",
+      "langsung tidur di kasur dengan pakaian kotor",
+      "membiarkan keringat mengering sampai besok"
+    ],
+    "correctAnswer": "mandi dengan sabun agar kulit bersih dan sehat",
+    "hintLevel1": "Kulit yang kotor dan berkeringat bisa menimbulkan gatal.",
+    "hintLevel2": "Aktivitas membersihkan seluruh tubuh menggunakan air bersih dan sabun.",
+    "explanation": "Mandi secara teratur dengan air bersih dan sabun menjaga kulit tetap bersih, segar, dan bebas kuman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Tubuhku Unik, Tubuhku Berharga",
+    "prompt": "Bagian tubuh seperti kuku dan kulit luar berfungsi melindungi tubuh. Cara merawat kuku jari tangan yang benar adalah ....",
+    "options": [
+      "membersihkan kuku dengan jarum tajam",
+      "membiarkan kuku panjang penuh tanah",
+      "memotong kuku secara teratur dan mencuci tangan dengan sabun",
+      "menggigiti kuku saat sedang bosan"
+    ],
+    "correctAnswer": "memotong kuku secara teratur dan mencuci tangan dengan sabun",
+    "hintLevel1": "Kuku yang panjang mudah menyimpan kotoran dan kuman.",
+    "hintLevel2": "Gunakan pemotong kuku dengan bantuan orang tua bila perlu.",
+    "explanation": "Memotong kuku secara rutin dan mencuci tangan dengan sabun mencegah kuman masuk ke tubuh saat kita makan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Tubuhku Unik, Tubuhku Berharga",
+    "prompt": "Ketika teman di sekolah memakai kacamata agar bisa melihat papan tulis dengan jelas, sikap yang menunjukkan rasa hormat adalah ....",
+    "options": [
+      "menjuluki teman dengan nama yang tidak sopan",
+      "memahami kebutuhannya dan ikut menjaga agar ia nyaman belajar",
+      "menyembunyikan kacamatanya untuk bercanda",
+      "menyuruhnya duduk di bangku paling belakang"
+    ],
+    "correctAnswer": "memahami kebutuhannya dan ikut menjaga agar ia nyaman belajar",
+    "hintLevel1": "Kacamata adalah alat bantu agar temanmu bisa belajar dengan baik.",
+    "hintLevel2": "Perlakukan teman seperti kamu ingin diperlakukan dengan ramah.",
+    "explanation": "Menghargai perbedaan dan alat bantu yang dipakai teman membuat suasana belajar menjadi nyaman dan saling peduli.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Cerita dari Masa Lalu",
+    "prompt": "Adi ingin mengetahui cerita masa kecil Ibunya saat masih bersekolah di SD. Cara paling tepat yang dapat dilakukan Adi adalah ....",
+    "options": [
+      "bertanya langsung kepada Ibu dan melihat album foto lama",
+      "mencari resep kue di buku masak",
+      "menebak-nebak ceritanya tanpa bertanya",
+      "menonton film kartun di televisi"
+    ],
+    "correctAnswer": "bertanya langsung kepada Ibu dan melihat album foto lama",
+    "hintLevel1": "Siapa yang paling tahu pengalaman masa kecil Ibu?",
+    "hintLevel2": "Foto lama juga menyimpan bukti kenangan dari waktu yang sudah lewat.",
+    "explanation": "Bertanya kepada anggota keluarga dan mengamati foto lama membantu kita mengenal cerita sejarah keluarga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Cerita dari Masa Lalu",
+    "prompt": "Raka melihat album foto berwarna hitam putih yang menunjukkan kakeknya sedang berdiri di depan rumah kayu lama. Foto tersebut termasuk contoh ....",
+    "options": [
+      "berita cuaca hari ini",
+      "rencana masa depan",
+      "sumber cerita dari masa lalu",
+      "jadwal pelajaran sekolah"
+    ],
+    "correctAnswer": "sumber cerita dari masa lalu",
+    "hintLevel1": "Foto itu diambil jauh sebelum Raka lahir.",
+    "hintLevel2": "Benda yang menceritakan kejadian yang sudah lewat disebut sumber sejarah.",
+    "explanation": "Foto lama merupakan bukti dan sumber informasi untuk mengetahui peristiwa atau suasana pada masa lalu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Cerita dari Masa Lalu",
+    "prompt": "Kegiatan tanya jawab secara sopan kepada kakek atau nenek untuk mengetahui kisah keluarga di masa lalu disebut ....",
+    "options": [
+      "berolahraga",
+      "bernyanyi",
+      "menggambar",
+      "wawancara"
+    ],
+    "correctAnswer": "wawancara",
+    "hintLevel1": "Kegiatan ini dilakukan oleh seorang penanya dan orang yang menjawab.",
+    "hintLevel2": "Reporter juga melakukan kegiatan ini saat mengumpulkan cerita dari narasumber.",
+    "explanation": "Wawancara adalah kegiatan bertanya langsung kepada orang yang mengalami atau mengetahui suatu kisah di masa lalu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Cerita dari Masa Lalu",
+    "prompt": "Di sebuah daerah di Jakarta terdapat wilayah bernama Gandaria karena dahulu di sana banyak tumbuh pohon buah gandaria. Hal ini menunjukkan bahwa nama suatu tempat dapat berasal dari ....",
+    "options": [
+      "nama makanan modern dari luar negeri",
+      "nama permainan di ponsel",
+      "warna atap rumah penduduknya",
+      "keadaan alam atau tumbuhan di masa lalu"
+    ],
+    "correctAnswer": "keadaan alam atau tumbuhan di masa lalu",
+    "hintLevel1": "Pohon gandaria adalah bagian dari alam yang pernah banyak tumbuh di tempat itu.",
+    "hintLevel2": "Banyak daerah dinamai sesuai tumbuhan, hewan, atau sungai yang dulu ada di sana.",
+    "explanation": "Asal mula nama tempat sering kali berasal dari sejarah alam, tumbuhan, atau peristiwa penting yang pernah ada di masa lalu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Cerita dari Masa Lalu",
+    "prompt": "Bagan yang menunjukkan hubungan antara kakek, nenek, ayah, ibu, anak, dan cucu dalam satu keluarga disebut ....",
+    "options": [
+      "jadwal piket",
+      "silsilah keluarga",
+      "denah kelas",
+      "daftar belanja"
+    ],
+    "correctAnswer": "silsilah keluarga",
+    "hintLevel1": "Bentuknya sering digambarkan seperti pohon bercabang.",
+    "hintLevel2": "Dari bagan ini kita bisa tahu asal-usul dan urutan anggota keluarga.",
+    "explanation": "Silsilah keluarga adalah bagan atau catatan yang menggambarkan hubungan keturunan antaranggota keluarga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Cerita dari Masa Lalu",
+    "prompt": "Keluarga Naya selalu membuat tumpeng bersama setiap memperingati hari besar di rumah karena kebiasaan itu diajarkan oleh kakek buyutnya. Kebiasaan turun-temurun tersebut disebut ....",
+    "options": [
+      "iklan",
+      "jadwal",
+      "kompas",
+      "tradisi"
+    ],
+    "correctAnswer": "tradisi",
+    "hintLevel1": "Kebiasaan ini diwariskan dari orang tua zaman dahulu hingga sekarang.",
+    "hintLevel2": "Contoh lainnya adalah berkumpul bersama keluarga besar saat hari raya.",
+    "explanation": "Tradisi adalah kebiasaan atau adat yang diwariskan dari masa lalu dan tetap dilestarikan dalam keluarga atau masyarakat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Cerita dari Masa Lalu",
+    "prompt": "Saat mewawancarai nenek tentang permainan masa kecilnya, sikap yang harus ditunjukkan agar nenek senang bercerita adalah ....",
+    "options": [
+      "berbicara sambil bermain mainan dengan berisik",
+      "pergi meninggalkan nenek saat belum selesai bercerita",
+      "mendengarkan dengan sopan dan mencatat poin pentingnya",
+      "memotong pembicaraan nenek terus-menerus"
+    ],
+    "correctAnswer": "mendengarkan dengan sopan dan mencatat poin pentingnya",
+    "hintLevel1": "Hormatilah orang yang lebih tua saat mereka berbagi kisah.",
+    "hintLevel2": "Mencatat membantu kita mengingat cerita nenek dengan baik.",
+    "explanation": "Dalam wawancara, kita perlu bersikap sopan, mendengarkan dengan saksama, dan mencatat informasi penting.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Cerita dari Masa Lalu",
+    "prompt": "Benda peninggalan masa lalu berikut yang dapat kita temukan di lingkungan sekitar sebagai tanda sejarah adalah ....",
+    "options": [
+      "botol plastik sekali pakai",
+      "struk belanja kemarin",
+      "bangunan tua bersejarah dan museum",
+      "bungkus permen baru"
+    ],
+    "correctAnswer": "bangunan tua bersejarah dan museum",
+    "hintLevel1": "Pilih tempat atau benda yang berusia sangat tua dan dijaga kelestariannya.",
+    "hintLevel2": "Tempat ini biasanya menyimpan benda-benda penting dari zaman dahulu.",
+    "explanation": "Bangunan tua bersejarah dan museum menyimpan jejak sejarah agar generasi sekarang dapat belajar dari masa lalu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Cerita dari Masa Lalu",
+    "prompt": "Manfaat mempelajari cerita asal-usul keluarga sendiri adalah ....",
+    "options": [
+      "lebih mengenal identitas diri dan menghargai perjuangan orang tua serta leluhur",
+      "membuat kita lupa dengan teman-teman di sekolah",
+      "supaya tidak perlu belajar pelajaran lain di sekolah",
+      "agar bisa membanggakan diri dan merendahkan keluarga lain"
+    ],
+    "correctAnswer": "lebih mengenal identitas diri dan menghargai perjuangan orang tua serta leluhur",
+    "hintLevel1": "Dengan mengenal masa lalu keluarga, rasa sayang kita bisa bertambah.",
+    "hintLevel2": "Kita jadi tahu dari mana keluarga kita berasal dan nilai baik apa yang dijaga.",
+    "explanation": "Mempelajari cerita keluarga membantu kita mengenal identitas diri, menghargai leluhur, dan meneladani nilai baik keluarga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Cerita dari Masa Lalu",
+    "prompt": "Dalam silsilah keluarga, Ibu dan Ayah dari Ibu kita disebut ....",
+    "options": [
+      "adik dan kakak",
+      "kakek dan nenek",
+      "sepupu",
+      "teman sekelas"
+    ],
+    "correctAnswer": "kakek dan nenek",
+    "hintLevel1": "Mereka adalah orang tua yang merawat Ibu sejak masih kecil.",
+    "hintLevel2": "Panggilan ini biasa digunakan untuk generasi di atas orang tua kita.",
+    "explanation": "Orang tua dari Ibu maupun Ayah disebut kakek dan nenek.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Cerita dari Masa ke Masa",
+    "prompt": "Dahulu orang mengirim kabar ke kerabat jauh menggunakan surat yang dikirim lewat pos selama berhari-hari. Kini pesan dapat sampai dalam hitungan detik melalui ponsel. Peristiwa ini merupakan contoh ....",
+    "options": [
+      "perubahan cara berkomunikasi dari masa ke masa",
+      "pertumbuhan tanaman padi",
+      "siklus hidup hewan",
+      "perubahan wujud benda"
+    ],
+    "correctAnswer": "perubahan cara berkomunikasi dari masa ke masa",
+    "hintLevel1": "Bandingkan alat yang dipakai zaman dulu dan zaman sekarang untuk berkirim pesan.",
+    "hintLevel2": "Teknologi membuat cara manusia berhubungan menjadi lebih cepat.",
+    "explanation": "Perubahan dari surat pos ke pesan ponsel menunjukkan perubahan sosial dan teknologi dalam komunikasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Cerita dari Masa ke Masa",
+    "prompt": "Dahulu banyak petani membajak sawah menggunakan kerbau, sedangkan sekarang sebagian petani menggunakan traktor. Alasan utama terjadinya perubahan tersebut adalah ....",
+    "options": [
+      "alat modern membantu pekerjaan menjadi lebih cepat dan ringan",
+      "padi tidak bisa tumbuh bila dibajak kerbau",
+      "sawah zaman sekarang tidak butuh air",
+      "petani tidak suka melihat tanaman hijau"
+    ],
+    "correctAnswer": "alat modern membantu pekerjaan menjadi lebih cepat dan ringan",
+    "hintLevel1": "Bandingkan waktu dan tenaga yang dibutuhkan antara kerbau dan mesin traktor.",
+    "hintLevel2": "Manusia menciptakan teknologi baru untuk mempermudah pekerjaannya.",
+    "explanation": "Perkembangan teknologi membuat petani dapat membajak sawah lebih cepat dengan tenaga yang lebih ringan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Cerita dari Masa ke Masa",
+    "prompt": "Dahulu kakek Dita berjalan kaki atau naik sepeda ke sekolah, sedangkan sekarang banyak siswa diantar menggunakan sepeda motor atau bus. Perubahan tersebut terjadi pada bidang ....",
+    "options": [
+      "permainan",
+      "pakaian",
+      "masakan",
+      "transportasi"
+    ],
+    "correctAnswer": "transportasi",
+    "hintLevel1": "Sepeda, motor, dan bus adalah alat untuk berpindah tempat.",
+    "hintLevel2": "Bidang ini berhubungan dengan perjalanan dari rumah ke sekolah.",
+    "explanation": "Alat berpindah dari satu tempat ke tempat lain disebut alat transportasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Cerita dari Masa ke Masa",
+    "prompt": "Manakah contoh perubahan penerangan rumah dari masa lalu ke masa kini yang tepat?",
+    "options": [
+      "Senter baterai diganti api unggun di dalam kamar",
+      "Matahari diganti dengan lampu meja",
+      "Lampu minyak atau lilin banyak digantikan lampu listrik",
+      "Lampu listrik diganti obor bambu"
+    ],
+    "correctAnswer": "Lampu minyak atau lilin banyak digantikan lampu listrik",
+    "hintLevel1": "Ingat benda apa yang dipakai menerangi rumah sebelum ada listrik.",
+    "hintLevel2": "Sekarang hampir semua rumah menggunakan penerangan yang menyala dengan menekan sakelar.",
+    "explanation": "Dahulu rumah diterangi lampu minyak atau lilin, sedangkan kini masyarakat luas memakai lampu listrik yang lebih terang dan praktis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Cerita dari Masa ke Masa",
+    "prompt": "Meskipun banyak permainan di ponsel, anak-anak di kampung Sari tetap bermain engklek dan petak umpet bersama di lapangan. Hal ini menunjukkan bahwa ....",
+    "options": [
+      "tradisi baik dari masa lalu tetap dapat dipertahankan di masa kini",
+      "anak-anak tidak boleh belajar teknologi",
+      "permainan tradisional hanya boleh dimainkan orang dewasa",
+      "permainan modern tidak boleh dimainkan siapa pun"
+    ],
+    "correctAnswer": "tradisi baik dari masa lalu tetap dapat dipertahankan di masa kini",
+    "hintLevel1": "Permainan tradisional membuat anak bergerak aktif dan akrab dengan teman.",
+    "hintLevel2": "Kita bisa memakai alat modern tanpa melupakan kebiasaan baik zaman dahulu.",
+    "explanation": "Perubahan zaman tidak menghalangi kita untuk mempertahankan tradisi baik seperti bermain permainan tradisional bersama teman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Cerita dari Masa ke Masa",
+    "prompt": "Nelayan di sebuah desa tetap memilih menggunakan jaring ramah lingkungan daripada bahan peledak saat menangkap ikan. Sikap nelayan tersebut patut ditiru karena ....",
+    "options": [
+      "menghancurkan terumbu karang dengan cepat",
+      "membuat ikan di laut langsung habis",
+      "membuat air laut menjadi keruh dan kotor",
+      "menjaga tradisi baik agar laut dan ikan tetap lestari"
+    ],
+    "correctAnswer": "menjaga tradisi baik agar laut dan ikan tetap lestari",
+    "hintLevel1": "Bahan peledak berbahaya bagi hewan kecil dan terumbu karang.",
+    "hintLevel2": "Jaring ramah lingkungan menjaga hasil laut tetap ada hingga masa depan.",
+    "explanation": "Mempertahankan cara tradisional yang ramah lingkungan membantu menjaga kelestarian laut untuk masa kini dan masa depan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Cerita dari Masa ke Masa",
+    "prompt": "Salah satu dampak positif dari perkembangan alat komunikasi modern seperti panggilan video adalah ....",
+    "options": [
+      "kita jadi lupa menyapa anggota keluarga di rumah",
+      "waktu belajar di rumah menjadi berkurang",
+      "kita dapat melihat wajah dan mendengar kabar kerabat yang tinggal jauh",
+      "mata menjadi lelah karena menatap layar sepanjang hari"
+    ],
+    "correctAnswer": "kita dapat melihat wajah dan mendengar kabar kerabat yang tinggal jauh",
+    "hintLevel1": "Pilih manfaat baik dari teknologi komunikasi.",
+    "hintLevel2": "Panggilan video membuat jarak jauh terasa dekat.",
+    "explanation": "Panggilan video memudahkan kita saling bersapa dan bertukar kabar dengan keluarga yang tinggal di kota atau pulau lain.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Cerita dari Masa ke Masa",
+    "prompt": "Untuk mengurangi dampak negatif penggunaan gawai di masa kini, hal yang sebaiknya dilakukan anak-anak adalah ....",
+    "options": [
+      "tidak pernah berbicara dengan teman saat bertemu langsung",
+      "membawa gawai ke kamar mandi dan meja makan",
+      "bermain gawai sampai larut malam setiap hari",
+      "membatasi waktu bermain gawai dan tetap aktif bermain atau membaca buku"
+    ],
+    "correctAnswer": "membatasi waktu bermain gawai dan tetap aktif bermain atau membaca buku",
+    "hintLevel1": "Gunakan teknologi secukupnya agar tubuh dan pikiran tetap sehat.",
+    "hintLevel2": "Seimbangkan waktu layar dengan belajar, istirahat, dan bergerak.",
+    "explanation": "Mengatur waktu penggunaan gawai membantu kita mendapatkan manfaat teknologi tanpa mengganggu kesehatan dan belajar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Cerita dari Masa ke Masa",
+    "prompt": "Jika kita ingin membuat surat prediksi tentang lingkungan tempat tinggal kita 10 tahun lagi, hal baik yang layak kita harapkan adalah ....",
+    "options": [
+      "tidak ada lagi pohon yang tumbuh di halaman rumah",
+      "taman kota semakin hijau, udara bersih, dan warga rajin menjaga lingkungan",
+      "sungai dipenuhi sampah plastik dan hutan gundul",
+      "udara kota menjadi sangat pekat oleh asap kendaraan"
+    ],
+    "correctAnswer": "taman kota semakin hijau, udara bersih, dan warga rajin menjaga lingkungan",
+    "hintLevel1": "Masa depan yang baik dibangun dari kebiasaan peduli lingkungan hari ini.",
+    "hintLevel2": "Pilih keadaan yang membuat manusia, hewan, dan tumbuhan hidup sehat.",
+    "explanation": "Kita berharap di masa depan lingkungan menjadi lebih hijau, bersih, dan nyaman berkat kepedulian semua warga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Cerita dari Masa ke Masa",
+    "prompt": "Dahulu ibu-ibu menanak nasi menggunakan dandang di atas tungku kayu bakar. Kini banyak keluarga memakai penanak nasi listrik (rice cooker). Hal itu terjadi karena masyarakat menginginkan cara memasak yang ....",
+    "options": [
+      "lebih lama dan banyak asap",
+      "lebih praktis, cepat, dan bersih",
+      "membuat nasi sulit matang",
+      "lebih merepotkan setiap pagi"
+    ],
+    "correctAnswer": "lebih praktis, cepat, dan bersih",
+    "hintLevel1": "Penanak nasi listrik cukup diisi beras dan air lalu ditekan tombolnya.",
+    "hintLevel2": "Tidak perlu lagi mencari kayu bakar dan meniup api setiap hari.",
+    "explanation": "Perubahan alat memasak dipengaruhi oleh kebutuhan manusia akan cara kerja yang lebih praktis, cepat, dan nyaman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Perjalananku",
+    "prompt": "Urutan tahapan siklus hidup manusia yang benar dari paling awal sampai paling akhir adalah ....",
+    "options": [
+      "bayi, remaja, anak-anak, dewasa, lansia",
+      "anak-anak, bayi, remaja, lansia, dewasa",
+      "dewasa, bayi, anak-anak, remaja, lansia",
+      "bayi, anak-anak, remaja, dewasa, lansia"
+    ],
+    "correctAnswer": "bayi, anak-anak, remaja, dewasa, lansia",
+    "hintLevel1": "Mulailah dari saat manusia baru saja lahir.",
+    "hintLevel2": "Setelah masa sekolah dasar dan SMP, barulah seseorang menjadi dewasa dan akhirnya lanjut usia.",
+    "explanation": "Siklus hidup manusia berlangsung berurutan dari bayi, anak-anak, remaja, dewasa, hingga lansia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Perjalananku",
+    "prompt": "Adik Dita berusia 6 bulan. Ia belum bisa berjalan dan biasanya menyampaikan keinginan seperti lapar dengan menangis. Adik Dita berada pada tahap ....",
+    "options": [
+      "lansia",
+      "remaja",
+      "bayi",
+      "dewasa"
+    ],
+    "correctAnswer": "bayi",
+    "hintLevel1": "Ini adalah tahap paling pertama dalam kehidupan manusia.",
+    "hintLevel2": "Tubuhnya masih mungil dan membutuhkan perawatan penuh dari orang tua.",
+    "explanation": "Pada tahap bayi (0-2 tahun), manusia belum bisa berjalan atau berbicara lancar sehingga berkomunikasi lewat tangisan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Perjalananku",
+    "prompt": "Anak kelas 3 SD seperti Farid sedang belajar membaca, berhitung, bermain bola, dan mulai mandiri merapikan tas sekolahnya. Tahap perkembangan ini disebut masa ....",
+    "options": [
+      "dewasa",
+      "anak-anak",
+      "lansia",
+      "bayi"
+    ],
+    "correctAnswer": "anak-anak",
+    "hintLevel1": "Tahap ini datang tepat setelah masa bayi dan sebelum remaja.",
+    "hintLevel2": "Siswa SD umumnya berada pada tahap ini.",
+    "explanation": "Siswa SD berada pada tahap anak-anak, saat kemampuan berbicara, berjalan, belajar, dan mandiri berkembang pesat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Perjalananku",
+    "prompt": "Ayah dan Ibu sudah bekerja, mengurus rumah tangga, serta bertanggung jawab menjaga anak-anaknya. Ayah dan Ibu berada pada tahap ....",
+    "options": [
+      "anak-anak",
+      "remaja",
+      "bayi",
+      "dewasa"
+    ],
+    "correctAnswer": "dewasa",
+    "hintLevel1": "Tahap ini datang setelah masa remaja.",
+    "hintLevel2": "Secara fisik dan pikiran sudah matang untuk mengambil tanggung jawab keluarga.",
+    "explanation": "Orang dewasa sudah matang secara fisik dan mental, mandiri, bekerja, serta memiliki tanggung jawab besar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Perjalananku",
+    "prompt": "Rambut kakek mulai memutih dan langkah kakinya menjadi lebih pelan dibanding saat muda. Tahap kehidupan yang sedang dialami kakek disebut ....",
+    "options": [
+      "lansia",
+      "remaja",
+      "bayi",
+      "anak-anak"
+    ],
+    "correctAnswer": "lansia",
+    "hintLevel1": "Singkatan ini berarti lanjut usia.",
+    "hintLevel2": "Pada tahap ini tenaga fisik mulai berkurang secara alami.",
+    "explanation": "Lansia (lanjut usia) adalah tahap akhir siklus hidup manusia ketika tanda penuaan seperti rambut memutih mulai tampak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Perjalananku",
+    "prompt": "Kakak Raka berusia 14 tahun. Tubuhnya bertambah tinggi dengan cepat, suaranya mulai berubah, dan pikirannya makin kritis. Kakak Raka berada pada tahap ....",
+    "options": [
+      "lansia",
+      "remaja",
+      "anak-anak",
+      "bayi"
+    ],
+    "correctAnswer": "remaja",
+    "hintLevel1": "Tahap ini menjadi jembatan antara masa anak-anak dan masa dewasa.",
+    "hintLevel2": "Biasanya dialami siswa SMP dan SMA.",
+    "explanation": "Tahap remaja ditandai oleh pertumbuhan fisik yang cepat serta perubahan suara dan emosi menuju kedewasaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Perjalananku",
+    "prompt": "Perubahan yang terjadi dari masa bayi ke masa anak-anak adalah ....",
+    "options": [
+      "dari belum bisa berjalan menjadi sudah bisa berlari dan bersekolah",
+      "dari sudah tua menjadi semakin kecil",
+      "dari berambut putih menjadi belum punya gigi",
+      "dari sudah bisa bekerja menjadi belum bisa merangkak"
+    ],
+    "correctAnswer": "dari belum bisa berjalan menjadi sudah bisa berlari dan bersekolah",
+    "hintLevel1": "Bandingkan kemampuan adik bayi dengan kemampuanmu sekarang.",
+    "hintLevel2": "Seiring bertambah usia, tubuh tumbuh lebih tinggi dan semakin terampil.",
+    "explanation": "Saat tumbuh dari bayi ke anak-anak, tubuh bertambah besar dan kemampuan berjalan, berlari, serta belajar berkembang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Perjalananku",
+    "prompt": "Tahap bayi berlangsung kurang lebih pada usia ....",
+    "options": [
+      "25-40 tahun",
+      "0-2 tahun",
+      "60 tahun ke atas",
+      "10-15 tahun"
+    ],
+    "correctAnswer": "0-2 tahun",
+    "hintLevel1": "Tahap ini dimulai tepat ketika seseorang baru lahir.",
+    "hintLevel2": "Rentang usianya paling awal sebelum menjadi anak kecil.",
+    "explanation": "Masa bayi berlangsung sejak lahir hingga sekitar usia 2 tahun.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Perjalananku",
+    "prompt": "Agar tubuh kita tumbuh sehat dari masa anak-anak menuju remaja dan dewasa, kebiasaan yang tepat adalah ....",
+    "options": [
+      "tidak pernah bergerak atau bermain di luar",
+      "selalu tidur larut malam dan melewatkan sarapan",
+      "makan makanan bergizi, cukup tidur, dan rutin berolahraga",
+      "hanya makan keripik manis setiap hari tanpa sayuran"
+    ],
+    "correctAnswer": "makan makanan bergizi, cukup tidur, dan rutin berolahraga",
+    "hintLevel1": "Tubuh butuh tenaga, istirahat, dan gerak untuk bertumbuh.",
+    "hintLevel2": "Sayur, buah, air putih, dan tidur cukup sangat membantu pertumbuhan.",
+    "explanation": "Makanan bergizi, istirahat cukup, dan olahraga membantu tubuh berkembang sehat di setiap tahap kehidupan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Perjalananku",
+    "prompt": "Bima sedang menulis 'Surat untuk Aku di Masa Depan'. Tujuan baik menulis surat tersebut adalah ....",
+    "options": [
+      "menyimpan cita-cita dan harapan baik untuk diraih saat dewasa nanti",
+      "melupakan semua nasihat orang tua",
+      "berjanji tidak mau membantu siapa pun di rumah",
+      "berharap tidak pernah bertambah besar"
+    ],
+    "correctAnswer": "menyimpan cita-cita dan harapan baik untuk diraih saat dewasa nanti",
+    "hintLevel1": "Setiap anak pasti punya impian saat nanti sudah besar.",
+    "hintLevel2": "Menulis harapan membuat kita lebih semangat belajar hari ini.",
+    "explanation": "Surat untuk masa depan membantu anak mengenali cita-cita dan kebiasaan baik yang ingin terus dijaga hingga dewasa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Aku Peduli, Aku Pahlawan",
+    "prompt": "Arti sikap peduli kepada orang lain di sekitar kita adalah ....",
+    "options": [
+      "hanya memikirkan kesenangan diri sendiri",
+      "membiarkan teman yang kesulitan sendirian",
+      "memperhatikan keadaan orang lain dan mau membantu dengan tulus",
+      "menertawakan teman yang sedang terjatuh"
+    ],
+    "correctAnswer": "memperhatikan keadaan orang lain dan mau membantu dengan tulus",
+    "hintLevel1": "Bagaimana perasaanmu jika ada teman yang menolong saat kamu susah?",
+    "hintLevel2": "Sikap ini lahir dari rasa empati dan kasih sayang.",
+    "explanation": "Peduli berarti memperhatikan kesulitan orang lain dan tergerak menolong mereka dengan tulus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Aku Peduli, Aku Pahlawan",
+    "prompt": "Walau masih duduk di kelas 3 SD, seorang anak tetap bisa menjadi 'pahlawan' di rumah dengan cara ....",
+    "options": [
+      "berteriak saat diminta membantu menyapu",
+      "menyalahkan adik setiap kali rumah berantakan",
+      "merapikan kamar sendiri dan membantu Ibu menyiapkan meja makan",
+      "menunggu semua mainan dirapikan oleh Ibu"
+    ],
+    "correctAnswer": "merapikan kamar sendiri dan membantu Ibu menyiapkan meja makan",
+    "hintLevel1": "Pahlawan sehari-hari tidak harus memakai jubah atau berperang.",
+    "hintLevel2": "Bantuan kecil yang dilakukan dengan ikhlas sangat berarti bagi keluarga.",
+    "explanation": "Anak-anak dapat menjadi pahlawan di rumah dengan rajin membantu orang tua dan bertanggung jawab atas tugas kecilnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Aku Peduli, Aku Pahlawan",
+    "prompt": "Berikut ini yang merupakan contoh berbagi selain berbagi uang atau barang adalah ....",
+    "options": [
+      "menyembunyikan buku pelajaran dari teman sebangku",
+      "berbagi waktu dan tenaga untuk membantu teman yang sedang kesusahan",
+      "mengambil kue milik adik tanpa izin",
+      "meminjam pensil lalu tidak pernah mengembalikannya"
+    ],
+    "correctAnswer": "berbagi waktu dan tenaga untuk membantu teman yang sedang kesusahan",
+    "hintLevel1": "Berbagi tidak selalu harus menggunakan uang.",
+    "hintLevel2": "Menemani teman yang sedih atau membantu mengangkat buku juga termasuk berbagi.",
+    "explanation": "Kita dapat berbagi waktu, tenaga, perhatian, ilmu, dan senyuman kepada orang di sekitar kita.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Aku Peduli, Aku Pahlawan",
+    "prompt": "Aturan yang berlaku di rumah atau sekolah, seperti mengetuk pintu sebelum masuk dan mengantre dengan tertib, disebut ....",
+    "options": [
+      "hadiah",
+      "cuaca",
+      "warna",
+      "norma"
+    ],
+    "correctAnswer": "norma",
+    "hintLevel1": "Kata ini berarti aturan atau tata tertib yang mengatur perilaku bersama.",
+    "hintLevel2": "Jika kita mengikuti aturan ini, kehidupan bersama menjadi rukun dan teratur.",
+    "explanation": "Norma adalah aturan yang berlaku di lingkungan rumah, sekolah, atau masyarakat agar semua orang hidup tertib.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Aku Peduli, Aku Pahlawan",
+    "prompt": "Sifat baik yang tumbuh dari dalam hati kita sendiri, seperti kejujuran, rasa sayang, dan suka menolong, disebut ....",
+    "options": [
+      "denah",
+      "cuaca",
+      "benda",
+      "nilai"
+    ],
+    "correctAnswer": "nilai",
+    "hintLevel1": "Ini berbeda dari aturan tertulis karena berasal dari keyakinan baik dalam diri.",
+    "hintLevel2": "Contohnya adalah jujur saat tidak ada orang yang melihat.",
+    "explanation": "Nilai adalah kebaikan yang tumbuh dari dalam diri dan membimbing kita untuk selalu berbuat baik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Aku Peduli, Aku Pahlawan",
+    "prompt": "Kakek Lani sedang kesulitan membawa tas belanja dari warung. Tindakan yang menunjukkan Lani sebagai anak yang peduli adalah ....",
+    "options": [
+      "segera menawarkan diri membantu membawakan tas belanja yang lebih ringan",
+      "berpura-pura tidak melihat kakek membawa tas berat",
+      "berlari melewatinya supaya cepat sampai rumah",
+      "menertawakan langkah kakek yang pelan"
+    ],
+    "correctAnswer": "segera menawarkan diri membantu membawakan tas belanja yang lebih ringan",
+    "hintLevel1": "Bayangkan jika kamu membawa barang berat seorang diri.",
+    "hintLevel2": "Pilih bantuan yang aman sesuai kekuatan anak kelas 3 SD.",
+    "explanation": "Membantu membawakan barang ringan untuk kakek merupakan wujud kepedulian dan penghormatan kepada lansia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Aku Peduli, Aku Pahlawan",
+    "prompt": "Ketika teman sekelas lupa membawa pensil saat ulangan, sikap yang mencerminkan rasa peduli dan berbagi adalah ....",
+    "options": [
+      "menutup tempat pensil rapat-rapat agar tidak terlihat",
+      "meminjamkan pensil cadangan dengan ramah",
+      "menertawakan teman karena pelupa",
+      "melaporkannya dengan marah-marah"
+    ],
+    "correctAnswer": "meminjamkan pensil cadangan dengan ramah",
+    "hintLevel1": "Bantuan kecil bisa membuat temanmu tenang saat belajar.",
+    "hintLevel2": "Jika punya lebih dari satu pensil, meminjamkan adalah tindakan terpuji.",
+    "explanation": "Meminjamkan pensil cadangan menunjukkan sikap saling membantu antar teman di sekolah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Aku Peduli, Aku Pahlawan",
+    "prompt": "Seiring bertambahnya usia dari kelas 1 menjadi kelas 3 SD, peran dan tanggung jawab kita di dalam keluarga akan ....",
+    "options": [
+      "hilang sama sekali",
+      "selalu sama seperti saat masih bayi",
+      "bertambah sesuai kemampuan kita",
+      "dikerjakan seluruhnya oleh tetangga"
+    ],
+    "correctAnswer": "bertambah sesuai kemampuan kita",
+    "hintLevel1": "Sekarang kamu lebih kuat dan lebih mandiri dibanding saat masih bayi.",
+    "hintLevel2": "Contohnya sekarang kamu sudah bisa mencuci piring sendiri atau menyapu.",
+    "explanation": "Semakin besar usia seseorang, semakin bertambah pula peran dan tanggung jawabnya dalam keluarga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Aku Peduli, Aku Pahlawan",
+    "prompt": "Dita menemukan uang Rp5.000 tergeletak di lantai kelas saat jam istirahat. Perbuatan yang menunjukkan nilai kejujuran adalah ....",
+    "options": [
+      "memberikannya kepada teman yang paling dekat saja",
+      "menyerahkan uang itu kepada guru agar dikembalikan kepada pemiliknya",
+      "membuangnya ke luar jendela",
+      "menyimpan uang itu diam-diam untuk jajan"
+    ],
+    "correctAnswer": "menyerahkan uang itu kepada guru agar dikembalikan kepada pemiliknya",
+    "hintLevel1": "Uang yang bukan milik kita tidak boleh dipakai sendiri.",
+    "hintLevel2": "Guru dapat membantu mengumumkan barang atau uang yang ditemukan.",
+    "explanation": "Menyerahkan uang temuan kepada guru adalah tindakan jujur dan peduli terhadap hak orang lain.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Aku Peduli, Aku Pahlawan",
+    "prompt": "Manfaat utama jika setiap anggota keluarga saling peduli dan mau berbagi tugas rumah adalah ....",
+    "options": [
+      "suasana rumah menjadi rukun, nyaman, dan pekerjaan lebih ringan",
+      "anggota keluarga sering bertengkar",
+      "pekerjaan rumah terasa lebih berat dan lama",
+      "rumah menjadi semakin berantakan setiap hari"
+    ],
+    "correctAnswer": "suasana rumah menjadi rukun, nyaman, dan pekerjaan lebih ringan",
+    "hintLevel1": "Ingat peribahasa ringan sama dijinjing, berat sama dipikul.",
+    "hintLevel2": "Saat semua ikut membantu, tidak ada yang kelelahan sendirian.",
+    "explanation": "Kerja sama, kepedulian, dan saling berbagi tugas membuat rumah terasa harmonis serta pekerjaan cepat selesai.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Rahasia Kehidupan Hewan",
+    "prompt": "Urutan siklus hidup kupu-kupu yang benar adalah ....",
+    "options": [
+      "telur, ulat (larva), kepompong (pupa), kupu-kupu dewasa",
+      "telur, berudu, ulat (larva), kupu-kupu dewasa",
+      "ulat (larva), telur, kupu-kupu dewasa, kepompong (pupa)",
+      "telur, kepompong (pupa), ulat (larva), kupu-kupu dewasa"
+    ],
+    "correctAnswer": "telur, ulat (larva), kepompong (pupa), kupu-kupu dewasa",
+    "hintLevel1": "Setelah telur menetas, hewan ini suka memakan daun sebelum tidur di dalam selimut.",
+    "hintLevel2": "Tahap kepompong terjadi tepat sebelum kupu-kupu bersayap keluar.",
+    "explanation": "Kupu-kupu mengalami metamorfosis sempurna dengan urutan telur, ulat (larva), kepompong (pupa), lalu kupu-kupu dewasa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Rahasia Kehidupan Hewan",
+    "prompt": "Hewan berikut yang mengalami metamorfosis sempurna karena melalui tahap kepompong adalah ....",
+    "options": [
+      "kucing",
+      "belalang",
+      "ayam",
+      "kupu-kupu"
+    ],
+    "correctAnswer": "kupu-kupu",
+    "hintLevel1": "Pilih hewan yang bentuk anaknya sangat berbeda dengan induknya.",
+    "hintLevel2": "Saat kecil hewan ini merayap memakan daun, lalu berubah menjadi bersayap indah.",
+    "explanation": "Kupu-kupu mengalami metamorfosis sempurna karena memiliki tahap pupa (kepompong).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Rahasia Kehidupan Hewan",
+    "prompt": "Mengapa kucing dan ayam disebut mengalami siklus hidup tanpa metamorfosis?",
+    "options": [
+      "karena tidak bisa makan makanan dari lingkungan",
+      "karena tidak pernah bertumbuh besar",
+      "karena selalu hidup di dalam air",
+      "karena bentuk tubuh saat lahir atau menetas sudah mirip dengan induknya"
+    ],
+    "correctAnswer": "karena bentuk tubuh saat lahir atau menetas sudah mirip dengan induknya",
+    "hintLevel1": "Bandingkan anak kucing dengan kucing dewasa.",
+    "hintLevel2": "Yang berubah pada anak ayam hanyalah ukuran tubuh dan bulunya saja.",
+    "explanation": "Pada hewan tanpa metamorfosis, bentuk tubuh anaknya sudah mirip induknya dan hanya ukurannya yang bertambah besar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Rahasia Kehidupan Hewan",
+    "prompt": "Belalang mengalami metamorfosis tidak sempurna. Tahap yang TIDAK dialami oleh belalang dalam siklus hidupnya adalah ....",
+    "options": [
+      "telur",
+      "kepompong (pupa)",
+      "nimfa (belalang muda)",
+      "belalang dewasa"
+    ],
+    "correctAnswer": "kepompong (pupa)",
+    "hintLevel1": "Inilah ciri utama yang membedakan metamorfosis sempurna dan tidak sempurna.",
+    "hintLevel2": "Belalang muda sudah mirip induknya, hanya belum memiliki sayap lengkap.",
+    "explanation": "Metamorfosis tidak sempurna tidak melewati tahap kepompong (pupa), seperti pada belalang dan kecoak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Rahasia Kehidupan Hewan",
+    "prompt": "Tahap hidup katak setelah telurnya menetas di dalam air dan bernapas dengan insang disebut ....",
+    "options": [
+      "kepompong",
+      "nimfa",
+      "berudu (kecebong)",
+      "ulat"
+    ],
+    "correctAnswer": "berudu (kecebong)",
+    "hintLevel1": "Bentuknya kecil, berekor panjang, dan berenang seperti ikan kecil.",
+    "hintLevel2": "Setelah tumbuh kaki, ekornya memendek dan berubah menjadi katak muda.",
+    "explanation": "Telur katak menetas menjadi berudu (kecebong) yang hidup di air dan memiliki ekor serta insang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Rahasia Kehidupan Hewan",
+    "prompt": "Hewan yang memiliki siklus hidup mirip dengan ayam karena menetas dari telur dan bentuk anaknya langsung mirip induk adalah ....",
+    "options": [
+      "nyamuk",
+      "lalat",
+      "bebek",
+      "katak"
+    ],
+    "correctAnswer": "bebek",
+    "hintLevel1": "Cari hewan unggas berbulu yang juga memiliki paruh dan dua kaki.",
+    "hintLevel2": "Anak hewan ini langsung bisa berjalan dan berenang mengikuti induknya.",
+    "explanation": "Bebek berkembang biak dengan bertelur dan anak bebek langsung mirip dengan induknya tanpa metamorfosis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Rahasia Kehidupan Hewan",
+    "prompt": "Perubahan bentuk tubuh hewan secara bertahap sejak kecil hingga dewasa disebut ....",
+    "options": [
+      "reboisasi",
+      "fotosintesis",
+      "metamorfosis",
+      "germinasi"
+    ],
+    "correctAnswer": "metamorfosis",
+    "hintLevel1": "Contoh perubahan besar ini terjadi pada ulat yang berubah menjadi kupu-kupu.",
+    "hintLevel2": "Kata ini dimulai dengan huruf M.",
+    "explanation": "Metamorfosis adalah proses perubahan bentuk tubuh hewan secara bertahap dari kecil sampai menjadi dewasa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Rahasia Kehidupan Hewan",
+    "prompt": "Di antara pasangan hewan berikut, manakah keduanya yang mengalami metamorfosis tidak sempurna?",
+    "options": [
+      "ayam dan burung",
+      "kucing dan kelinci",
+      "kupu-kupu dan nyamuk",
+      "belalang dan kecoak"
+    ],
+    "correctAnswer": "belalang dan kecoak",
+    "hintLevel1": "Kedua hewan ini tidak melewati tahap kepompong.",
+    "hintLevel2": "Saat muda, keduanya disebut nimfa dan mirip induknya namun belum bersayap penuh.",
+    "explanation": "Belalang dan kecoak sama-sama mengalami metamorfosis tidak sempurna: telur, nimfa, lalu dewasa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Rahasia Kehidupan Hewan",
+    "prompt": "Tujuan makhluk hidup seperti hewan berkembang biak dalam siklus hidupnya adalah ....",
+    "options": [
+      "membuat warna tubuhnya berubah setiap hari",
+      "melestarikan jenisnya agar tidak punah",
+      "membuat tubuhnya berhenti tumbuh",
+      "mengurangi jumlah makanan di hutan"
+    ],
+    "correctAnswer": "melestarikan jenisnya agar tidak punah",
+    "hintLevel1": "Apa yang terjadi bila suatu hewan tidak pernah memiliki keturunan lagi?",
+    "hintLevel2": "Hewan dewasa bertelur atau melahirkan agar jenisnya terus ada di bumi.",
+    "explanation": "Berkembang biak menjaga kelangsungan hidup suatu jenis hewan agar tidak punah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "A. Rahasia Kehidupan Hewan",
+    "prompt": "Tindakan manusia berikut yang membantu menjaga keberlangsungan siklus hidup hewan di alam adalah ....",
+    "options": [
+      "menjaga kebersihan hutan dan sungai sebagai tempat tinggal hewan",
+      "membuang sampah plastik ke laut",
+      "menangkap burung liar untuk diperjualbelikan",
+      "menebang semua pohon tanpa menanam kembali"
+    ],
+    "correctAnswer": "menjaga kebersihan hutan dan sungai sebagai tempat tinggal hewan",
+    "hintLevel1": "Hewan membutuhkan habitat bersih untuk bertelur dan membesarkan anaknya.",
+    "hintLevel2": "Pilih kegiatan yang merawat rumah alami hewan.",
+    "explanation": "Menjaga hutan, sungai, dan tidak memburu hewan liar membantu siklus hidup hewan berjalan dengan baik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Rahasia Tumbuhan Tumbuh",
+    "prompt": "Sebagian besar tumbuhan berbunga seperti kacang hijau dan mangga memulai siklus hidupnya dari ....",
+    "options": [
+      "daun kering",
+      "biji",
+      "bunga layu",
+      "kulit kayu"
+    ],
+    "correctAnswer": "biji",
+    "hintLevel1": "Bagian kecil ini biasanya ditemukan di dalam buah.",
+    "hintLevel2": "Jika ditanam di tanah lembap, bagian ini akan tumbuh menjadi tunas.",
+    "explanation": "Banyak tumbuhan memulai siklus hidupnya dari biji yang kemudian tumbuh menjadi kecambah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Rahasia Tumbuhan Tumbuh",
+    "prompt": "Urutan tahapan pertumbuhan tumbuhan mangga dari awal yang benar adalah ....",
+    "options": [
+      "bunga, biji, pohon dewasa, buah, kecambah",
+      "biji, kecambah, tumbuhan muda, pohon dewasa, bunga dan buah",
+      "biji, bunga, buah, kecambah, pohon dewasa",
+      "buah, bunga, pohon dewasa, kecambah, biji"
+    ],
+    "correctAnswer": "biji, kecambah, tumbuhan muda, pohon dewasa, bunga dan buah",
+    "hintLevel1": "Mulailah dari biji yang ditanam hingga akhirnya bisa menghasilkan buah baru.",
+    "hintLevel2": "Sebelum buah muncul, tumbuhan dewasa terlebih dahulu menghasilkan bunga.",
+    "explanation": "Siklus hidup tumbuhan berbunga berurutan dari biji, kecambah, tumbuhan muda, dewasa, lalu berbunga dan berbuah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Rahasia Tumbuhan Tumbuh",
+    "prompt": "Tahap awal saat biji kacang hijau mulai pecah dan mengeluarkan akar serta tunas kecil disebut ....",
+    "options": [
+      "berbuah",
+      "layu",
+      "berkecambah",
+      "gugur"
+    ],
+    "correctAnswer": "berkecambah",
+    "hintLevel1": "Ingat nama tanaman kecil yang muncul dari biji kacang hijau.",
+    "hintLevel2": "Nama tahap ini berasal dari kata kecambah.",
+    "explanation": "Saat mendapatkan air dan tempat lembap, biji akan berkecambah menumbuhkan akar dan tunas kecil.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Rahasia Tumbuhan Tumbuh",
+    "prompt": "Tiga hal penting yang sangat dibutuhkan tumbuhan agar dapat tumbuh subur dan sehat adalah ....",
+    "options": [
+      "air, cahaya matahari, dan tanah yang subur",
+      "minyak goreng, pasir kering, dan ruang gelap",
+      "es batu, garam, dan angin kencang",
+      "plastik, batu, dan asap"
+    ],
+    "correctAnswer": "air, cahaya matahari, dan tanah yang subur",
+    "hintLevel1": "Ingat kenapa kita rutin menyiram tanaman dan meletakkannya di halaman terbuka.",
+    "hintLevel2": "Tanaman juga membutuhkan zat hara dari tempat tumbuhnya.",
+    "explanation": "Tumbuhan memerlukan air, cahaya matahari, udara, dan nutrisi dari tanah agar dapat tumbuh dengan baik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Rahasia Tumbuhan Tumbuh",
+    "prompt": "Bima meletakkan satu pot tanaman di halaman yang terkena sinar matahari dan satu pot lain di dalam lemari gelap selama seminggu. Tanaman di halaman akan ....",
+    "options": [
+      "berubah warna menjadi hitam",
+      "segera layu dan kering",
+      "tidak memiliki akar sama sekali",
+      "tumbuh lebih segar dan berdaun hijau"
+    ],
+    "correctAnswer": "tumbuh lebih segar dan berdaun hijau",
+    "hintLevel1": "Tumbuhan membutuhkan cahaya matahari untuk membuat makanannya sendiri.",
+    "hintLevel2": "Tanaman di tempat gelap akan tampak pucat dan lemah.",
+    "explanation": "Cahaya matahari membantu tumbuhan membuat makanan sehingga tanaman di tempat terang tumbuh lebih segar dan hijau.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Rahasia Tumbuhan Tumbuh",
+    "prompt": "Bagian tumbuhan yang muncul lebih dahulu dari biji yang berkecambah dan berfungsi menyerap air dari tanah adalah ....",
+    "options": [
+      "biji",
+      "bunga",
+      "buah",
+      "akar"
+    ],
+    "correctAnswer": "akar",
+    "hintLevel1": "Bagian ini tumbuh ke bawah masuk ke dalam tanah.",
+    "hintLevel2": "Selain menyerap air, bagian ini menguatkan berdirinya tumbuhan.",
+    "explanation": "Akar tumbuh ke dalam tanah untuk menyerap air dan zat hara sekaligus menopang tumbuhan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Rahasia Tumbuhan Tumbuh",
+    "prompt": "Pada tumbuhan tomat atau cabai, bagian yang biasanya berkembang menjadi buah berisi biji baru adalah ....",
+    "options": [
+      "duri",
+      "akar",
+      "bunga",
+      "batang tua"
+    ],
+    "correctAnswer": "bunga",
+    "hintLevel1": "Bagian ini sering berwarna cerah dan didatangi lebah atau kupu-kupu.",
+    "hintLevel2": "Setelah penyerbukan terjadi, bagian ini akan berubah menjadi buah.",
+    "explanation": "Bunga pada tumbuhan dewasa akan mengalami penyerbukan dan berkembang menjadi buah yang mengandung biji.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Rahasia Tumbuhan Tumbuh",
+    "prompt": "Kegiatan menanam kembali pohon-pohon di hutan yang gundul disebut ....",
+    "options": [
+      "reboisasi",
+      "polusi",
+      "pembakaran",
+      "metamorfosis"
+    ],
+    "correctAnswer": "reboisasi",
+    "hintLevel1": "Kegiatan ini membantu hutan menjadi hijau dan sejuk kembali.",
+    "hintLevel2": "Istilah ini dimulai dengan huruf R.",
+    "explanation": "Reboisasi adalah upaya penanaman kembali hutan yang gundul untuk menjaga kelestarian tumbuhan dan lingkungan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Rahasia Tumbuhan Tumbuh",
+    "prompt": "Daun pada tanaman pot di teras rumah Sari tampak layu dan tanahnya sangat kering retak. Hal yang paling tepat dilakukan Sari adalah ....",
+    "options": [
+      "menyiram tanaman dengan air sabun",
+      "memasukkan pot ke dalam lemari tertutup",
+      "mencabut semua daun hijau yang tersisa",
+      "menyiram tanahnya dengan air secukupnya"
+    ],
+    "correctAnswer": "menyiram tanahnya dengan air secukupnya",
+    "hintLevel1": "Tanah kering menandakan tanaman kekurangan salah satu kebutuhan utamanya.",
+    "hintLevel2": "Gunakan air bersih, jangan terlalu sedikit dan jangan terlalu berlebih.",
+    "explanation": "Tanaman yang tanahnya kering membutuhkan penyiraman air bersih secukupnya agar kembali segar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 1,
+    "chapterTag": "B. Rahasia Tumbuhan Tumbuh",
+    "prompt": "Mengapa kita perlu menjaga kelestarian tumbuhan di lingkungan sekitar kita?",
+    "options": [
+      "karena tumbuhan menghasilkan oksigen, menjadi sumber makanan, dan tempat tinggal hewan",
+      "karena tumbuhan tidak punya manfaat bagi manusia",
+      "karena tumbuhan memakan semua hewan kecil di halaman",
+      "karena tumbuhan membuat udara menjadi panas dan berdebu"
+    ],
+    "correctAnswer": "karena tumbuhan menghasilkan oksigen, menjadi sumber makanan, dan tempat tinggal hewan",
+    "hintLevel1": "Bayangkan jika tidak ada pohon rindang, buah, atau sayuran di bumi.",
+    "hintLevel2": "Hewan dan manusia sama-sama bergantung pada keberadaan tumbuhan.",
+    "explanation": "Tumbuhan sangat penting karena menghasilkan udara segar, menyediakan makanan, meneduhkan bumi, dan menjadi habitat hewan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Ayo, Berkenalan dengan Uang!",
+    "prompt": "Fungsi utama uang dalam kegiatan jual beli di warung atau pasar adalah sebagai ....",
+    "options": [
+      "alat tukar dan pembayaran yang sah",
+      "alat penunjuk arah mata angin",
+      "alat permainan di kelas",
+      "hiasan dinding kamar"
+    ],
+    "correctAnswer": "alat tukar dan pembayaran yang sah",
+    "hintLevel1": "Saat kita membeli buku di toko, apa yang kita serahkan kepada penjual?",
+    "hintLevel2": "Uang memudahkan orang bertukar barang tanpa harus menukar barang dengan barang.",
+    "explanation": "Uang berfungsi sebagai alat tukar dan alat pembayaran yang sah untuk mendapatkan barang atau jasa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Ayo, Berkenalan dengan Uang!",
+    "prompt": "Mata uang resmi yang digunakan di seluruh wilayah negara Indonesia adalah ....",
+    "options": [
+      "Ringgit",
+      "Yen",
+      "Rupiah",
+      "Dolar"
+    ],
+    "correctAnswer": "Rupiah",
+    "hintLevel1": "Perhatikan tulisan yang tercetak pada uang kertas atau uang logam yang sering kamu pakai.",
+    "hintLevel2": "Singkatannya ditulis Rp.",
+    "explanation": "Mata uang resmi negara Indonesia adalah Rupiah yang disingkat dengan Rp.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Ayo, Berkenalan dengan Uang!",
+    "prompt": "Sebelum uang dikenal seperti sekarang, orang zaman dahulu memperoleh barang yang dibutuhkan dengan cara menukar barang langsung dengan barang lain. Cara tersebut disebut ....",
+    "options": [
+      "membayar",
+      "berkarya",
+      "menabung",
+      "barter"
+    ],
+    "correctAnswer": "barter",
+    "hintLevel1": "Misalnya petani menukar satu karung beras dengan beberapa ekor ikan milik nelayan.",
+    "hintLevel2": "Kata ini dimulai dengan huruf B.",
+    "explanation": "Barter adalah cara bertukar barang secara langsung dengan barang lain sebelum uang diciptakan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Ayo, Berkenalan dengan Uang!",
+    "prompt": "Uang tunai yang biasa kita pegang dan gunakan setiap hari terdiri atas dua jenis, yaitu ....",
+    "options": [
+      "uang kertas dan uang logam",
+      "uang plastik dan uang pasir",
+      "uang kayu dan uang kain",
+      "uang daun dan uang batu"
+    ],
+    "correctAnswer": "uang kertas dan uang logam",
+    "hintLevel1": "Ada yang tipis berbentuk persegi panjang dan ada yang bulat keras.",
+    "hintLevel2": "Contohnya Rp2.000 berbentuk tipis dan Rp500 berbentuk koin bulat.",
+    "explanation": "Uang kartal atau uang tunai terdiri dari dua bentuk, yaitu uang kertas dan uang logam (koin).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Ayo, Berkenalan dengan Uang!",
+    "prompt": "Raka memiliki dua lembar uang Rp2.000 dan satu keping uang Rp1.000. Jumlah seluruh uang Raka adalah ....",
+    "options": [
+      "Rp6.000",
+      "Rp3.000",
+      "Rp5.000",
+      "Rp4.000"
+    ],
+    "correctAnswer": "Rp5.000",
+    "hintLevel1": "Hitung dahulu dua lembar Rp2.000.",
+    "hintLevel2": "Tambahkan hasilnya dengan Rp1.000.",
+    "explanation": "Rp2.000 + Rp2.000 + Rp1.000 = Rp5.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Ayo, Berkenalan dengan Uang!",
+    "prompt": "Dita membeli sebuah penghapus seharga Rp3.000 di koperasi sekolah. Jika Dita membayar dengan uang Rp5.000, uang kembalian yang seharusnya diterima Dita adalah ....",
+    "options": [
+      "Rp1.500",
+      "Rp2.000",
+      "Rp1.000",
+      "Rp500"
+    ],
+    "correctAnswer": "Rp2.000",
+    "hintLevel1": "Kurangkan uang yang dibayarkan dengan harga penghapus.",
+    "hintLevel2": "5.000 dikurangi 3.000 sama dengan berapa?",
+    "explanation": "Uang kembalian Dita adalah Rp5.000 - Rp3.000 = Rp2.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Ayo, Berkenalan dengan Uang!",
+    "prompt": "Bagaimana cara yang baik dan halal agar seseorang bisa mendapatkan uang?",
+    "options": [
+      "mencari uang dengan menipu pembeli",
+      "bekerja, berdagang, atau membuat karya yang bermanfaat",
+      "meminta dengan paksa kepada orang lain",
+      "mengambil uang milik teman tanpa izin"
+    ],
+    "correctAnswer": "bekerja, berdagang, atau membuat karya yang bermanfaat",
+    "hintLevel1": "Orang tua kita pergi bekerja setiap hari untuk memenuhi kebutuhan keluarga.",
+    "hintLevel2": "Uang diperoleh melalui usaha yang jujur.",
+    "explanation": "Uang diperoleh melalui usaha yang jujur, seperti bekerja, berjualan, atau menghasilkan jasa dan karya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Ayo, Berkenalan dengan Uang!",
+    "prompt": "Perhatikan tiga keping uang logam: Rp100, Rp500, dan Rp1.000. Urutan nilai uang dari yang paling kecil hingga paling besar adalah ....",
+    "options": [
+      "Rp100, Rp500, Rp1.000",
+      "Rp500, Rp100, Rp1.000",
+      "Rp100, Rp1.000, Rp500",
+      "Rp1.000, Rp500, Rp100"
+    ],
+    "correctAnswer": "Rp100, Rp500, Rp1.000",
+    "hintLevel1": "Bandingkan jumlah angka nol di setiap nominal uang.",
+    "hintLevel2": "Seratus lebih kecil daripada lima ratus, dan lima ratus lebih kecil daripada seribu.",
+    "explanation": "Urutan nominal dari yang terkecil ke terbesar adalah Rp100, Rp500, lalu Rp1.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Ayo, Berkenalan dengan Uang!",
+    "prompt": "Di bawah ini yang termasuk contoh merawat uang kertas dengan baik agar tidak cepat rusak adalah ....",
+    "options": [
+      "membasahi uang kertas dengan air sabun",
+      "mencoret-coret uang dengan spidol warna",
+      "melipat uang sangat kecil lalu meremasnya",
+      "menyimpan uang dengan rapi di dalam dompet"
+    ],
+    "correctAnswer": "menyimpan uang dengan rapi di dalam dompet",
+    "hintLevel1": "Uang yang rapi dan utuh tetap layak dipakai bertransaksi.",
+    "hintLevel2": "Pilih tempat penyimpanan datar dan kering.",
+    "explanation": "Kita harus merawat uang dengan tidak melipat kasar, tidak meremas, tidak mencoret, dan menyimpannya rapi di dompet.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Ayo, Berkenalan dengan Uang!",
+    "prompt": "Mengapa memakai uang lebih mudah dibandingkan cara barter zaman dahulu?",
+    "options": [
+      "karena uang tidak memiliki nilai angka",
+      "karena uang mudah dibawa dan nilainya disepakati bersama",
+      "karena uang hanya bisa dipakai di satu warung saja",
+      "karena uang lebih berat dibawa daripada karung beras"
+    ],
+    "correctAnswer": "karena uang mudah dibawa dan nilainya disepakati bersama",
+    "hintLevel1": "Bayangkan betapa repotnya membawa seekor kambing saat hanya ingin membeli pensil.",
+    "hintLevel2": "Uang berukuran kecil dan setiap orang tahu nilainya.",
+    "explanation": "Uang lebih praktis karena ringan dibawa, tahan disimpan, dan nilainya sudah disepakati bersama sebagai alat tukar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Hidup Hemat, Hidup Bijak",
+    "prompt": "Manakah di antara daftar berikut yang termasuk kebutuhan pokok bagi seorang siswa?",
+    "options": [
+      "stiker karakter langka untuk hiasan lemari",
+      "es krim rasa baru setiap jam istirahat",
+      "makanan bergizi, seragam sekolah, dan buku tulis",
+      "mainan robot mahal yang sudah dimiliki tiga buah"
+    ],
+    "correctAnswer": "makanan bergizi, seragam sekolah, dan buku tulis",
+    "hintLevel1": "Kebutuhan adalah hal yang harus dipenuhi agar kita hidup sehat dan bisa belajar.",
+    "hintLevel2": "Tanpa barang-barang ini, kegiatan sehari-hari dan belajar akan terganggu.",
+    "explanation": "Makanan bergizi, seragam, dan buku tulis termasuk kebutuhan karena sangat penting untuk hidup sehat dan belajar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Hidup Hemat, Hidup Bijak",
+    "prompt": "Naya sudah memiliki dua kotak pensil yang masih bagus di rumah. Saat melihat kotak pensil baru bergambar lucu di toko, barang itu termasuk ....",
+    "options": [
+      "keinginan",
+      "kebutuhan mendesak",
+      "kewajiban",
+      "hadiah"
+    ],
+    "correctAnswer": "keinginan",
+    "hintLevel1": "Apakah Naya tetap bisa belajar tanpa membeli kotak pensil baru itu?",
+    "hintLevel2": "Barang yang ingin dimiliki padahal belum benar-benar diperlukan disebut apa?",
+    "explanation": "Karena kotak pensil lamanya masih bagus, membeli kotak pensil baru hanya termasuk keinginan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Hidup Hemat, Hidup Bijak",
+    "prompt": "Uang saku Adi hari ini adalah Rp10.000. Buku tulis Adi habis sehingga harus membeli buku seharga Rp6.000, sedangkan ia juga ingin membeli mainan seharga Rp7.000. Keputusan yang paling bijak adalah ....",
+    "options": [
+      "membeli mainan saja lalu tidak mencatat pelajaran",
+      "membeli buku tulis terlebih dahulu, lalu menabung sisa Rp4.000",
+      "meminjam uang ke semua teman agar terbeli keduanya",
+      "membuang uangnya untuk membeli permen semuanya"
+    ],
+    "correctAnswer": "membeli buku tulis terlebih dahulu, lalu menabung sisa Rp4.000",
+    "hintLevel1": "Dahulukan kebutuhan belajar daripada keinginan bermain.",
+    "hintLevel2": "Sisa uang dari pembelian kebutuhan bisa disimpan untuk masa depan.",
+    "explanation": "Skala prioritas mengajarkan kita mendahulukan kebutuhan penting (buku tulis) dan menyisihkan sisanya untuk ditabung.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Hidup Hemat, Hidup Bijak",
+    "prompt": "Kebiasaan menyisihkan sebagian uang saku secara teratur untuk disimpan di celengan atau bank disebut ....",
+    "options": [
+      "menabung",
+      "memboroskan",
+      "meminjamkan",
+      "menghabiskan"
+    ],
+    "correctAnswer": "menabung",
+    "hintLevel1": "Pepatah mengatakan hemat pangkal kaya.",
+    "hintLevel2": "Kegiatan ini sangat berguna saat kita punya kebutuhan mendadak di masa depan.",
+    "explanation": "Menabung adalah menyisihkan sebagian uang untuk disimpan guna keperluan penting di masa depan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Hidup Hemat, Hidup Bijak",
+    "prompt": "Perhatikan pernyataan berikut:\n1) Membawa bekal makanan sehat dari rumah.\n2) Membeli semua jajanan baru setiap hari.\n3) Mematikan lampu kamar saat tidak dipakai.\nContoh perilaku hidup hemat ditunjukkan oleh nomor ....",
+    "options": [
+      "2 dan 3",
+      "1 dan 2",
+      "1, 2, dan 3",
+      "1 dan 3"
+    ],
+    "correctAnswer": "1 dan 3",
+    "hintLevel1": "Pilih kebiasaan yang mengurangi pengeluaran tidak perlu.",
+    "hintLevel2": "Membeli semua jajanan baru setiap hari termasuk perilaku boros.",
+    "explanation": "Membawa bekal dari rumah dan mematikan lampu saat tidak digunakan merupakan contoh perilaku hidup hemat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Hidup Hemat, Hidup Bijak",
+    "prompt": "Mengurutkan barang yang paling penting dan mendesak untuk dibeli terlebih dahulu disebut menyusun ....",
+    "options": [
+      "denah rumah",
+      "jadwal piket",
+      "skala prioritas",
+      "daftar mainan"
+    ],
+    "correctAnswer": "skala prioritas",
+    "hintLevel1": "Istilah ini membantu kita tidak salah pilih saat uang terbatas.",
+    "hintLevel2": "Kata keduanya berarti hal yang harus didahulukan.",
+    "explanation": "Skala prioritas adalah urutan kebutuhan dari yang paling penting dan mendesak untuk didahulukan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Hidup Hemat, Hidup Bijak",
+    "prompt": "Salah satu manfaat baik jika kita rajin menabung sejak kecil adalah ....",
+    "options": [
+      "tidak perlu lagi belajar di sekolah",
+      "bisa membeli barang yang tidak dibutuhkan setiap hari",
+      "memiliki dana cadangan saat ada kebutuhan mendadak",
+      "membuat celengan menjadi tidak berguna"
+    ],
+    "correctAnswer": "memiliki dana cadangan saat ada kebutuhan mendadak",
+    "hintLevel1": "Apa keuntungan memiliki simpanan uang sendiri ketika tiba-tiba butuh membeli buku atau perlengkapan sekolah?",
+    "hintLevel2": "Menabung juga melatih kesabaran dan kedisiplinan.",
+    "explanation": "Menabung melatih sikap hemat serta menyediakan uang simpanan untuk kebutuhan penting atau mendadak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Hidup Hemat, Hidup Bijak",
+    "prompt": "Sari mendapat uang saku Rp8.000 per hari. Ia memakai Rp5.000 untuk membeli makan siang dan menabung sisanya setiap hari. Dalam 5 hari sekolah, jumlah tabungan Sari adalah ....",
+    "options": [
+      "Rp10.000",
+      "Rp5.000",
+      "Rp8.000",
+      "Rp15.000"
+    ],
+    "correctAnswer": "Rp15.000",
+    "hintLevel1": "Hitung dahulu berapa rupiah yang ditabung Sari dalam satu hari.",
+    "hintLevel2": "Kalikan tabungan sehari (Rp3.000) dengan 5 hari.",
+    "explanation": "Sari menabung Rp8.000 - Rp5.000 = Rp3.000 per hari. Selama 5 hari, tabungannya 5 x Rp3.000 = Rp15.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Hidup Hemat, Hidup Bijak",
+    "prompt": "Perbedaan utama antara kebutuhan dan keinginan adalah ....",
+    "options": [
+      "keinginan wajib dibeli setiap hari, sedangkan kebutuhan tidak penting",
+      "kebutuhan harus dipenuhi agar dapat hidup baik, sedangkan keinginan boleh ditunda",
+      "kebutuhan hanya untuk orang dewasa, sedangkan keinginan untuk anak-anak",
+      "kebutuhan selalu harganya mahal, sedangkan keinginan selalu gratis"
+    ],
+    "correctAnswer": "kebutuhan harus dipenuhi agar dapat hidup baik, sedangkan keinginan boleh ditunda",
+    "hintLevel1": "Bandingkan air minum dengan mainan mobil-mobilan baru.",
+    "hintLevel2": "Yang satu sangat diperlukan tubuh, yang satu lagi bila ditunda tidak berbahaya.",
+    "explanation": "Kebutuhan adalah sesuatu yang harus dipenuhi untuk hidup dan beraktivitas, sedangkan keinginan tidak mendesak dan dapat ditunda.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Hidup Hemat, Hidup Bijak",
+    "prompt": "Saat Ibu mengajak ke supermarket, sikap bijak yang dapat dilakukan seorang anak adalah ....",
+    "options": [
+      "memasukkan banyak camilan mahal ke keranjang tanpa bertanya",
+      "membantu mengecek daftar belanja agar membeli barang sesuai kebutuhan",
+      "mengambil barang dari rak lalu meninggalkannya sembarangan",
+      "menangis bila keinginan membeli mainan belum bisa dituruti"
+    ],
+    "correctAnswer": "membantu mengecek daftar belanja agar membeli barang sesuai kebutuhan",
+    "hintLevel1": "Daftar belanja dibuat sebelum pergi ke toko supaya belanja tetap teratur.",
+    "hintLevel2": "Belanja bijak berarti membeli yang benar-benar diperlukan keluarga.",
+    "explanation": "Membantu mengikuti daftar belanja membantu keluarga berbelanja dengan hemat dan sesuai kebutuhan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Energi di Sekitar Kita",
+    "prompt": "Apa yang dimaksud dengan energi?",
+    "options": [
+      "warna yang tampak pada pelangi setelah hujan",
+      "kemampuan untuk melakukan kerja atau membuat benda bergerak dan berubah",
+      "jumlah uang yang disimpan di dalam celengan",
+      "nama benda padat yang tidak bisa berpindah"
+    ],
+    "correctAnswer": "kemampuan untuk melakukan kerja atau membuat benda bergerak dan berubah",
+    "hintLevel1": "Tanpa hal ini, kipas tidak bisa berputar dan tubuh kita tidak kuat berlari.",
+    "hintLevel2": "Kata lainnya sering disebut tenaga atau kekuatan.",
+    "explanation": "Energi adalah kemampuan untuk melakukan kerja, usaha, atau menyebabkan benda bergerak dan berubah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Energi di Sekitar Kita",
+    "prompt": "Kipas angin di ruang tamu dapat berputar dan membuat udara terasa sejuk. Alat tersebut menghasilkan energi ....",
+    "options": [
+      "gerak",
+      "kimia",
+      "cahaya",
+      "panas"
+    ],
+    "correctAnswer": "gerak",
+    "hintLevel1": "Perhatikan baling-baling kipas angin saat dinyalakan.",
+    "hintLevel2": "Energi ini dimiliki oleh benda yang berputar atau berpindah tempat.",
+    "explanation": "Kipas angin mengubah energi listrik menjadi energi gerak sehingga baling-balingnya berputar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Energi di Sekitar Kita",
+    "prompt": "Saat listrik padam di malam hari, Ayah menyalakan senter agar ruangan menjadi terang. Senter menghasilkan energi ....",
+    "options": [
+      "bunyi",
+      "gerak",
+      "listrik",
+      "cahaya"
+    ],
+    "correctAnswer": "cahaya",
+    "hintLevel1": "Manfaat utamanya membantu mata kita melihat dalam gelap.",
+    "hintLevel2": "Lampu dan lilin juga menghasilkan bentuk energi yang sama.",
+    "explanation": "Senter memancarkan energi cahaya sehingga ruangan yang gelap menjadi terang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Energi di Sekitar Kita",
+    "prompt": "Ibu menanak nasi menggunakan penanak nasi listrik (rice cooker) dan mengeringkan pakaian di bawah terik matahari. Bentuk energi yang dimanfaatkan untuk mematangkan nasi dan mengeringkan pakaian adalah energi ....",
+    "options": [
+      "gerak",
+      "panas",
+      "cahaya",
+      "bunyi"
+    ],
+    "correctAnswer": "panas",
+    "hintLevel1": "Energi ini dapat menaikkan suhu benda dan terasa hangat di kulit.",
+    "hintLevel2": "Air pada pakaian basah dapat menguap karena energi ini.",
+    "explanation": "Energi panas (termal) digunakan untuk memasak, menghangatkan tubuh, dan mengeringkan pakaian.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Energi di Sekitar Kita",
+    "prompt": "Raka memetik senar gitar di teras rumah hingga terdengar nada yang merdu. Energi yang dihasilkan oleh senar gitar yang bergetar adalah energi ....",
+    "options": [
+      "cahaya",
+      "kimia",
+      "panas",
+      "bunyi"
+    ],
+    "correctAnswer": "bunyi",
+    "hintLevel1": "Indra yang menangkap energi ini adalah telinga.",
+    "hintLevel2": "Drum, peluit, dan bel sekolah juga menghasilkan energi ini.",
+    "explanation": "Benda yang bergetar seperti senar gitar menghasilkan energi bunyi yang dapat didengar telinga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Energi di Sekitar Kita",
+    "prompt": "Makanan bergizi yang kita makan saat sarapan menyimpan energi .... yang diubah tubuh menjadi tenaga untuk belajar dan bermain.",
+    "options": [
+      "listrik",
+      "bunyi",
+      "kimia",
+      "cahaya"
+    ],
+    "correctAnswer": "kimia",
+    "hintLevel1": "Energi ini juga tersimpan di dalam baterai dan bahan bakar seperti bensin.",
+    "hintLevel2": "Energi ini dilepaskan saat makanan diolah di dalam tubuh kita.",
+    "explanation": "Makanan, baterai, dan bahan bakar menyimpan energi kimia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Energi di Sekitar Kita",
+    "prompt": "Alat rumah tangga berikut yang mengubah energi listrik menjadi energi panas adalah ....",
+    "options": [
+      "kipas angin",
+      "lampu senter",
+      "setrika listrik",
+      "radio"
+    ],
+    "correctAnswer": "setrika listrik",
+    "hintLevel1": "Alat ini digunakan untuk merapikan pakaian yang kusut.",
+    "hintLevel2": "Permukaan bawahnya tidak boleh disentuh saat sedang menyala karena sangat panas.",
+    "explanation": "Setrika listrik mengubah energi listrik menjadi energi panas untuk melicinkan pakaian.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Energi di Sekitar Kita",
+    "prompt": "Mengapa seorang anak yang belum sarapan sering merasa lemas dan sulit berkonsentrasi di kelas?",
+    "options": [
+      "karena tubuhnya kelebihan cahaya matahari",
+      "karena meja kelasnya terlalu bersih",
+      "karena tubuhnya kekurangan energi dari makanan",
+      "karena udara pagi selalu sangat panas"
+    ],
+    "correctAnswer": "karena tubuhnya kekurangan energi dari makanan",
+    "hintLevel1": "Tubuh manusia mirip kendaraan yang membutuhkan bahan bakar.",
+    "hintLevel2": "Sumber tenaga utama bagi tubuh kita berasal dari apa yang kita makan.",
+    "explanation": "Makanan memberi energi bagi tubuh; jika belum sarapan, tubuh kekurangan energi sehingga terasa lemas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Energi di Sekitar Kita",
+    "prompt": "Manakah kelompok benda berikut yang semuanya memanfaatkan energi listrik agar dapat bekerja?",
+    "options": [
+      "pensil, penggaris, dan penghapus",
+      "bola sepak, layang-layang, dan sepeda kayuh",
+      "ember, sapu lidi, dan cangkul",
+      "televisi, kulkas, dan blender"
+    ],
+    "correctAnswer": "televisi, kulkas, dan blender",
+    "hintLevel1": "Pilih peralatan yang perlu dicolokkan ke stopkontak.",
+    "hintLevel2": "Peralatan elektronik di rumah umumnya memakai listrik.",
+    "explanation": "Televisi, kulkas, dan blender adalah alat elektronik yang membutuhkan energi listrik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Energi di Sekitar Kita",
+    "prompt": "Kebiasaan sederhana di rumah yang menunjukkan sikap bijak menghemat energi listrik adalah ....",
+    "options": [
+      "mematikan lampu dan kipas angin saat meninggalkan ruangan",
+      "menyalakan lampu kamar sepanjang siang hari meski jendela terang",
+      "membuka pintu kulkas lama-lama tanpa alasan",
+      "membiarkan televisi menyala saat tidak ada yang menonton"
+    ],
+    "correctAnswer": "mematikan lampu dan kipas angin saat meninggalkan ruangan",
+    "hintLevel1": "Gunakan peralatan listrik hanya saat benar-benar diperlukan.",
+    "hintLevel2": "Di siang hari, kita bisa memanfaatkan cahaya matahari dari jendela.",
+    "explanation": "Mematikan lampu dan peralatan elektronik saat tidak digunakan membantu menghemat energi listrik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Dari Mana Energi Datang?",
+    "prompt": "Sumber energi terbesar yang memancarkan cahaya dan panas bagi kehidupan di bumi adalah ....",
+    "options": [
+      "matahari",
+      "lilin",
+      "lampu meja",
+      "bulan"
+    ],
+    "correctAnswer": "matahari",
+    "hintLevel1": "Benda langit ini terbit di pagi hari dan membuat bumi menjadi terang dan hangat.",
+    "hintLevel2": "Tumbuhan hijau juga bergantung padanya untuk membuat makanan.",
+    "explanation": "Matahari adalah sumber energi terbesar di bumi yang menyediakan energi cahaya dan panas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Dari Mana Energi Datang?",
+    "prompt": "Kincir angin di tepi pantai atau persawahan dapat berputar terus-menerus karena digerakkan oleh sumber energi berupa ....",
+    "options": [
+      "angin",
+      "minyak goreng",
+      "kayu bakar",
+      "batu bara"
+    ],
+    "correctAnswer": "angin",
+    "hintLevel1": "Sumber energi ini adalah udara yang bergerak.",
+    "hintLevel2": "Energi ini juga membantu perahu layar melaju dan layang-layang terbang.",
+    "explanation": "Angin adalah udara yang bergerak dan menjadi sumber energi gerak bagi kincir angin serta perahu layar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Dari Mana Energi Datang?",
+    "prompt": "Air terjun atau aliran sungai yang deras di pegunungan dapat dimanfaatkan manusia untuk menggerakkan turbin guna menghasilkan energi ....",
+    "options": [
+      "kimia",
+      "warna",
+      "bau harum",
+      "listrik"
+    ],
+    "correctAnswer": "listrik",
+    "hintLevel1": "Bangunan pembangkitnya sering disingkat PLTA.",
+    "hintLevel2": "Energi ini lalu dialirkan lewat kabel ke rumah-rumah penduduk.",
+    "explanation": "Aliran air deras dimanfaatkan pada Pembangkit Listrik Tenaga Air (PLTA) untuk menghasilkan energi listrik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Dari Mana Energi Datang?",
+    "prompt": "Sepeda motor Ayah diisi bensin di SPBU agar bisa melaju di jalan raya. Bensin termasuk sumber energi yang berasal dari ....",
+    "options": [
+      "bahan bakar minyak bumi",
+      "air hujan",
+      "angin laut",
+      "cahaya bintang"
+    ],
+    "correctAnswer": "bahan bakar minyak bumi",
+    "hintLevel1": "Bahan bakar ini diambil dari dalam tanah dan jumlahnya terbatas.",
+    "hintLevel2": "Solar dan minyak tanah juga berasal dari kelompok sumber yang sama.",
+    "explanation": "Bensin berasal dari pengolahan minyak bumi yang merupakan sumber energi bahan bakar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Dari Mana Energi Datang?",
+    "prompt": "Jam dinding di kelas dan mainan mobil remot dapat menyala tanpa kabel karena mendapat energi dari ....",
+    "options": [
+      "gelas kaca",
+      "baterai",
+      "kertas lipat",
+      "daun kering"
+    ],
+    "correctAnswer": "baterai",
+    "hintLevel1": "Benda kecil berbentuk tabung ini menyimpan energi kimia.",
+    "hintLevel2": "Jika dayanya habis, benda ini harus diganti atau diisi ulang.",
+    "explanation": "Baterai menyimpan energi kimia yang diubah menjadi listrik untuk menggerakkan jam dinding atau mainan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Dari Mana Energi Datang?",
+    "prompt": "Tumbuhan hijau memanfaatkan energi cahaya dari matahari untuk membuat makanannya sendiri. Proses ini menunjukkan bahwa matahari merupakan sumber energi bagi ....",
+    "options": [
+      "batu kerikil di sungai saja",
+      "lampu jalanan di kota saja",
+      "makhluk hidup di bumi",
+      "mainan plastik saja"
+    ],
+    "correctAnswer": "makhluk hidup di bumi",
+    "hintLevel1": "Manusia dan hewan memakan tumbuhan sebagai sumber tenaga.",
+    "hintLevel2": "Jadi energi matahari membantu hampir semua makhluk yang hidup.",
+    "explanation": "Matahari adalah sumber energi penting bagi tumbuhan, hewan, dan manusia di seluruh bumi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Dari Mana Energi Datang?",
+    "prompt": "Nelayan tradisional menjemur ikan hasil tangkapan di pantai agar awet menjadi ikan asin. Sumber energi alami yang digunakan nelayan tersebut adalah ....",
+    "options": [
+      "kompor listrik",
+      "baterai",
+      "gas elpiji",
+      "matahari"
+    ],
+    "correctAnswer": "matahari",
+    "hintLevel1": "Sumber energi ini gratis, tidak habis dipakai, dan terasa terik di siang hari.",
+    "hintLevel2": "Ibu juga memakai sumber energi ini saat menjemur pakaian basah.",
+    "explanation": "Energi panas dari matahari dimanfaatkan secara alami untuk mengeringkan ikan asin, kerupuk, padi, dan pakaian.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Dari Mana Energi Datang?",
+    "prompt": "Mengapa kita perlu menghemat penggunaan bahan bakar seperti bensin dan gas elpiji?",
+    "options": [
+      "karena jumlah bahan bakar tersebut tidak akan pernah berkurang",
+      "karena bensin tidak dibutuhkan oleh kendaraan bermotor",
+      "karena bensin dapat tumbuh kembali di pohon setiap hari",
+      "karena persediaannya terbatas dan membutuhkan waktu sangat lama untuk terbentuk kembali"
+    ],
+    "correctAnswer": "karena persediaannya terbatas dan membutuhkan waktu sangat lama untuk terbentuk kembali",
+    "hintLevel1": "Minyak bumi tidak bisa dibuat dalam satu malam.",
+    "hintLevel2": "Jika dipakai boros, suatu saat cadangannya bisa habis.",
+    "explanation": "Bahan bakar fosil seperti bensin dan gas persediaannya terbatas sehingga harus digunakan secara hemat dan bijak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Dari Mana Energi Datang?",
+    "prompt": "Perhatikan sumber energi berikut:\n1) Matahari\n2) Angin\n3) Aliran air\nKetiga sumber energi tersebut memiliki kesamaan, yaitu ....",
+    "options": [
+      "harus dibeli di toko mainan setiap hari",
+      "hanya bisa digunakan pada malam hari",
+      "merupakan sumber energi dari alam yang dapat terus diperbarui",
+      "selalu mengeluarkan asap hitam pekat"
+    ],
+    "correctAnswer": "merupakan sumber energi dari alam yang dapat terus diperbarui",
+    "hintLevel1": "Apakah matahari, angin, dan air cepat habis seperti bensin?",
+    "hintLevel2": "Sumber energi alami ini lebih bersih dan ramah lingkungan.",
+    "explanation": "Matahari, angin, dan air adalah sumber energi terbarukan dari alam yang bersih dan ramah lingkungan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Dari Mana Energi Datang?",
+    "prompt": "Contoh kegiatan sehari-hari yang ikut menghemat bahan bakar minyak di sekitar rumah adalah ....",
+    "options": [
+      "selalu meminta diantar mobil meski warung hanya berjarak 50 meter",
+      "berjalan kaki atau bersepeda saat pergi ke tempat yang dekat",
+      "berkendara keliling kompleks tanpa tujuan setiap sore",
+      "membiarkan mesin motor menyala terus saat tidak dipakai"
+    ],
+    "correctAnswer": "berjalan kaki atau bersepeda saat pergi ke tempat yang dekat",
+    "hintLevel1": "Untuk jarak dekat, kaki atau sepeda tidak membutuhkan bensin.",
+    "hintLevel2": "Selain hemat energi, pilihan ini juga menyehatkan tubuh.",
+    "explanation": "Berjalan kaki atau bersepeda untuk jarak dekat membantu menghemat bensin dan menjaga udara tetap bersih.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Aku Tidak Akan Tersesat",
+    "prompt": "Empat arah mata angin utama yang wajib kita kenal agar tidak tersesat adalah ....",
+    "options": [
+      "atas, bawah, depan, belakang",
+      "utara, selatan, timur, barat",
+      "kiri, kanan, lurus, mundur",
+      "pagi, siang, sore, malam"
+    ],
+    "correctAnswer": "utara, selatan, timur, barat",
+    "hintLevel1": "Arah ini selalu tergambar seperti tanda tambah pada kompas.",
+    "hintLevel2": "Matahari terbit dan terbenam berada di dua di antara empat arah ini.",
+    "explanation": "Empat arah mata angin utama adalah utara, selatan, timur, dan barat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Aku Tidak Akan Tersesat",
+    "prompt": "Di pagi hari, matahari selalu terbit dari sebelah ....",
+    "options": [
+      "selatan",
+      "utara",
+      "barat",
+      "timur"
+    ],
+    "correctAnswer": "timur",
+    "hintLevel1": "Ini adalah kebalikan dari arah tempat matahari terbenam.",
+    "hintLevel2": "Jika menghadap ke arah terbitnya matahari pagi, bagian belakangmu adalah barat.",
+    "explanation": "Matahari terbit di sebelah timur pada pagi hari dan terbenam di sebelah barat pada sore hari.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Aku Tidak Akan Tersesat",
+    "prompt": "Sari berdiri di lapangan pagi hari menghadap lurus ke arah matahari terbit (timur). Arah yang berada tepat di belakang tubuh Sari adalah ....",
+    "options": [
+      "selatan",
+      "barat",
+      "timur laut",
+      "utara"
+    ],
+    "correctAnswer": "barat",
+    "hintLevel1": "Berdiri menghadap matahari pagi, punggungmu menghadap arah matahari terbenam.",
+    "hintLevel2": "Lawan dari arah timur adalah arah apa?",
+    "explanation": "Timur berlawanan dengan barat, sehingga saat menghadap timur, bagian belakang kita menghadap barat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Aku Tidak Akan Tersesat",
+    "prompt": "Jika Bima menghadap ke arah utara, maka arah yang berada di sebelah kanan Bima adalah ....",
+    "options": [
+      "timur",
+      "selatan",
+      "barat laut",
+      "barat"
+    ],
+    "correctAnswer": "timur",
+    "hintLevel1": "Bayangkan gambar kompas: utara di atas, selatan di bawah.",
+    "hintLevel2": "Arah yang ada di sisi kanan tanda panah utara pada peta atau kompas.",
+    "explanation": "Saat menghadap utara, timur berada di kanan, barat di kiri, dan selatan di belakang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Aku Tidak Akan Tersesat",
+    "prompt": "Alat bantu navigasi yang memiliki jarum bermagnet dan selalu menunjuk arah utara-selatan disebut ....",
+    "options": [
+      "timbangan",
+      "termometer",
+      "kompas",
+      "penggaris"
+    ],
+    "correctAnswer": "kompas",
+    "hintLevel1": "Alat ini sangat penting dibawa oleh pendaki gunung dan penjelajah.",
+    "hintLevel2": "Bentuknya bulat mirip jam saku dengan huruf U, S, T, dan B.",
+    "explanation": "Kompas adalah alat penunjuk arah mata angin menggunakan jarum magnet.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Aku Tidak Akan Tersesat",
+    "prompt": "Arah mata angin antara yang terletak tepat di antara utara dan timur adalah ....",
+    "options": [
+      "timur laut",
+      "barat daya",
+      "tenggara",
+      "barat laut"
+    ],
+    "correctAnswer": "timur laut",
+    "hintLevel1": "Namanya diawali dengan kata timur.",
+    "hintLevel2": "Di peta Indonesia, arah ini menuju sisi atas kanan.",
+    "explanation": "Arah di antara utara dan timur disebut timur laut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Aku Tidak Akan Tersesat",
+    "prompt": "Pada sore hari menjelang magrib, Adi melihat matahari mulai terbenam di balik bukit. Bukit tersebut berada di sebelah ....",
+    "options": [
+      "timur",
+      "utara",
+      "barat",
+      "selatan"
+    ],
+    "correctAnswer": "barat",
+    "hintLevel1": "Ingat lawan dari arah matahari terbit.",
+    "hintLevel2": "Saat melihat matahari terbenam, kita menghadap ke arah ini.",
+    "explanation": "Matahari terbenam di sebelah barat pada sore hari.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Aku Tidak Akan Tersesat",
+    "prompt": "Pelaut zaman dahulu saat berlayar di malam hari tanpa kompas sering memanfaatkan .... untuk membantu menentukan arah.",
+    "options": [
+      "rasi bintang di langit",
+      "suara katak",
+      "bayangan kursi",
+      "warna pasir pantai"
+    ],
+    "correctAnswer": "rasi bintang di langit",
+    "hintLevel1": "Benda ini berkelap-kelip terang di langit malam yang cerah.",
+    "hintLevel2": "Kumpulan bintang yang membentuk pola tertentu membantu pelaut menuju arah utara atau selatan.",
+    "explanation": "Pada malam hari yang cerah, penjelajah dan pelaut tradisional memanfaatkan rasi bintang sebagai petunjuk arah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Aku Tidak Akan Tersesat",
+    "prompt": "Arah mata angin yang terletak tepat di antara selatan dan barat disebut ....",
+    "options": [
+      "timur laut",
+      "barat laut",
+      "tenggara",
+      "barat daya"
+    ],
+    "correctAnswer": "barat daya",
+    "hintLevel1": "Namanya diawali dengan kata barat.",
+    "hintLevel2": "Pasangan arah ini berada di sisi kiri bawah pada gambar mata angin.",
+    "explanation": "Arah di antara selatan dan barat disebut barat daya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Aku Tidak Akan Tersesat",
+    "prompt": "Mengapa kita perlu memahami arah mata angin sebelum menjelajahi tempat baru?",
+    "options": [
+      "agar bisa mengubah warna langit menjadi merah",
+      "supaya dapat menemukan lokasi tujuan dan tidak tersesat",
+      "agar perjalanan menjadi jauh lebih lama",
+      "supaya lupa jalan kembali ke rumah"
+    ],
+    "correctAnswer": "supaya dapat menemukan lokasi tujuan dan tidak tersesat",
+    "hintLevel1": "Pikirkan manfaat penunjuk arah bagi seorang penjelajah.",
+    "hintLevel2": "Dengan tahu arah utara, selatan, timur, dan barat, kita mudah membaca peta.",
+    "explanation": "Memahami arah mata angin membantu kita membaca peta, mengikuti petunjuk lokasi, dan mencegah tersesat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Penjelajahanku",
+    "prompt": "Gambar sederhana yang menunjukkan letak ruangan, jalan, atau tempat di suatu lingkungan seperti sekolah atau perumahan disebut ....",
+    "options": [
+      "daftar nilai",
+      "denah",
+      "puisi",
+      "lagu"
+    ],
+    "correctAnswer": "denah",
+    "hintLevel1": "Gambar ini sering dilampirkan di belakang undangan agar tamu mudah menemukan rumah.",
+    "hintLevel2": "Ukurannya lebih sederhana daripada peta sebuah negara.",
+    "explanation": "Denah adalah gambar sederhana yang menunjukkan letak tempat, ruangan, atau rute perjalanan di suatu wilayah kecil.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Penjelajahanku",
+    "prompt": "Bagian pada peta atau denah yang menjelaskan arti simbol, gambar, atau warna tertentu disebut ....",
+    "options": [
+      "nama penulis",
+      "judul lagu",
+      "nomor halaman",
+      "legenda (keterangan simbol)"
+    ],
+    "correctAnswer": "legenda (keterangan simbol)",
+    "hintLevel1": "Tanpa kotak keterangan ini, kita tidak tahu arti gambar garis biru atau tanda palang merah.",
+    "hintLevel2": "Biasanya diletakkan di sudut peta.",
+    "explanation": "Legenda atau keterangan simbol menjelaskan arti tanda, warna, dan garis yang digunakan pada peta atau denah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Penjelajahanku",
+    "prompt": "Pada peta atau denah, garis berkelok-kelok berwarna biru biasanya melambangkan ....",
+    "options": [
+      "lapangan bola",
+      "jalan raya",
+      "sungai",
+      "gunung tinggi"
+    ],
+    "correctAnswer": "sungai",
+    "hintLevel1": "Warna biru menggambarkan daerah yang berisi air.",
+    "hintLevel2": "Bentuknya panjang dan berkelok-kelok.",
+    "explanation": "Garis biru pada peta umumnya menjadi simbol aliran sungai, sedangkan bidang biru luas menunjukkan laut atau danau.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Penjelajahanku",
+    "prompt": "Sebuah denah menunjukkan rumah Dita berada tepat di sebelah selatan sekolah. Jika Dita pulang dari sekolah menuju rumahnya, Dita harus berjalan ke arah ....",
+    "options": [
+      "utara",
+      "selatan",
+      "barat",
+      "timur"
+    ],
+    "correctAnswer": "selatan",
+    "hintLevel1": "Perhatikan posisi rumah Dita dibanding sekolah.",
+    "hintLevel2": "Berjalanlah langsung menuju arah tempat rumah berada.",
+    "explanation": "Karena rumah Dita berada di sebelah selatan sekolah, perjalanan dari sekolah ke rumah mengarah ke selatan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Penjelajahanku",
+    "prompt": "Pada peta dinding di kelas, arah utara selalu digambarkan menghadap ke bagian .... peta.",
+    "options": [
+      "kanan",
+      "kiri",
+      "bawah",
+      "atas"
+    ],
+    "correctAnswer": "atas",
+    "hintLevel1": "Ingat tanda panah berhuruf U yang selalu tercetak pada peta.",
+    "hintLevel2": "Arah selatan selalu menjadi kebalikannya di bagian bawah.",
+    "explanation": "Secara umum pada peta atau denah, arah utara menghadap ke atas, selatan ke bawah, timur ke kanan, dan barat ke kiri.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Penjelajahanku",
+    "prompt": "Raka berjalan lurus ke timur dari rumahnya, lalu berbelok ke utara di perempatan dekat masjid hingga tiba di perpustakaan. Bangunan penting yang dijadikan patokan belok oleh Raka adalah ....",
+    "options": [
+      "pasar",
+      "masjid",
+      "rumah",
+      "perpustakaan"
+    ],
+    "correctAnswer": "masjid",
+    "hintLevel1": "Cari tempat yang disebutkan tepat saat Raka berganti arah berjalan.",
+    "hintLevel2": "Patokan adalah bangunan yang mudah dikenali di persimpangan.",
+    "explanation": "Masjid menjadi patokan tempat Raka berbelok dari arah timur menuju arah utara.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Penjelajahanku",
+    "prompt": "Simbol tanda palang berwarna merah atau huruf H pada sebuah denah kota biasanya menunjukkan lokasi ....",
+    "options": [
+      "rumah sakit atau klinik",
+      "stasiun kereta",
+      "toko buku",
+      "taman bermain"
+    ],
+    "correctAnswer": "rumah sakit atau klinik",
+    "hintLevel1": "Tempat ini didatangi orang saat membutuhkan pertolongan dokter.",
+    "hintLevel2": "Simbol ini mudah dikenali di mana-mana sebagai tanda layanan kesehatan.",
+    "explanation": "Simbol palang merah atau huruf H umumnya digunakan untuk menandai rumah sakit, puskesmas, atau klinik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Penjelajahanku",
+    "prompt": "Fungsi utama mencantumkan arah mata angin pada sebuah denah adalah ....",
+    "options": [
+      "membantu pembaca mengetahui orientasi arah lokasi dengan tepat",
+      "menghitung harga tiket perjalanan",
+      "menggantikan nama semua jalan di kota",
+      "membuat denah terlihat lebih penuh gambar"
+    ],
+    "correctAnswer": "membantu pembaca mengetahui orientasi arah lokasi dengan tepat",
+    "hintLevel1": "Tanpa panah utara, pembaca denah bingung mana timur dan mana barat.",
+    "hintLevel2": "Simbol arah membantu menyamakan posisi denah dengan keadaan sebenarnya.",
+    "explanation": "Tanda arah mata angin memastikan pembaca denah dapat menentukan arah perjalanan yang benar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Penjelajahanku",
+    "prompt": "Di sebuah denah sekolah, ruang kelas 3 berada tepat di antara perpustakaan (di sebelah barat) dan kantin (di sebelah timur). Jika Naya keluar dari kantin ingin pergi ke perpustakaan, urutan bangunan yang ia lewati adalah ....",
+    "options": [
+      "perpustakaan, kantin, ruang kelas 3",
+      "ruang kelas 3, kantin, perpustakaan",
+      "kantin, ruang kelas 3, perpustakaan",
+      "kantin, perpustakaan, ruang kelas 3"
+    ],
+    "correctAnswer": "kantin, ruang kelas 3, perpustakaan",
+    "hintLevel1": "Mulailah perjalanan dari kantin di sebelah timur.",
+    "hintLevel2": "Sebelum sampai ke perpustakaan di barat, ruangan mana yang ada di tengah?",
+    "explanation": "Karena kelas 3 berada di antara perpustakaan dan kantin, dari kantin Naya melewati kelas 3 lalu tiba di perpustakaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Penjelajahanku",
+    "prompt": "Jika seorang teman baru bertanya arah menuju ruang UKS di sekolahmu, cara memberi petunjuk yang paling jelas adalah ....",
+    "options": [
+      "menunjukkan gambar kucing di buku cerita",
+      "menyuruhnya menebak sendiri letak ruang UKS",
+      "menyebutkan arah belokan, patokan ruangan yang dilewati, dan perkiraan jaraknya",
+      "mengatakan jalan saja ke mana saja pasti ketemu"
+    ],
+    "correctAnswer": "menyebutkan arah belokan, patokan ruangan yang dilewati, dan perkiraan jaraknya",
+    "hintLevel1": "Petunjuk arah yang baik mudah diikuti dan tidak membingungkan.",
+    "hintLevel2": "Sebutkan ciri atau ruangan besar yang mudah dikenali di dekatnya.",
+    "explanation": "Petunjuk arah yang jelas menyebutkan arah jalan, belokan, dan patokan bangunan yang mudah ditemukan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Tiga Sahabat dengan Kekuatan Berbeda",
+    "prompt": "Tiga wujud zat yang ada di sekitar kita adalah ....",
+    "options": [
+      "panas, dingin, dan hangat",
+      "padat, cair, dan gas",
+      "besar, sedang, dan kecil",
+      "keras, lembut, dan kasar"
+    ],
+    "correctAnswer": "padat, cair, dan gas",
+    "hintLevel1": "Contohnya adalah batu, air minum, dan udara di dalam balon.",
+    "hintLevel2": "Dalam buku IPAS kelas 3, ketiganya disebut tiga sahabat dengan kekuatan berbeda.",
+    "explanation": "Tiga wujud zat di sekitar kita adalah zat padat, zat cair, dan zat gas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Tiga Sahabat dengan Kekuatan Berbeda",
+    "prompt": "Budi memindahkan sebuah pensil dari atas meja ke dalam kotak pensil, lalu ke dalam tas. Bentuk pensil tidak berubah. Hal ini menunjukkan sifat zat ....",
+    "options": [
+      "padat",
+      "cair",
+      "gas",
+      "uap"
+    ],
+    "correctAnswer": "padat",
+    "hintLevel1": "Pensil keras dan bentuknya selalu tetap meski dipindah ke wadah apa pun.",
+    "hintLevel2": "Meja, kursi, buku, dan batu memiliki sifat yang sama.",
+    "explanation": "Zat padat memiliki bentuk dan volume yang tetap meskipun dipindahkan ke wadah lain.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Tiga Sahabat dengan Kekuatan Berbeda",
+    "prompt": "Dita menuangkan sirup dari botol ke dalam gelas, lalu memindahkannya ke mangkuk. Bentuk sirup selalu mengikuti bentuk wadahnya. Sifat tersebut dimiliki oleh zat ....",
+    "options": [
+      "cair",
+      "gas",
+      "padat",
+      "asap"
+    ],
+    "correctAnswer": "cair",
+    "hintLevel1": "Zat ini dapat mengalir dan mudah dituangkan.",
+    "hintLevel2": "Air, susu, dan minyak goreng termasuk kelompok zat ini.",
+    "explanation": "Zat cair memiliki bentuk yang berubah-ubah mengikuti wadahnya, namun volumenya tetap.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Tiga Sahabat dengan Kekuatan Berbeda",
+    "prompt": "Adi meniup sebuah balon bulat dan balon berbentuk panjang. Udara yang ditiupkan mengisi seluruh ruang dalam balon mengikuti bentuknya. Udara termasuk zat berwujud ....",
+    "options": [
+      "cair",
+      "beku",
+      "padat",
+      "gas"
+    ],
+    "correctAnswer": "gas",
+    "hintLevel1": "Zat ini sering tidak terlihat oleh mata, namun bisa kita rasakan hembusannya.",
+    "hintLevel2": "Asap dan udara dalam ban sepeda juga termasuk wujud ini.",
+    "explanation": "Udara berwujud gas yang tidak memiliki bentuk tetap dan mengisi seluruh ruangan yang ditempatinya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Tiga Sahabat dengan Kekuatan Berbeda",
+    "prompt": "Di antara kelompok benda berikut, manakah yang seluruhnya berwujud zat padat?",
+    "options": [
+      "sirup, kecap, dan pensil",
+      "air, susu, dan minyak goreng",
+      "udara, asap, dan uap air",
+      "buku, batu, dan penghapus"
+    ],
+    "correctAnswer": "buku, batu, dan penghapus",
+    "hintLevel1": "Cari benda yang bentuknya keras atau tetap saat dipindahkan.",
+    "hintLevel2": "Jangan pilih air, susu, atau udara.",
+    "explanation": "Buku, batu, dan penghapus semuanya termasuk zat padat karena bentuk dan volumenya tetap.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Tiga Sahabat dengan Kekuatan Berbeda",
+    "prompt": "Manakah sifat zat cair yang benar saat dituangkan ke permukaan meja datar?",
+    "options": [
+      "berubah menjadi batu keras seketika",
+      "langsung melayang naik seperti balon udara",
+      "tetap berbentuk kotak seperti dadu",
+      "dapat mengalir dari tempat tinggi ke tempat yang lebih rendah"
+    ],
+    "correctAnswer": "dapat mengalir dari tempat tinggi ke tempat yang lebih rendah",
+    "hintLevel1": "Perhatikan apa yang terjadi saat air tumpah dari gelas ke meja yang miring.",
+    "hintLevel2": "Air sungai di gunung juga mengalir menuju laut.",
+    "explanation": "Zat cair memiliki sifat dapat mengalir dari tempat yang lebih tinggi ke tempat yang lebih rendah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Tiga Sahabat dengan Kekuatan Berbeda",
+    "prompt": "Ibu menyemprotkan pengharum ruangan di satu sudut kamar. Tidak lama kemudian, wanginya tercium di seluruh kamar. Peristiwa ini membuktikan sifat zat gas, yaitu ....",
+    "options": [
+      "memiliki bentuk kotak yang tetap",
+      "selalu diam di satu titik seperti batu",
+      "mengisi dan menyebar ke seluruh ruangan",
+      "hanya bisa bergerak ke bawah seperti air"
+    ],
+    "correctAnswer": "mengisi dan menyebar ke seluruh ruangan",
+    "hintLevel1": "Wangi pengharum tidak hanya diam di dekat botolnya.",
+    "hintLevel2": "Gas bebas bergerak mengisi ruang kosong di sekitarnya.",
+    "explanation": "Zat gas selalu menyebar dan mengisi seluruh ruang yang tersedia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Tiga Sahabat dengan Kekuatan Berbeda",
+    "prompt": "Volume 200 ml air dituangkan dari gelas tinggi ke mangkuk lebar. Pernyataan yang tepat mengenai air tersebut adalah ....",
+    "options": [
+      "bentuk dan volumenya sama-sama hilang",
+      "volumenya bertambah menjadi 500 ml tanpa ditambah air",
+      "bentuknya berubah mengikuti mangkuk, tetapi volumenya tetap 200 ml",
+      "bentuknya tetap sama seperti gelas, volumenya berubah"
+    ],
+    "correctAnswer": "bentuknya berubah mengikuti mangkuk, tetapi volumenya tetap 200 ml",
+    "hintLevel1": "Apakah jumlah air bertambah hanya karena dipindahkan tempatnya?",
+    "hintLevel2": "Yang mengikuti wadah pada zat cair hanyalah bentuknya.",
+    "explanation": "Zat cair berubah bentuk mengikuti wadahnya, tetapi volumenya (banyaknya air) tetap 200 ml.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Tiga Sahabat dengan Kekuatan Berbeda",
+    "prompt": "Benda di dalam rumah berikut yang berisi zat gas di dalamnya adalah ....",
+    "options": [
+      "keramik lantai",
+      "kursi kayu",
+      "ban sepeda yang dipompa",
+      "sendok besi"
+    ],
+    "correctAnswer": "ban sepeda yang dipompa",
+    "hintLevel1": "Benda ini terasa kenyal saat terisi penuh, tetapi kempes bila bocor.",
+    "hintLevel2": "Kita memakai pompa udara untuk mengisinya.",
+    "explanation": "Ban sepeda yang dipompa berisi udara yang berwujud zat gas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "A. Tiga Sahabat dengan Kekuatan Berbeda",
+    "prompt": "Lani menggolongkan benda di dapur: minyak goreng, kecap manis, dan air mineral. Ketiga benda itu digolongkan menjadi satu kelompok berdasarkan wujudnya, yaitu ....",
+    "options": [
+      "zat gas",
+      "zat cair",
+      "zat keras",
+      "zat padat"
+    ],
+    "correctAnswer": "zat cair",
+    "hintLevel1": "Ketiganya disimpan dalam botol dan mudah dituang.",
+    "hintLevel2": "Ketiganya bisa mengalir dan bentuknya mengikuti botol.",
+    "explanation": "Minyak goreng, kecap manis, dan air mineral semuanya termasuk zat cair.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Saat Wujud Zat Berubah",
+    "prompt": "Naya meletakkan es batu di dalam gelas di atas meja. Setelah 15 menit, es batu tersebut berubah menjadi air. Perubahan wujud dari padat menjadi cair disebut ....",
+    "options": [
+      "menguap",
+      "mencair",
+      "membeku",
+      "mengembun"
+    ],
+    "correctAnswer": "mencair",
+    "hintLevel1": "Perubahan ini terjadi karena es batu terkena udara hangat di sekitarnya.",
+    "hintLevel2": "Es krim yang dibiarkan di luar kulkas juga mengalami proses yang sama.",
+    "explanation": "Mencair adalah perubahan wujud zat dari padat menjadi cair karena menyerap panas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Saat Wujud Zat Berubah",
+    "prompt": "Ayah memasukkan air sirup ke dalam cetakan es lalu menaruhnya di dalam freezer. Keesokan harinya air sirup menjadi es loli yang keras. Peristiwa ini disebut ....",
+    "options": [
+      "mencair",
+      "menyublim",
+      "menguap",
+      "membeku"
+    ],
+    "correctAnswer": "membeku",
+    "hintLevel1": "Air yang awalnya cair berubah menjadi padat karena suhu sangat dingin.",
+    "hintLevel2": "Kata ini sering dipakai saat kita membuat es batu di kulkas.",
+    "explanation": "Membeku adalah perubahan wujud dari zat cair menjadi zat padat karena melepaskan panas (didinginkan).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Saat Wujud Zat Berubah",
+    "prompt": "Ibu menjemur baju basah di halaman pada siang hari yang terik. Lama-kelamaan air di baju menghilang ke udara dan baju menjadi kering. Perubahan wujud air menjadi uap air tersebut disebut ....",
+    "options": [
+      "mencair",
+      "mengkristal",
+      "membeku",
+      "menguap"
+    ],
+    "correctAnswer": "menguap",
+    "hintLevel1": "Air yang terkena panas matahari berubah menjadi gas yang disebut uap air.",
+    "hintLevel2": "Air mendidih di panci juga mengalami proses yang sama.",
+    "explanation": "Menguap adalah perubahan wujud zat dari cair menjadi gas akibat pemanasan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Saat Wujud Zat Berubah",
+    "prompt": "Di bagian luar gelas yang berisi es teh manis muncul titik-titik air padahal gelas tidak bocor. Peristiwa terbentuknya titik air dari uap air di udara dingin tersebut disebut ....",
+    "options": [
+      "mengembun",
+      "membeku",
+      "menyublim",
+      "mencair"
+    ],
+    "correctAnswer": "mengembun",
+    "hintLevel1": "Pagi hari kita juga sering melihat titik-titik air di permukaan daun.",
+    "hintLevel2": "Gas di udara berubah menjadi titik zat cair saat menyentuh permukaan dingin.",
+    "explanation": "Mengembun adalah perubahan wujud dari zat gas menjadi zat cair karena pendinginan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Saat Wujud Zat Berubah",
+    "prompt": "Kapur barus (kamper) yang diletakkan di dalam lemari pakaian lama-kelamaan mengecil dan habis sambil mengeluarkan bau harum. Perubahan wujud padat langsung menjadi gas tersebut disebut ....",
+    "options": [
+      "menyublim",
+      "mencair",
+      "mengembun",
+      "membeku"
+    ],
+    "correctAnswer": "menyublim",
+    "hintLevel1": "Kapur barus tidak berubah menjadi genangan air terlebih dahulu, melainkan langsung menjadi gas.",
+    "hintLevel2": "Istilah ini dimulai dengan huruf M dan diakhiri huruf M.",
+    "explanation": "Menyublim adalah perubahan wujud zat dari padat langsung menjadi gas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Saat Wujud Zat Berubah",
+    "prompt": "Uap air di langit yang sangat dingin dapat berubah langsung menjadi kristal salju atau es tanpa menjadi air dahulu. Perubahan wujud dari gas langsung menjadi padat disebut ....",
+    "options": [
+      "mencair",
+      "membeku",
+      "menguap",
+      "mengkristal"
+    ],
+    "correctAnswer": "mengkristal",
+    "hintLevel1": "Peristiwa ini adalah kebalikan dari menyublim.",
+    "hintLevel2": "Hasilnya berupa butiran atau kristal padat seperti salju.",
+    "explanation": "Mengkristal (deposisi) adalah perubahan wujud dari gas langsung menjadi padat karena pelepasan panas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Saat Wujud Zat Berubah",
+    "prompt": "Dua perubahan wujud zat berikut yang terjadi karena benda menerima panas (pemanasan) adalah ....",
+    "options": [
+      "membeku dan mengembun",
+      "mengkristal dan membeku",
+      "mencair dan menguap",
+      "mengembun dan mencair"
+    ],
+    "correctAnswer": "mencair dan menguap",
+    "hintLevel1": "Pikirkan apa yang terjadi saat es atau air dipanaskan di atas kompor.",
+    "hintLevel2": "Es menjadi air, dan air mendidih menjadi uap air.",
+    "explanation": "Mencair (padat ke cair) dan menguap (cair ke gas) terjadi karena zat menerima panas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Saat Wujud Zat Berubah",
+    "prompt": "Ketika Raka memanaskan cokelat batang di dalam mangkuk di atas air hangat, cokelat tersebut meleleh menjadi cairan kental. Jika cairan cokelat itu didinginkan kembali hingga mengeras, urutan perubahan wujud yang terjadi adalah ....",
+    "options": [
+      "mencair lalu membeku",
+      "menyublim lalu mencair",
+      "membeku lalu menguap",
+      "menguap lalu mengembun"
+    ],
+    "correctAnswer": "mencair lalu membeku",
+    "hintLevel1": "Awalnya padat berubah menjadi cair, lalu dari cair kembali menjadi padat.",
+    "hintLevel2": "Cocokkan nama perubahan pertama dan perubahan kedua secara berurutan.",
+    "explanation": "Cokelat batang mula-mula mencair saat dipanaskan, lalu membeku kembali menjadi padat saat didinginkan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Saat Wujud Zat Berubah",
+    "prompt": "Pada pagi hari yang sejuk, Adi menemukan butiran air di permukaan daun rumput walaupun semalam tidak turun hujan. Peristiwa tersebut sama jenis perubahannya dengan ....",
+    "options": [
+      "air di dalam freezer yang menjadi es batu",
+      "uap air yang menempel menjadi titik air di bagian dalam tutup panci panas",
+      "es batu yang dibiarkan menjadi air di atas meja",
+      "kapur barus yang mengecil di dalam lemari"
+    ],
+    "correctAnswer": "uap air yang menempel menjadi titik air di bagian dalam tutup panci panas",
+    "hintLevel1": "Titik air di daun pagi adalah contoh mengembun.",
+    "hintLevel2": "Cari contoh lain perubahan wujud dari uap (gas) menjadi titik air (cair).",
+    "explanation": "Embun di daun pagi dan titik air di tutup panci sama-sama terjadi karena proses mengembun (gas menjadi cair).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "ipas",
+    "semester": 2,
+    "chapterTag": "B. Saat Wujud Zat Berubah",
+    "prompt": "Sari membeli es krim di kantin saat cuaca sedang sangat terik. Supaya es krim tidak cepat mencair, tindakan yang tepat adalah ....",
+    "options": [
+      "meletakkan es krim di dekat kompor yang menyala",
+      "meniup es krim dengan udara panas dari pengering rambut",
+      "segera menikmati es krim atau menyimpannya di tempat dingin",
+      "meletakkan es krim di bawah sinar matahari langsung"
+    ],
+    "correctAnswer": "segera menikmati es krim atau menyimpannya di tempat dingin",
+    "hintLevel1": "Panas mempercepat perubahan es krim dari padat menjadi cair.",
+    "hintLevel2": "Tempat bersuhu dingin menjaga es krim tetap beku lebih lama.",
+    "explanation": "Menjauhkan es krim dari sumber panas dan menyimpannya di tempat dingin memperlambat proses mencair.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+]

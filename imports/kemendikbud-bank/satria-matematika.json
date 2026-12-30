@@ -1,0 +1,2342 @@
+[
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Data Kategorikal dan Numerikal",
+    "prompt": "Seorang peneliti mencatat lima atribut mahasiswa baru: (1) Nomor Induk Mahasiswa (NIM), (2) Asal provinsi, (3) Indeks Prestasi Kumulatif (IPK), (4) Golongan UKT (I sampai VIII), dan (5) Tinggi badan (cm). Manakah pengelompokan yang paling tepat?",
+    "options": [
+      "Kategorikal: (1), (2), (4); Numerikal: (3), (5)",
+      "Kategorikal: (2), (4); Numerikal: (1), (3), (5)",
+      "Kategorikal: (1), (2); Numerikal: (3), (4), (5)",
+      "Kategorikal: (2) saja; Numerikal: (1), (3), (4), (5)"
+    ],
+    "correctAnswer": "Kategorikal: (1), (2), (4); Numerikal: (3), (5)",
+    "hintLevel1": "Perhatikan apakah angka pada atribut itu menyatakan besaran yang bermakna untuk dirata-ratakan atau sekadar label/peringkat.",
+    "hintLevel2": "NIM dan golongan UKT berbentuk angka/angka Romawi, tetapi tidak masuk akal mencari selisih atau rata-rata NIM dua mahasiswa.",
+    "explanation": "NIM adalah label identitas (kategorikal nominal), asal provinsi adalah kategorikal nominal, dan golongan UKT menunjukkan tingkatan/kategori tarif (kategorikal ordinal). Sementara itu, IPK dan tinggi badan merupakan ukuran kuantitatif (numerikal kontinu).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Data Kategorikal dan Numerikal",
+    "prompt": "Mengapa kode pos tempat tinggal siswa tidak tepat dianalisis sebagai data numerikal kontinu dalam survei sekolah?",
+    "options": [
+      "Karena nilai kode pos berubah setiap pergantian tahun ajaran",
+      "Karena angka kode pos hanya berfungsi sebagai label wilayah sehingga operasi rata-rata tidak bermakna",
+      "Karena kode pos selalu terdiri atas lima digit angka bulat positif",
+      "Karena kode pos tidak dapat dikelompokkan dalam tabel frekuensi"
+    ],
+    "correctAnswer": "Karena angka kode pos hanya berfungsi sebagai label wilayah sehingga operasi rata-rata tidak bermakna",
+    "hintLevel1": "Coba bayangkan apa arti dari 'rata-rata kode pos kelas XI-A adalah 45218,4'.",
+    "hintLevel2": "Sebuah variabel numerikal memungkinkan penjumlahan atau perhitungan rata-rata yang bermakna secara kontekstual.",
+    "explanation": "Meskipun ditulis dengan angka, kode pos adalah data kategorikal nominal karena berfungsi sebagai identitas geografis. Menjumlahkan atau merata-ratakan kode pos tidak menghasilkan makna statistik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Data Kategorikal dan Numerikal",
+    "prompt": "Perhatikan pasangan variabel berikut: (P) Jumlah gol yang dicetak dalam satu musim, (Q) Waktu tempuh pelari maraton, (R) Jumlah penumpang bus TransJakarta per jam, (S) Suhu udara harian di Bandung. Pasangan variabel numerikal diskrit adalah ....",
+    "options": [
+      "(P) dan (S)",
+      "(Q) dan (R)",
+      "(P) dan (R)",
+      "(Q) dan (S)"
+    ],
+    "correctAnswer": "(P) dan (R)",
+    "hintLevel1": "Bedakan data yang diperoleh dengan membilang (menghitung satu per satu) dan data yang diperoleh dengan mengukur.",
+    "hintLevel2": "Data diskrit hanya bernilai bilangan cacah tanpa nilai pecahan di antaranya, misalnya banyak orang atau banyak gol.",
+    "explanation": "Jumlah gol (P) dan jumlah penumpang (R) diperoleh dengan membilang sehingga bernilai diskrit. Waktu tempuh (Q) dan suhu udara (S) diperoleh melalui pengukuran dan dapat bernilai desimal di antara dua bilangan, sehingga termasuk numerikal kontinu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Data Kategorikal dan Numerikal",
+    "prompt": "Sebuah aplikasi belanja daring meminta ulasan berupa: 'Sangat Tidak Puas', 'Tidak Puas', 'Netral', 'Puas', dan 'Sangat Puas'. Agar tetap dapat menyajikan urutan tingkat kepuasan secara jujur, jenis data dan visualisasi yang paling tepat adalah ....",
+    "options": [
+      "Data kategorikal nominal disajikan dengan histogram rapat",
+      "Data numerikal kontinu disajikan dengan diagram garis waktu",
+      "Data numerikal diskrit disajikan dengan diagram pencar",
+      "Data kategorikal ordinal disajikan dengan diagram batang berurutan"
+    ],
+    "correctAnswer": "Data kategorikal ordinal disajikan dengan diagram batang berurutan",
+    "hintLevel1": "Apakah kategori tersebut memiliki tingkatan yang jelas dari terendah ke tertinggi?",
+    "hintLevel2": "Histogram dan diagram pencar khusus untuk data numerikal. Untuk kategori berjenjang, gunakan grafik yang mempertahankan urutan.",
+    "explanation": "Ulasan kepuasan memiliki tingkatan alami namun jarak antartingkatnya tidak terukur secara pasti, sehingga termasuk kategorikal ordinal. Diagram batang yang diurutkan dari 'Sangat Tidak Puas' ke 'Sangat Puas' menampilkan distribusinya secara akurat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Data Kategorikal dan Numerikal",
+    "prompt": "Dalam laporan kesehatan sekolah, data Indeks Massa Tubuh (IMT) siswa awalnya dicatat sebagai angka desimal (misalnya 19,4 kg/m²), lalu diubah menjadi label: Kurang, Normal, Lebih, dan Obesitas. Dampak analitis utama dari pengubahan tersebut adalah ....",
+    "options": [
+      "Tipe data berubah dari numerikal menjadi kategorikal ordinal sehingga detail selisih antarindividu hilang",
+      "Rata-rata IMT seluruh siswa dapat dihitung langsung dari frekuensi labelnya",
+      "Tipe data tetap numerikal karena batas pengelompokan menggunakan angka",
+      "Data menjadi lebih presisi sehingga simpangan baku dapat dihitung lebih akurat"
+    ],
+    "correctAnswer": "Tipe data berubah dari numerikal menjadi kategorikal ordinal sehingga detail selisih antarindividu hilang",
+    "hintLevel1": "Bandingkan dua siswa yang sama-sama berlabel 'Normal', misalnya IMT 18,6 dan IMT 24,8.",
+    "hintLevel2": "Saat data angka dikelompokkan menjadi label, kita tidak lagi mengetahui nilai tepat tiap individu di dalam satu kategori.",
+    "explanation": "Mengubah IMT menjadi kategori menghasilkan data kategorikal ordinal (binning). Cara ini memudahkan penyajian ringkas, tetapi informasi presisi dan kemampuan menghitung ukuran numerikal eksak seperti rata-rata hilang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Data Kategorikal dan Numerikal",
+    "prompt": "Dinas Perhubungan mencatat nomor trayek angkot (01, 02, 05, 11) dan jumlah kursi tersedia pada setiap angkot. Jika peneliti secara keliru menghitung rata-rata nomor trayek dan rata-rata jumlah kursi, pernyataan evaluatif yang benar adalah ....",
+    "options": [
+      "Kedua rata-rata bermakna karena seluruh datanya berupa bilangan bulat",
+      "Hanya rata-rata jumlah kursi yang bermakna karena nomor trayek adalah data kategorikal nominal",
+      "Hanya rata-rata nomor trayek yang bermakna karena nomornya berurutan dari 01",
+      "Kedua rata-rata tidak bermakna karena data berasal dari angkutan umum"
+    ],
+    "correctAnswer": "Hanya rata-rata jumlah kursi yang bermakna karena nomor trayek adalah data kategorikal nominal",
+    "hintLevel1": "Apakah trayek 02 memiliki ukuran dua kali lipat dari trayek 01?",
+    "hintLevel2": "Rata-rata hanya bermakna untuk data numerikal yang nilainya merepresentasikan besaran.",
+    "explanation": "Nomor trayek hanyalah kode pembeda rute (kategorikal nominal), sehingga rata-ratanya tidak memiliki arti. Sebaliknya, jumlah kursi adalah data numerikal diskrit sehingga rata-ratanya menggambarkan kapasitas rata-rata armada.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Data Kategorikal dan Numerikal",
+    "prompt": "Sebuah studi tentang minat ekstrakurikuler di SMA Garuda ingin mengetahui apakah ada perbedaan rata-rata jam latihan per minggu di antara cabang futsal, basket, dan musik. Tipe kedua variabel tersebut adalah ....",
+    "options": [
+      "Cabang ekstrakurikuler numerikal diskrit; jam latihan kategorikal ordinal",
+      "Kedua variabel merupakan data kategorikal nominal",
+      "Cabang ekstrakurikuler kategorikal nominal; jam latihan numerikal kontinu",
+      "Cabang ekstrakurikuler kategorikal ordinal; jam latihan numerikal diskrit"
+    ],
+    "correctAnswer": "Cabang ekstrakurikuler kategorikal nominal; jam latihan numerikal kontinu",
+    "hintLevel1": "Cek apakah ada tingkatan baku antara futsal, basket, dan musik.",
+    "hintLevel2": "Waktu latihan (jam per minggu) dapat bernilai pecahan seperti 3,5 jam sehingga bukan sekadar hitungan cacah.",
+    "explanation": "Cabang ekstrakurikuler tidak memiliki urutan hierarki (kategorikal nominal). Jam latihan per minggu merupakan hasil pengukuran durasi waktu sehingga berupa numerikal kontinu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Data Kategorikal dan Numerikal",
+    "prompt": "Perhatikan data kelas XI IPS: peringkat juara kelas (1, 2, 3, ...) dan nilai ujian akhir Matematika (skala 0 sampai 100). Perbedaan mendasar antara keduanya adalah ....",
+    "options": [
+      "Selisih peringkat 1 ke 2 selalu sama besar dengan selisih nilai peringkat 1 dan 2",
+      "Peringkat adalah numerikal kontinu sedangkan nilai ujian adalah kategorikal nominal",
+      "Nilai ujian tidak dapat dibandingkan antar siswa sehingga termasuk kategorikal",
+      "Peringkat adalah kategorikal ordinal karena selisih antarperingkat belum tentu mewakili selisih nilai yang sama"
+    ],
+    "correctAnswer": "Peringkat adalah kategorikal ordinal karena selisih antarperingkat belum tentu mewakili selisih nilai yang sama",
+    "hintLevel1": "Misalkan juara 1 bernilai 98, juara 2 bernilai 97, dan juara 3 bernilai 82.",
+    "hintLevel2": "Jarak antarperingkatnya sama (selisih 1 posisi), tetapi apakah jarak kemampuan/nilainya sama?",
+    "explanation": "Peringkat hanya menunjukkan urutan (ordinal), bukan besar selisih nilai sebenarnya. Pada contoh nilai 98, 97, dan 82, selisih juara 1 ke 2 hanya 1 poin, sedangkan juara 2 ke 3 sebesar 15 poin.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Data Kategorikal dan Numerikal",
+    "prompt": "Di antara pertanyaan penelitian berikut, manakah yang menghasilkan data numerikal kontinu sebagai respons utama?",
+    "options": [
+      "Berapa liter rata-rata air minum yang dikonsumsi seorang siswa SMA setiap hari?",
+      "Moda transportasi apa yang paling sering digunakan siswa untuk berangkat ke sekolah?",
+      "Berapa banyak saudara kandung yang tinggal serumah dengan setiap siswa?",
+      "Apakah siswa memilih belajar kelompok atau belajar mandiri menjelang ujian?"
+    ],
+    "correctAnswer": "Berapa liter rata-rata air minum yang dikonsumsi seorang siswa SMA setiap hari?",
+    "hintLevel1": "Cari pertanyaan yang jawabannya berupa hasil pengukuran bersatuan, bukan pilihan kata atau hasil membilang.",
+    "hintLevel2": "Volume cairan (liter), panjang (cm), massa (kg), dan waktu (detik) dapat bernilai desimal.",
+    "explanation": "Volume air minum per hari (liter) diperoleh dari pengukuran dan dapat mengambil nilai kontinu seperti 1,5 L atau 2,25 L. Banyak saudara kandung bersifat diskrit, sedangkan moda transportasi dan gaya belajar bersifat kategorikal.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Data Kategorikal dan Numerikal",
+    "prompt": "Seorang analis membuat histogram dengan sumbu mendatar berisi label 'Jawa', 'Sumatra', 'Kalimantan', 'Sulawesi', dan 'Papua' lalu menyimpulkan distribusinya 'menceng ke kanan'. Kritik paling tepat terhadap analisis tersebut adalah ....",
+    "options": [
+      "Kemencengan grafik hanya boleh dihitung jika frekuensinya dalam persen",
+      "Sumbu mendatar berisi kategori nominal sehingga urutan dan istilah kemencengan tidak berlaku",
+      "Data pulau seharusnya disajikan menggunakan diagram pencar",
+      "Histogram hanya boleh memiliki tepat empat batang agar simetris"
+    ],
+    "correctAnswer": "Sumbu mendatar berisi kategori nominal sehingga urutan dan istilah kemencengan tidak berlaku",
+    "hintLevel1": "Apa yang terjadi dengan bentuk 'kemencengan' jika urutan nama pulau ditukar sesuai abjad?",
+    "hintLevel2": "Bentuk distribusi (simetris, menceng kiri/kanan) hanya bermakna jika sumbu mendatar memiliki skala numerikal atau urutan tetap.",
+    "explanation": "Nama pulau adalah data kategorikal nominal tanpa urutan alami. Jika urutan batang diubah, bentuk grafik ikut berubah sehingga istilah 'menceng ke kanan' tidak relevan. Data tersebut sebaiknya disajikan dengan diagram batang yang diurutkan menurut frekuensi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Data Bivariat",
+    "prompt": "Manakah rancangan pengumpulan data berikut yang benar-benar menghasilkan data bivariat?",
+    "options": [
+      "Mencatat jumlah pengunjung kantin pada hari Senin, Selasa, dan Rabu saja",
+      "Mencatat nilai Matematika kelas XI-1 dan nilai Matematika kelas XI-2 secara terpisah",
+      "Mencatat durasi belajar harian dan nilai ujian Matematika untuk setiap siswa yang sama",
+      "Mencatat tinggi badan 30 siswa tanpa informasi atribut tambahan"
+    ],
+    "correctAnswer": "Mencatat durasi belajar harian dan nilai ujian Matematika untuk setiap siswa yang sama",
+    "hintLevel1": "Data bivariat selalu berupa pasangan nilai (x, y) yang diukur pada unit pengamatan yang sama.",
+    "hintLevel2": "Jika dua kelompok berbeda diukur pada satu variabel yang sama, itu adalah perbandingan dua kumpulan data univariat.",
+    "explanation": "Data bivariat memuat dua variabel yang saling berpasangan dari setiap individu yang sama. Mengukur durasi belajar (x) dan nilai ujian (y) pada setiap siswa memungkinkan analisis hubungan di antara keduanya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Data Bivariat",
+    "prompt": "Sebuah UMKM kopi di Yogyakarta mengamati bahwa setiap kali suhu siang meningkat, jumlah penjualan es kopi susu ikut meningkat. Namun, seorang analis menyebut 'jenis hari (kerja/libur)' sebagai variabel perancu potensial. Mengapa variabel perancu penting diperhatikan?",
+    "options": [
+      "Karena variabel perancu selalu mengubah data numerikal menjadi data kategorikal",
+      "Karena keberadaan variabel perancu otomatis membuktikan korelasi bernilai nol",
+      "Karena variabel perancu hanya muncul jika sampel lebih dari 1.000 data",
+      "Karena variabel perancu dapat memengaruhi kedua variabel sekaligus sehingga hubungan yang tampak tidak murni sebab-akibat"
+    ],
+    "correctAnswer": "Karena variabel perancu dapat memengaruhi kedua variabel sekaligus sehingga hubungan yang tampak tidak murni sebab-akibat",
+    "hintLevel1": "Periksa apakah faktor luar bisa mendorong naik dua hal berbeda pada waktu yang sama.",
+    "hintLevel2": "Contoh klasik: penjualan es krim dan kasus tenggelam sama-sama naik saat suhu musim panas tinggi, bukan karena es krim menyebabkan tenggelam.",
+    "explanation": "Variabel perancu (lurking/confounding variable) memengaruhi baik variabel penjelas maupun respons sehingga menimbulkan asosiasi semu atau bias dalam menyimpulkan hubungan kausal.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Data Bivariat",
+    "prompt": "Peneliti ingin memprediksi besar tagihan listrik bulanan suatu rumah tangga berdasarkan total kapasitas AC (PK) yang digunakan. Penentuan variabel penjelas (x) dan variabel respons (y) yang tepat adalah ....",
+    "options": [
+      "x = total kapasitas AC (PK), y = besar tagihan listrik bulanan",
+      "x = jumlah anggota keluarga, y = alamat rumah tangga",
+      "x = tarif dasar listrik per kWh, y = merek AC yang dibeli",
+      "x = besar tagihan listrik bulanan, y = total kapasitas AC (PK)"
+    ],
+    "correctAnswer": "x = total kapasitas AC (PK), y = besar tagihan listrik bulanan",
+    "hintLevel1": "Variabel mana yang digunakan untuk memprediksi atau menjelaskan perubahan variabel lainnya?",
+    "hintLevel2": "Secara fungsional, y dipengaruhi/diprediksi oleh x. Di sini tagihan listrik bergantung pada pemakaian daya AC.",
+    "explanation": "Variabel penjelas (independen/x) adalah total kapasitas AC karena nilainya dipakai untuk memprediksi variabel respons (dependen/y), yaitu besar tagihan listrik bulanan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Data Bivariat",
+    "prompt": "Sebuah studi menemukan korelasi positif kuat antara jumlah mobil pemadam kebakaran yang dikirim ke lokasi dan total kerugian rupiah akibat kebakaran. Kesimpulan paling logis dari temuan ini adalah ....",
+    "options": [
+      "Tidak ada hubungan apa pun antara luas kebakaran dan kerugian",
+      "Keduanya sama-sama dipengaruhi oleh skala besarnya kebakaran sehingga bukan berarti mobil pemadam memperbesar kerugian",
+      "Mengurangi jumlah mobil pemadam kebakaran akan menurunkan total kerugian",
+      "Data tersebut pasti salah hitung karena korelasi seharusnya negatif"
+    ],
+    "correctAnswer": "Keduanya sama-sama dipengaruhi oleh skala besarnya kebakaran sehingga bukan berarti mobil pemadam memperbesar kerugian",
+    "hintLevel1": "Tanyakan pada dirimu: apa yang menyebabkan banyak mobil pemadam datang sekaligus kerugian menjadi besar?",
+    "hintLevel2": "Korelasi yang kuat antara dua variabel tidak otomatis menunjukkan bahwa salah satunya menyebabkan yang lain.",
+    "explanation": "Ini contoh klasik perbedaan korelasi dan kausalitas. Tingkat keparahan/luas kebakaran adalah variabel ketiga yang menyebabkan baik jumlah armada pemadam maupun besar kerugian sama-sama meningkat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Data Bivariat",
+    "prompt": "Jika seorang siswa ingin meneliti hubungan antara 'jarak rumah ke sekolah (km)' dan 'waktu tempuh (menit)', pasangan tipe variabel dan grafik terbaik yang digunakan adalah ....",
+    "options": [
+      "Kategorikal-kategorikal; disajikan dengan tabel kontingensi",
+      "Kategorikal-numerikal; disajikan dengan diagram lingkaran ganda",
+      "Numerikal-numerikal; disajikan dengan diagram pencar (scatter plot)",
+      "Numerikal-kategorikal; disajikan dengan diagram batang bertumpuk 100%"
+    ],
+    "correctAnswer": "Numerikal-numerikal; disajikan dengan diagram pencar (scatter plot)",
+    "hintLevel1": "Kedua variabel (km dan menit) berupa hasil pengukuran angka kontinu.",
+    "hintLevel2": "Untuk melihat pola hubungan dari pasangan titik (x, y) bertipe numerikal, gunakan grafik koordinat Kartesius.",
+    "explanation": "Baik jarak tempuh maupun waktu tempuh adalah data numerikal kontinu. Diagram pencar menampilkan setiap siswa sebagai satu titik (jarak, waktu) sehingga arah, bentuk, dan kekuatan hubungannya tampak jelas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Data Bivariat",
+    "prompt": "Tim OSIS ingin menyelidiki apakah 'pilihan jurusan kuliah (Saintek/Soshum)' berkaitan dengan 'program kelas yang diikuti (MIPA/IPS)'. Bentuk penyajian data bivariat yang paling sesuai adalah ....",
+    "options": [
+      "Histogram tunggal dari total siswa",
+      "Diagram lingkaran tunggal untuk jurusan kuliah saja",
+      "Diagram pencar dan garis regresi linear",
+      "Tabel kontingensi dua arah dan diagram batang bertumpuk 100%"
+    ],
+    "correctAnswer": "Tabel kontingensi dua arah dan diagram batang bertumpuk 100%",
+    "hintLevel1": "Identifikasi tipe kedua variabel terlebih dahulu: apakah keduanya angka hasil ukur atau kategori?",
+    "hintLevel2": "Untuk dua variabel kategorikal, kita membandingkan frekuensi atau persentase bersyarat antar kelompok.",
+    "explanation": "Pilihan jurusan dan program kelas sama-sama merupakan variabel kategorikal. Tabel kontingensi dua arah serta diagram batang bertumpuk 100% memudahkan perbandingan proporsi bersyarat antar kelompok.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Data Bivariat",
+    "prompt": "Sebuah rumah sakit mencatat data bivariat berupa: (1) jenis pengobatan (A atau B) dan (2) lama pemulihan pasien (hari). Jenis hubungan data bivariat dan grafik perbandingan yang paling tepat adalah ....",
+    "options": [
+      "Kategorikal-numerikal; disajikan dengan diagram kotak-garis (box plot) berdampingan",
+      "Numerikal-numerikal; disajikan dengan diagram lingkaran",
+      "Kategorikal-kategorikal; disajikan dengan diagram pencar",
+      "Numerikal-numerikal; disajikan dengan tabel kontingensi"
+    ],
+    "correctAnswer": "Kategorikal-numerikal; disajikan dengan diagram kotak-garis (box plot) berdampingan",
+    "hintLevel1": "Jenis pengobatan adalah label kelompok, sedangkan lama pemulihan diukur dalam hari.",
+    "hintLevel2": "Saat membandingkan sebaran nilai numerikal antara dua kelompok kategori, grafik ringkasan lima angka sangat efektif.",
+    "explanation": "Jenis pengobatan termasuk kategorikal nominal dan lama pemulihan termasuk numerikal. Box plot berdampingan mempermudah perbandingan median, kuartil, rentang, dan pencilan di antara obat A dan B.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Data Bivariat",
+    "prompt": "Data dari 25 kota di Indonesia memuat pasangan (x, y) di mana x = kepadatan penduduk (jiwa/km²) dan y = rata-rata waktu kemacetan harian (menit). Apa unit amatan (observational unit) pada data bivariat tersebut?",
+    "options": [
+      "Setiap penduduk yang tinggal di 25 kota tersebut",
+      "Setiap kota yang diamati",
+      "Rata-rata waktu kemacetan secara nasional",
+      "Selisih antara kepadatan penduduk tertinggi dan terendah"
+    ],
+    "correctAnswer": "Setiap kota yang diamati",
+    "hintLevel1": "Satu titik (x, y) pada diagram pencar mewakili objek apa?",
+    "hintLevel2": "Ada 25 pasangan data yang tercatat, sesuai jumlah objek tempat kedua variabel diukur.",
+    "explanation": "Unit amatan adalah objek individual tempat kedua variabel diukur sekaligus. Karena kepadatan dan kemacetan dicatat untuk masing-masing dari 25 kota, unit amatannya adalah setiap kota.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Data Bivariat",
+    "prompt": "Sebuah penelitian melaporkan bahwa siswa yang memiliki lebih banyak buku di rumah cenderung memperoleh skor literasi lebih tinggi. Agar kesimpulan penelitian tidak melampaui bukti data, pernyataan yang paling hati-hati adalah ....",
+    "options": [
+      "Jumlah buku di rumah adalah satu-satunya penyebab kenaikan skor literasi nasional",
+      "Penelitian tersebut tidak bernilai karena tidak ada angka persen yang disebutkan",
+      "Terdapat asosiasi positif antara jumlah buku di rumah dan skor literasi, namun faktor ekonomi keluarga mungkin berperan sebagai variabel perancu",
+      "Membeli 100 buku baru secara langsung menjamin skor literasi siswa menjadi sempurna"
+    ],
+    "correctAnswer": "Terdapat asosiasi positif antara jumlah buku di rumah dan skor literasi, namun faktor ekonomi keluarga mungkin berperan sebagai variabel perancu",
+    "hintLevel1": "Hati-hati dengan kata 'menyebabkan' atau 'menjamin' pada studi observasional.",
+    "hintLevel2": "Pikirkan faktor latar belakang keluarga yang dapat memengaruhi ketersediaan buku sekaligus dukungan belajar.",
+    "explanation": "Pada studi observasional, temuan korelasi hanya membenarkan kesimpulan adanya asosiasi. Pendapatan atau kebiasaan membaca orang tua dapat memengaruhi kedua variabel sekaligus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Data Bivariat",
+    "prompt": "Seorang guru mengukur hasil belajar kelas XI dengan mengambil sampel 20 siswa untuk diuji kemampuan membaca (x) dan kemampuan menulis (y). Dari pasangan data tersebut, tujuan utama analisis data bivariat adalah ....",
+    "options": [
+      "Menghapus nilai terendah agar rata-rata kelas menjadi lebih tinggi",
+      "Menjumlahkan nilai membaca dan menulis menjadi satu angka nasional",
+      "Mengubah nilai menulis menjadi kategori nominal tanpa dasar",
+      "Mengevaluasi arah, bentuk, dan kekuatan hubungan antara kemampuan membaca dan menulis siswa"
+    ],
+    "correctAnswer": "Mengevaluasi arah, bentuk, dan kekuatan hubungan antara kemampuan membaca dan menulis siswa",
+    "hintLevel1": "Mengapa guru mengumpulkan dua skor dari setiap siswa yang sama?",
+    "hintLevel2": "Inti analisis bivariat bukan sekadar mendeskripsikan satu variabel, melainkan melihat keterkaitan antar dua variabel.",
+    "explanation": "Analisis data bivariat bertujuan mendeteksi dan menjelaskan ada tidaknya pola keterkaitan, arah, bentuk, serta kekuatan hubungan di antara dua variabel yang diukur bersama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Hubungan Antara Dua Variabel Kategorikal",
+    "prompt": "Survei 200 siswa mencatat pilihan ekstrakurikuler: dari 100 siswa laki-laki, 60 memilih Olahraga, 15 Seni, dan 25 Sains. Dari 100 siswa perempuan, 20 memilih Olahraga, 45 Seni, dan 35 Sains. Berapakah frekuensi relatif bersyarat siswa yang memilih Sains diketahui ia adalah siswa perempuan?",
+    "options": [
+      "35%",
+      "17,5%",
+      "58,3%",
+      "30%"
+    ],
+    "correctAnswer": "35%",
+    "hintLevel1": "Perhatikan kalimat 'diketahui ia adalah siswa perempuan'. Apa penyebut yang digunakan?",
+    "hintLevel2": "Gunakan rumus: (jumlah siswa perempuan pemilih Sains) dibagi (total seluruh siswa perempuan).",
+    "explanation": "Frekuensi bersyarat pada baris perempuan = 35 / 100 = 0,35 = 35%. Angka 17,5% adalah frekuensi relatif gabungan (35/200), sedangkan 58,3% adalah persentase bersyarat kolom Sains (35/60).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Hubungan Antara Dua Variabel Kategorikal",
+    "prompt": "Menggunakan data survei 200 siswa yang sama: pemilih Olahraga terdiri atas 60 laki-laki dan 20 perempuan; pemilih Seni 15 laki-laki dan 45 perempuan; pemilih Sains 25 laki-laki dan 35 perempuan. Jika seorang pemilih Olahraga dipilih secara acak, berapakah peluang siswa tersebut laki-laki?",
+    "options": [
+      "60%",
+      "75%",
+      "25%",
+      "30%"
+    ],
+    "correctAnswer": "75%",
+    "hintLevel1": "Ruang sampel sekarang hanya terbatas pada kelompok pemilih Olahraga.",
+    "hintLevel2": "Hitung total pemilih Olahraga terlebih dahulu (60 + 20), lalu bagi jumlah laki-laki pemilih Olahraga dengan total tersebut.",
+    "explanation": "Total pemilih Olahraga = 60 + 20 = 80 siswa. Peluang bersyarat laki-laki diketahui memilih Olahraga = 60 / 80 = 0,75 = 75%.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Hubungan Antara Dua Variabel Kategorikal",
+    "prompt": "Sebuah survei layanan internet mencatat respons dari 160 responden: di wilayah Kota, 60 puas dan 40 tidak puas; di wilayah Desa, 36 puas dan 24 tidak puas. Kesimpulan paling tepat mengenai hubungan wilayah tinggal dan kepuasan adalah ....",
+    "options": [
+      "Tidak dapat dibandingkan karena total responden Kota (100) dan Desa (60) berbeda",
+      "Terdapat asosiasi kuat karena jumlah responden puas di Kota (60) lebih banyak dari Desa (36)",
+      "Tidak tampak asosiasi karena persentase responden puas sama besar di kedua wilayah (60%)",
+      "Wilayah Desa lebih tidak puas karena jumlah responden tidak puas lebih sedikit"
+    ],
+    "correctAnswer": "Tidak tampak asosiasi karena persentase responden puas sama besar di kedua wilayah (60%)",
+    "hintLevel1": "Jangan membandingkan frekuensi mentah ketika ukuran kedua kelompok berbeda. Ubah ke persentase baris!",
+    "hintLevel2": "Hitung persentase puas di Kota (60/100) dan di Desa (36/60), lalu bandingkan keduanya.",
+    "explanation": "Proporsi bersyarat puas di Kota = 60/100 = 60% dan di Desa = 36/60 = 60%. Karena distribusi bersyaratnya identik, tidak ada asosiasi antara wilayah tinggal dan kepuasan layanan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Hubungan Antara Dua Variabel Kategorikal",
+    "prompt": "Dari 250 responden survei literasi keuangan (150 pelajar SMA dan 100 mahasiswa), tercatat total 80 orang memilih membaca berita ekonomi setiap hari. Jika tingkat pendidikan dan kebiasaan membaca berita ekonomi saling bebas (tidak berasosiasi), berapa banyak pelajar SMA yang diharapkan membaca berita ekonomi setiap hari?",
+    "options": [
+      "40 orang",
+      "56 orang",
+      "60 orang",
+      "48 orang"
+    ],
+    "correctAnswer": "48 orang",
+    "hintLevel1": "Jika tidak ada asosiasi, proporsi pelajar SMA yang membaca berita sama dengan proporsi keseluruhan.",
+    "hintLevel2": "Gunakan rumus frekuensi harapan independensi: E = (Total Baris × Total Kolom) / Total Keseluruhan.",
+    "explanation": "E = (150 × 80) / 250 = 12.000 / 250 = 48 orang. Cara lain: 80/250 = 32% dari seluruh responden, dan 32% × 150 = 48 orang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Hubungan Antara Dua Variabel Kategorikal",
+    "prompt": "Tabel transaksi 400 pelanggan minimarket menunjukkan: Anggota (140 non-tunai, 60 tunai) dan Non-Anggota (80 non-tunai, 120 tunai). Pernyataan manakah yang BENAR tentang persentase pelanggan tersebut?",
+    "options": [
+      "35% dari seluruh pelanggan adalah Anggota yang membayar non-tunai, sedangkan 7% dari pelanggan Anggota membayar non-tunai",
+      "63,6% dari pelanggan Anggota membayar non-tunai",
+      "Pelanggan Non-Anggota lebih cenderung membayar non-tunai dibandingkan pelanggan Anggota",
+      "7% dari seluruh pelanggan adalah Anggota yang membayar non-tunai, sedangkan 35% dari pelanggan Anggota membayar non-tunai"
+    ],
+    "correctAnswer": "35% dari seluruh pelanggan adalah Anggota yang membayar non-tunai, sedangkan 7% dari pelanggan Anggota membayar non-tunai",
+    "hintLevel1": "Bedakan frasa 'dari seluruh pelanggan' (penyebut 400) dengan 'dari pelanggan Anggota' (penyebut 200).",
+    "hintLevel2": "Hitung 140/400 untuk frekuensi relatif gabungan, dan 140/200 untuk frekuensi relatif bersyarat baris.",
+    "explanation": "Frekuensi relatif gabungan Anggota dan non-tunai = 140/400 = 35%. Adapun frekuensi relatif bersyarat pada kelompok Anggota = 140/200 = 70% (jauh lebih tinggi dibanding Non-Anggota 80/200 = 40%).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Hubungan Antara Dua Variabel Kategorikal",
+    "prompt": "Data kesembuhan dua rumah sakit mencatat: RS Harapan menyembuhkan 72 dari 90 kasus ringan dan 1 dari 10 kasus berat. RS Sentosa menyembuhkan 9 dari 10 kasus ringan dan 18 dari 90 kasus berat. Mengapa tingkat kesembuhan total RS Harapan (73%) lebih tinggi daripada RS Sentosa (27%) padahal di tiap kategori RS Sentosa lebih unggul?",
+    "options": [
+      "RS Sentosa hanya menangani lebih sedikit pasien secara total",
+      "Terjadi Paradoks Simpson karena komposisi tingkat keparahan kasus kedua rumah sakit sangat tidak seimbang",
+      "Terjadi kesalahan penjumlahan karena seharusnya persentase kasus ringan dan berat dirata-ratakan langsung",
+      "RS Harapan sebenarnya lebih unggul dalam menangani kasus berat"
+    ],
+    "correctAnswer": "Terjadi Paradoks Simpson karena komposisi tingkat keparahan kasus kedua rumah sakit sangat tidak seimbang",
+    "hintLevel1": "Bandingkan persentase kesembuhan di dalam masing-masing tingkat keparahan (ringan dan berat).",
+    "hintLevel2": "RS Harapan didominasi kasus ringan (90%) yang mudah sembuh, sedangkan RS Sentosa didominasi kasus berat (90%).",
+    "explanation": "RS Sentosa unggul di kasus ringan (90% vs 80%) dan di kasus berat (20% vs 10%). Namun, karena 90% pasien RS Sentosa adalah kasus berat yang peluang sembuhnya rendah, rata-rata gabungannya turun menjadi 27%. Fenomena ini disebut Paradoks Simpson.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Hubungan Antara Dua Variabel Kategorikal",
+    "prompt": "Dari 320 siswa, 210 siswa rutin sarapan, 190 siswa mengaku fokus belajar di jam pertama, dan 155 siswa rutin sarapan sekaligus fokus belajar. Berapa persentase siswa yang TIDAK sarapan sekaligus kurang fokus terhadap seluruh siswa yang tidak sarapan?",
+    "options": [
+      "23,4%",
+      "57,7%",
+      "68,2%",
+      "26,2%"
+    ],
+    "correctAnswer": "68,2%",
+    "hintLevel1": "Lengkapi tabel kontingensi 2×2 terlebih dahulu untuk menemukan keempat sel gabungan.",
+    "hintLevel2": "Total tidak sarapan = 320 - 210 = 110. Siswa tidak sarapan tetapi fokus = 190 - 155 = 35. Cari sel sisanya lalu bagi 110.",
+    "explanation": "Siswa tidak sarapan = 110. Tidak sarapan & fokus = 190 - 155 = 35. Maka tidak sarapan & kurang fokus = 110 - 35 = 75 siswa. Proporsi bersyarat terhadap seluruh siswa tidak sarapan = 75/110 ≈ 68,2%.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Hubungan Antara Dua Variabel Kategorikal",
+    "prompt": "Pada diagram batang bertumpuk 100% yang menampilkan 'status kepemilikan kartu perpustakaan' menurut 'tingkat kelas', batang kelas X (60% punya kartu), kelas XI (60% punya kartu), dan kelas XII (60% punya kartu) tampak identik tingginya. Pernyataan yang tepat adalah ....",
+    "options": [
+      "Kelas XII memiliki asosiasi terkuat terhadap kepemilikan kartu",
+      "Total seluruh siswa yang memiliki kartu adalah 180%",
+      "Jumlah siswa yang memiliki kartu di kelas X, XI, dan XII pasti sama persis",
+      "Tidak ada asosiasi antara tingkat kelas dan status kepemilikan kartu, tetapi jumlah absolut siswa tiap kelas tidak dapat diketahui dari grafik ini saja"
+    ],
+    "correctAnswer": "Tidak ada asosiasi antara tingkat kelas dan status kepemilikan kartu, tetapi jumlah absolut siswa tiap kelas tidak dapat diketahui dari grafik ini saja",
+    "hintLevel1": "Ingat bahwa diagram batang bertumpuk 100% menormalisasi setiap batang ke total 100%.",
+    "hintLevel2": "Kesamaan proporsi tidak selalu berarti kesamaan banyak individu jika ukuran populasinya tidak dicantumkan.",
+    "explanation": "Karena proporsi bersyaratnya sama (60% di setiap tingkat kelas), tidak ada asosiasi antara kedua variabel. Namun, informasi frekuensi absolut per kelas tidak terlihat hanya dari diagram batang bertumpuk 100%.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Hubungan Antara Dua Variabel Kategorikal",
+    "prompt": "Di sebuah SMA, dari 80 siswa yang rutin mengikuti kelas pendalaman, 68 siswa lulus seleksi PTN. Sementara itu, dari 120 siswa yang tidak mengikuti kelas pendalaman, 42 siswa lulus seleksi PTN. Berapa selisih persentase kelulusan antara kelompok yang mengikuti dan yang tidak mengikuti kelas pendalaman?",
+    "options": [
+      "50 poin persentase",
+      "35 poin persentase",
+      "13 poin persentase",
+      "26 poin persentase"
+    ],
+    "correctAnswer": "50 poin persentase",
+    "hintLevel1": "Hitung tingkat kelulusan (persentase bersyarat) untuk masing-masing kelompok terlebih dahulu.",
+    "hintLevel2": "Kelompok ikut: 68/80 × 100%. Kelompok tidak ikut: 42/120 × 100%. Lalu kurangkan kedua persentase tersebut.",
+    "explanation": "Tingkat kelulusan peserta pendalaman = 68/80 = 85%. Tingkat kelulusan non-peserta = 42/120 = 35%. Selisihnya adalah 85% - 35% = 50 poin persentase, menunjukkan asosiasi positif kuat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Hubungan Antara Dua Variabel Kategorikal",
+    "prompt": "Hasil observasi 500 pelajar yang datang ke sekolah menunjukkan 40% di antaranya menggunakan sepeda motor. Dari kelompok pengguna sepeda motor tersebut, 65% menggunakan helm berstandar penuh dan sisanya tidak. Berapakah banyak pelajar dari keseluruhan observasi yang menggunakan sepeda motor tanpa helm berstandar penuh?",
+    "options": [
+      "130 pelajar",
+      "70 pelajar",
+      "175 pelajar",
+      "105 pelajar"
+    ],
+    "correctAnswer": "70 pelajar",
+    "hintLevel1": "Tentukan dulu berapa total pelajar yang naik sepeda motor.",
+    "hintLevel2": "Jika 65% memakai helm standar penuh, maka 35% tidak memakainya. Kalikan 35% dengan jumlah pengguna motor.",
+    "explanation": "Jumlah pengguna sepeda motor = 40% × 500 = 200 pelajar. Persentase tanpa helm standar penuh = 100% - 65% = 35%. Jadi jumlahnya = 35% × 200 = 70 pelajar (14% dari seluruh 500 pelajar).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Hubungan antara Dua Variabel Numerikal",
+    "prompt": "Data durasi belajar (x, jam) dan skor kuis (y) lima siswa adalah: (1, 4), (2, 5), (3, 7), (4, 9), dan (5, 10). Persamaan garis regresi linear ŷ = a + bx yang memodelkan hubungan tersebut adalah ....",
+    "options": [
+      "ŷ = 2,5 + 1,5x",
+      "ŷ = 1,0 + 2,0x",
+      "ŷ = 2,2 + 1,6x",
+      "ŷ = 1,6 + 2,2x"
+    ],
+    "correctAnswer": "ŷ = 2,2 + 1,6x",
+    "hintLevel1": "Hitung rata-rata x (x̄) dan rata-rata y (ȳ), lalu tentukan gradien b = ∑(x - x̄)(y - ȳ) / ∑(x - x̄)².",
+    "hintLevel2": "Nilai x̄ = 3 dan ȳ = 7. Garis regresi linear selalu melewati titik (x̄, ȳ), sehingga a = ȳ - b·x̄.",
+    "explanation": "x̄ = 3, ȳ = 7. ∑(x - x̄)² = 4 + 1 + 0 + 1 + 4 = 10. ∑(x - x̄)(y - ȳ) = (-2)(-3) + (-1)(-2) + 0 + (1)(2) + (2)(3) = 6 + 2 + 0 + 2 + 6 = 16. Maka b = 16/10 = 1,6 dan a = 7 - 1,6(3) = 2,2. Persamaannya ŷ = 2,2 + 1,6x.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Hubungan antara Dua Variabel Numerikal",
+    "prompt": "Pada dataset yang sama: (1, 4), (2, 5), (3, 7), (4, 9), (5, 10), diperoleh ∑(x - x̄)² = 10, ∑(y - ȳ)² = 26, dan ∑(x - x̄)(y - ȳ) = 16. Nilai koefisien korelasi Pearson (r) yang paling mendekati adalah ....",
+    "options": [
+      "-0,992",
+      "0,615",
+      "0,842",
+      "0,992"
+    ],
+    "correctAnswer": "0,992",
+    "hintLevel1": "Gunakan rumus r = S_xy / √(S_xx × S_yy) dan perhatikan tanda S_xy.",
+    "hintLevel2": "Hitung √(10 × 26) = √260 (sedikit di atas 16), lalu bagi 16 dengan hasil akar tersebut.",
+    "explanation": "r = 16 / √(10 × 26) = 16 / √260 ≈ 16 / 16,1245 ≈ 0,992. Nilai r positif mendekati 1 menandakan hubungan linear positif yang sangat kuat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Hubungan antara Dua Variabel Numerikal",
+    "prompt": "Analisis hubungan antara waktu bermain gim per hari (x) dan rata-rata nilai rapor (y) menghasilkan koefisien korelasi r = -0,8. Pernyataan interpretasi koefisien determinasi (r²) yang paling tepat adalah ....",
+    "options": [
+      "64% variasi nilai rapor dapat dijelaskan oleh hubungan linear dengan waktu bermain gim, sedangkan 36% dipengaruhi faktor lain",
+      "80% siswa yang sering bermain gim pasti mengalami penurunan nilai rapor",
+      "Setiap tambahan 1 jam bermain gim menurunkan nilai rapor sebesar 0,64 poin",
+      "Karena r negatif, nilai koefisien determinasi r² bernilai -64%"
+    ],
+    "correctAnswer": "64% variasi nilai rapor dapat dijelaskan oleh hubungan linear dengan waktu bermain gim, sedangkan 36% dipengaruhi faktor lain",
+    "hintLevel1": "Kuadratkan nilai r terlebih dahulu, lalu ubah menjadi persen.",
+    "hintLevel2": "Koefisien determinasi selalu bernilai non-negatif antara 0% sampai 100% dan menyatakan proporsi variasi y yang dijelaskan oleh model linear.",
+    "explanation": "r² = (-0,8)² = 0,64 = 64%. Artinya 64% variasi nilai rapor dijelaskan oleh model linear terhadap waktu bermain gim, sementara sisanya 36% disebabkan oleh faktor lain di luar model.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Hubungan antara Dua Variabel Numerikal",
+    "prompt": "Persamaan regresi penjualan es teh (ŷ, dalam gelas) terhadap suhu udara siang (x, dalam °C) adalah ŷ = 12 + 3,5x. Pada suatu hari bersuhu 8°C di atas batas minimum acuan (x = 8), tercatat penjualan aktual sebanyak 45 gelas. Nilai residual dan maknanya adalah ....",
+    "options": [
+      "Residual = 40 gelas; penjualan yang diprediksi model adalah 40 gelas",
+      "Residual = 5 gelas; penjualan aktual lebih tinggi 5 gelas dari prediksi model",
+      "Residual = 5 gelas; gradien garis seharusnya ditambah 5",
+      "Residual = -5 gelas; penjualan aktual lebih rendah 5 gelas dari prediksi model"
+    ],
+    "correctAnswer": "Residual = 5 gelas; penjualan aktual lebih tinggi 5 gelas dari prediksi model",
+    "hintLevel1": "Ingat rumus residual: e = nilai aktual (y) dikurangi nilai prediksi (ŷ).",
+    "hintLevel2": "Substitusikan x = 8 ke persamaan ŷ = 12 + 3,5x terlebih dahulu, lalu bandingkan dengan 45.",
+    "explanation": "Prediksi model ŷ = 12 + 3,5(8) = 12 + 28 = 40 gelas. Residual e = y - ŷ = 45 - 40 = +5 gelas. Residual positif berarti titik amatan berada di atas garis regresi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Hubungan antara Dua Variabel Numerikal",
+    "prompt": "Seorang analis memodelkan harga rumah bekas (ŷ, dalam juta rupiah) terhadap luas bangunan (x, dalam m²) untuk rumah seluas 40 m² sampai 180 m² dan memperoleh ŷ = -85 + 7,2x. Interpretasi yang paling benar mengenai gradien dan perpotongan sumbu Y adalah ....",
+    "options": [
+      "Harga rumah dengan luas 10 m² pasti bernilai -Rp13 juta",
+      "Rumah seluas 0 m² dapat dibeli dengan memperoleh uang kembali sebesar Rp85 juta",
+      "Setiap penambahan 1 m² luas bangunan diprediksi menaikkan harga rata-rata Rp7,2 juta; angka -85 tidak bermakna praktis karena di luar rentang data",
+      "Setiap kenaikan harga Rp7,2 juta menyebabkan luas bangunan bertambah 1 m²"
+    ],
+    "correctAnswer": "Setiap penambahan 1 m² luas bangunan diprediksi menaikkan harga rata-rata Rp7,2 juta; angka -85 tidak bermakna praktis karena di luar rentang data",
+    "hintLevel1": "Gradien menyatakan rata-rata perubahan y saat x naik 1 satuan.",
+    "hintLevel2": "Periksa apakah x = 0 berada di dalam rentang pengamatan (40 m² sampai 180 m²).",
+    "explanation": "Gradien b = 7,2 berarti tiap tambahan 1 m² luas bangunan berhubungan dengan kenaikan rata-rata harga prediksi sebesar Rp7,2 juta. Nilai a = -85 terjadi pada x = 0 (ekstrapolasi jauh di luar rentang data) sehingga tidak memiliki makna fisik/ekonomi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Hubungan antara Dua Variabel Numerikal",
+    "prompt": "Koefisien korelasi antara suhu udara (°C) dan kecepatan penjualan jaket adalah r = -0,74. Jika seluruh data suhu dikonversi dari Celsius ke Fahrenheit menggunakan rumus F = 1,8C + 32, bagaimana nilai koefisien korelasi yang baru?",
+    "options": [
+      "Menjadi -1,332 karena dikalikan 1,8",
+      "Berubah menjadi +0,74 karena konstanta 32 bernilai positif",
+      "Menjadi sekitar -0,41 karena rentang skala Fahrenheit lebih lebar",
+      "Tetap -0,74 karena transformasi linear dengan pengali positif tidak mengubah korelasi"
+    ],
+    "correctAnswer": "Tetap -0,74 karena transformasi linear dengan pengali positif tidak mengubah korelasi",
+    "hintLevel1": "Apakah mengubah satuan suhu (misalnya meter ke sentimeter atau °C ke °F) mengubah kekuatan hubungan data?",
+    "hintLevel2": "Korelasi Pearson bersifat tidak bersatuan (dimensionless) dan tetap sama jika x diganti dengan a·x + b untuk a > 0.",
+    "explanation": "Transformasi F = 1,8C + 32 memiliki kemiringan positif (1,8 > 0). Dalam analisis korelasi Pearson, perubahan skala positif dan pergeseran tidak mengubah arah maupun kekuatan hubungan linear, sehingga r tetap -0,74.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Hubungan antara Dua Variabel Numerikal",
+    "prompt": "Sebuah studi mengukur tinggi kecambah kacang hijau (ŷ, cm) selama hari ke-1 hingga hari ke-10 dan memperoleh garis regresi ŷ = 0,8 + 1,4x. Jika seorang siswa memprediksi tinggi kecambah pada hari ke-365 mencapai lebih dari 5 meter menggunakan persamaan tersebut, kelemahan utamanya adalah ....",
+    "options": [
+      "Ekstrapolasi jauh di luar domain data karena pertumbuhan biologis tidak terus linear selamanya",
+      "Gradien 1,4 seharusnya diubah menjadi negatif setelah hari ke-10",
+      "Persamaan regresi hanya boleh digunakan untuk nilai x yang lebih kecil dari 10 tetapi bukan bilangan bulat",
+      "Nilai x harus selalu berupa bilangan bulat genap"
+    ],
+    "correctAnswer": "Ekstrapolasi jauh di luar domain data karena pertumbuhan biologis tidak terus linear selamanya",
+    "hintLevel1": "Bandingkan antara memprediksi nilai di dalam rentang data (interpolasi) dan jauh di luar rentang data (ekstrapolasi).",
+    "hintLevel2": "Apakah tanaman kacang hijau bisa tumbuh lurus terus setinggi gedung dua lantai dalam setahun?",
+    "explanation": "Menggunakan model linear yang dibuat dari hari ke-1 sampai ke-10 untuk memprediksi hari ke-365 merupakan ekstrapolasi ekstrem yang tidak valid karena laju pertumbuhan tumbuhan akan melambat dan mendatar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Hubungan antara Dua Variabel Numerikal",
+    "prompt": "Sebanyak 19 titik data membentuk pola linear positif yang hampir sempurna (r = 0,97). Lalu, ditambahkan satu titik pencilan ekstrem dengan nilai x sangat besar tetapi nilai y sangat kecil. Dampak paling mungkin terhadap koefisien korelasi r dan gradien garis regresi b adalah ....",
+    "options": [
+      "Gradien garis regresi berubah menjadi lebih curam ke atas",
+      "Nilai r turun drastis mendekati nol (atau bahkan negatif) dan gradien garis regresi tertarik lebih landai",
+      "Nilai r dan gradien b tidak berubah karena hanya ada 1 dari 20 titik",
+      "Nilai r naik menjadi 1,00 karena rentang sumbu X melebar"
+    ],
+    "correctAnswer": "Nilai r turun drastis mendekati nol (atau bahkan negatif) dan gradien garis regresi tertarik lebih landai",
+    "hintLevel1": "Bayangkan garis regresi sebagai jungkat-jungkit yang tertarik ke arah titik yang sangat jauh dari kelompok utama.",
+    "hintLevel2": "Korelasi Pearson dan regresi kuadrat terkecil sangat peka terhadap pencilan (outlier), terutama yang memiliki posisi x ekstrem (leverage tinggi).",
+    "explanation": "Satu titik ekstrem di kanan bawah menarik ujung kanan garis regresi turun ke bawah, sehingga gradien b mengecil (lebih landai) dan korelasi linear r menurun tajam.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Hubungan antara Dua Variabel Numerikal",
+    "prompt": "Titik-titik data (x, y) membentuk kurva parabola simetris sempurna dengan persamaan y = x² untuk x ∈ {-3, -2, -1, 0, 1, 2, 3}. Nilai koefisien korelasi Pearson r dan kesimpulan yang benar adalah ....",
+    "options": [
+      "r = 1; hubungan antar kedua variabel pasti linear positif sempurna",
+      "r = 0; terbukti tidak ada hubungan matematis apa pun antara x dan y",
+      "r = 0; tidak ada hubungan linear, tetapi tetap ada hubungan kuadratik yang sempurna",
+      "r = -1; nilai y selalu menurun ketika nilai x meningkat"
+    ],
+    "correctAnswer": "r = 0; tidak ada hubungan linear, tetapi tetap ada hubungan kuadratik yang sempurna",
+    "hintLevel1": "Hitung ∑(x - x̄)(y - ȳ) dengan x̄ = 0. Perhatikan pasangan simetris seperti (-3, 9) dan (3, 9).",
+    "hintLevel2": "Korelasi Pearson hanya mengukur hubungan LINEAR, bukan semua jenis pola matematis.",
+    "explanation": "Karena x simetris terhadap 0 dan y = x² genap, hasil kali (-x)(y - ȳ) dan (+x)(y - ȳ) saling meniadakan sehingga S_xy = 0 dan r = 0. Namun x dan y terhubung sempurna oleh fungsi kuadratik y = x².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Hubungan antara Dua Variabel Numerikal",
+    "prompt": "Data usia mobil bekas (x, tahun) terhadap harga jual (y, puluh juta rupiah) tercatat: (2, 20), (4, 15), (6, 11), dan (8, 6). Menggunakan persamaan garis regresi kuadrat terkecil, berapakah prediksi harga jual mobil berusia 7 tahun?",
+    "options": [
+      "7,5 puluh juta rupiah",
+      "10,4 puluh juta rupiah",
+      "9,2 puluh juta rupiah",
+      "8,4 puluh juta rupiah"
+    ],
+    "correctAnswer": "8,4 puluh juta rupiah",
+    "hintLevel1": "Tentukan dulu persamaan ŷ = a + bx dari titik (x̄, ȳ) = (5, 13).",
+    "hintLevel2": "S_xx = 20 dan S_xy = -46 sehingga b = -2,3. Cari a = 13 - (-2,3)(5), lalu substitusi x = 7.",
+    "explanation": "b = -46/20 = -2,3 dan a = 13 - (-2,3)(5) = 24,5. Jadi ŷ = 24,5 - 2,3x. Untuk x = 7, ŷ = 24,5 - 2,3(7) = 24,5 - 16,1 = 8,4 puluh juta rupiah (Rp84 juta).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Komposisi Fungsi",
+    "prompt": "Diketahui f(x) = 2x² - 3x + 1 dan g(x) = x - 4. Nilai dari (f ∘ g)(2) - (g ∘ f)(2) adalah ....",
+    "options": [
+      "16",
+      "12",
+      "14",
+      "-16"
+    ],
+    "correctAnswer": "16",
+    "hintLevel1": "Ingat bahwa (f ∘ g)(2) = f(g(2)) dan (g ∘ f)(2) = g(f(2)). Kerjakan dari fungsi yang paling dalam.",
+    "hintLevel2": "Hitung g(2) = -2 untuk dimasukkan ke f, lalu hitung f(2) = 3 untuk dimasukkan ke g.",
+    "explanation": "g(2) = 2 - 4 = -2, sehingga f(g(2)) = 2(-2)² - 3(-2) + 1 = 8 + 6 + 1 = 15. Sementara f(2) = 2(4) - 6 + 1 = 3, sehingga g(f(2)) = 3 - 4 = -1. Jadi selisihnya 15 - (-1) = 16.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Komposisi Fungsi",
+    "prompt": "Jika f(x) = 3x - 2 dan g(x) = x² + 4x, rumus fungsi komposisi (g ∘ f)(x) yang paling sederhana adalah ....",
+    "options": [
+      "3x² + 12x - 2",
+      "9x² - 4",
+      "9x² - 24x - 4",
+      "9x² + 4"
+    ],
+    "correctAnswer": "9x² - 4",
+    "hintLevel1": "Substitusikan seluruh ekspresi f(x) menggantikan setiap huruf x di dalam fungsi g(x).",
+    "hintLevel2": "Jabarkan (3x - 2)² + 4(3x - 2) dengan hati-hati pada suku tengahnya.",
+    "explanation": "(g ∘ f)(x) = (3x - 2)² + 4(3x - 2) = (9x² - 12x + 4) + (12x - 8) = 9x² - 4. Suku -12x dan +12x saling meniadakan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Komposisi Fungsi",
+    "prompt": "Diketahui f(x) = 1 / (x - 4) dan g(x) = √(x + 2). Daerah asal (domain) alami dari fungsi komposisi (f ∘ g)(x) adalah ....",
+    "options": [
+      "{x ∈ ℝ | x > 4}",
+      "{x ∈ ℝ | x ≠ 14}",
+      "{x ∈ ℝ | x ≥ -2 dan x ≠ 14}",
+      "{x ∈ ℝ | x ≥ -2 dan x ≠ 4}"
+    ],
+    "correctAnswer": "{x ∈ ℝ | x ≥ -2 dan x ≠ 14}",
+    "hintLevel1": "Syarat domain (f ∘ g)(x) ada dua: x harus berada di domain g, dan g(x) harus berada di domain f.",
+    "hintLevel2": "Pastikan bagian dalam akar tidak negatif (x + 2 ≥ 0) dan penyebut pecahan g(x) - 4 tidak sama dengan nol.",
+    "explanation": "Domain g: x + 2 ≥ 0 sehingga x ≥ -2. Lalu g(x) ≠ 4 berarti √(x + 2) ≠ 4, kuadratkan menjadi x + 2 ≠ 16 sehingga x ≠ 14. Jadi domainnya {x ∈ ℝ | x ≥ -2 dan x ≠ 14}.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Komposisi Fungsi",
+    "prompt": "Diketahui f(x) = 2x + 5 dan (f ∘ g)(x) = 6x² - 4x + 7. Rumus fungsi g(x) adalah ....",
+    "options": [
+      "6x² - 4x + 2",
+      "3x² - 2x + 6",
+      "12x² - 8x + 19",
+      "3x² - 2x + 1"
+    ],
+    "correctAnswer": "3x² - 2x + 1",
+    "hintLevel1": "Tuliskan f(g(x)) = 2·g(x) + 5 lalu samakan dengan ruas kanan.",
+    "hintLevel2": "Kurangkan 5 dari kedua ruas terlebih dahulu, kemudian bagi seluruh sukunya dengan 2.",
+    "explanation": "2·g(x) + 5 = 6x² - 4x + 7 ⇒ 2·g(x) = 6x² - 4x + 2 ⇒ g(x) = 3x² - 2x + 1.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Komposisi Fungsi",
+    "prompt": "Diketahui g(x) = x - 3 dan (f ∘ g)(x) = x² - 4x + 7. Rumus fungsi f(x) adalah ....",
+    "options": [
+      "x² + 2x + 4",
+      "x² - 10x + 28",
+      "x² + 2x - 2",
+      "x² - 4x + 10"
+    ],
+    "correctAnswer": "x² + 2x + 4",
+    "hintLevel1": "Misalkan u = g(x) = x - 3, lalu nyatakan x dalam bentuk u.",
+    "hintLevel2": "Karena x = u + 3, ganti setiap x pada x² - 4x + 7 dengan (u + 3) lalu sederhanakan.",
+    "explanation": "Dengan u = x - 3, maka x = u + 3. Sehingga f(u) = (u + 3)² - 4(u + 3) + 7 = (u² + 6u + 9) - 4u - 12 + 7 = u² + 2u + 4. Jadi f(x) = x² + 2x + 4.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Komposisi Fungsi",
+    "prompt": "Sebuah jaket seharga Rp400.000 mendapat promo gabungan berupa diskon 20% dinyatakan d(x) = 0,8x dan potongan voucher Rp50.000 dinyatakan v(x) = x - 50.000. Jika pembeli ingin harga bayar paling murah, urutan komposisi yang dipilih dan selisih harganya terhadap urutan sebaliknya adalah ....",
+    "options": [
+      "Keduanya menghasilkan harga sama yaitu Rp270.000 karena sifat komutatif",
+      "(v ∘ d)(400.000) = Rp270.000, lebih murah Rp10.000 daripada (d ∘ v)(400.000)",
+      "(v ∘ d)(400.000) = Rp280.000, lebih murah Rp10.000 daripada (d ∘ v)(400.000)",
+      "(d ∘ v)(400.000) = Rp270.000, lebih murah Rp10.000 daripada (v ∘ d)(400.000)"
+    ],
+    "correctAnswer": "(v ∘ d)(400.000) = Rp270.000, lebih murah Rp10.000 daripada (d ∘ v)(400.000)",
+    "hintLevel1": "Hitung nilai diskon terlebih dahulu baru kurangi voucher, lalu bandingkan dengan cara sebaliknya.",
+    "hintLevel2": "Potongan 20% akan lebih besar secara rupiah apabila dihitung dari harga awal sebelum dikurangi voucher.",
+    "explanation": "(v ∘ d)(400.000) = v(320.000) = Rp270.000. Sebaliknya, (d ∘ v)(400.000) = d(350.000) = Rp280.000. Jadi (v ∘ d) lebih hemat Rp10.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Komposisi Fungsi",
+    "prompt": "Diketahui f(x) = x² - 1 dan g(x) = 2x + 3. Jika (f ∘ g)(a) = 24, jumlah seluruh nilai a yang memenuhi adalah ....",
+    "options": [
+      "-5",
+      "1",
+      "-3",
+      "3"
+    ],
+    "correctAnswer": "-3",
+    "hintLevel1": "Selesaikan persamaan (2a + 3)² - 1 = 24 untuk kedua akar kuadratnya (positif dan negatif).",
+    "hintLevel2": "Dari (2a + 3)² = 25, diperoleh 2a + 3 = 5 atau 2a + 3 = -5.",
+    "explanation": "(2a + 3)² = 25 ⇒ 2a + 3 = 5 (a = 1) atau 2a + 3 = -5 (a = -4). Jumlah semua nilai a yang memenuhi adalah 1 + (-4) = -3.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Komposisi Fungsi",
+    "prompt": "Diketahui h(x) = 2x + 1, g(x) = x² - 2, dan f(x) = (3x + 1) / (x - 1) untuk x ≠ 1. Nilai (f ∘ g ∘ h)(1) adalah ....",
+    "options": [
+      "7/3",
+      "10/3",
+      "13/4",
+      "11/3"
+    ],
+    "correctAnswer": "11/3",
+    "hintLevel1": "Evaluasi secara berurutan dari kanan ke kiri: h(1), lalu g(hasil), lalu f(hasil).",
+    "hintLevel2": "h(1) = 3. Masukkan 3 ke fungsi g untuk memperoleh masukan bagi fungsi f.",
+    "explanation": "h(1) = 2(1) + 1 = 3. Selanjutnya g(3) = 3² - 2 = 7. Terakhir f(7) = (3(7) + 1) / (7 - 1) = 22/6 = 11/3.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Komposisi Fungsi",
+    "prompt": "Nilai fungsi f dan g diberikan sebagai pasangan (x, f(x), g(x)): (1, 4, 3), (2, 1, 5), (3, 5, 2), (4, 2, 1), dan (5, 3, 4). Nilai dari (f ∘ g)(3) + (g ∘ f)(5) adalah ....",
+    "options": [
+      "3",
+      "4",
+      "7",
+      "6"
+    ],
+    "correctAnswer": "3",
+    "hintLevel1": "Baca pasangan nilai dari dalam keluar pada masing-masing suku komposisi.",
+    "hintLevel2": "Untuk (f ∘ g)(3), cari dulu g(3) pada kolom ketiga, lalu gunakan hasilnya sebagai x pada f(x).",
+    "explanation": "g(3) = 2, sehingga (f ∘ g)(3) = f(2) = 1. f(5) = 3, sehingga (g ∘ f)(5) = g(3) = 2. Jumlahnya 1 + 2 = 3.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Komposisi Fungsi",
+    "prompt": "Sebuah usaha pengolahan keripik mengolah x kg kentang segar menjadi bahan kering seberat f(x) = 0,6x - 2 (dalam kg). Setiap 1 kg bahan kering dikemas menjadi 5 bungkus produk melalui g(m) = 5m. Rumus fungsi jumlah bungkus terhadap x kg kentang dan hasilnya untuk x = 20 kg berturut-turut adalah ....",
+    "options": [
+      "(g ∘ f)(x) = 0,6x - 10; menghasilkan 2 bungkus",
+      "(g ∘ f)(x) = 3x - 10; menghasilkan 50 bungkus",
+      "(f ∘ g)(x) = 3x - 2; menghasilkan 58 bungkus",
+      "(g ∘ f)(x) = 3x - 2; menghasilkan 58 bungkus"
+    ],
+    "correctAnswer": "(g ∘ f)(x) = 3x - 10; menghasilkan 50 bungkus",
+    "hintLevel1": "Tentukan mana proses tahap pertama (kentang → bahan kering) dan tahap kedua (bahan kering → bungkus).",
+    "hintLevel2": "Kalikan seluruh hasil f(x) dengan 5 sesuai definisi g(m) = 5m.",
+    "explanation": "Komposisi tahap 1 lalu tahap 2 adalah (g ∘ f)(x) = 5(0,6x - 2) = 3x - 10. Untuk x = 20 kg, diperoleh 3(20) - 10 = 50 bungkus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Fungsi Invers",
+    "prompt": "Diketahui f(x) = (3x + 5) / (2x - 4) dengan x ≠ 2. Fungsi invers f⁻¹(x) beserta syarat domainnya adalah ....",
+    "options": [
+      "f⁻¹(x) = (-4x + 5) / (2x + 3), x ≠ -3/2",
+      "f⁻¹(x) = (2x + 5) / (4x - 3), x ≠ 3/4",
+      "f⁻¹(x) = (4x + 5) / (2x - 3), x ≠ 3/2",
+      "f⁻¹(x) = (4x - 5) / (2x - 3), x ≠ 3/2"
+    ],
+    "correctAnswer": "f⁻¹(x) = (4x + 5) / (2x - 3), x ≠ 3/2",
+    "hintLevel1": "Misalkan y = (3x + 5)/(2x - 4), kalikan silang, lalu kumpulkan semua suku yang memuat x di satu ruas.",
+    "hintLevel2": "Untuk bentuk (ax + b)/(cx + d), invers cepatnya adalah (-dx + b)/(cx - a) dengan syarat cx - a ≠ 0.",
+    "explanation": "Dengan a = 3, b = 5, c = 2, d = -4, diperoleh f⁻¹(x) = (4x + 5) / (2x - 3). Penyebut tidak boleh nol: 2x - 3 ≠ 0 ⇒ x ≠ 3/2.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Fungsi Invers",
+    "prompt": "Diketahui fungsi bijektif f(x) = x³ + 2x - 5. Tanpa perlu mencari rumus eksplisit f⁻¹(x), berapakah nilai f⁻¹(7)?",
+    "options": [
+      "1",
+      "7",
+      "3",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "hintLevel1": "Gunakan definisi invers: f⁻¹(7) = a setara dengan f(a) = 7.",
+    "hintLevel2": "Uji nilai bilangan bulat sederhana a untuk menyelesaikan persamaan a³ + 2a - 5 = 7.",
+    "explanation": "f⁻¹(7) = a ⇔ a³ + 2a - 5 = 7 ⇔ a³ + 2a = 12. Untuk a = 2, diperoleh 2³ + 2(2) = 8 + 4 = 12. Jadi f⁻¹(7) = 2.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Fungsi Invers",
+    "prompt": "Jika f(x) = 2x - 1 dan g(x) = x + 4, nilai dari (f ∘ g)⁻¹(15) adalah ....",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "11/2"
+    ],
+    "correctAnswer": "4",
+    "hintLevel1": "Hati-hati pada urutan: (f ∘ g)⁻¹ = g⁻¹ ∘ f⁻¹, bukan f⁻¹ ∘ g⁻¹.",
+    "hintLevel2": "Kamu juga bisa mencari rumus (f ∘ g)(x) = 2x + 7 terlebih dahulu, lalu menyelesaikan 2x + 7 = 15.",
+    "explanation": "(f ∘ g)(x) = f(x + 4) = 2(x + 4) - 1 = 2x + 7. Maka (f ∘ g)⁻¹(15) = a ⇒ 2a + 7 = 15 ⇒ 2a = 8 ⇒ a = 4.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Fungsi Invers",
+    "prompt": "Diketahui f(x) = x² - 6x + 11 dengan domain terbatas x ≥ 3 agar memiliki invers. Rumus f⁻¹(x) beserta daerah asalnya adalah ....",
+    "options": [
+      "f⁻¹(x) = 3 - √(x - 2) untuk x ≥ 2",
+      "f⁻¹(x) = 3 + √(x - 2) untuk x ≥ 2",
+      "f⁻¹(x) = -3 + √(x + 2) untuk x ≥ -2",
+      "f⁻¹(x) = 3 + √(x + 2) untuk x ≥ 3"
+    ],
+    "correctAnswer": "f⁻¹(x) = 3 + √(x - 2) untuk x ≥ 2",
+    "hintLevel1": "Ubah bentuk kuadrat ke bentuk kuadrat sempurna: (x - 3)² + 2.",
+    "hintLevel2": "Karena domain awal x ≥ 3, pilih tanda akar positif (+) saat menyelesaikan (x - 3) = ±√(y - 2).",
+    "explanation": "y = (x - 3)² + 2 ⇒ (x - 3)² = y - 2. Karena x ≥ 3, maka x - 3 ≥ 0 sehingga x = 3 + √(y - 2). Rentang f adalah y ≥ 2 yang menjadi domain f⁻¹. Jadi f⁻¹(x) = 3 + √(x - 2) untuk x ≥ 2.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Fungsi Invers",
+    "prompt": "Manakah di antara fungsi f: ℝ → ℝ berikut yang memiliki fungsi invers f⁻¹ pada seluruh domain bilangan real tanpa perlu pembatasan domain?",
+    "options": [
+      "f(x) = |2x - 1|",
+      "f(x) = x⁴ - 1",
+      "f(x) = x³ + 5",
+      "f(x) = x² - 4x + 3"
+    ],
+    "correctAnswer": "f(x) = x³ + 5",
+    "hintLevel1": "Suatu fungsi punya invers jika setiap garis mendatar memotong grafiknya paling banyak di satu titik (korespondensi satu-satu/bijektif).",
+    "hintLevel2": "Cek apakah ada dua nilai x berbeda yang menghasilkan nilai f(x) yang sama.",
+    "explanation": "f(x) = x³ + 5 naik tegas pada seluruh ℝ sehingga bersifat bijektif dan memiliki invers f⁻¹(x) = ∛(x - 5). Ketiga fungsi lainnya memberikan nilai sama untuk dua nilai x berbeda (misalnya f(0) = f(4) pada x² - 4x + 3).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Fungsi Invers",
+    "prompt": "Agar fungsi rasional f(x) = (kx + 7) / (3x - 4) memenuhi sifat f⁻¹(x) = f(x) untuk setiap x ≠ 4/3, nilai konstanta k adalah ....",
+    "options": [
+      "7",
+      "-4",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "hintLevel1": "Cari rumus invers dari f(x) = (ax + b)/(cx + d), lalu bandingkan dengan f(x) semula.",
+    "hintLevel2": "f⁻¹(x) = (4x + 7)/(3x - k). Agar identik dengan (kx + 7)/(3x - 4), samakan koefisiennya.",
+    "explanation": "Invers dari (kx + 7)/(3x - 4) adalah (4x + 7)/(3x - k). Supaya f⁻¹(x) = f(x), syaratnya adalah k = 4 (secara umum a = -d).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Fungsi Invers",
+    "prompt": "Grafik fungsi y = f(x) memotong garis y = x di titik (5, 5) dan juga melalui titik (-2, 8). Dua titik yang pasti dilalui oleh grafik fungsi invers y = f⁻¹(x) adalah ....",
+    "options": [
+      "(5, 5) dan (8, -2)",
+      "(-5, -5) dan (2, -8)",
+      "(5, 5) dan (2, -8)",
+      "(-5, 5) dan (8, 2)"
+    ],
+    "correctAnswer": "(5, 5) dan (8, -2)",
+    "hintLevel1": "Secara geometris, grafik f⁻¹ adalah hasil pencerminan grafik f terhadap garis y = x.",
+    "hintLevel2": "Pencerminan terhadap garis y = x menukar posisi koordinat (a, b) menjadi (b, a).",
+    "explanation": "Jika (a, b) terletak pada grafik f, maka (b, a) terletak pada grafik f⁻¹. Oleh karena itu (5, 5) tetap (5, 5), sedangkan (-2, 8) berpindah ke (8, -2).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Fungsi Invers",
+    "prompt": "Diketahui f⁻¹(x) = (x + 2) / 3 dan g(x) = x² + 1. Nilai dari (g ∘ f)(4) adalah ....",
+    "options": [
+      "17",
+      "101",
+      "49",
+      "5"
+    ],
+    "correctAnswer": "101",
+    "hintLevel1": "Tentukan dulu nilai f(4) menggunakan definisi f⁻¹(a) = 4.",
+    "hintLevel2": "Selesaikan (a + 2)/3 = 4 untuk mendapatkan f(4) = a, lalu masukkan hasilnya ke g(x).",
+    "explanation": "f(4) = a ⇔ f⁻¹(a) = 4 ⇔ (a + 2)/3 = 4 ⇒ a = 10. Jadi (g ∘ f)(4) = g(10) = 10² + 1 = 101.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Fungsi Invers",
+    "prompt": "Biaya perjalanan ojek daring (dalam rupiah) untuk jarak tempuh x km dimodelkan oleh C(x) = 8.000 + 2.500x. Makna dan nilai dari C⁻¹(25.500) adalah ....",
+    "options": [
+      "Biaya dasar per kilometer ketika jarak tempuh 7 km",
+      "Biaya perjalanan untuk jarak 25,5 km, yaitu Rp71.750",
+      "Jarak tempuh yang menghasilkan biaya Rp25.500, yaitu 7 km",
+      "Jarak tempuh yang menghasilkan biaya Rp25.500, yaitu 10,2 km"
+    ],
+    "correctAnswer": "Jarak tempuh yang menghasilkan biaya Rp25.500, yaitu 7 km",
+    "hintLevel1": "Fungsi C memetakan jarak → biaya. Maka C⁻¹ memetakan biaya → jarak.",
+    "hintLevel2": "Selesaikan persamaan 8.000 + 2.500x = 25.500.",
+    "explanation": "C⁻¹(x) menyatakan jarak tempuh (km) dari total biaya (Rp). Untuk C = 25.500: 2.500x = 25.500 - 8.000 = 17.500 ⇒ x = 7 km.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Fungsi Invers",
+    "prompt": "Diketahui f(x) = 2 + √(x - 5). Pasangan domain dan rumus fungsi invers f⁻¹(x) yang benar adalah ....",
+    "options": [
+      "f⁻¹(x) = (x - 2)² + 5 dengan domain seluruh x ∈ ℝ",
+      "f⁻¹(x) = (x - 2)² + 5 dengan domain x ≥ 5",
+      "f⁻¹(x) = (x + 2)² - 5 dengan domain x ≥ 2",
+      "f⁻¹(x) = (x - 2)² + 5 dengan domain x ≥ 2"
+    ],
+    "correctAnswer": "f⁻¹(x) = (x - 2)² + 5 dengan domain x ≥ 2",
+    "hintLevel1": "Domain fungsi invers sama dengan daerah hasil (range) fungsi asal.",
+    "hintLevel2": "Karena √(x - 5) ≥ 0, maka nilai y = 2 + √(x - 5) selalu ≥ 2.",
+    "explanation": "Daerah hasil f adalah y ≥ 2 sehingga domain f⁻¹ adalah x ≥ 2. Dari y - 2 = √(x - 5), kuadratkan menjadi x - 5 = (y - 2)² ⇒ x = (y - 2)² + 5. Jadi f⁻¹(x) = (x - 2)² + 5 untuk x ≥ 2.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pergeseran",
+    "prompt": "Grafik fungsi f(x) = x² - 4x + 3 digeser 3 satuan ke kanan dan 5 satuan ke atas. Persamaan fungsi bayangannya adalah ....",
+    "options": [
+      "g(x) = x² - 10x + 29",
+      "g(x) = x² - 10x + 19",
+      "g(x) = x² - 4x + 8",
+      "g(x) = x² + 2x + 4"
+    ],
+    "correctAnswer": "g(x) = x² - 10x + 29",
+    "hintLevel1": "Pergeseran ke kanan sejauh h dan ke atas sejauh k mengubah f(x) menjadi f(x - h) + k.",
+    "hintLevel2": "Bentuk puncak f(x) = (x - 2)² - 1. Titik puncaknya (2, -1) ikut bergeser menjadi (2 + 3, -1 + 5).",
+    "explanation": "Titik puncak f(x) = (x - 2)² - 1 adalah (2, -1). Setelah digeser 3 ke kanan dan 5 ke atas, puncak menjadi (5, 4), sehingga g(x) = (x - 5)² + 4 = x² - 10x + 29.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pergeseran",
+    "prompt": "Pergeseran apakah yang memetakan parabola y = x² + 2x + 5 menjadi parabola y = x² - 6x + 6?",
+    "options": [
+      "2 satuan ke kanan dan 3 satuan ke bawah",
+      "4 satuan ke kanan dan 7 satuan ke bawah",
+      "4 satuan ke kiri dan 7 satuan ke atas",
+      "8 satuan ke kanan dan 1 satuan ke atas"
+    ],
+    "correctAnswer": "4 satuan ke kanan dan 7 satuan ke bawah",
+    "hintLevel1": "Ubah kedua persamaan ke bentuk puncak y = (x - h)² + k untuk membandingkan posisi titik puncaknya.",
+    "hintLevel2": "y₁ = (x + 1)² + 4 memiliki puncak (-1, 4). Cari puncak y₂ lalu hitung selisihnya.",
+    "explanation": "y₁ = (x + 1)² + 4 berpuncak di (-1, 4), sedangkan y₂ = (x - 3)² - 3 berpuncak di (3, -3). Perpindahannya adalah Δx = 3 - (-1) = +4 (kanan 4) dan Δy = -3 - 4 = -7 (bawah 7).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pergeseran",
+    "prompt": "Grafik fungsi eksponensial f(x) = 2ˣ digeser 2 satuan ke kiri dan 3 satuan ke bawah menghasilkan g(x). Persamaan asimtot mendatar dan titik potong sumbu Y dari grafik g(x) adalah ....",
+    "options": [
+      "y = -3 dan (0, -2,75)",
+      "y = 2 dan (0, 1)",
+      "y = -3 dan (0, 1)",
+      "y = -3 dan (0, -2)"
+    ],
+    "correctAnswer": "y = -3 dan (0, 1)",
+    "hintLevel1": "Pergeseran ke kiri 2 mengubah x menjadi (x + 2); pergeseran ke bawah 3 mengurangkan 3 di luar fungsi.",
+    "hintLevel2": "Asimtot mendatar awal f(x) = 2ˣ adalah y = 0. Hanya pergeseran vertikal yang mengubah asimtot mendatar.",
+    "explanation": "g(x) = 2^(x + 2) - 3. Asimtot mendatar ikut turun 3 menjadi y = -3. Titik potong sumbu Y diperoleh saat x = 0: g(0) = 2² - 3 = 4 - 3 = 1, yaitu (0, 1).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pergeseran",
+    "prompt": "Grafik y = 1/x memiliki asimtot tegak x = 0 dan asimtot mendatar y = 0. Jika suatu fungsi bayangan memiliki rumus g(x) = 1/(x + 4) + 7, maka pergeseran dari y = 1/x beserta kedua asimtot barunya adalah ....",
+    "options": [
+      "4 satuan ke kiri dan 7 satuan ke bawah; asimtot x = -4 dan y = -7",
+      "7 satuan ke kiri dan 4 satuan ke atas; asimtot x = -7 dan y = 4",
+      "4 satuan ke kanan dan 7 satuan ke atas; asimtot x = 4 dan y = 7",
+      "4 satuan ke kiri dan 7 satuan ke atas; asimtot x = -4 dan y = 7"
+    ],
+    "correctAnswer": "4 satuan ke kiri dan 7 satuan ke atas; asimtot x = -4 dan y = 7",
+    "hintLevel1": "Bentuk f(x + 4) menggeser grafik ke arah negatif sumbu X (ke kiri).",
+    "hintLevel2": "Asimtot tegak terjadi saat penyebut bernilai nol: x + 4 = 0.",
+    "explanation": "g(x) = f(x + 4) + 7 berarti pergeseran 4 satuan ke kiri dan 7 satuan ke atas. Penyebut nol di x = -4 (asimtot tegak), dan nilai fungsi mendekati 7 (asimtot mendatar y = 7).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pergeseran",
+    "prompt": "Fungsi akar f(x) = √x (domain x ≥ 0, range y ≥ 0) digeser sehingga menghasilkan g(x) = √(x - 5) - 2. Domain dan daerah hasil (range) dari g(x) adalah ....",
+    "options": [
+      "Domain x ≥ 5 dan range y ≥ -2",
+      "Domain x ≥ 0 dan range y ≥ -2",
+      "Domain x ≥ -5 dan range y ≥ -2",
+      "Domain x ≥ 5 dan range y ≥ 2"
+    ],
+    "correctAnswer": "Domain x ≥ 5 dan range y ≥ -2",
+    "hintLevel1": "Pergeseran ke kanan 5 menambah semua nilai x sebesar 5; pergeseran ke bawah 2 mengurangi semua nilai y sebesar 2.",
+    "hintLevel2": "Cek syarat √(x - 5) terdefinisi (x - 5 ≥ 0) dan nilai minimum akar (0).",
+    "explanation": "Titik awal (0, 0) bergeser ke (5, -2). Karena grafik terbuka ke kanan atas, domain barunya x ≥ 5 dan daerah hasilnya y ≥ -2.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pergeseran",
+    "prompt": "Setelah digeser 6 satuan ke kiri dan 2 satuan ke atas, titik P(a, b) pada grafik f(x) berpindah ke titik P'(-1, 5) pada grafik g(x). Jika f(x) = 3x - c, berapakah nilai c?",
+    "options": [
+      "18",
+      "12",
+      "-12",
+      "2"
+    ],
+    "correctAnswer": "12",
+    "hintLevel1": "Cari dulu koordinat asli P(a, b) dengan membalik arah pergeserannya.",
+    "hintLevel2": "P(a, b) mengalami (a - 6, b + 2) = (-1, 5). Setelah mendapat (a, b), substitusikan ke b = 3a - c.",
+    "explanation": "a - 6 = -1 ⇒ a = 5; b + 2 = 5 ⇒ b = 3. Jadi titik asli P(5, 3) terletak pada y = 3x - c: 3 = 3(5) - c ⇒ c = 15 - 3 = 12.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pergeseran",
+    "prompt": "Sebuah garis lurus f(x) = 3x - 2 digeser ke atas sejauh 12 satuan. Pergeseran mendatar yang menghasilkan garis yang TEPAT SAMA adalah ....",
+    "options": [
+      "12 satuan ke kiri",
+      "3 satuan ke kanan",
+      "4 satuan ke kiri",
+      "4 satuan ke kanan"
+    ],
+    "correctAnswer": "4 satuan ke kiri",
+    "hintLevel1": "Tulis hasil pergeseran vertikal: 3x - 2 + 12 = 3x + 10, lalu bandingkan dengan 3(x - h) - 2.",
+    "hintLevel2": "Selesaikan persamaan 3(x - h) - 2 = 3x + 10 untuk mencari nilai h.",
+    "explanation": "3x - 2 + 12 = 3x + 10. Agar 3(x - h) - 2 = 3x + 10, maka -3h - 2 = 10 ⇒ -3h = 12 ⇒ h = -4. Nilai h = -4 artinya bergeser 4 satuan ke kiri.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pergeseran",
+    "prompt": "Grafik fungsi nilai mutlak f(x) = |x| digeser 3 satuan ke kanan dan 4 satuan ke bawah membentuk g(x). Titik potong grafik g(x) dengan sumbu X adalah ....",
+    "options": [
+      "(3, 0) dan (7, 0)",
+      "(-7, 0) dan (1, 0)",
+      "(-4, 0) dan (4, 0)",
+      "(-1, 0) dan (7, 0)"
+    ],
+    "correctAnswer": "(-1, 0) dan (7, 0)",
+    "hintLevel1": "Tuliskan rumus g(x) = |x - 3| - 4, lalu cari nilai x saat g(x) = 0.",
+    "hintLevel2": "Dari |x - 3| = 4, ada dua kemungkinan yaitu x - 3 = 4 atau x - 3 = -4.",
+    "explanation": "|x - 3| - 4 = 0 ⇒ |x - 3| = 4 ⇒ x - 3 = 4 (x = 7) atau x - 3 = -4 (x = -1). Jadi titik potong sumbu X adalah (-1, 0) dan (7, 0).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pergeseran",
+    "prompt": "Grafik fungsi y = f(x) digeser pertama kali sehingga menjadi y = f(x + 2) - 5, lalu digeser kembali sejauh 6 satuan ke kanan dan 3 satuan ke bawah. Persamaan fungsi akhirnya adalah ....",
+    "options": [
+      "y = f(x - 4) - 8",
+      "y = f(x + 8) - 8",
+      "y = f(x - 4) - 2",
+      "y = f(x + 4) - 8"
+    ],
+    "correctAnswer": "y = f(x - 4) - 8",
+    "hintLevel1": "Pergeseran pertama adalah 2 kiri, 5 bawah. Gabungkan dengan pergeseran kedua (6 kanan, 3 bawah).",
+    "hintLevel2": "Ganti x pada f(x + 2) - 5 dengan (x - 6), lalu kurangkan 3 dari seluruh persamaan.",
+    "explanation": "Mengganti x dengan (x - 6) menghasilkan f((x - 6) + 2) - 5 = f(x - 4) - 5. Lalu turun 3 satuan menjadi f(x - 4) - 8.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Pergeseran",
+    "prompt": "Grafik fungsi logaritma f(x) = ²log(x) digeser 3 satuan ke kanan dan 1 satuan ke bawah menghasilkan g(x). Nilai g(x) memotong sumbu X pada titik ....",
+    "options": [
+      "(2, 0)",
+      "(5, 0)",
+      "(1, 0)",
+      "(4, 0)"
+    ],
+    "correctAnswer": "(5, 0)",
+    "hintLevel1": "Persamaan bayangannya adalah g(x) = ²log(x - 3) - 1.",
+    "hintLevel2": "Pada perpotongan sumbu X berlaku g(x) = 0, sehingga ²log(x - 3) = 1.",
+    "explanation": "²log(x - 3) - 1 = 0 ⇒ ²log(x - 3) = 1 ⇒ x - 3 = 2¹ = 2 ⇒ x = 5. Jadi titik potong sumbu X adalah (5, 0).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pencerminan",
+    "prompt": "Grafik fungsi f(x) = 3x² - 5x + 2 dicerminkan terhadap sumbu Y menghasilkan g(x), kemudian g(x) dicerminkan terhadap sumbu X menghasilkan h(x). Persamaan h(x) adalah ....",
+    "options": [
+      "h(x) = 3x² - 5x - 2",
+      "h(x) = -3x² + 5x - 2",
+      "h(x) = -3x² - 5x - 2",
+      "h(x) = 3x² + 5x + 2"
+    ],
+    "correctAnswer": "h(x) = -3x² - 5x - 2",
+    "hintLevel1": "Pencerminan terhadap sumbu Y mengubah f(x) menjadi f(-x). Pencerminan terhadap sumbu X mengalikan hasil dengan -1.",
+    "hintLevel2": "Gabungan keduanya menghasilkan h(x) = -f(-x) (pencerminan terhadap titik asal O).",
+    "explanation": "g(x) = f(-x) = 3(-x)² - 5(-x) + 2 = 3x² + 5x + 2. Lalu h(x) = -g(x) = -(3x² + 5x + 2) = -3x² - 5x - 2.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pencerminan",
+    "prompt": "Parabola y = (x - 1)² + 3 dicerminkan terhadap garis tegak x = 4. Persamaan parabola bayangannya adalah ....",
+    "options": [
+      "y = (x + 7)² + 3",
+      "y = (x - 3)² + 3",
+      "y = -(x - 7)² + 3",
+      "y = (x - 7)² + 3"
+    ],
+    "correctAnswer": "y = (x - 7)² + 3",
+    "hintLevel1": "Pencerminan terhadap garis x = c memetakan titik (x, y) ke (2c - x, y) sehingga y = f(2c - x).",
+    "hintLevel2": "Titik puncak parabola ada di (1, 3) yang berjarak 3 satuan di kiri garis x = 4. Di mana posisi bayangannya?",
+    "explanation": "Puncak (1, 3) berjarak 3 satuan di kiri x = 4, maka bayangannya berjarak 3 satuan di kanan x = 4 yaitu (7, 3). Secara aljabar: f(8 - x) = (8 - x - 1)² + 3 = (7 - x)² + 3 = (x - 7)² + 3.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pencerminan",
+    "prompt": "Grafik fungsi eksponensial f(x) = 2ˣ dicerminkan terhadap garis mendatar y = 3. Persamaan fungsi bayangan dan asimtot mendatarnya adalah ....",
+    "options": [
+      "g(x) = 6 - 2ˣ dengan asimtot y = 6",
+      "g(x) = 2ˣ - 6 dengan asimtot y = -6",
+      "g(x) = 2^(6 - x) dengan asimtot y = 0",
+      "g(x) = 3 - 2ˣ dengan asimtot y = 3"
+    ],
+    "correctAnswer": "g(x) = 6 - 2ˣ dengan asimtot y = 6",
+    "hintLevel1": "Pencerminan terhadap garis y = d mengubah titik (x, y) menjadi (x, 2d - y).",
+    "hintLevel2": "Asimtot y = 0 berjarak 3 satuan di bawah y = 3, sehingga bayangannya berada 3 satuan di atas y = 3.",
+    "explanation": "Rumus pencerminan terhadap y = 3 adalah g(x) = 2(3) - f(x) = 6 - 2ˣ. Saat x → -∞, 2ˣ → 0 sehingga g(x) → 6 (asimtot mendatar y = 6).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pencerminan",
+    "prompt": "Suatu fungsi disebut genap jika grafiknya simetri terhadap sumbu Y (f(-x) = f(x)), dan ganjil jika simetri terhadap titik asal (f(-x) = -f(x)). Pasangan fungsi yang tepat adalah ....",
+    "options": [
+      "Keduanya bukan fungsi genap maupun fungsi ganjil",
+      "f(x) = x⁴ - 3x² + 1 adalah fungsi genap; g(x) = x³ - 5x adalah fungsi ganjil",
+      "f(x) = x⁴ - 3x² + 1 adalah fungsi ganjil; g(x) = x³ - 5x adalah fungsi genap",
+      "f(x) = x² + x adalah fungsi genap; g(x) = x³ + 1 adalah fungsi ganjil"
+    ],
+    "correctAnswer": "f(x) = x⁴ - 3x² + 1 adalah fungsi genap; g(x) = x³ - 5x adalah fungsi ganjil",
+    "hintLevel1": "Uji dengan mengganti setiap x dengan -x lalu bandingkan hasilnya dengan fungsi semula dan negatif fungsi semula.",
+    "hintLevel2": "Bilangan negatif berpangkat genap menjadi positif, sedangkan berpangkat ganjil tetap negatif.",
+    "explanation": "f(-x) = (-x)⁴ - 3(-x)² + 1 = x⁴ - 3x² + 1 = f(x) (genap). g(-x) = (-x)³ - 5(-x) = -x³ + 5x = -(x³ - 5x) = -g(x) (ganjil).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pencerminan",
+    "prompt": "Diketahui grafik f(x) = 3ˣ merupakan fungsi naik dengan domain ℝ dan range y > 0. Jika grafiknya dicerminkan terhadap sumbu X membentuk g(x) = -3ˣ, sifat fungsi g(x) yang benar adalah ....",
+    "options": [
+      "Fungsi naik pada ℝ dengan daerah hasil y < 0",
+      "Fungsi turun pada ℝ dengan daerah hasil y > 0",
+      "Fungsi turun pada ℝ dengan daerah hasil y < 0",
+      "Fungsi naik pada ℝ dengan daerah hasil y > 0"
+    ],
+    "correctAnswer": "Fungsi turun pada ℝ dengan daerah hasil y < 0",
+    "hintLevel1": "Bayangkan membalik seluruh titik di atas sumbu X ke bawah sumbu X.",
+    "hintLevel2": "Uji dua titik: g(0) = -1 dan g(1) = -3. Apakah nilainya naik atau turun?",
+    "explanation": "Mencerminkan terhadap sumbu X mengalikan semua nilai y dengan -1. Karena g(0) = -1 > g(1) = -3, grafik menjadi turun tegas dan seluruh nilainya negatif (y < 0).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pencerminan",
+    "prompt": "Bandingkan dua urutan transformasi pada f(x) = x²: (I) Digeser 4 satuan ke atas lalu dicerminkan terhadap sumbu X; (II) Dicerminkan terhadap sumbu X lalu digeser 4 satuan ke atas. Pernyataan yang benar adalah ....",
+    "options": [
+      "Urutan (I) menghasilkan y = -x² + 4; Urutan (II) menghasilkan y = -x² - 4",
+      "Urutan (I) menghasilkan y = (x + 4)²; Urutan (II) menghasilkan y = -(x - 4)²",
+      "Kedua urutan menghasilkan persamaan sama yaitu y = -x² + 4",
+      "Urutan (I) menghasilkan y = -x² - 4 (tidak memotong sumbu X); Urutan (II) menghasilkan y = -x² + 4 (memotong sumbu X di dua titik)"
+    ],
+    "correctAnswer": "Urutan (I) menghasilkan y = -x² - 4 (tidak memotong sumbu X); Urutan (II) menghasilkan y = -x² + 4 (memotong sumbu X di dua titik)",
+    "hintLevel1": "Tulis perubahan rumus langkah demi langkah pada kedua urutan dan periksa tanda angka 4.",
+    "hintLevel2": "Pada urutan (I), tanda negatif dari pencerminan mengenai seluruh (x² + 4), termasuk angka 4.",
+    "explanation": "Urutan (I): x² → x² + 4 → -(x² + 4) = -x² - 4 (selalu negatif). Urutan (II): x² → -x² → -x² + 4 (memotong sumbu X di (-2, 0) dan (2, 0)). Jadi urutan transformasi sangat menentukan hasil!",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pencerminan",
+    "prompt": "Grafik fungsi kuadrat f(x) = (x + 2)² - 5 dipetakan menjadi g(x) = (x - 6)² - 5 melalui satu pencerminan tunggal. Persamaan sumbu pencerminannya adalah ....",
+    "options": [
+      "x = 2",
+      "y = -5",
+      "x = -2",
+      "x = 4"
+    ],
+    "correctAnswer": "x = 2",
+    "hintLevel1": "Sumbu pencerminan tegak selalu terletak tepat di tengah-tengah antara titik asal dan bayangannya.",
+    "hintLevel2": "Hitung rata-rata absis titik puncak awal (-2, -5) dan puncak bayangan (6, -5).",
+    "explanation": "Koordinat y puncak tetap (-5), sedangkan x berpindah dari -2 ke 6. Sumbu cermin tegaknya berada di tengah keduanya: x = (-2 + 6) / 2 = 2.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pencerminan",
+    "prompt": "Garis lurus y = 3x - 6 dicerminkan terhadap garis y = x. Persamaan garis bayangan dan titik potongnya terhadap sumbu Y adalah ....",
+    "options": [
+      "y = -3x + 6; memotong sumbu Y di (0, 6)",
+      "y = (1/3)x + 2; memotong sumbu Y di (0, 2)",
+      "y = (1/3)x - 2; memotong sumbu Y di (0, -2)",
+      "y = 3x + 6; memotong sumbu Y di (0, 6)"
+    ],
+    "correctAnswer": "y = (1/3)x + 2; memotong sumbu Y di (0, 2)",
+    "hintLevel1": "Pencerminan terhadap garis y = x menukar variabel x dan y pada persamaan.",
+    "hintLevel2": "Tulis x = 3y - 6, lalu selesaikan untuk menyatakan y dalam bentuk x.",
+    "explanation": "Menukar x dan y menghasilkan x = 3y - 6 ⇒ 3y = x + 6 ⇒ y = (1/3)x + 2. Saat x = 0, y = 2 sehingga memotong sumbu Y di (0, 2).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pencerminan",
+    "prompt": "Sebuah garis g dengan persamaan y = mx + 5 (m ≠ 0) dicerminkan terhadap sumbu Y menghasilkan garis g'. Hubungan antara gradien g dan g' serta titik potong kedua garis tersebut adalah ....",
+    "options": [
+      "Hasil kali gradiennya -1 (saling tegak lurus untuk semua m)",
+      "Gradien berlawanan tanda (-m) dan berpotongan di (5, 0)",
+      "Gradien berlawanan tanda (-m) dan berpotongan di (0, 5)",
+      "Gradien tetap sama (m) dan saling sejajar"
+    ],
+    "correctAnswer": "Gradien berlawanan tanda (-m) dan berpotongan di (0, 5)",
+    "hintLevel1": "Substitusikan -x ke persamaan y = mx + 5 untuk mendapatkan persamaan garis g'.",
+    "hintLevel2": "Setiap titik pada sumbu cermin (sumbu Y, yaitu x = 0) tidak berpindah tempat.",
+    "explanation": "Persamaan g' adalah y = m(-x) + 5 = -mx + 5. Gradiennya berlawanan tanda (-m), dan kedua garis tetap melalui titik tetap di sumbu Y yaitu (0, 5).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pencerminan",
+    "prompt": "Grafik fungsi akar f(x) = √(x - 2) dicerminkan terhadap sumbu Y menghasilkan g(x). Rumus fungsi g(x) dan daerah asalnya adalah ....",
+    "options": [
+      "g(x) = √(-x + 2) dengan domain x ≤ 2",
+      "g(x) = -√(x - 2) dengan domain x ≥ 2",
+      "g(x) = √(x + 2) dengan domain x ≥ -2",
+      "g(x) = √(-x - 2) dengan domain x ≤ -2"
+    ],
+    "correctAnswer": "g(x) = √(-x - 2) dengan domain x ≤ -2",
+    "hintLevel1": "Ganti x menjadi -x di dalam tanda akar.",
+    "hintLevel2": "Pastikan ekspresi di dalam tanda akar tetap lebih besar atau sama dengan nol.",
+    "explanation": "g(x) = f(-x) = √(-x - 2). Syarat terdefinisi: -x - 2 ≥ 0 ⇒ -x ≥ 2 ⇒ x ≤ -2.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Peregangan dan Pemampatan",
+    "prompt": "Diberikan fungsi induk f(x) = x². Fungsi g(x) = 9x² dapat diperoleh dari grafik f(x) melalui dua cara transformasi berbeda, yaitu ....",
+    "options": [
+      "Peregangan vertikal dengan faktor 9 atau pemampatan horizontal dengan faktor 1/3",
+      "Peregangan vertikal dengan faktor 3 atau pemampatan horizontal dengan faktor 1/9",
+      "Pemampatan vertikal dengan faktor 1/9 atau peregangan horizontal dengan faktor 3",
+      "Peregangan vertikal dengan faktor 9 atau peregangan horizontal dengan faktor 3"
+    ],
+    "correctAnswer": "Peregangan vertikal dengan faktor 9 atau pemampatan horizontal dengan faktor 1/3",
+    "hintLevel1": "Tulis 9x² sebagai 9·f(x) dan juga sebagai (3x)² = f(3x).",
+    "hintLevel2": "Ingat bahwa f(bx) memampatkan grafik secara horizontal dengan faktor 1/b untuk b > 1.",
+    "explanation": "Karena 9x² = 9·f(x), ini adalah peregangan vertikal faktor 9. Selain itu 9x² = (3x)² = f(3x), yang merupakan pemampatan horizontal dengan faktor 1/3.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Peregangan dan Pemampatan",
+    "prompt": "Grafik fungsi g(x) = f(2x - 6) diperoleh dari grafik y = f(x) melalui pemampatan horizontal dan pergeseran mendatar. Kombinasi transformasi yang BENAR adalah ....",
+    "options": [
+      "Peregangan horizontal faktor 2 dan pergeseran 3 satuan ke kiri",
+      "Pemampatan horizontal faktor 1/2 dan pergeseran 3 satuan ke kanan",
+      "Peregangan horizontal faktor 2 dan pergeseran 6 satuan ke kanan",
+      "Pemampatan horizontal faktor 1/2 dan pergeseran 6 satuan ke kanan"
+    ],
+    "correctAnswer": "Pemampatan horizontal faktor 1/2 dan pergeseran 3 satuan ke kanan",
+    "hintLevel1": "Faktorkan terlebih dahulu koefisien x di dalam tanda kurung: 2x - 6 = 2(x - ?).",
+    "hintLevel2": "Dalam bentuk baku f(b(x - h)), nilai h menunjukkan besar pergeseran mendatar.",
+    "explanation": "f(2x - 6) = f(2(x - 3)). Artinya grafik dimampatkan secara horizontal dengan faktor 1/2 dan digeser 3 satuan ke kanan (bukan 6 satuan).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Peregangan dan Pemampatan",
+    "prompt": "Grafik suatu fungsi y = f(x) memotong sumbu X di (-4, 0) dan (6, 0), serta memotong sumbu Y di (0, -3). Jika grafik tersebut mengalami peregangan vertikal dengan faktor 2 menghasilkan g(x) = 2f(x), maka ketiga titik potong barunya adalah ....",
+    "options": [
+      "(-2, 0), (3, 0), dan (0, -6)",
+      "(-8, 0), (12, 0), dan (0, -3)",
+      "(-4, 0), (6, 0), dan (0, -6)",
+      "(-8, 0), (12, 0), dan (0, -6)"
+    ],
+    "correctAnswer": "(-4, 0), (6, 0), dan (0, -6)",
+    "hintLevel1": "Pada y = 2f(x), nilai x tetap sedangkan setiap nilai y dikalikan 2.",
+    "hintLevel2": "Cek titik yang memiliki y = 0: apakah 2 × 0 berubah?",
+    "explanation": "Peregangan vertikal memetakan (x, y) → (x, 2y). Titik potong sumbu X tetap karena y = 0: (-4, 0) dan (6, 0). Titik potong sumbu Y berubah menjadi (0, 2×(-3)) = (0, -6).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Peregangan dan Pemampatan",
+    "prompt": "Menggunakan grafik y = f(x) yang memotong sumbu X di (-4, 0) dan (6, 0) serta sumbu Y di (0, -3), tentukan titik potong baru jika dibentuk h(x) = f(x/2)!",
+    "options": [
+      "(-2, 0), (3, 0), dan (0, -3)",
+      "(-4, 0), (6, 0), dan (0, -1,5)",
+      "(-8, 0), (12, 0), dan (0, -6)",
+      "(-8, 0), (12, 0), dan (0, -3)"
+    ],
+    "correctAnswer": "(-8, 0), (12, 0), dan (0, -3)",
+    "hintLevel1": "Agar h(x) = f(x/2) menghasilkan nilai yang sama dengan f(u), maka x/2 = u sehingga x = 2u.",
+    "hintLevel2": "Transformasi f(x/2) meregangkan grafik secara horizontal dengan faktor 2 (nilai y tetap).",
+    "explanation": "Peregangan horizontal faktor 2 memetakan (x, y) → (2x, y). Maka (-4, 0) → (-8, 0), (6, 0) → (12, 0), dan (0, -3) tetap (0, -3).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Peregangan dan Pemampatan",
+    "prompt": "Grafik fungsi y = sin(x) (amplitudo 1, periode 360°) ditransformasi menjadi y = 3 sin(2x) + 1. Amplitudo, periode, dan nilai maksimum fungsi baru tersebut berturut-turut adalah ....",
+    "options": [
+      "Amplitudo 3, periode 180°, nilai maksimum 4",
+      "Amplitudo 4, periode 180°, nilai maksimum 3",
+      "Amplitudo 3, periode 180°, nilai maksimum 3",
+      "Amplitudo 3, periode 720°, nilai maksimum 4"
+    ],
+    "correctAnswer": "Amplitudo 3, periode 180°, nilai maksimum 4",
+    "hintLevel1": "Untuk y = a·sin(bx) + k, amplitudo = |a|, periode = 360°/|b|, dan nilai maksimum = |a| + k.",
+    "hintLevel2": "Faktor 2 di depan x memampatkan gelombang secara horizontal sehingga periodenya menjadi setengah dari semula.",
+    "explanation": "Dengan a = 3, b = 2, dan k = 1: amplitudo = 3, periode = 360°/2 = 180°, dan nilai maksimum = 3(1) + 1 = 4 (nilai minimum = -3 + 1 = -2).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Peregangan dan Pemampatan",
+    "prompt": "Fungsi kuadrat g(x) diperoleh dari f(x) = x² melalui peregangan/pemampatan vertikal (mungkin disertai pencerminan terhadap sumbu X) dan pergeseran sehingga berpuncak di (2, 1) serta melalui titik (4, -11). Persamaan g(x) adalah ....",
+    "options": [
+      "g(x) = -(1/3)(x - 2)² + 1",
+      "g(x) = -3(x - 2)² + 1",
+      "g(x) = 3(x - 2)² + 1",
+      "g(x) = -6(x - 2)² + 1"
+    ],
+    "correctAnswer": "g(x) = -3(x - 2)² + 1",
+    "hintLevel1": "Gunakan bentuk puncak g(x) = a(x - 2)² + 1 lalu substitusikan titik (4, -11).",
+    "hintLevel2": "Perhatikan bahwa parabola melalui titik di bawah puncaknya, sehingga nilai a pasti negatif.",
+    "explanation": "Substitusi (4, -11): -11 = a(4 - 2)² + 1 ⇒ -12 = 4a ⇒ a = -3. Jadi g(x) = -3(x - 2)² + 1 (peregangan vertikal faktor 3 dan pencerminan terhadap sumbu X).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Peregangan dan Pemampatan",
+    "prompt": "Sebuah fungsi f(x) memiliki daerah hasil (range) [-4, 10] pada domain [0, 8]. Jika dibentuk fungsi baru g(x) = (1/2)f(x) + 3, maka daerah hasil dari g(x) pada domain yang sama adalah ....",
+    "options": [
+      "[-2, 5]",
+      "[1, 13]",
+      "[1, 8]",
+      "[-1, 8]"
+    ],
+    "correctAnswer": "[1, 8]",
+    "hintLevel1": "Terapkan pemampatan vertikal (kali 1/2) terlebih dahulu pada batas range, kemudian tambah 3.",
+    "hintLevel2": "Hitung (1/2)(-4) + 3 untuk batas bawah dan (1/2)(10) + 3 untuk batas atas.",
+    "explanation": "Batas bawah: (1/2)(-4) + 3 = -2 + 3 = 1. Batas atas: (1/2)(10) + 3 = 5 + 3 = 8. Jadi daerah hasil baru adalah [1, 8].",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Peregangan dan Pemampatan",
+    "prompt": "Grafik fungsi f(x) = 2ˣ mengalami pemampatan horizontal dengan faktor 1/3 membentuk g(x). Rumus fungsi eksponensial ekuivalen untuk g(x) adalah ....",
+    "options": [
+      "g(x) = 3 · 2ˣ",
+      "g(x) = (2^(1/3))ˣ",
+      "g(x) = 6ˣ",
+      "g(x) = 8ˣ"
+    ],
+    "correctAnswer": "g(x) = 8ˣ",
+    "hintLevel1": "Pemampatan horizontal faktor 1/3 berarti mengganti x dengan 3x.",
+    "hintLevel2": "Gunakan sifat eksponen: 2^(3x) = (2³)ˣ.",
+    "explanation": "g(x) = f(3x) = 2^(3x) = (2³)ˣ = 8ˣ. Pemampatan horizontal pada fungsi eksponensial mengubah basisnya menjadi pangkat b.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Peregangan dan Pemampatan",
+    "prompt": "Di antara empat fungsi kuadrat berikut, manakah yang memiliki bentuk parabola paling LEBAR (paling landai) saat digambar pada skala koordinat yang sama?",
+    "options": [
+      "y = (1/4)x² - 5",
+      "y = (1/2)x² - 1",
+      "y = 4x² + 2",
+      "y = -2x² + 10"
+    ],
+    "correctAnswer": "y = (1/4)x² - 5",
+    "hintLevel1": "Pergeseran ke atas/bawah maupun pencerminan tidak mengubah lebar bukaan parabola.",
+    "hintLevel2": "Semakin kecil nilai mutlak koefisien utama |a| (antara 0 dan 1), semakin landai atau lebar kurvanya.",
+    "explanation": "Pada y = ax² + c, lebar bukaan parabola ditentukan oleh |a|. Nilai |a| terkecil adalah 1/4, sehingga y = (1/4)x² - 5 mengalami pemampatan vertikal terkuat dan tampak paling lebar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Peregangan dan Pemampatan",
+    "prompt": "Untuk memperoleh grafik y = -2·f(3x) + 5 dari grafik y = f(x), urutan transformasi yang tepat adalah ....",
+    "options": [
+      "Peregangan horizontal faktor 3, pemampatan vertikal faktor 1/2, pencerminan terhadap sumbu Y, lalu pergeseran 5 satuan ke atas",
+      "Pemampatan horizontal faktor 1/3, peregangan vertikal faktor 2, pencerminan terhadap sumbu X, lalu pergeseran 5 satuan ke atas",
+      "Pemampatan horizontal faktor 1/3, pergeseran 5 satuan ke atas, lalu pencerminan terhadap sumbu X",
+      "Peregangan horizontal faktor 3, peregangan vertikal faktor 2, lalu pergeseran 5 satuan ke bawah"
+    ],
+    "correctAnswer": "Pemampatan horizontal faktor 1/3, peregangan vertikal faktor 2, pencerminan terhadap sumbu X, lalu pergeseran 5 satuan ke atas",
+    "hintLevel1": "Perhatikan peran masing-masing angka: 3 di dalam f, -2 di luar f, dan +5 di paling belakang.",
+    "hintLevel2": "Perkalian di luar (skala dan pencerminan) selalu dikerjakan sebelum penjumlahan vertikal (+5).",
+    "explanation": "3 di dalam f(3x) → pemampatan horizontal faktor 1/3; 2 di depan → peregangan vertikal faktor 2; tanda negatif → pencerminan sumbu X; dan +5 → geser 5 satuan ke atas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Pemodelan",
+    "prompt": "Sebuah lengkungan jembatan berbentuk parabola memiliki lebar bentang total 40 meter dan tinggi maksimum 16 meter tepat di tengah bentang (x = 0). Jika jalan berada di sumbu X, tinggi lengkungan jembatan pada jarak 10 meter dari titik tengah adalah ....",
+    "options": [
+      "10 meter",
+      "14 meter",
+      "12 meter",
+      "8 meter"
+    ],
+    "correctAnswer": "12 meter",
+    "hintLevel1": "Gunakan model transformasi parabola y = a·x² + 16 dengan titik ujung berada di (20, 0) dan (-20, 0).",
+    "hintLevel2": "Substitusi (20, 0) untuk menemukan nilai a, kemudian hitung y(10).",
+    "explanation": "0 = a(20)² + 16 ⇒ 400a = -16 ⇒ a = -16/400 = -0,04. Maka y(x) = -0,04x² + 16. Pada x = 10: y(10) = -0,04(100) + 16 = -4 + 16 = 12 meter.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Pemodelan",
+    "prompt": "Suhu secangkir teh panas di ruang bersuhu 25°C dimodelkan oleh fungsi eksponensial tertransformasi T(t) = 25 + 70·(1/2)^(t/10), dengan t dalam menit. Suhu awal teh saat t = 0 dan suhunya setelah 20 menit adalah ....",
+    "options": [
+      "70°C dan 17,5°C",
+      "70°C dan 42,5°C",
+      "95°C dan 35°C",
+      "95°C dan 42,5°C"
+    ],
+    "correctAnswer": "95°C dan 42,5°C",
+    "hintLevel1": "Substitusi t = 0 (ingat bilangan berpangkat 0 bernilai 1) dan t = 20 ke dalam rumus T(t).",
+    "hintLevel2": "Angka 25 berperan sebagai pergeseran vertikal sekaligus asimtot mendatar (suhu ruangan).",
+    "explanation": "T(0) = 25 + 70·(1/2)⁰ = 25 + 70 = 95°C. Setelah 20 menit: T(20) = 25 + 70·(1/2)² = 25 + 17,5 = 42,5°C. Dalam jangka panjang suhu akan mendekati asimtot 25°C.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Pemodelan",
+    "prompt": "Sebuah bianglala berdiameter 36 meter memiliki titik terendah 2 meter di atas tanah dan berputar penuh setiap 12 menit. Jika ketinggian penumpang dimodelkan oleh h(t) = 20 - 18·cos(30°·t) (t dalam menit), ketinggian penumpang pada t = 4 menit adalah ....",
+    "options": [
+      "29 meter",
+      "11 meter",
+      "38 meter",
+      "20 meter"
+    ],
+    "correctAnswer": "29 meter",
+    "hintLevel1": "Substitusi t = 4 sehingga sudut di dalam kosinus menjadi 120°.",
+    "hintLevel2": "Ingat nilai cos(120°) = -1/2.",
+    "explanation": "h(4) = 20 - 18·cos(120°) = 20 - 18(-1/2) = 20 + 9 = 29 meter di atas permukaan tanah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Pemodelan",
+    "prompt": "Lintasan semburan air mancur mengikuti model h(x) = -0,5(x - 3)² + 4,5 (meter), dengan x jarak mendatar dari titik awal. Jika nosel air mancur digeser 2 meter lebih maju (ke kanan) tanpa mengubah tekanan air, di posisi x berapakah air jatuh menyentuh permukaan (h = 0)?",
+    "options": [
+      "x = 5 meter",
+      "x = 8 meter",
+      "x = 10 meter",
+      "x = 6 meter"
+    ],
+    "correctAnswer": "x = 8 meter",
+    "hintLevel1": "Sebelum digeser, titik puncak berada di x = 3 dan air jatuh di x = 6.",
+    "hintLevel2": "Pergeseran ke kanan 2 meter menggeser seluruh lintasan, termasuk titik jatuh air, sejauh 2 meter ke kanan.",
+    "explanation": "Model awal jatuh saat (x - 3)² = 9 ⇒ x = 6 (sisi kanan). Setelah digeser 2 meter ke kanan: h_baru(x) = -0,5(x - 5)² + 4,5, sehingga jatuh di x = 6 + 2 = 8 meter.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Pemodelan",
+    "prompt": "Jumlah koloni bakteri dimodelkan oleh N(t) = 150 · 2^(t/3) dengan t dalam jam. Arti angka 150 dan angka 3 dalam model transformasi eksponensial tersebut serta jumlah bakteri saat t = 9 jam adalah ....",
+    "options": [
+      "Populasi awal 150 bakteri, berlipat tiga setiap 2 jam; menjadi 900 bakteri",
+      "Populasi awal 300 bakteri, berlipat dua setiap 3 jam; menjadi 2.400 bakteri",
+      "Populasi awal 150 bakteri, berlipat dua setiap 3 jam; menjadi 1.200 bakteri",
+      "Populasi awal 150 bakteri, bertambah 2 bakteri setiap 3 jam; menjadi 156 bakteri"
+    ],
+    "correctAnswer": "Populasi awal 150 bakteri, berlipat dua setiap 3 jam; menjadi 1.200 bakteri",
+    "hintLevel1": "Bandingkan N(t) dengan fungsi induk 2ᵗ: ada peregangan vertikal faktor 150 dan peregangan horizontal faktor 3.",
+    "hintLevel2": "Substitusikan t = 9 ke eksponen t/3 untuk menghitung pangkat dari 2.",
+    "explanation": "Faktor 150 adalah nilai awal saat t = 0 (N(0) = 150). Eksponen t/3 menunjukkan waktu penggandaan adalah 3 jam. Saat t = 9, N(9) = 150 · 2³ = 150 × 8 = 1.200 bakteri.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Pemodelan",
+    "prompt": "Harga jual sebuah mobil baru adalah Rp240 juta dan mengalami penyusutan 20% setiap tahun dengan model V(t) = 240 · (0,8)ᵗ (dalam juta rupiah). Berapa besar total penurunan harga mobil tersebut setelah 2 tahun?",
+    "options": [
+      "Rp96 juta",
+      "Rp153,6 juta",
+      "Rp48 juta",
+      "Rp86,4 juta"
+    ],
+    "correctAnswer": "Rp86,4 juta",
+    "hintLevel1": "Hitung nilai mobil saat t = 2 terlebih dahulu, bukan langsung mengalikan 20% dengan 2.",
+    "hintLevel2": "Total penurunan harga adalah harga awal dikurangi harga jual setelah 2 tahun: V(0) - V(2).",
+    "explanation": "V(2) = 240 × (0,8)² = 240 × 0,64 = Rp153,6 juta. Total penurunan harganya = 240 - 153,6 = Rp86,4 juta (penyusutan majemuk 36%, bukan 40%).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Pemodelan",
+    "prompt": "Tinggi bola A (meter) terhadap waktu t (detik) dimodelkan oleh h_A(t) = -5(t - 2)² + 20, sedangkan bola B oleh h_B(t) = -5(t - 3)² + 45. Kesimpulan perbandingan gerak kedua bola yang benar adalah ....",
+    "options": [
+      "Tinggi maksimum bola B adalah 25 meter lebih tinggi dan waktu tempuh di udara 2 detik lebih lama daripada bola A",
+      "Bola A berada di udara lebih lama karena konstanta puncaknya lebih kecil",
+      "Tinggi maksimum bola B adalah 45 meter dan kembali ke tanah pada t = 3 detik",
+      "Kedua bola mencapai tinggi maksimum pada detik yang sama yaitu t = 2 detik"
+    ],
+    "correctAnswer": "Tinggi maksimum bola B adalah 25 meter lebih tinggi dan waktu tempuh di udara 2 detik lebih lama daripada bola A",
+    "hintLevel1": "Dari bentuk puncak a(t - t_puncak)² + h_maks, baca nilai waktu puncak dan tinggi maksimum masing-masing bola.",
+    "hintLevel2": "Karena keduanya mulai dari h = 0 saat t = 0, total waktu di udara sama dengan 2 × t_puncak.",
+    "explanation": "Bola A berpuncak di (2, 20) sehingga kembali ke tanah pada t = 4 detik. Bola B berpuncak di (3, 45) sehingga kembali ke tanah pada t = 6 detik. Selisih tinggi = 45 - 20 = 25 m dan selisih waktu = 6 - 4 = 2 detik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Pemodelan",
+    "prompt": "Kedalaman air di suatu dermaga (meter) dimodelkan oleh D(t) = 4,5 + 1,5·sin(30°·t), dengan t adalah waktu (jam) sejak tengah malam. Jika sebuah kapal pesiar membutuhkan kedalaman air minimal 5,25 meter untuk bersandar, pukul berapakah paling awal kapal mulai dapat bersandar?",
+    "options": [
+      "Pukul 00.30",
+      "Pukul 01.00",
+      "Pukul 02.00",
+      "Pukul 03.00"
+    ],
+    "correctAnswer": "Pukul 01.00",
+    "hintLevel1": "Selesaikan pertidaksamaan 4,5 + 1,5·sin(30°·t) ≥ 5,25 untuk mencari sin(30°·t).",
+    "hintLevel2": "Kurangkan 4,5 lalu bagi 1,5: diperoleh sin(30°·t) ≥ 0,5. Sudut lancip terkecil yang sinusnya 0,5 adalah 30°.",
+    "explanation": "1,5·sin(30°·t) ≥ 0,75 ⇒ sin(30°·t) ≥ 0,5. Nilai positif terkecil tercapai saat 30°·t = 30° ⇒ t = 1 jam setelah tengah malam, yaitu pukul 01.00.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Pemodelan",
+    "prompt": "Sinar laser diarahkan ke cermin datar yang terletak sepanjang sumbu X dan memantul tepat di titik (4, 0) mengikuti model fungsi nilai mutlak tertransformasi y = 2|x - 4|. Jika sinar tersebut menuju detektor pada posisi x = 9, berapakah ketinggian detektor tersebut?",
+    "options": [
+      "y = 5",
+      "y = 14",
+      "y = 10",
+      "y = 8"
+    ],
+    "correctAnswer": "y = 10",
+    "hintLevel1": "Fungsi nilai mutlak ini adalah grafik y = |x| yang diregangkan vertikal 2 kali dan digeser 4 satuan ke kanan.",
+    "hintLevel2": "Substitusikan langsung x = 9 ke rumus y = 2|x - 4|.",
+    "explanation": "y = 2|9 - 4| = 2|5| = 10. Jadi sinar laser akan tepat mengenai detektor pada koordinat (9, 10).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Pemodelan",
+    "prompt": "Sebuah terowongan jalan tol berbentuk parabola memiliki lebar dasar 10 meter dan tinggi puncak 7,5 meter. Jika sebuah truk bermuatan kontainer selebar 4 meter melintas tepat di jalur tengah terowongan, tinggi maksimum kontainer yang masih aman melintas adalah ....",
+    "options": [
+      "6,8 meter",
+      "4,5 meter",
+      "5,5 meter",
+      "6,3 meter"
+    ],
+    "correctAnswer": "6,3 meter",
+    "hintLevel1": "Letakkan titik puncak di (0, 7,5) sehingga dasar terowongan berada di (-5, 0) dan (5, 0).",
+    "hintLevel2": "Truk selebar 4 meter yang berada di tengah menempati rentang x dari -2 sampai 2. Hitung nilai y saat x = 2.",
+    "explanation": "Model: y = a·x² + 7,5. Melalui (5, 0): 0 = 25a + 7,5 ⇒ a = -0,3. Pada x = 2: y(2) = -0,3(4) + 7,5 = -1,2 + 7,5 = 6,3 meter.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Lingkaran dan Busur Lingkaran",
+    "prompt": "Titik A, B, dan C terletak pada lingkaran berpusat di O. Jika besar sudut keliling ∠ACB = (3x + 10)° dan besar sudut pusat refleks maupun minor menghadap busur AB yang sama dengan ∠AOB = (8x - 20)°, berapakah besar ∠AOB?",
+    "options": [
+      "140°",
+      "100°",
+      "70°",
+      "120°"
+    ],
+    "correctAnswer": "140°",
+    "hintLevel1": "Sudut pusat besarnya selalu dua kali sudut keliling apabila keduanya menghadap busur yang sama.",
+    "hintLevel2": "Bentuk persamaan 8x - 20 = 2(3x + 10) lalu selesaikan untuk mencari nilai x.",
+    "explanation": "∠AOB = 2·∠ACB ⇒ 8x - 20 = 6x + 20 ⇒ 2x = 40 ⇒ x = 20°. Maka besar ∠AOB = 8(20) - 20 = 140° (dan ∠ACB = 70°).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Lingkaran dan Busur Lingkaran",
+    "prompt": "Sebuah taman berbentuk juring lingkaran dengan jari-jari 21 meter dan sudut pusat 120° akan dipasangi pagar sepanjang seluruh tepinya (termasuk dua jari-jari lurus dan busurnya). Gunakan π = 22/7. Total panjang pagar yang dibutuhkan adalah ....",
+    "options": [
+      "44 meter",
+      "86 meter",
+      "65 meter",
+      "132 meter"
+    ],
+    "correctAnswer": "86 meter",
+    "hintLevel1": "Hati-hati! Keliling sebuah juring terdiri atas panjang busur DITAMBAH dua kali panjang jari-jari.",
+    "hintLevel2": "Panjang busur = (120°/360°) × 2πr.",
+    "explanation": "Panjang busur = (1/3) × 2 × (22/7) × 21 = 44 meter. Total keliling juring = 44 + 21 + 21 = 86 meter.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Lingkaran dan Busur Lingkaran",
+    "prompt": "Sebuah lingkaran berjari-jari 14 cm memiliki sudut pusat ∠AOB = 90°. Dengan π = 22/7, luas tembereng kecil yang dibatasi busur AB dan tali busur AB adalah ....",
+    "options": [
+      "98 cm²",
+      "44 cm²",
+      "56 cm²",
+      "154 cm²"
+    ],
+    "correctAnswer": "56 cm²",
+    "hintLevel1": "Luas tembereng = Luas juring AOB dikurangi Luas segitiga siku-siku AOB.",
+    "hintLevel2": "Karena ∠AOB = 90°, segitiga AOB memiliki alas 14 cm dan tinggi 14 cm.",
+    "explanation": "Luas juring = (1/4) × (22/7) × 14² = 154 cm². Luas ΔAOB = (1/2) × 14 × 14 = 98 cm². Jadi luas tembereng = 154 - 98 = 56 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Lingkaran dan Busur Lingkaran",
+    "prompt": "Segmen AB merupakan diameter sebuah lingkaran dan titik C terletak pada keliling lingkaran tersebut. Jika panjang AC = 12 cm dan BC = 16 cm, luas daerah lingkaran di LUAR segitiga ABC adalah .... (π = 3,14)",
+    "options": [
+      "157 cm²",
+      "314 cm²",
+      "96 cm²",
+      "218 cm²"
+    ],
+    "correctAnswer": "218 cm²",
+    "hintLevel1": "Sudut keliling yang menghadap diameter lingkaran selalu berukuran 90° (siku-siku).",
+    "hintLevel2": "Gunakan Pythagoras untuk mencari diameter AB = 20 cm (jari-jari 10 cm), lalu hitung L_lingkaran - L_segitiga.",
+    "explanation": "Karena ∠ACB = 90°, AB = √(12² + 16²) = 20 cm ⇒ r = 10 cm. L_lingkaran = 3,14 × 10² = 314 cm². L_ΔABC = (1/2) × 12 × 16 = 96 cm². Selisihnya = 314 - 96 = 218 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Lingkaran dan Busur Lingkaran",
+    "prompt": "ABCD adalah segiempat tali busur pada suatu lingkaran. Jika ∠A = (2x + 15)°, ∠C = (3x + 25)°, dan ∠B = (4x - 10)°, maka besar sudut ∠D adalah ....",
+    "options": [
+      "78°",
+      "102°",
+      "71°",
+      "109°"
+    ],
+    "correctAnswer": "78°",
+    "hintLevel1": "Pada segiempat tali busur, jumlah dua sudut yang saling berhadapan selalu 180°.",
+    "hintLevel2": "Gunakan ∠A + ∠C = 180° untuk memperoleh x, hitung ∠B, lalu cari ∠D = 180° - ∠B.",
+    "explanation": "(2x + 15) + (3x + 25) = 180 ⇒ 5x + 40 = 180 ⇒ x = 28°. Maka ∠B = 4(28) - 10 = 102°. Karena ∠B berhadapan dengan ∠D, maka ∠D = 180° - 102° = 78°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Lingkaran dan Busur Lingkaran",
+    "prompt": "Pada satu lingkaran berjari-jari 18 cm, panjang busur PQ dan busur QR memiliki perbandingan 5 : 3. Jika total sudut pusat ∠POQ + ∠QOR = 160°, berapakah panjang busur PQ? (Nyatakan dalam π)",
+    "options": [
+      "16π cm",
+      "10π cm",
+      "8π cm",
+      "6π cm"
+    ],
+    "correctAnswer": "10π cm",
+    "hintLevel1": "Pada lingkaran yang sama, panjang busur berbanding lurus dengan besar sudut pusatnya.",
+    "hintLevel2": "Tentukan besar sudut pusat ∠POQ terlebih dahulu: (5/8) × 160° = 100°.",
+    "explanation": "∠POQ = (5 / (5 + 3)) × 160° = 100°. Panjang busur PQ = (100°/360°) × 2π(18) = (100/360) × 36π = 10π cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Lingkaran dan Busur Lingkaran",
+    "prompt": "Sebuah juring lingkaran memiliki jari-jari 10 cm dan panjang busur 15 cm. Besar sudut pusat dalam radian dan luas juring tersebut berturut-turut adalah ....",
+    "options": [
+      "2/3 radian dan 37,5 cm²",
+      "1,5 radian dan 150 cm²",
+      "1,5 radian dan 75 cm²",
+      "0,75 radian dan 75 cm²"
+    ],
+    "correctAnswer": "1,5 radian dan 75 cm²",
+    "hintLevel1": "Dalam satuan radian berlaku rumus sederhana: panjang busur s = r · θ.",
+    "hintLevel2": "Luas juring = (1/2) × r² × θ = (1/2) × r × s.",
+    "explanation": "θ = s / r = 15 / 10 = 1,5 radian. Luas juring = (1/2) × r × s = (1/2) × 10 × 15 = 75 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Lingkaran dan Busur Lingkaran",
+    "prompt": "Jarum panjang dan jarum pendek sebuah jam dinding berbentuk lingkaran bertemu pada porosnya. Tepat pukul 03.30, berapakah sudut terkecil yang dibentuk kedua jarum jam tersebut?",
+    "options": [
+      "90°",
+      "60°",
+      "82,5°",
+      "75°"
+    ],
+    "correctAnswer": "75°",
+    "hintLevel1": "Jangan lupa! Pada pukul 03.30, jarum pendek tidak lagi berada tepat di angka 3.",
+    "hintLevel2": "Setiap 1 jam jarum pendek bergerak 30°, sehingga setengah jam bergerak 15°.",
+    "explanation": "Pada 03.30, jarum panjang tepat di angka 6 (180° dari angka 12). Jarum pendek di tengah antara 3 dan 4: 3,5 × 30° = 105°. Sudut di antara keduanya = 180° - 105° = 75°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Lingkaran dan Busur Lingkaran",
+    "prompt": "Karet pembersih kaca mobil (wiper) menyapu sudut 120° dengan jarak ujung dalam 20 cm dan ujung luar 50 cm dari poros putarnya. Luas bidang kaca yang dibersihkan dalam satu sapuan adalah ....",
+    "options": [
+      "700π cm²",
+      "900π cm²",
+      "2.100π cm²",
+      "300π cm²"
+    ],
+    "correctAnswer": "700π cm²",
+    "hintLevel1": "Bidang sapuan adalah selisih dua juring sepusat (juring besar dikurangi juring kecil).",
+    "hintLevel2": "Gunakan rumus L = (120°/360°) × π × (R² - r²), bukan (R - r)².",
+    "explanation": "L = (1/3) × π × (50² - 20²) = (1/3) × π × (2.500 - 400) = (1/3) × 2.100π = 700π cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Lingkaran dan Busur Lingkaran",
+    "prompt": "Pada lingkaran berpusat di O, titik A, B, C, dan D berada berurutan di keliling lingkaran. Jika ∠ACB = 38° dan ∠CBD = 27°, serta garis AC dan BD berpotongan di E, berapakah besar ∠AEB?",
+    "options": [
+      "54°",
+      "65°",
+      "115°",
+      "76°"
+    ],
+    "correctAnswer": "65°",
+    "hintLevel1": "Perhatikan bahwa sudut keliling yang menghadap busur yang sama memiliki besar sama: ∠ADB = ∠ACB.",
+    "hintLevel2": "Gunakan sifat sudut luar segitiga pada ΔEBC (∠AEB = ∠ECB + ∠EBC).",
+    "explanation": "Pada ΔEBC, ∠ECB = ∠ACB = 38° dan ∠EBC = ∠CBD = 27°. Sudut ∠AEB merupakan sudut luar segitiga EBC sehingga ∠AEB = 38° + 27° = 65°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Lingkaran dan Garis Singgung",
+    "prompt": "Sebuah lingkaran berpusat di O memiliki jari-jari 9 cm. Titik P berada di luar lingkaran berjarak 15 cm dari pusat O. Jika PA adalah garis singgung lingkaran di titik A, berapakah panjang PA dan luas layang-layang OAPB (jika PB garis singgung kedua)?",
+    "options": [
+      "PA = 12 cm dan luas OAPB = 54 cm²",
+      "PA = 18 cm dan luas OAPB = 108 cm²",
+      "PA = 12 cm dan luas OAPB = 108 cm²",
+      "PA = 12 cm dan luas OAPB = 135 cm²"
+    ],
+    "correctAnswer": "PA = 12 cm dan luas OAPB = 108 cm²",
+    "hintLevel1": "Jari-jari OA tegak lurus terhadap garis singgung PA sehingga ΔOAP siku-siku di A.",
+    "hintLevel2": "Layang-layang OAPB terdiri atas dua segitiga siku-siku kongruen (ΔOAP dan ΔOBP).",
+    "explanation": "PA = √(15² - 9²) = √(225 - 81) = √144 = 12 cm. Luas ΔOAP = (1/2) × 9 × 12 = 54 cm². Jadi luas layang-layang OAPB = 2 × 54 = 108 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Lingkaran dan Garis Singgung",
+    "prompt": "Dua lingkaran masing-masing berjari-jari 12 cm dan 5 cm memiliki jarak antara kedua pusatnya 25 cm. Panjang garis singgung persekutuan luar (GSPL) kedua lingkaran tersebut adalah ....",
+    "options": [
+      "20 cm",
+      "√336 cm",
+      "18 cm",
+      "24 cm"
+    ],
+    "correctAnswer": "24 cm",
+    "hintLevel1": "Untuk garis singgung persekutuan luar, kurangkan kedua jari-jari: (R - r).",
+    "hintLevel2": "Gunakan rumus GSPL = √(p² - (R - r)²).",
+    "explanation": "GSPL = √(25² - (12 - 5)²) = √(625 - 49) = √576 = 24 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Lingkaran dan Garis Singgung",
+    "prompt": "Panjang garis singgung persekutuan dalam (GSPD) dua lingkaran yang berjari-jari 7 cm dan 5 cm dengan jarak antarpusat 20 cm adalah ....",
+    "options": [
+      "16 cm",
+      "18 cm",
+      "√396 cm",
+      "12 cm"
+    ],
+    "correctAnswer": "16 cm",
+    "hintLevel1": "Untuk garis singgung persekutuan dalam, jumlahkan kedua jari-jari: (R + r).",
+    "hintLevel2": "Gunakan rumus GSPD = √(p² - (R + r)²).",
+    "explanation": "GSPD = √(20² - (7 + 5)²) = √(400 - 144) = √256 = 16 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Lingkaran dan Garis Singgung",
+    "prompt": "Dua lingkaran terpisah dengan jarak antarpusat 26 cm memiliki panjang garis singgung persekutuan dalam 24 cm. Jika panjang jari-jari lingkaran pertama adalah 6 cm, berapakah jari-jari lingkaran kedua?",
+    "options": [
+      "10 cm",
+      "4 cm",
+      "16 cm",
+      "2 cm"
+    ],
+    "correctAnswer": "4 cm",
+    "hintLevel1": "Substitusikan nilai ke rumus (R + r)² = p² - GSPD².",
+    "hintLevel2": "Hitung 26² - 24² = 100, lalu tarik akarnya untuk mendapatkan jumlah kedua jari-jari.",
+    "explanation": "(R + r)² = 26² - 24² = 676 - 576 = 100 ⇒ R + r = 10 cm. Karena R = 6 cm, maka r = 10 - 6 = 4 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Lingkaran dan Garis Singgung",
+    "prompt": "Dua garis singgung PA dan PB ditarik dari titik eksternal P ke lingkaran berpusat di O. Jika besar sudut ∠APB = 56°, berapakah besar sudut ∠OAB?",
+    "options": [
+      "62°",
+      "124°",
+      "28°",
+      "56°"
+    ],
+    "correctAnswer": "28°",
+    "hintLevel1": "Pada segiempat OAPB, ∠OAP = ∠OBP = 90° sehingga ∠AOB + ∠APB = 180°.",
+    "hintLevel2": "Segitiga OAB adalah segitiga sama kaki karena OA = OB = r.",
+    "explanation": "∠AOB = 180° - 56° = 124°. Karena OA = OB, maka ∠OAB = (180° - 124°) / 2 = 56° / 2 = 28° (selalu setengah dari ∠APB).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Lingkaran dan Garis Singgung",
+    "prompt": "Garis PT menyinggung lingkaran di titik A, sedangkan AB adalah tali busur. Titik C terletak pada busur besar AB. Jika ∠BAP (sudut antara tali busur AB dan garis singgung AP) = 63° dan ∠ABC = 52°, berapakah besar ∠BAC?",
+    "options": [
+      "55°",
+      "63°",
+      "52°",
+      "65°"
+    ],
+    "correctAnswer": "65°",
+    "hintLevel1": "Teorema sudut tali busur dan garis singgung: sudut antara garis singgung dan tali busur sama dengan sudut keliling yang menghadap tali busur tersebut di sisi seberang.",
+    "hintLevel2": "Artinya ∠ACB = ∠BAP = 63°. Lalu gunakan jumlah sudut dalam segitiga ABC.",
+    "explanation": "Menurut teorema segmen alternatif, ∠ACB = ∠BAP = 63°. Pada ΔABC: ∠BAC = 180° - (63° + 52°) = 180° - 115° = 65°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Lingkaran dan Garis Singgung",
+    "prompt": "Tiga batang pipa paralon identik berjari-jari 14 cm diikat erat membentuk susunan segitiga sama sisi dengan seutas tali. Dengan π = 22/7, panjang tali minimum yang dibutuhkan untuk satu kali lilitan adalah ....",
+    "options": [
+      "172 cm",
+      "130 cm",
+      "144 cm",
+      "264 cm"
+    ],
+    "correctAnswer": "172 cm",
+    "hintLevel1": "Panjang tali terdiri atas bagian lurus yang sejajar dengan ruas penghubung pusat-pusat pipa ditambah bagian lengkung pada tiap pipa.",
+    "hintLevel2": "Gunakan rumus lilitan minimal n buah lingkaran identik: L = n·d + 2πr (ketiga bagian lengkung menyatu menjadi 1 keliling penuh).",
+    "explanation": "Bagian lurus = 3 × d = 3 × 28 = 84 cm. Bagian lengkung = 1 keliling lingkaran = 2 × (22/7) × 14 = 88 cm. Total = 84 + 88 = 172 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Lingkaran dan Garis Singgung",
+    "prompt": "Sebuah lingkaran dalam menyinggung ketiga sisi segitiga ABC dengan panjang sisi AB = 13 cm, BC = 14 cm, dan AC = 15 cm. Jika titik singgung pada sisi AB adalah D, panjang ruas garis AD adalah ....",
+    "options": [
+      "8 cm",
+      "7 cm",
+      "6,5 cm",
+      "6 cm"
+    ],
+    "correctAnswer": "7 cm",
+    "hintLevel1": "Dua garis singgung dari satu titik sudut ke lingkaran memiliki panjang yang sama (AD = AF, BD = BE, CE = CF).",
+    "hintLevel2": "Misalkan AD = x, maka BD = 13 - x dan AF = x. Gunakan rumus cepat x = s - BC, di mana s adalah setengah keliling segitiga.",
+    "explanation": "Setengah keliling s = (13 + 14 + 15) / 2 = 21 cm. Karena sisi di hadapan titik A adalah BC = 14 cm, maka panjang AD = s - BC = 21 - 14 = 7 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Lingkaran dan Garis Singgung",
+    "prompt": "Dengan memodelkan Bumi sebagai bola berjari-jari 6.400 km, seorang pengamat berada di puncak mercusuar setinggi 50 meter (0,05 km) di atas permukaan laut. Jarak terjauh garis pandang lurus pengamat hingga menyentuh garis cakrawala (menyinggung permukaan Bumi) adalah sekitar ....",
+    "options": [
+      "50,0 km",
+      "12,6 km",
+      "25,3 km",
+      "35,8 km"
+    ],
+    "correctAnswer": "25,3 km",
+    "hintLevel1": "Garis pandang lurus ke cakrawala membentuk garis singgung yang tegak lurus terhadap jari-jari Bumi.",
+    "hintLevel2": "Gunakan Pythagoras: d = √((R + h)² - R²) = √(2Rh + h²) dalam satuan kilometer.",
+    "explanation": "d = √(2 × 6.400 × 0,05 + 0,05²) = √(640 + 0,0025) ≈ √640 ≈ 25,3 km.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Lingkaran dan Garis Singgung",
+    "prompt": "Lingkaran L₁ berjari-jari 8 cm dan lingkaran L₂ berjari-jari 3 cm. Jika jarak kedua pusatnya adalah 11 cm, banyak garis singgung persekutuan yang dapat dibuat di antara kedua lingkaran tersebut adalah ....",
+    "options": [
+      "4 buah (2 garis singgung luar dan 2 garis singgung dalam)",
+      "2 buah (hanya garis singgung luar)",
+      "1 buah (hanya garis singgung dalam)",
+      "3 buah (2 garis singgung luar dan 1 garis singgung dalam)"
+    ],
+    "correctAnswer": "3 buah (2 garis singgung luar dan 1 garis singgung dalam)",
+    "hintLevel1": "Bandingkan jarak antarpusat (p) dengan jumlah kedua jari-jari (R + r).",
+    "hintLevel2": "Jika p = R + r, maka kedua lingkaran bersinggungan di luar.",
+    "explanation": "Karena jarak antarpusat p = 11 cm sama tepat dengan R + r = 8 + 3 = 11 cm, kedua lingkaran bersinggungan luar. Posisi ini memiliki tepat 3 garis singgung persekutuan: 2 di luar dan 1 tepat di titik singgungnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Lingkaran dan Tali Busur",
+    "prompt": "Sebuah tali busur AB berjarak 5 cm dari pusat O pada lingkaran berjari-jari 13 cm. Jika tali busur CD pada lingkaran yang sama memiliki panjang 10 cm, selisih jarak kedua tali busur tersebut terhadap pusat O adalah ....",
+    "options": [
+      "7 cm",
+      "12 cm",
+      "2 cm",
+      "5 cm"
+    ],
+    "correctAnswer": "7 cm",
+    "hintLevel1": "Garis tegak lurus dari pusat ke tali busur selalu membagi tali busur menjadi dua sama panjang.",
+    "hintLevel2": "Untuk CD = 10 cm, setengah tali busurnya 5 cm. Gunakan Pythagoras untuk mencari jarak CD ke pusat O.",
+    "explanation": "Jarak AB ke pusat adalah 5 cm. Untuk CD = 10 cm, setengahnya = 5 cm, maka jaraknya ke pusat = √(13² - 5²) = √144 = 12 cm. Selisih jarak keduanya = 12 - 5 = 7 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Lingkaran dan Tali Busur",
+    "prompt": "Dua tali busur AB dan CD berpotongan di dalam lingkaran pada titik P. Diketahui AP = 6 cm, PB = 8 cm, dan CP = 4 cm. Panjang keseluruhan tali busur CD adalah ....",
+    "options": [
+      "18 cm",
+      "16 cm",
+      "12 cm",
+      "14 cm"
+    ],
+    "correctAnswer": "16 cm",
+    "hintLevel1": "Gunakan teorema dua tali busur berpotongan di dalam: AP × PB = CP × PD.",
+    "hintLevel2": "Setelah mendapatkan PD, jangan lupa menjumlahkannya dengan CP untuk memperoleh panjang total CD.",
+    "explanation": "6 × 8 = 4 × PD ⇒ 48 = 4·PD ⇒ PD = 12 cm. Jadi panjang keseluruhan CD = CP + PD = 4 + 12 = 16 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Lingkaran dan Tali Busur",
+    "prompt": "Dari titik P di luar lingkaran ditarik dua garis potong (sekan). Garis pertama memotong lingkaran di A lalu B dengan PA = 4 cm dan AB = 8 cm. Garis kedua memotong di C lalu D dengan PC = 6 cm. Panjang tali busur CD adalah ....",
+    "options": [
+      "8 cm",
+      "5,3 cm",
+      "2 cm",
+      "6 cm"
+    ],
+    "correctAnswer": "2 cm",
+    "hintLevel1": "Rumus dua garis potong: PA × PB = PC × PD, di mana PB dan PD adalah panjang total hingga titik terjauh.",
+    "hintLevel2": "Hitung PB = PA + AB = 4 + 8 = 12 cm terlebih dahulu, cari PD, lalu CD = PD - PC.",
+    "explanation": "PB = 4 + 8 = 12 cm. Maka 4 × 12 = 6 × PD ⇒ PD = 48 / 6 = 8 cm. Sehingga panjang tali busur CD = PD - PC = 8 - 6 = 2 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Lingkaran dan Tali Busur",
+    "prompt": "Dari titik P di luar lingkaran, dibuat garis singgung PT = 12 cm dan garis potong PAB yang memotong lingkaran di A dan B. Jika panjang bagian luar PA = 8 cm, panjang tali busur AB adalah ....",
+    "options": [
+      "16 cm",
+      "4 cm",
+      "18 cm",
+      "10 cm"
+    ],
+    "correctAnswer": "10 cm",
+    "hintLevel1": "Gunakan teorema garis singgung dan sekan: PT² = PA × PB.",
+    "hintLevel2": "Setelah memperoleh PB, kurangkan PA untuk mendapatkan panjang tali busur AB.",
+    "explanation": "12² = 8 × PB ⇒ 144 = 8·PB ⇒ PB = 18 cm. Panjang tali busur AB = PB - PA = 18 - 8 = 10 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Lingkaran dan Tali Busur",
+    "prompt": "Seorang arkeolog menemukan pecahan piring keramik berbentuk busur lingkaran. Jarak lurus kedua ujung pecahan (tali busur) adalah 24 cm, dan tinggi maksimum busur di tengah tali busur (sagitta) adalah 4 cm. Jari-jari piring asli sebelum pecah adalah ....",
+    "options": [
+      "20 cm",
+      "24 cm",
+      "16 cm",
+      "18 cm"
+    ],
+    "correctAnswer": "20 cm",
+    "hintLevel1": "Bentuk segitiga siku-siku dari pusat lingkaran, titik tengah tali busur, dan salah satu ujung tali busur.",
+    "hintLevel2": "Jika jari-jari piring adalah r, maka jarak pusat ke tali busur adalah (r - 4). Terapkan r² = (r - 4)² + 12².",
+    "explanation": "r² = (r - 4)² + 12² ⇒ r² = r² - 8r + 16 + 144 ⇒ 8r = 160 ⇒ r = 20 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Lingkaran dan Tali Busur",
+    "prompt": "Dua tali busur AB dan CD berpotongan di dalam lingkaran pada titik E. Jika besar sudut pusat busur AC adalah 72° dan besar sudut pusat busur BD adalah 114°, berapakah besar sudut ∠AEC?",
+    "options": [
+      "21°",
+      "93°",
+      "186°",
+      "84°"
+    ],
+    "correctAnswer": "93°",
+    "hintLevel1": "Sudut yang dibentuk dua tali busur berpotongan di dalam lingkaran sama dengan setengah dari JUMLAH dua busur yang dihadapinya.",
+    "hintLevel2": "Hitung (72° + 114°) dibagi 2.",
+    "explanation": "∠AEC = (1/2) × (busur AC + busur BD) = (1/2) × (72° + 114°) = (1/2) × 186° = 93°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Lingkaran dan Tali Busur",
+    "prompt": "Dua tali busur yang diperpanjang berpotongan di titik P di luar lingkaran, memotong busur besar BD sebesar 138° dan busur kecil AC sebesar 54°. Besar sudut ∠P adalah ....",
+    "options": [
+      "84°",
+      "21°",
+      "42°",
+      "96°"
+    ],
+    "correctAnswer": "42°",
+    "hintLevel1": "Sudut perpotongan di luar lingkaran sama dengan setengah dari SELISIH busur besar dan busur kecil.",
+    "hintLevel2": "Hitung (138° - 54°) dibagi 2.",
+    "explanation": "∠P = (1/2) × (138° - 54°) = (1/2) × 84° = 42°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Lingkaran dan Tali Busur",
+    "prompt": "Pada lingkaran berjari-jari 10 cm terdapat dua tali busur sejajar masing-masing panjangnya 16 cm dan 12 cm. Jika kedua tali busur terletak pada SISI YANG BERLAWANAN dari pusat lingkaran, jarak antara kedua tali busur tersebut adalah ....",
+    "options": [
+      "12 cm",
+      "2 cm",
+      "10 cm",
+      "14 cm"
+    ],
+    "correctAnswer": "14 cm",
+    "hintLevel1": "Cari jarak masing-masing tali busur ke pusat lingkaran dengan Pythagoras.",
+    "hintLevel2": "Karena terletak di sisi berlawanan terhadap pusat, jarak keduanya adalah penjumlahan kedua jarak tersebut.",
+    "explanation": "Jarak tali busur 16 cm ke pusat = √(10² - 8²) = 6 cm. Jarak tali busur 12 cm ke pusat = √(10² - 6²) = 8 cm. Karena berlawanan sisi, jarak keduanya = 6 + 8 = 14 cm (jika sepihak, jaraknya 8 - 6 = 2 cm).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Lingkaran dan Tali Busur",
+    "prompt": "Di dalam lingkaran berpusat di O, panjang tali busur PQ = 18 cm, RS = 24 cm, dan TU = 20 cm. Urutan ketiga tali busur tersebut dari yang jaraknya PALING DEKAT ke pusat O hingga yang paling jauh adalah ....",
+    "options": [
+      "RS, TU, PQ",
+      "PQ, TU, RS",
+      "TU, RS, PQ",
+      "RS, PQ, TU"
+    ],
+    "correctAnswer": "RS, TU, PQ",
+    "hintLevel1": "Tali busur terpanjang dalam lingkaran adalah diameter. Berapa jarak diameter ke pusat lingkaran?",
+    "hintLevel2": "Semakin panjang suatu tali busur, semakin dekat posisinya terhadap pusat lingkaran.",
+    "explanation": "Jarak ke pusat berbanding terbalik terhadap panjang tali busur (karena d² = r² - (c/2)²). Karena RS (24 cm) > TU (20 cm) > PQ (18 cm), urutan dari terdekat ke pusat adalah RS, TU, PQ.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Lingkaran dan Tali Busur",
+    "prompt": "Tali busur AB sepanjang 12 cm dan tali busur CD berpotongan di titik P di dalam lingkaran. Jika CP = 4 cm dan PD = 8 cm, berapakah selisih panjang antara segmen AP dan PB?",
+    "options": [
+      "6 cm",
+      "4 cm",
+      "8 cm",
+      "2 cm"
+    ],
+    "correctAnswer": "4 cm",
+    "hintLevel1": "Misalkan AP = x sehingga PB = 12 - x, lalu gunakan teorema AP × PB = CP × PD.",
+    "hintLevel2": "Selesaikan persamaan kuadrat x(12 - x) = 32 untuk menemukan kedua panjang segmen.",
+    "explanation": "x(12 - x) = 4 × 8 = 32 ⇒ x² - 12x + 32 = 0 ⇒ (x - 4)(x - 8) = 0. Jadi kedua segmen berukuran 4 cm dan 8 cm, sehingga selisihnya 8 - 4 = 4 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+]

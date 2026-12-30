@@ -1,0 +1,222 @@
+[
+  {
+    "prompt": "Denah digunakan untuk memudahkan dalam ...",
+    "options": [
+      "menghias ruangan",
+      "mengetahui cuaca",
+      "mencari dan mengetahui lokasi suatu tempat",
+      "menghitung jarak tempuh"
+    ],
+    "correctAnswer": "mencari dan mengetahui lokasi suatu tempat",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Berikut ini yang termasuk hal penting saat membuat denah adalah ...",
+    "options": [
+      "warna cat bangunan",
+      "penunjuk arah mata angin",
+      "nama pemilik rumah",
+      "jumlah jendela"
+    ],
+    "correctAnswer": "penunjuk arah mata angin",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Kenampakan alam adalah ...",
+    "options": [
+      "bagian lingkungan yang dibuat manusia",
+      "bagian lingkungan yang terbentuk secara alami",
+      "bangunan yang ada di sekitar rumah",
+      "jalan yang dibuat pemerintah"
+    ],
+    "correctAnswer": "bagian lingkungan yang terbentuk secara alami",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Berikut yang termasuk contoh kenampakan alam adalah ...",
+    "options": [
+      "jembatan dan gedung",
+      "jalan tol dan taman",
+      "sungai dan gunung",
+      "bendungan dan waduk"
+    ],
+    "correctAnswer": "sungai dan gunung",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Contoh kenampakan buatan di lingkungan sekitar adalah ...",
+    "options": [
+      "danau",
+      "bukit",
+      "pantai",
+      "jembatan"
+    ],
+    "correctAnswer": "jembatan",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Perbedaan air laut dan air di daratan adalah ...",
+    "options": [
+      "air laut tawar, air daratan asin",
+      "air laut lebih jernih",
+      "air daratan tidak bisa diminum",
+      "air laut asin, air daratan tawar"
+    ],
+    "correctAnswer": "air laut asin, air daratan tawar",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Bagian daratan yang menjorok ke laut disebut ...",
+    "options": [
+      "teluk",
+      "pantai",
+      "tanjung",
+      "selat"
+    ],
+    "correctAnswer": "tanjung",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Wilayah yang berada di bawah provinsi adalah ...",
+    "options": [
+      "negara",
+      "kota/kabupaten",
+      "RW/RT",
+      "desa"
+    ],
+    "correctAnswer": "kota/kabupaten",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Kota dipimpin oleh ..., sedangkan kabupaten dipimpin oleh ...",
+    "options": [
+      "Gubernur dan Wali kota",
+      "Bupati dan Gubernur",
+      "Wali kota dan Bupati",
+      "Presiden dan Gubernur"
+    ],
+    "correctAnswer": "Wali kota dan Bupati",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Desa dan kelurahan merupakan bentuk pemerintahan ...",
+    "options": [
+      "tingkat provinsi",
+      "tingkat kota",
+      "tingkat kecamatan",
+      "terkecil"
+    ],
+    "correctAnswer": "terkecil",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Tugas RT/RW adalah ...",
+    "options": [
+      "memimpin desa",
+      "mengoordinasikan kecamatan",
+      "menjadi sarana komunikasi antara masyarakat dan desa/kelurahan",
+      "menetapkan peraturan daerah"
+    ],
+    "correctAnswer": "menjadi sarana komunikasi antara masyarakat dan desa/kelurahan",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Berikut ini yang termasuk contoh tradisi di Indonesia adalah ...",
+    "options": [
+      "Reog, Angklung, dan Wayang",
+      "Pasola, Kebo-keboan, dan Bakar Batu",
+      "Seren Taun, Tari Saman, dan Batik",
+      "Rumah Gadang, Joglo, dan Honai"
+    ],
+    "correctAnswer": "Pasola, Kebo-keboan, dan Bakar Batu",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Tradisi atau budaya adalah ...",
+    "options": [
+      "kebiasaan yang dibuat pemerintah",
+      "kebiasaan atau adat istiadat yang diwariskan secara turun-temurun",
+      "kegiatan yang dilakukan setiap hari",
+      "aturan tertulis masyarakat"
+    ],
+    "correctAnswer": "kebiasaan atau adat istiadat yang diwariskan secara turun-temurun",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Bhinneka Tunggal Ika merupakan ...",
+    "options": [
+      "nama lagu nasional",
+      "semboyan bangsa Indonesia",
+      "dasar negara Indonesia",
+      "nama lambang negara"
+    ],
+    "correctAnswer": "semboyan bangsa Indonesia",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Contoh penerapan Bhinneka Tunggal Ika dalam kehidupan sehari-hari adalah ...",
+    "options": [
+      "merasa paling benar",
+      "menolak pendapat orang lain",
+      "hidup rukun dan toleransi",
+      "memilih teman yang sama saja"
+    ],
+    "correctAnswer": "hidup rukun dan toleransi",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Semboyan Bhinneka Tunggal Ika tertulis pada ...",
+    "options": [
+      "bendera Merah Putih",
+      "Undang-Undang Dasar",
+      "lambang Garuda Pancasila",
+      "kitab Sutasoma"
+    ],
+    "correctAnswer": "lambang Garuda Pancasila",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Dataran tinggi dan dataran rendah dibedakan berdasarkan ...",
+    "options": [
+      "jenis tumbuhan",
+      "jumlah penduduk",
+      "ketinggian dari permukaan laut",
+      "bentuk rumah penduduk"
+    ],
+    "correctAnswer": "ketinggian dari permukaan laut",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Tanaman yang banyak dibudidayakan di dataran tinggi adalah ...",
+    "options": [
+      "padi dan palawija",
+      "kelapa dan bakau",
+      "teh dan sayuran",
+      "rumput laut"
+    ],
+    "correctAnswer": "teh dan sayuran",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Rumah honai di Papua dibuat tanpa jendela dan beratap rendah dengan tujuan ...",
+    "options": [
+      "memperindah rumah",
+      "memudahkan pembangunan",
+      "menjaga dan memerangkap panas",
+      "menghindari hujan"
+    ],
+    "correctAnswer": "menjaga dan memerangkap panas",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  },
+  {
+    "prompt": "Rumah panggung terapung milik Suku Bajo dibuat untuk ...",
+    "options": [
+      "menghindari udara dingin",
+      "memudahkan akses ke laut dan perahu",
+      "melindungi dari hewan buas",
+      "mengikuti adat pegunungan"
+    ],
+    "correctAnswer": "memudahkan akses ke laut dan perahu",
+    "sourceLabel": "Akurat.co IPAS Kelas 3 Sem 2"
+  }
+]

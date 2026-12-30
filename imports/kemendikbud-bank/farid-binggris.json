@@ -1,0 +1,2162 @@
+[
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Name",
+    "prompt": "Rina meets a new friend at school. She wants to ask her friend's name. What does Rina say?",
+    "options": [
+      "What is your name?",
+      "Where is your bag?",
+      "How old is your cat?",
+      "What color is your book?"
+    ],
+    "correctAnswer": "What is your name?",
+    "hintLevel1": "Ingat kalimat untuk menanyakan nama seseorang saat baru berkenalan.",
+    "hintLevel2": "Kalimat ini diawali dengan kata tanya 'What' dan diakhiri kata 'name'.",
+    "explanation": "Untuk menanyakan nama teman baru dalam Bahasa Inggris, kita mengucapkan 'What is your name?' yang artinya 'Siapa namamu?'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Name",
+    "prompt": "Bima: \"Hello! My name is Bima. Nice to meet you.\"\nSiti: \"Hi, Bima! ...\"",
+    "options": [
+      "Go to sleep now.",
+      "Nice to meet you, too.",
+      "Close the door, please.",
+      "It is a yellow pencil."
+    ],
+    "correctAnswer": "Nice to meet you, too.",
+    "hintLevel1": "Perhatikan ucapan ramah Bima di akhir kalimatnya.",
+    "hintLevel2": "Kalau teman berkata 'Senang bertemu denganmu', kita membalas dengan kata yang mirip lalu menambah kata 'too' (juga).",
+    "explanation": "Balasan yang sopan untuk 'Nice to meet you.' adalah 'Nice to meet you, too.' yang artinya 'Senang bertemu denganmu juga.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Name",
+    "prompt": "Complete the sentence: \"Hello, everyone! ... name is Farhan.\"",
+    "options": [
+      "You",
+      "He",
+      "My",
+      "We"
+    ],
+    "correctAnswer": "My",
+    "hintLevel1": "Kalimat ini dipakai saat Farhan memperkenalkan namanya sendiri.",
+    "hintLevel2": "Kata kepemilikan untuk 'aku' sebelum kata 'name' adalah kata dua huruf yang diawali huruf M.",
+    "explanation": "Untuk menyatakan 'nama saya', kita menggunakan 'My name is ...'. Jadi kalimat lengkapnya adalah 'My name is Farhan.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Name",
+    "prompt": "You see your teacher in the school gate at 7:00 a.m. What do you say?",
+    "options": [
+      "Good night, Miss.",
+      "Good evening, Miss.",
+      "Good afternoon, Miss.",
+      "Good morning, Miss."
+    ],
+    "correctAnswer": "Good morning, Miss.",
+    "hintLevel1": "Lihat waktunya, pukul 7:00 a.m. itu pagi hari.",
+    "hintLevel2": "Bahasa Inggris untuk 'pagi' adalah kata yang diawali huruf M.",
+    "explanation": "Pukul 7:00 a.m. adalah waktu pagi, sehingga sapaan yang tepat adalah 'Good morning, Miss.' yang artinya 'Selamat pagi, Bu.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Name",
+    "prompt": "How many letters are in the name \"SINTA\"?",
+    "options": [
+      "Four letters",
+      "Five letters",
+      "Six letters",
+      "Seven letters"
+    ],
+    "correctAnswer": "Five letters",
+    "hintLevel1": "Hitung huruf satu per satu dari S sampai A.",
+    "hintLevel2": "Dieja: S (1), I (2), N (3), T (4), A (5).",
+    "explanation": "Nama 'SINTA' terdiri atas 5 huruf, yaitu S-I-N-T-A, jadi jawabannya 'Five letters'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Name",
+    "prompt": "Read the card: \"My full name is Dara Putri. You can call me Dara.\" What is her nickname?",
+    "options": [
+      "Putri Dara",
+      "Dara Putri",
+      "Dara",
+      "Rara"
+    ],
+    "correctAnswer": "Dara",
+    "hintLevel1": "Cari bagian kalimat 'You can call me ...'.",
+    "hintLevel2": "'Nickname' artinya nama panggilan, bukan nama lengkap ('full name').",
+    "explanation": "Nama lengkapnya Dara Putri, sedangkan nama panggilan ('You can call me ...') adalah Dara.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Name",
+    "prompt": "Galang wants to introduce his boy friend, Edo. Which sentence is correct?",
+    "options": [
+      "Her name is Edo.",
+      "Your name is Edo.",
+      "My name is Edo.",
+      "His name is Edo."
+    ],
+    "correctAnswer": "His name is Edo.",
+    "hintLevel1": "Edo adalah anak laki-laki yang sedang diperkenalkan oleh Galang.",
+    "hintLevel2": "Untuk anak laki-laki kita memakai 'His', sedangkan untuk anak perempuan kita memakai 'Her'.",
+    "explanation": "Karena Edo adalah laki-laki dan bukan diri Galang sendiri, kata kepemilikan yang benar adalah 'His', sehingga menjadi 'His name is Edo.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Name",
+    "prompt": "Before going to school, what do you say to your mother to say goodbye?",
+    "options": [
+      "Goodbye, Mom! See you later.",
+      "How are you today, Mom?",
+      "What is your name, Mom?",
+      "Sit down, Mom."
+    ],
+    "correctAnswer": "Goodbye, Mom! See you later.",
+    "hintLevel1": "Pilih ucapan pamit saat hendak berangkat meninggalkan rumah.",
+    "hintLevel2": "Dalam Bahasa Inggris, 'sampai jumpa' adalah 'See you later'.",
+    "explanation": "Saat berpamitan ke sekolah, ungkapan yang tepat adalah 'Goodbye, Mom! See you later.' yang artinya 'Selamat tinggal, Ibu! Sampai jumpa nanti.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Name",
+    "prompt": "Ayu: \"How do you spell your name, Toni?\"\nToni: \"It is ...\"",
+    "options": [
+      "T - O - M - I",
+      "D - O - N - I",
+      "T - O - N - I",
+      "T - I - N - A"
+    ],
+    "correctAnswer": "T - O - N - I",
+    "hintLevel1": "Perhatikan nama anak yang ditanya oleh Ayu.",
+    "hintLevel2": "Cocokkan urutan huruf nama Toni satu per satu dengan pilihan yang ada.",
+    "explanation": "Nama Toni dieja T - O - N - I. Pilihan lain mengeja nama yang berbeda.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Name",
+    "prompt": "Putu: \"Hello, I am Putu. How are you?\"\nRani: \"I am ..., thank you.\"",
+    "options": [
+      "blue",
+      "seven",
+      "book",
+      "fine"
+    ],
+    "correctAnswer": "fine",
+    "hintLevel1": "'How are you?' artinya menanyakan kabar.",
+    "hintLevel2": "Pilih kata yang artinya 'baik-baik saja' dalam Bahasa Inggris.",
+    "explanation": "Saat teman bertanya 'How are you?', jawaban yang tepat untuk menyatakan kabar baik adalah 'I am fine, thank you.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Favorite Activity",
+    "prompt": "Pipit has a storybook. She loves looking at the words and pictures every evening. What is her favorite activity?",
+    "options": [
+      "Reading",
+      "Swimming",
+      "Cycling",
+      "Cooking"
+    ],
+    "correctAnswer": "Reading",
+    "hintLevel1": "Kegiatan apa yang dilakukan dengan buku cerita?",
+    "hintLevel2": "'Book' berkaitan dengan aktivitas membaca, bukan berenang atau bersepeda.",
+    "explanation": "Membaca buku cerita dalam Bahasa Inggris disebut 'reading'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Favorite Activity",
+    "prompt": "Raka likes going to the pool every Sunday. His favorite activity is ...",
+    "options": [
+      "drawing",
+      "singing",
+      "swimming",
+      "dancing"
+    ],
+    "correctAnswer": "swimming",
+    "hintLevel1": "Kata 'pool' artinya kolam renang.",
+    "hintLevel2": "Aktivitas yang dilakukan di dalam air kolam disebut berenang.",
+    "explanation": "Karena Raka suka pergi ke kolam renang setiap hari Minggu, aktivitas favoritnya adalah 'swimming' (berenang).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Favorite Activity",
+    "prompt": "Bara: \"What is your favorite activity, Nia?\"\nNia: \"My favorite activity ... riding a bicycle.\"",
+    "options": [
+      "is",
+      "are",
+      "do",
+      "am"
+    ],
+    "correctAnswer": "is",
+    "hintLevel1": "Lihat subjek kalimatnya: 'My favorite activity' (satu aktivitas).",
+    "hintLevel2": "Contoh serupa: 'My favorite color is blue.'",
+    "explanation": "Untuk subjek tunggal seperti 'My favorite activity', kata hubung 'to be' yang benar adalah 'is'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Favorite Activity",
+    "prompt": "Zahra holds crayons and paper. She makes a picture of a mountain. What is she doing?",
+    "options": [
+      "Running",
+      "Drawing",
+      "Sleeping",
+      "Jumping"
+    ],
+    "correctAnswer": "Drawing",
+    "hintLevel1": "Lihat benda yang dipakai Zahra: krayon dan kertas.",
+    "hintLevel2": "Membuat gambar di kertas menggunakan krayon disebut menggambar.",
+    "explanation": "Aktivitas membuat gambar dengan krayon dan kertas disebut 'drawing' (menggambar).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Favorite Activity",
+    "prompt": "Dito: \"Do you like playing football?\"\nMade: \"Yes, I ...\"",
+    "options": [
+      "is",
+      "don't",
+      "am",
+      "do"
+    ],
+    "correctAnswer": "do",
+    "hintLevel1": "Perhatikan kata bantu paling depan pada pertanyaan Dito.",
+    "hintLevel2": "Contoh serupa: 'Do you like milk?' dijawab 'Yes, I ...' (bentuk positif, bukan yang memakai n't).",
+    "explanation": "Pertanyaan yang diawali 'Do you like ...?' dijawab 'Yes, I do.' jika suka, atau 'No, I don't.' jika tidak suka.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Favorite Activity",
+    "prompt": "Kiki loves music. She practices with a microphone every afternoon. She likes ...",
+    "options": [
+      "singing",
+      "sleeping",
+      "eating",
+      "washing"
+    ],
+    "correctAnswer": "singing",
+    "hintLevel1": "Benda 'microphone' biasa dipakai saat kita mengeluarkan suara lagu.",
+    "hintLevel2": "Kegiatan melantunkan lagu dalam Bahasa Inggris diawali huruf S.",
+    "explanation": "Menyanyi dengan musik dan mikrofon disebut 'singing'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Favorite Activity",
+    "prompt": "Which sentence means \"Saya tidak suka bermain layang-layang\"?",
+    "options": [
+      "I like flying a kite.",
+      "I don't like flying a kite.",
+      "Do you like flying a kite?",
+      "She likes flying a kite."
+    ],
+    "correctAnswer": "I don't like flying a kite.",
+    "hintLevel1": "Cari kalimat yang menyatakan kata 'tidak' (negatif).",
+    "hintLevel2": "Dalam Bahasa Inggris, 'I don't like ...' berarti 'Saya tidak suka ...'.",
+    "explanation": "'I don't like flying a kite.' adalah bentuk negatif yang artinya 'Saya tidak suka bermain layang-layang.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Favorite Activity",
+    "prompt": "Read the text: \"Hi, I am Beni. On Saturdays, I play badminton with my brother in the park.\" What sport does Beni play?",
+    "options": [
+      "Swimming",
+      "Football",
+      "Basketball",
+      "Badminton"
+    ],
+    "correctAnswer": "Badminton",
+    "hintLevel1": "Baca kembali kata setelah 'I play ...'.",
+    "hintLevel2": "Olahraga ini dimainkan menggunakan raket dan kok.",
+    "explanation": "Dalam bacaan tertulis jelas bahwa Beni bermain bulu tangkis ('play badminton') bersama kakaknya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Favorite Activity",
+    "prompt": "Lina wants to ask her friend about his hobby. Which question should she ask?",
+    "options": [
+      "Who is that tall man?",
+      "Where is your classroom?",
+      "What is your favorite activity?",
+      "Is this your pencil case?"
+    ],
+    "correctAnswer": "What is your favorite activity?",
+    "hintLevel1": "Pilih pertanyaan yang memuat kata 'favorite activity'.",
+    "hintLevel2": "'Favorite activity' artinya kegiatan favorit atau hobi.",
+    "explanation": "Untuk menanyakan hobi atau kegiatan favorit teman, pertanyaan yang tepat adalah 'What is your favorite activity?'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Favorite Activity",
+    "prompt": "Arrange the words into a good sentence: \"like - I - cycling - park - the - in\"",
+    "options": [
+      "Cycling I like the in park.",
+      "I like cycling in the park.",
+      "In the park cycling like I.",
+      "I cycling like in the park."
+    ],
+    "correctAnswer": "I like cycling in the park.",
+    "hintLevel1": "Mulai dengan subjek 'I', diikuti kata 'like'.",
+    "hintLevel2": "Setelah 'I like', sebutkan aktivitasnya lalu tempatnya ('in the park').",
+    "explanation": "Susunan kalimat Bahasa Inggris yang benar adalah subjek + kata kerja + keterangan tempat: 'I like cycling in the park.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Family Members",
+    "prompt": "My father's mother is my ...",
+    "options": [
+      "sister",
+      "aunt",
+      "cousin",
+      "grandmother"
+    ],
+    "correctAnswer": "grandmother",
+    "hintLevel1": "Pikirkan: siapakah ibu dari ayah kita?",
+    "hintLevel2": "Ibu dari ayah atau ibu kita adalah nenek.",
+    "explanation": "Dalam Bahasa Inggris, nenek (ibu dari ayah atau ibu) disebut 'grandmother'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Family Members",
+    "prompt": "My mother's brother is my ...",
+    "options": [
+      "uncle",
+      "grandfather",
+      "brother",
+      "nephew"
+    ],
+    "correctAnswer": "uncle",
+    "hintLevel1": "Paman adalah saudara laki-laki dari ibu atau ayah kita.",
+    "hintLevel2": "Bahasa Inggris untuk 'paman' diawali dengan huruf U.",
+    "explanation": "Saudara laki-laki dari ibu atau ayah disebut paman, yang dalam Bahasa Inggris adalah 'uncle'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Family Members",
+    "prompt": "Read: \"In my family, there is my father, my mother, my older sister, and me.\" How many people are in the family?",
+    "options": [
+      "Two people",
+      "Three people",
+      "Four people",
+      "Five people"
+    ],
+    "correctAnswer": "Four people",
+    "hintLevel1": "Hitung setiap anggota keluarga yang disebut, jangan lupa hitung 'me' (aku).",
+    "hintLevel2": "Daftar: father (1), mother (2), older sister (3), me (4).",
+    "explanation": "Ada 4 orang dalam keluarga tersebut: ayah, ibu, kakak perempuan, dan saya sendiri ('Four people').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Family Members",
+    "prompt": "Ani points at a photo of a woman smiling with her dad. \"... is my mother.\"",
+    "options": [
+      "He",
+      "It",
+      "They",
+      "She"
+    ],
+    "correctAnswer": "She",
+    "hintLevel1": "Ibu adalah seorang perempuan.",
+    "hintLevel2": "Pilih kata ganti orang ketiga tunggal perempuan (terdiri atas 3 huruf, diawali huruf S).",
+    "explanation": "Karena 'mother' adalah perempuan tunggal, kata ganti yang benar adalah 'She' ('She is my mother.').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Family Members",
+    "prompt": "Dina has a baby boy in her family. He is her mother's son. The baby is Dina's ...",
+    "options": [
+      "younger brother",
+      "older sister",
+      "grandfather",
+      "aunt"
+    ],
+    "correctAnswer": "younger brother",
+    "hintLevel1": "Bayi laki-laki berarti lebih muda dari Dina.",
+    "hintLevel2": "'Adik laki-laki' dalam Bahasa Inggris menggabungkan kata 'younger' dan 'brother'.",
+    "explanation": "Bayi laki-laki yang merupakan anak dari ibu Dina adalah adik laki-laki Dina ('younger brother').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Family Members",
+    "prompt": "What do we call our father and mother together?",
+    "options": [
+      "Friends",
+      "Parents",
+      "Teachers",
+      "Neighbors"
+    ],
+    "correctAnswer": "Parents",
+    "hintLevel1": "Apa bahasa Inggris dari 'orang tua'?",
+    "hintLevel2": "Kata ini diawali huruf P dan berakhiran huruf S.",
+    "explanation": "Ayah dan ibu bersama-sama disebut orang tua, yang dalam Bahasa Inggris adalah 'parents'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Family Members",
+    "prompt": "Rama: \"Who is that old man wearing glasses?\"\nTari: \"... is my grandfather.\"",
+    "options": [
+      "She",
+      "We",
+      "He",
+      "You"
+    ],
+    "correctAnswer": "He",
+    "hintLevel1": "Kakek ('grandfather') adalah seorang laki-laki.",
+    "hintLevel2": "Kata ganti untuk satu orang laki-laki dalam Bahasa Inggris terdiri dari dua huruf: H dan E.",
+    "explanation": "Karena 'grandfather' adalah laki-laki tunggal, jawaban yang benar adalah 'He is my grandfather.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Family Members",
+    "prompt": "My uncle and aunt have a daughter named Maya. Maya is my ...",
+    "options": [
+      "mother",
+      "grandmother",
+      "sister",
+      "cousin"
+    ],
+    "correctAnswer": "cousin",
+    "hintLevel1": "Anak dari paman dan bibi disebut saudara sepupu.",
+    "hintLevel2": "Bahasa Inggris untuk 'sepupu' diawali huruf C.",
+    "explanation": "Anak perempuan dari paman dan bibi adalah sepupu, yang dalam Bahasa Inggris disebut 'cousin'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Family Members",
+    "prompt": "My father's sister always visits us on Lebaran day. She is my ...",
+    "options": [
+      "uncle",
+      "aunt",
+      "brother",
+      "grandfather"
+    ],
+    "correctAnswer": "aunt",
+    "hintLevel1": "Saudara perempuan dari ayah disebut bibi atau tante.",
+    "hintLevel2": "Kata Bahasa Inggris untuk bibi terdiri atas 4 huruf dan diawali huruf A.",
+    "explanation": "Saudara perempuan dari ayah atau ibu disebut bibi/tante, dalam Bahasa Inggris adalah 'aunt'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. My Family Members",
+    "prompt": "Sinta: \"Do you have any sisters?\"\nBudi: \"No, I don't. I only have one ... named Rudi.\"",
+    "options": [
+      "aunt",
+      "grandmother",
+      "brother",
+      "mother"
+    ],
+    "correctAnswer": "brother",
+    "hintLevel1": "Rudi adalah nama anak laki-laki.",
+    "hintLevel2": "Lawan kata dari 'sister' (saudara perempuan) adalah saudara laki-laki.",
+    "explanation": "Karena Rudi laki-laki dan merupakan saudara kandung Budi, kata yang tepat adalah 'brother'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Family's Origins",
+    "prompt": "Siti wants to ask where Made's father comes from. What does she say?",
+    "options": [
+      "What is your father's name?",
+      "Where is your father from?",
+      "How old is your father?",
+      "Does your father like tea?"
+    ],
+    "correctAnswer": "Where is your father from?",
+    "hintLevel1": "Untuk menanyakan asal daerah, kita memakai kata tanya 'Where'.",
+    "hintLevel2": "Polanya mirip dengan 'Where are you from?' yang artinya 'Dari mana asalmu?'.",
+    "explanation": "Pertanyaan untuk menanyakan asal ayah seseorang adalah 'Where is your father from?' (Dari mana asal ayahmu?).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Family's Origins",
+    "prompt": "Made: \"My mother is from Denpasar, Bali.\"\nWhere is Made's mother from?",
+    "options": [
+      "Medan",
+      "Surabaya",
+      "Bandung",
+      "Denpasar, Bali"
+    ],
+    "correctAnswer": "Denpasar, Bali",
+    "hintLevel1": "Baca langsung kata setelah 'is from' pada kalimat Made.",
+    "hintLevel2": "Cari kota yang disebutkan bersama nama pulau Bali.",
+    "explanation": "Made menyebutkan secara langsung bahwa ibunya berasal dari Denpasar, Bali.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Family's Origins",
+    "prompt": "Complete the sentence: \"My grandparents ... from Yogyakarta.\"",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "be"
+    ],
+    "correctAnswer": "are",
+    "hintLevel1": "'Grandparents' artinya kakek dan nenek (lebih dari satu orang).",
+    "hintLevel2": "Contoh subjek jamak serupa: 'They ... happy' atau 'We ... students'.",
+    "explanation": "Karena 'grandparents' terdiri atas dua orang (jamak), pasangan kata kerja 'to be' yang benar adalah 'are'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Family's Origins",
+    "prompt": "Lina: \"Where are you from, Galang?\"\nGalang: \"I ... from Makassar.\"",
+    "options": [
+      "is",
+      "am",
+      "are",
+      "do"
+    ],
+    "correctAnswer": "am",
+    "hintLevel1": "Pasangan kata hubung khusus untuk subjek 'I' (saya).",
+    "hintLevel2": "Contoh: 'I am happy.' atau 'I am a student.'",
+    "explanation": "Subjek 'I' selalu dipasangkan dengan 'am', jadi kalimat lengkapnya adalah 'I am from Makassar.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Family's Origins",
+    "prompt": "Read: \"My father is from Bandung, West Java. My mother is from Padang, West Sumatra. We live in Jakarta.\" Where does the family live now?",
+    "options": [
+      "Jakarta",
+      "Padang",
+      "Bandung",
+      "Semarang"
+    ],
+    "correctAnswer": "Jakarta",
+    "hintLevel1": "Hati-hati! Yang ditanyakan adalah tempat tinggal sekarang ('live now'), bukan kota asal.",
+    "hintLevel2": "Lihat kalimat terakhir: 'We live in ...'.",
+    "explanation": "Ayah dari Bandung dan ibu dari Padang, tetapi mereka sekeluarga sekarang tinggal di Jakarta ('We live in Jakarta.').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Family's Origins",
+    "prompt": "Which sentence tells about a father's origin?",
+    "options": [
+      "He is reading a book.",
+      "He likes fried rice.",
+      "He is from Surabaya.",
+      "He has a blue bike."
+    ],
+    "correctAnswer": "He is from Surabaya.",
+    "hintLevel1": "'Origin' artinya daerah asal.",
+    "hintLevel2": "Cari kalimat yang memakai kata 'from' diikuti nama kota.",
+    "explanation": "Kalimat 'He is from Surabaya.' menyatakan asal kota ayah, yaitu Surabaya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Family's Origins",
+    "prompt": "Ujang is from Bandung. He can speak Sundanese. His friend, Wayan, is from Bali. What island is Wayan from?",
+    "options": [
+      "Bali",
+      "Java",
+      "Papua",
+      "Kalimantan"
+    ],
+    "correctAnswer": "Bali",
+    "hintLevel1": "Baca kalimat tentang Wayan saja.",
+    "hintLevel2": "Lihat nama tempat setelah kata 'Wayan, is from ...'.",
+    "explanation": "Disebutkan bahwa Wayan berasal dari Bali ('Wayan, is from Bali.').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Family's Origins",
+    "prompt": "Bima's uncle is from Papua. Bima says, \"My uncle ... from Papua.\"",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "were"
+    ],
+    "correctAnswer": "is",
+    "hintLevel1": "'My uncle' artinya paman saya (satu orang laki-laki).",
+    "hintLevel2": "Contoh subjek tunggal serupa: 'He ... a doctor' atau 'My father ... tall'.",
+    "explanation": "Karena 'my uncle' tunggal, kata kerja 'to be' yang benar adalah 'is': 'My uncle is from Papua.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Family's Origins",
+    "prompt": "Read: \"Hello! My name is Ayu. My father is from Solo and my mother is from Malang.\" Where is Ayu's mother from?",
+    "options": [
+      "Solo",
+      "Medan",
+      "Palembang",
+      "Malang"
+    ],
+    "correctAnswer": "Malang",
+    "hintLevel1": "Perhatikan nama kota setelah 'my mother is from ...'.",
+    "hintLevel2": "Solo adalah kota asal ayahnya, sedangkan ibunya berasal dari kota yang diawali huruf M.",
+    "explanation": "Di dalam bacaan tertulis bahwa ibu Ayu berasal dari Malang ('my mother is from Malang.').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Family's Origins",
+    "prompt": "Arrange the words: \"from - My - Medan - aunt - is\"",
+    "options": [
+      "My aunt is from Medan.",
+      "From Medan is my aunt.",
+      "Is my aunt Medan from.",
+      "Aunt my from Medan is."
+    ],
+    "correctAnswer": "My aunt is from Medan.",
+    "hintLevel1": "Mulai dengan subjek 'My aunt'.",
+    "hintLevel2": "Ikuti urutan: subjek + is + from + nama kota.",
+    "explanation": "Susunan kalimat yang benar adalah 'My aunt is from Medan.' (Bibi saya berasal dari Medan.)",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Activities at Home",
+    "prompt": "Mother is in the kitchen with a frying pan and vegetables. What is she doing?",
+    "options": [
+      "Sleeping",
+      "Studying",
+      "Cooking",
+      "Swimming"
+    ],
+    "correctAnswer": "Cooking",
+    "hintLevel1": "Ibu berada di dapur membawa wajan dan sayuran.",
+    "hintLevel2": "Kegiatan menyiapkan makanan di dapur dalam Bahasa Inggris disebut memasak.",
+    "explanation": "Memasak makanan di dapur menggunakan wajan disebut 'cooking'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Activities at Home",
+    "prompt": "Father has a watering can in the garden. He is ... the plants.",
+    "options": [
+      "washing",
+      "reading",
+      "watching",
+      "watering"
+    ],
+    "correctAnswer": "watering",
+    "hintLevel1": "Ayah membawa alat penyiram tanaman di taman.",
+    "hintLevel2": "Kata untuk kegiatan menyiram berasal dari kata 'water' (air) ditambah akhiran -ing.",
+    "explanation": "Kegiatan menyiram tanaman di taman dalam Bahasa Inggris adalah 'watering the plants'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Activities at Home",
+    "prompt": "Rani uses a broom to clean the dusty floor. She is ... the floor.",
+    "options": [
+      "eating",
+      "sweeping",
+      "painting",
+      "jumping"
+    ],
+    "correctAnswer": "sweeping",
+    "hintLevel1": "'Broom' artinya sapu.",
+    "hintLevel2": "Kegiatan membersihkan lantai dengan sapu disebut menyapu.",
+    "explanation": "Menyapu lantai menggunakan sapu dalam Bahasa Inggris adalah 'sweeping the floor'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Activities at Home",
+    "prompt": "After dinner, Budi puts soap and water on the dirty plates. He is ...",
+    "options": [
+      "reading a comic",
+      "riding a bike",
+      "washing the dishes",
+      "flying a kite"
+    ],
+    "correctAnswer": "washing the dishes",
+    "hintLevel1": "Budi membersihkan piring kotor ('dirty plates') dengan sabun dan air.",
+    "hintLevel2": "Dalam Bahasa Inggris, 'mencuci piring' memakai kata 'washing'.",
+    "explanation": "Membersihkan piring kotor setelah makan malam disebut 'washing the dishes' (mencuci piring).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Activities at Home",
+    "prompt": "It is 8:30 p.m. The little brother puts on his pajamas and closes his eyes. He is ...",
+    "options": [
+      "running",
+      "cooking",
+      "sweeping",
+      "sleeping"
+    ],
+    "correctAnswer": "sleeping",
+    "hintLevel1": "Adik sudah memakai piyama (baju tidur) dan menutup mata.",
+    "hintLevel2": "Aktivitas istirahat di malam hari di tempat tidur adalah tidur.",
+    "explanation": "Memakai piyama dan menutup mata pada malam hari menunjukkan ia sedang tidur ('sleeping').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Activities at Home",
+    "prompt": "Read: \"On Sunday morning, Dara is helping her mom clean the house. Her brother is feeding the cat.\" What is Dara's brother doing?",
+    "options": [
+      "Feeding the cat",
+      "Watching TV",
+      "Watering the flowers",
+      "Washing the car"
+    ],
+    "correctAnswer": "Feeding the cat",
+    "hintLevel1": "Lihat kalimat kedua yang membahas 'Her brother'.",
+    "hintLevel2": "Kegiatan ini berhubungan dengan hewan peliharaan kucing ('cat').",
+    "explanation": "Di dalam teks disebutkan bahwa saudara laki-laki Dara sedang memberi makan kucing ('feeding the cat').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Activities at Home",
+    "prompt": "Sita: \"What is your grandfather doing?\"\nEdo: \"He is ... a newspaper on the sofa.\"",
+    "options": [
+      "washing",
+      "mopping",
+      "reading",
+      "sleeping"
+    ],
+    "correctAnswer": "reading",
+    "hintLevel1": "'Newspaper' artinya koran atau surat kabar.",
+    "hintLevel2": "Kegiatan yang dilakukan dengan surat kabar sama seperti dengan buku.",
+    "explanation": "Aktivitas yang tepat dengan 'newspaper' (koran) adalah membaca ('reading').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Activities at Home",
+    "prompt": "Farid sits at his desk with a notebook and a pencil. He is doing his homework. He is ...",
+    "options": [
+      "watching TV",
+      "dancing",
+      "fishing",
+      "studying"
+    ],
+    "correctAnswer": "studying",
+    "hintLevel1": "Farid sedang mengerjakan PR ('homework') dengan buku tulis dan pensil.",
+    "hintLevel2": "Bahasa Inggris untuk 'belajar' (sedang berlangsung) diawali huruf S.",
+    "explanation": "Mengerjakan PR di meja belajar dengan buku dan pensil disebut sedang belajar ('studying').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Activities at Home",
+    "prompt": "My family sits together on the sofa in the evening. We are ... television.",
+    "options": [
+      "watching",
+      "cooking",
+      "watering",
+      "sweeping"
+    ],
+    "correctAnswer": "watching",
+    "hintLevel1": "Kata yang berpasangan dengan 'television' berarti menonton.",
+    "hintLevel2": "Bahasa Inggris untuk 'menonton' adalah 'watch' + 'ing'.",
+    "explanation": "Untuk televisi atau film, kata kerja yang benar adalah 'watching' ('We are watching television.').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Activities at Home",
+    "prompt": "Before going to bed, Nina brushes her teeth in the bathroom. Which sentence matches this activity?",
+    "options": [
+      "Nina is reading a book.",
+      "Nina is brushing her teeth.",
+      "Nina is sweeping the yard.",
+      "Nina is riding a bicycle."
+    ],
+    "correctAnswer": "Nina is brushing her teeth.",
+    "hintLevel1": "Cari kalimat yang menyebut kata 'teeth' (gigi).",
+    "hintLevel2": "'Brushing' artinya menyikat atau menggosok.",
+    "explanation": "Kalimat yang sesuai dengan aktivitas Nina menggosok gigi sebelum tidur adalah 'Nina is brushing her teeth.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. Parts of My House",
+    "prompt": "We cook breakfast and dinner in the ...",
+    "options": [
+      "kitchen",
+      "bathroom",
+      "bedroom",
+      "garage"
+    ],
+    "correctAnswer": "kitchen",
+    "hintLevel1": "Bagian rumah tempat kompor dan panci berada.",
+    "hintLevel2": "Bahasa Inggris untuk 'dapur' diawali huruf K.",
+    "explanation": "Tempat memasak di dalam rumah adalah dapur, yang dalam Bahasa Inggris disebut 'kitchen'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. Parts of My House",
+    "prompt": "There is a soft bed, a pillow, and a blanket in this room. What room is it?",
+    "options": [
+      "Dining room",
+      "Bedroom",
+      "Living room",
+      "Garden"
+    ],
+    "correctAnswer": "Bedroom",
+    "hintLevel1": "Lihat benda yang ada: tempat tidur ('bed'), bantal, dan selimut.",
+    "hintLevel2": "Gabungan kata 'bed' (tempat tidur) dan 'room' (ruangan).",
+    "explanation": "Ruangan yang berisi kasur, bantal, dan selimut untuk tidur adalah 'bedroom' (kamar tidur).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. Parts of My House",
+    "prompt": "Where do we take a bath and brush our teeth?",
+    "options": [
+      "In the garage",
+      "In the kitchen",
+      "In the garden",
+      "In the bathroom"
+    ],
+    "correctAnswer": "In the bathroom",
+    "hintLevel1": "'Take a bath' artinya mandi.",
+    "hintLevel2": "Gabungkan kata 'bath' (mandi) dan 'room' (ruangan).",
+    "explanation": "Kita mandi dan menyikat gigi di kamar mandi, yang dalam Bahasa Inggris disebut 'bathroom'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. Parts of My House",
+    "prompt": "Father parks our car and motorcycle inside the ...",
+    "options": [
+      "garage",
+      "bedroom",
+      "dining room",
+      "bathroom"
+    ],
+    "correctAnswer": "garage",
+    "hintLevel1": "Tempat khusus di rumah untuk menyimpan mobil dan motor.",
+    "hintLevel2": "Bahasa Inggrisnya mirip dengan kata Indonesia 'garasi'.",
+    "explanation": "Tempat memarkir mobil dan motor di rumah adalah garasi ('garage').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. Parts of My House",
+    "prompt": "Our guests sit on the sofa in the ... to drink tea and talk with my parents.",
+    "options": [
+      "kitchen",
+      "living room",
+      "bathroom",
+      "roof"
+    ],
+    "correctAnswer": "living room",
+    "hintLevel1": "Ruangan ini punya sofa dan dipakai menerima tamu.",
+    "hintLevel2": "Ruang tamu atau ruang keluarga dalam Bahasa Inggris adalah '... room' (diawali huruf L).",
+    "explanation": "Ruang tamu/keluarga tempat menerima tamu dan duduk di sofa disebut 'living room'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. Parts of My House",
+    "prompt": "My family eats lunch together at a big table in the ...",
+    "options": [
+      "bedroom",
+      "garage",
+      "bathroom",
+      "dining room"
+    ],
+    "correctAnswer": "dining room",
+    "hintLevel1": "Ini adalah ruang makan, bukan dapur tempat memasak.",
+    "hintLevel2": "Ruang makan dalam Bahasa Inggris diawali huruf D.",
+    "explanation": "Ruangan khusus dengan meja makan tempat keluarga makan bersama disebut 'dining room'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. Parts of My House",
+    "prompt": "There are many colorful roses, jasmine, and green grass in our ...",
+    "options": [
+      "bathroom",
+      "kitchen",
+      "garden",
+      "bedroom"
+    ],
+    "correctAnswer": "garden",
+    "hintLevel1": "Lihat kata 'roses' (mawar), 'jasmine' (melati), dan 'grass' (rumput).",
+    "hintLevel2": "Bagian rumah di luar ruangan tempat menanam bunga adalah taman.",
+    "explanation": "Tempat tumbuhnya bunga mawar, melati, dan rumput hijau disebut 'garden' (taman/kebun).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. Parts of My House",
+    "prompt": "It is hot inside the room. Mom asks me to open the ... so fresh air can come in.",
+    "options": [
+      "bed",
+      "window",
+      "stove",
+      "pillow"
+    ],
+    "correctAnswer": "window",
+    "hintLevel1": "Bagian dinding rumah yang bisa dibuka agar udara segar masuk.",
+    "hintLevel2": "Bahasa Inggris untuk 'jendela' diawali huruf W.",
+    "explanation": "Agar udara segar bisa masuk ke ruangan yang panas, kita membuka jendela ('window').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. Parts of My House",
+    "prompt": "What part of the house covers the top and protects us from rain and hot sun?",
+    "options": [
+      "Roof",
+      "Floor",
+      "Chair",
+      "Door"
+    ],
+    "correctAnswer": "Roof",
+    "hintLevel1": "Bagian ini berada paling atas pada sebuah rumah.",
+    "hintLevel2": "Bahasa Inggris untuk 'atap' terdiri atas 4 huruf dan diawali R.",
+    "explanation": "Atap rumah ('roof') berada di bagian atas untuk melindungi penghuni dari hujan dan panas matahari.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. Parts of My House",
+    "prompt": "When we come home, we knock and open the front ... to enter the house.",
+    "options": [
+      "wall",
+      "garden",
+      "door",
+      "kitchen"
+    ],
+    "correctAnswer": "door",
+    "hintLevel1": "Bagian rumah yang kita ketuk ('knock') sebelum masuk.",
+    "hintLevel2": "Bahasa Inggris untuk 'pintu' terdiri dari 4 huruf: D-O-O-R.",
+    "explanation": "Kita mengetuk dan membuka pintu depan ('front door') untuk masuk ke dalam rumah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My School Facilities",
+    "prompt": "Students borrow storybooks and read quietly in the ...",
+    "options": [
+      "canteen",
+      "parking lot",
+      "library",
+      "restroom"
+    ],
+    "correctAnswer": "library",
+    "hintLevel1": "Tempat di sekolah yang penuh dengan rak buku dan harus tenang.",
+    "hintLevel2": "Bahasa Inggris untuk 'perpustakaan' diawali huruf L.",
+    "explanation": "Tempat meminjam dan membaca buku di sekolah adalah perpustakaan ('library').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My School Facilities",
+    "prompt": "At break time, Sinta is hungry. She goes to the ... to buy a sandwich and orange juice.",
+    "options": [
+      "classroom",
+      "library",
+      "teachers' room",
+      "canteen"
+    ],
+    "correctAnswer": "canteen",
+    "hintLevel1": "Tempat membeli makanan dan minuman saat jam istirahat.",
+    "hintLevel2": "Ejaannya dalam Bahasa Inggris sangat mirip dengan kata 'kantin'.",
+    "explanation": "Kantin sekolah dalam Bahasa Inggris disebut 'canteen', tempat siswa membeli makanan dan minuman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My School Facilities",
+    "prompt": "Every Monday morning, we have a flag ceremony in the ...",
+    "options": [
+      "schoolyard",
+      "library",
+      "bathroom",
+      "kitchen"
+    ],
+    "correctAnswer": "schoolyard",
+    "hintLevel1": "Tempat luas dan terbuka di sekolah untuk upacara bendera.",
+    "hintLevel2": "Gabungan kata 'school' (sekolah) dan 'yard' (halaman).",
+    "explanation": "Upacara bendera setiap hari Senin dilaksanakan di halaman sekolah ('schoolyard').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My School Facilities",
+    "prompt": "Where do students learn math, English, and science with their teacher?",
+    "options": [
+      "In the canteen",
+      "In the classroom",
+      "In the restroom",
+      "In the parking lot"
+    ],
+    "correctAnswer": "In the classroom",
+    "hintLevel1": "Ruangan tempat ada papan tulis, meja siswa, dan kursi.",
+    "hintLevel2": "Gabungan kata 'class' (kelas) dan 'room' (ruangan).",
+    "explanation": "Siswa belajar bersama guru di ruang kelas ('classroom').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My School Facilities",
+    "prompt": "Dito feels dizzy during class. The teacher takes him to rest in the ...",
+    "options": [
+      "schoolyard",
+      "canteen",
+      "infirmary",
+      "parking lot"
+    ],
+    "correctAnswer": "infirmary",
+    "hintLevel1": "Ruangan UKS tempat siswa yang kurang sehat beristirahat.",
+    "hintLevel2": "Pilihan ini bukan tempat makan, bukan tempat parkir, dan bukan halaman.",
+    "explanation": "Ruang kesehatan sekolah atau UKS dalam Bahasa Inggris disebut 'infirmary' (atau school health unit).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My School Facilities",
+    "prompt": "Before eating lunch, we should wash our hands with soap in the ...",
+    "options": [
+      "classroom",
+      "library",
+      "principal's office",
+      "restroom"
+    ],
+    "correctAnswer": "restroom",
+    "hintLevel1": "Di mana tempat ada keran air dan sabun untuk mencuci tangan di sekolah?",
+    "hintLevel2": "Toilet sekolah dalam Bahasa Inggris sopan diawali huruf R dan berakhiran kata 'room'.",
+    "explanation": "Toilet atau kamar kecil sekolah disebut 'restroom', tempat kita mencuci tangan dengan air dan sabun.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My School Facilities",
+    "prompt": "Where does the principal work every day at school?",
+    "options": [
+      "In the canteen",
+      "In the principal's office",
+      "In the garden",
+      "In the schoolyard"
+    ],
+    "correctAnswer": "In the principal's office",
+    "hintLevel1": "'Principal' artinya kepala sekolah.",
+    "hintLevel2": "Ruang kerja dalam Bahasa Inggris adalah 'office'.",
+    "explanation": "Kepala sekolah bekerja di ruang kepala sekolah ('principal's office').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My School Facilities",
+    "prompt": "At break time, teachers check notebooks and drink tea in the ...",
+    "options": [
+      "parking lot",
+      "bathroom",
+      "teachers' room",
+      "school gate"
+    ],
+    "correctAnswer": "teachers' room",
+    "hintLevel1": "Ruangan khusus untuk bapak dan ibu guru.",
+    "hintLevel2": "Cari pilihan yang memuat kata 'teachers' (para guru).",
+    "explanation": "Ruang guru dalam Bahasa Inggris disebut 'teachers' room'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My School Facilities",
+    "prompt": "Farhan rides his bicycle to school. He parks it neatly in the ...",
+    "options": [
+      "canteen",
+      "library",
+      "classroom",
+      "parking lot"
+    ],
+    "correctAnswer": "parking lot",
+    "hintLevel1": "Tempat untuk memarkir sepeda dan motor.",
+    "hintLevel2": "Cari pilihan yang memiliki kata 'parking' (parkir).",
+    "explanation": "Area parkir sepeda dan kendaraan di sekolah disebut 'parking lot'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My School Facilities",
+    "prompt": "Every noon, Muslim students pray together in the school's ...",
+    "options": [
+      "prayer room",
+      "canteen",
+      "library",
+      "parking lot"
+    ],
+    "correctAnswer": "prayer room",
+    "hintLevel1": "'Pray' artinya berdoa atau salat.",
+    "hintLevel2": "Ruang beribadah atau musala dalam Bahasa Inggris disebut '... room' (diawali huruf P).",
+    "explanation": "Musala atau ruang ibadah di sekolah dalam Bahasa Inggris disebut 'prayer room'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My School Description",
+    "prompt": "There is no trash on the floor of SD Nusantara. The school is very ...",
+    "options": [
+      "small",
+      "dirty",
+      "clean",
+      "old"
+    ],
+    "correctAnswer": "clean",
+    "hintLevel1": "'No trash' artinya tidak ada sampah sama sekali.",
+    "hintLevel2": "Lawan kata dari 'dirty' (kotor) adalah bersih.",
+    "explanation": "Sekolah yang tidak ada sampah di lantainya berarti sangat bersih ('clean').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My School Description",
+    "prompt": "What is the opposite of \"big\" when describing a school building?",
+    "options": [
+      "Clean",
+      "Small",
+      "New",
+      "Wide"
+    ],
+    "correctAnswer": "Small",
+    "hintLevel1": "'Big' artinya besar. Apa lawan kata dari besar?",
+    "hintLevel2": "Bahasa Inggris untuk 'kecil' diawali huruf S.",
+    "explanation": "Lawan kata ('opposite') dari 'big' (besar) adalah 'small' (kecil).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My School Description",
+    "prompt": "Read: \"My school has a wide field, twelve classrooms, and a green garden.\" How many classrooms are there?",
+    "options": [
+      "Twelve",
+      "Ten",
+      "Two",
+      "Twenty"
+    ],
+    "correctAnswer": "Twelve",
+    "hintLevel1": "Perhatikan kata angka tepat sebelum kata 'classrooms' di bacaan.",
+    "hintLevel2": "Ada dua kata angka mirip: untuk 12 diawali 'tw-', sedangkan untuk 20 berakhiran '-ty'.",
+    "explanation": "Dalam bacaan tertulis 'twelve classrooms', sehingga jumlah ruang kelasnya adalah 12 (twelve).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My School Description",
+    "prompt": "Complete the sentence: \"... a big library beside the teachers' room.\"",
+    "options": [
+      "There are",
+      "They are",
+      "There is",
+      "We are"
+    ],
+    "correctAnswer": "There is",
+    "hintLevel1": "Perhatikan 'a big library' artinya hanya ada satu perpustakaan.",
+    "hintLevel2": "Pilih ungkapan 'ada' untuk satu benda tunggal, bukan bentuk jamak.",
+    "explanation": "Karena 'a big library' bersifat tunggal (satu buah), kita menggunakan 'There is'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My School Description",
+    "prompt": "There are many tall trees and bright flowers in our schoolyard. It looks ...",
+    "options": [
+      "beautiful",
+      "dirty",
+      "broken",
+      "dark"
+    ],
+    "correctAnswer": "beautiful",
+    "hintLevel1": "Banyak pohon rindang dan bunga cerah membuat sekolah tampak bagaimana?",
+    "hintLevel2": "Pilih satu kata sifat yang bernada positif/memuji.",
+    "explanation": "Sekolah dengan banyak pohon hijau dan bunga cerah terlihat indah ('beautiful').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My School Description",
+    "prompt": "Complete the sentence: \"... two clean restrooms next to the canteen.\"",
+    "options": [
+      "There is",
+      "There are",
+      "It is",
+      "She is"
+    ],
+    "correctAnswer": "There are",
+    "hintLevel1": "Lihat jumlah toiletnya: 'two clean restrooms' (dua, berarti lebih dari satu).",
+    "hintLevel2": "Pilih ungkapan 'ada' untuk benda yang jumlahnya lebih dari satu (jamak).",
+    "explanation": "Karena 'two clean restrooms' berjumlah jamak (dua), bentuk yang benar adalah 'There are'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My School Description",
+    "prompt": "My house is only 100 meters from my school. I can walk there in five minutes. My school is ... my house.",
+    "options": [
+      "far from",
+      "behind",
+      "under",
+      "near"
+    ],
+    "correctAnswer": "near",
+    "hintLevel1": "Bisa berjalan kaki hanya dalam 5 menit berarti jaraknya dekat.",
+    "hintLevel2": "Pilih lawan kata dari 'far' (jauh) yang terdiri atas 4 huruf.",
+    "explanation": "Jarak 100 meter yang cukup ditempuh 5 menit berjalan kaki menunjukkan sekolah dekat ('near') dari rumah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My School Description",
+    "prompt": "Our school just painted the walls with fresh yellow and white paint. The walls look ...",
+    "options": [
+      "bright",
+      "old",
+      "broken",
+      "muddy"
+    ],
+    "correctAnswer": "bright",
+    "hintLevel1": "Warna kuning dan putih yang baru dicat terlihat cerah.",
+    "hintLevel2": "Pilih kata yang artinya cerah/terang, bukan berlumpur atau rusak.",
+    "explanation": "Dinding yang baru dicat warna kuning dan putih akan terlihat cerah ('bright').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My School Description",
+    "prompt": "How can we keep our school clean every day?",
+    "options": [
+      "Write on the classroom walls.",
+      "Throw trash in the trash bin.",
+      "Drop snack wrappers on the field.",
+      "Leave muddy shoes on the desk."
+    ],
+    "correctAnswer": "Throw trash in the trash bin.",
+    "hintLevel1": "Pilih kebiasaan baik untuk menjaga kebersihan sekolah.",
+    "hintLevel2": "'Trash bin' artinya tempat sampah.",
+    "explanation": "Untuk menjaga sekolah tetap bersih, kita harus membuang sampah pada tempatnya ('Throw trash in the trash bin.').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My School Description",
+    "prompt": "Read: \"SD Harapan is a cozy school. The schoolyard is wide, so we can play football comfortably.\" What does \"wide\" mean?",
+    "options": [
+      "Kotor",
+      "Gelap",
+      "Sempit",
+      "Luas"
+    ],
+    "correctAnswer": "Luas",
+    "hintLevel1": "Jika halaman bisa dipakai bermain bola dengan nyaman, ukurannya tidak mungkin sempit.",
+    "hintLevel2": "Lawan kata dari 'narrow' (sempit) adalah arti dari 'wide'.",
+    "explanation": "Karena halaman sekolah nyaman untuk bermain sepak bola, arti kata 'wide' adalah luas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Things in the Classroom",
+    "prompt": "The teacher writes the lesson with a marker on the ...",
+    "options": [
+      "clock",
+      "whiteboard",
+      "trash bin",
+      "globe"
+    ],
+    "correctAnswer": "whiteboard",
+    "hintLevel1": "Alat tulisnya adalah spidol ('marker').",
+    "hintLevel2": "Papan putih di depan kelas tempat guru menulis.",
+    "explanation": "Guru menulis pelajaran menggunakan spidol di papan tulis putih ('whiteboard').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Things in the Classroom",
+    "prompt": "It hangs on the classroom wall. It shows us the time. What is it?",
+    "options": [
+      "A broom",
+      "A map",
+      "A clock",
+      "A desk"
+    ],
+    "correctAnswer": "A clock",
+    "hintLevel1": "Benda ini tergantung di dinding dan menunjukkan waktu ('shows us the time').",
+    "hintLevel2": "Bahasa Inggris untuk 'jam dinding' diawali huruf C.",
+    "explanation": "Benda di dinding kelas yang menunjukkan waktu adalah jam ('clock').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Things in the Classroom",
+    "prompt": "Rani finishes eating a banana. She throws the peel into the ...",
+    "options": [
+      "bookshelf",
+      "desk",
+      "window",
+      "trash bin"
+    ],
+    "correctAnswer": "trash bin",
+    "hintLevel1": "Ke mana kulit pisang ('peel') seharusnya dibuang?",
+    "hintLevel2": "Bahasa Inggris untuk 'tempat sampah' terdiri dari dua kata.",
+    "explanation": "Sampah kulit pisang harus dibuang ke tempat sampah ('trash bin').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Things in the Classroom",
+    "prompt": "This round object looks like a small Earth. We can find Indonesia on it. It is a ...",
+    "options": [
+      "globe",
+      "chair",
+      "marker",
+      "fan"
+    ],
+    "correctAnswer": "globe",
+    "hintLevel1": "Benda berbentuk bulat yang merupakan tiruan bola Bumi.",
+    "hintLevel2": "Namanya dalam Bahasa Inggris diawali huruf G dan sama dengan sebutannya di Bahasa Indonesia.",
+    "explanation": "Bola dunia tiruan yang berbentuk bulat untuk melihat letak negara disebut 'globe'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Things in the Classroom",
+    "prompt": "The weather is hot today. The teacher turns on the ... on the ceiling.",
+    "options": [
+      "broom",
+      "calendar",
+      "fan",
+      "cupboard"
+    ],
+    "correctAnswer": "fan",
+    "hintLevel1": "Benda listrik di langit-langit yang berputar agar kelas terasa sejuk.",
+    "hintLevel2": "Bahasa Inggris untuk 'kipas angin' terdiri atas 3 huruf: F-A-N.",
+    "explanation": "Saat udara panas, guru menyalakan kipas angin ('fan') agar ruangan menjadi sejuk.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Things in the Classroom",
+    "prompt": "We put our books neatly on the ...",
+    "options": [
+      "window",
+      "floor",
+      "trash bin",
+      "bookshelf"
+    ],
+    "correctAnswer": "bookshelf",
+    "hintLevel1": "Cari kata benda yang mengandung kata 'book' (buku).",
+    "hintLevel2": "'Shelf' artinya rak. Jadi ini adalah rak buku.",
+    "explanation": "Tempat menata buku dengan rapi di dalam kelas adalah rak buku ('bookshelf').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Things in the Classroom",
+    "prompt": "Edo: \"What is this?\"\nLina: \"This is ... eraser.\"",
+    "options": [
+      "an",
+      "some",
+      "a",
+      "are"
+    ],
+    "correctAnswer": "an",
+    "hintLevel1": "Perhatikan huruf pertama dari kata 'eraser': huruf vokal 'e'.",
+    "hintLevel2": "Contoh serupa untuk bunyi vokal: '... apple' atau '... umbrella' (kata sandang 2 huruf).",
+    "explanation": "Karena kata 'eraser' diawali huruf vokal 'e', kata sandang yang benar adalah 'an' ('This is an eraser.').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Things in the Classroom",
+    "prompt": "Look at the picture clue: there is a cat sleeping below the teacher's table. The cat is ... the table.",
+    "options": [
+      "on",
+      "under",
+      "beside",
+      "above"
+    ],
+    "correctAnswer": "under",
+    "hintLevel1": "Kata 'below' artinya di bawah.",
+    "hintLevel2": "Lawan dari posisi 'on' (di atas) atau 'above' (di atas) adalah kata depan berawalan huruf U.",
+    "explanation": "Kucing yang berada di bawah meja dalam Bahasa Inggris adalah 'under the table'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Things in the Classroom",
+    "prompt": "We check the day, date, and month of the year on the ...",
+    "options": [
+      "duster",
+      "chair",
+      "calendar",
+      "broom"
+    ],
+    "correctAnswer": "calendar",
+    "hintLevel1": "Benda ini menunjukkan hari, tanggal, dan bulan.",
+    "hintLevel2": "Ejaannya dalam Bahasa Inggris sangat mirip dengan kata 'kalender'.",
+    "explanation": "Untuk melihat hari, tanggal, dan bulan, kita melihat kalender ('calendar').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Things in the Classroom",
+    "prompt": "Which group contains ONLY things in the classroom?",
+    "options": [
+      "Pillow, bed, soap",
+      "Car, helmet, garage",
+      "Stove, pan, spoon",
+      "Desk, chair, whiteboard"
+    ],
+    "correctAnswer": "Desk, chair, whiteboard",
+    "hintLevel1": "Singkirkan pilihan yang ada kasur, kompor, atau mobil.",
+    "hintLevel2": "Pilih kelompok benda yang semuanya dipakai untuk belajar di kelas.",
+    "explanation": "Meja belajar ('desk'), kursi ('chair'), dan papan tulis putih ('whiteboard') semuanya ada di ruang kelas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. Things in my Backpack",
+    "prompt": "Galang makes a mistake while writing with a pencil. What does he need?",
+    "options": [
+      "A ruler",
+      "Scissors",
+      "Glue",
+      "An eraser"
+    ],
+    "correctAnswer": "An eraser",
+    "hintLevel1": "Benda apa yang dipakai untuk menghapus tulisan pensil?",
+    "hintLevel2": "Bahasa Inggris untuk 'penghapus' diawali huruf E.",
+    "explanation": "Untuk menghapus kesalahan tulisan pensil, Galang membutuhkan penghapus ('an eraser').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. Things in my Backpack",
+    "prompt": "Pipit wants to draw a straight line in her notebook. She uses a ...",
+    "options": [
+      "ruler",
+      "crayons",
+      "sharpener",
+      "glue"
+    ],
+    "correctAnswer": "ruler",
+    "hintLevel1": "'Straight line' artinya garis lurus.",
+    "hintLevel2": "Penggaris membantu kita membuat garis lurus dan mengukur panjang.",
+    "explanation": "Penggaris ('ruler') digunakan untuk membuat garis lurus di buku tulis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. Things in my Backpack",
+    "prompt": "My pencil tip is broken. I need a ... to make it sharp again.",
+    "options": [
+      "water bottle",
+      "sharpener",
+      "lunch box",
+      "ruler"
+    ],
+    "correctAnswer": "sharpener",
+    "hintLevel1": "Ujung pensil patah ('broken'), perlu diraut agar runcing ('sharp').",
+    "hintLevel2": "Kata benda ini dibentuk dari kata 'sharp' (tajam/runcing).",
+    "explanation": "Rautan pensil dalam Bahasa Inggris disebut 'sharpener'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. Things in my Backpack",
+    "prompt": "Where do we keep pencils, pens, an eraser, and a sharpener inside our backpack?",
+    "options": [
+      "In a lunch box",
+      "In a raincoat",
+      "In a water bottle",
+      "In a pencil case"
+    ],
+    "correctAnswer": "In a pencil case",
+    "hintLevel1": "Wadah kecil di dalam tas untuk menyimpan alat tulis.",
+    "hintLevel2": "Bahasa Inggris untuk 'kotak pensil' mengandung kata 'pencil'.",
+    "explanation": "Pensil, pulpen, penghapus, dan rautan disimpan rapi di dalam kotak pensil ('pencil case').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. Things in my Backpack",
+    "prompt": "For art class, we cut colorful paper with ... and stick it with glue.",
+    "options": [
+      "erasers",
+      "notebooks",
+      "scissors",
+      "spoons"
+    ],
+    "correctAnswer": "scissors",
+    "hintLevel1": "Alat yang dipakai untuk memotong ('cut') kertas.",
+    "hintLevel2": "Bahasa Inggris untuk 'gunting' diawali huruf S dan diakhiri huruf S.",
+    "explanation": "Kita memotong kertas warna menggunakan gunting ('scissors') lalu menempelnya dengan lem ('glue').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. Things in my Backpack",
+    "prompt": "Siti feels thirsty after playing outside. She drinks from her ...",
+    "options": [
+      "pencil case",
+      "water bottle",
+      "textbook",
+      "sharpener"
+    ],
+    "correctAnswer": "water bottle",
+    "hintLevel1": "'Thirsty' artinya haus. Siti butuh air minum.",
+    "hintLevel2": "Gabungan kata 'water' (air) dan 'bottle' (botol).",
+    "explanation": "Saat haus, Siti minum air dari botol minumnya ('water bottle').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. Things in my Backpack",
+    "prompt": "Read: \"In my backpack, I have three notebooks, two blue pens, and one red ruler.\" How many pens are in the backpack?",
+    "options": [
+      "Two",
+      "Three",
+      "Four",
+      "One"
+    ],
+    "correctAnswer": "Two",
+    "hintLevel1": "Baca teliti jumlah yang ada tepat sebelum kata 'blue pens'.",
+    "hintLevel2": "Tiga adalah jumlah buku catatan, bukan jumlah pulpen.",
+    "explanation": "Di dalam tas terdapat dua pulpen biru ('two blue pens').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. Things in my Backpack",
+    "prompt": "Bima brings fried rice and sliced mango from home in his ...",
+    "options": [
+      "ruler",
+      "pencil case",
+      "lunch box",
+      "glue"
+    ],
+    "correctAnswer": "lunch box",
+    "hintLevel1": "Wadah untuk membawa bekal makanan ke sekolah.",
+    "hintLevel2": "'Lunch' artinya makan siang, dan 'box' artinya kotak.",
+    "explanation": "Kotak bekal makan siang dalam Bahasa Inggris adalah 'lunch box'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. Things in my Backpack",
+    "prompt": "Dara: \"What do you have in your backpack?\"\nRani: \"I ... a textbook and some crayons.\"",
+    "options": [
+      "have",
+      "has",
+      "is",
+      "am"
+    ],
+    "correctAnswer": "have",
+    "hintLevel1": "Subjek kalimatnya adalah 'I' (saya).",
+    "hintLevel2": "Contoh serupa: 'You ... a pen' dan 'We ... two books'. Pilih kata kerja kepemilikan yang tepat untuk 'I'.",
+    "explanation": "Untuk menyatakan kepemilikan dengan subjek 'I', kata kerja yang benar adalah 'have': 'I have a textbook and some crayons.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. Things in my Backpack",
+    "prompt": "We use ... to stick two pieces of paper together.",
+    "options": [
+      "an eraser",
+      "glue",
+      "a pencil",
+      "a water bottle"
+    ],
+    "correctAnswer": "glue",
+    "hintLevel1": "'Stick' artinya menempelkan atau merekatkan.",
+    "hintLevel2": "Bahasa Inggris untuk 'lem' terdiri dari 4 huruf dan diawali huruf G.",
+    "explanation": "Untuk menempelkan dua lembar kertas, kita menggunakan lem ('glue').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My English Teacher",
+    "prompt": "Read: \"Mr. Budi teaches us English every Tuesday and Thursday.\" What subject does Mr. Budi teach?",
+    "options": [
+      "English",
+      "Math",
+      "Art",
+      "Music"
+    ],
+    "correctAnswer": "English",
+    "hintLevel1": "Lihat kata setelah 'teaches us ...'.",
+    "hintLevel2": "Sub-bab ini juga membahas guru Bahasa Inggris.",
+    "explanation": "Dalam kalimat tertulis bahwa Pak Budi mengajar Bahasa Inggris ('English').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My English Teacher",
+    "prompt": "My English teacher is a woman named Sari. How do we call her politely?",
+    "options": [
+      "Mr. Sari",
+      "Miss Sari",
+      "Brother Sari",
+      "Sir Sari"
+    ],
+    "correctAnswer": "Miss Sari",
+    "hintLevel1": "Sari adalah seorang guru perempuan.",
+    "hintLevel2": "'Mr.' dipakai untuk bapak guru (laki-laki), sedangkan 'Miss/Mrs.' dipakai untuk ibu guru (perempuan).",
+    "explanation": "Untuk guru perempuan bernama Sari, sapaan yang sopan adalah 'Miss Sari' (atau 'Mrs. Sari').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My English Teacher",
+    "prompt": "Read: \"Mrs. Rina is my English teacher. ... wears a blue hijab and glasses.\"",
+    "options": [
+      "He",
+      "It",
+      "She",
+      "They"
+    ],
+    "correctAnswer": "She",
+    "hintLevel1": "'Mrs. Rina' adalah seorang ibu guru (perempuan tunggal).",
+    "hintLevel2": "Pilih kata ganti orang ketiga tunggal perempuan (3 huruf, diawali huruf S).",
+    "explanation": "Karena Bu Rina adalah perempuan, kata ganti subjek yang benar adalah 'She'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My English Teacher",
+    "prompt": "Mr. Hendra can reach the top shelf easily because he is ...",
+    "options": [
+      "short",
+      "small",
+      "thin",
+      "tall"
+    ],
+    "correctAnswer": "tall",
+    "hintLevel1": "Orang yang mudah menjangkau rak paling atas memiliki tubuh yang tinggi.",
+    "hintLevel2": "Pilih lawan kata dari 'short' (pendek) yang diawali huruf T.",
+    "explanation": "Pak Hendra mudah menjangkau rak paling atas karena badannya tinggi ('tall').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My English Teacher",
+    "prompt": "Mr. Anton cannot read small words clearly without his ...",
+    "options": [
+      "shoes",
+      "glasses",
+      "hat",
+      "bag"
+    ],
+    "correctAnswer": "glasses",
+    "hintLevel1": "Benda yang dipakai di mata untuk membantu membaca.",
+    "hintLevel2": "Bahasa Inggris untuk 'kacamata' diawali huruf G.",
+    "explanation": "Alat bantu penglihatan agar tulisan kecil tampak jelas adalah kacamata ('glasses').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My English Teacher",
+    "prompt": "In English class, Miss Dewi writes new words on the whiteboard and ... a funny story to us.",
+    "options": [
+      "sleeps",
+      "cooks",
+      "reads",
+      "drives"
+    ],
+    "correctAnswer": "reads",
+    "hintLevel1": "Apa yang dilakukan guru dengan sebuah cerita ('a funny story')?",
+    "hintLevel2": "Untuk subjek 'Miss Dewi' (tunggal), kata kerja 'read' mendapat akhiran -s.",
+    "explanation": "Bu Dewi membacakan cerita lucu kepada siswa, sehingga kata kerja yang tepat adalah 'reads'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My English Teacher",
+    "prompt": "Mr. Dedi is a man. When we want to describe him, we say: \"... has short black hair.\"",
+    "options": [
+      "She",
+      "We",
+      "You",
+      "He"
+    ],
+    "correctAnswer": "He",
+    "hintLevel1": "'Mr. Dedi' adalah seorang bapak guru (laki-laki).",
+    "hintLevel2": "Pilih kata ganti orang ketiga tunggal laki-laki (2 huruf, diawali huruf H).",
+    "explanation": "Karena Pak Dedi adalah laki-laki, kata ganti subjek yang benar adalah 'He'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My English Teacher",
+    "prompt": "On Mondays, the teachers wear their brown ... to school.",
+    "options": [
+      "uniforms",
+      "swimsuits",
+      "raincoats",
+      "pajamas"
+    ],
+    "correctAnswer": "uniforms",
+    "hintLevel1": "Pakaian khusus berwarna cokelat (seragam) yang dipakai guru ke sekolah.",
+    "hintLevel2": "Bahasa Inggris untuk 'seragam' diawali huruf U.",
+    "explanation": "Seragam yang dikenakan guru ke sekolah pada hari Senin disebut 'uniforms'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My English Teacher",
+    "prompt": "Read: \"My English teacher always has a warm smile when she greets us.\" What does \"warm smile\" mean?",
+    "options": [
+      "Wajah marah",
+      "Suara keras",
+      "Senyuman ramah",
+      "Langkah cepat"
+    ],
+    "correctAnswer": "Senyuman ramah",
+    "hintLevel1": "'Smile' artinya senyum.",
+    "hintLevel2": "'Warm' secara harfiah berarti hangat, cocok untuk menggambarkan sikap yang ramah.",
+    "explanation": "Ungkapan 'warm smile' berarti senyuman hangat atau senyuman ramah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. My English Teacher",
+    "prompt": "Student: \"Good afternoon, Mr. Adi!\"\nMr. Adi: \"..., students! Let's start our English lesson.\"",
+    "options": [
+      "Good night",
+      "Good morning",
+      "Goodbye",
+      "Good afternoon"
+    ],
+    "correctAnswer": "Good afternoon",
+    "hintLevel1": "Balaslah sapaan sesuai waktu yang diucapkan oleh siswa.",
+    "hintLevel2": "Lihat kata kedua pada sapaan siswa lalu cocokkan dengan sapaan yang sama di pilihan.",
+    "explanation": "Karena siswa menyapa dengan 'Good afternoon', Pak Adi membalas 'Good afternoon, students!'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Kind Teacher",
+    "prompt": "Miss Lina explains the lesson slowly three times and never gets angry. She is very ...",
+    "options": [
+      "patient",
+      "angry",
+      "lazy",
+      "loud"
+    ],
+    "correctAnswer": "patient",
+    "hintLevel1": "Bu Lina tidak pernah marah meski harus menjelaskan tiga kali.",
+    "hintLevel2": "Sifat baik yang berarti 'sabar' dalam Bahasa Inggris diawali huruf P.",
+    "explanation": "Guru yang menjelaskan pelajaran dengan tenang dan tidak mudah marah disebut sabar ('patient').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Kind Teacher",
+    "prompt": "When Rani falls on the schoolyard, Mr. Hasan quickly comes and helps her stand up. Mr. Hasan is ...",
+    "options": [
+      "sleepy",
+      "careless",
+      "helpful",
+      "shy"
+    ],
+    "correctAnswer": "helpful",
+    "hintLevel1": "Lihat kata kerja 'helps her' (menolongnya).",
+    "hintLevel2": "Kata sifat yang berasal dari kata 'help' berarti suka menolong.",
+    "explanation": "Pak Hasan segera menolong Rani berdiri, sehingga ia adalah guru yang suka menolong ('helpful').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Kind Teacher",
+    "prompt": "You need to go to the restroom during English class. What is the polite way to ask your teacher?",
+    "options": [
+      "Excuse me, Miss. May I go to the restroom?",
+      "Open the door for me!",
+      "Give me the water!",
+      "I will leave now!"
+    ],
+    "correctAnswer": "Excuse me, Miss. May I go to the restroom?",
+    "hintLevel1": "Kalimat sopan kepada guru biasanya diawali 'Excuse me' dan 'May I ...?'.",
+    "hintLevel2": "Hindari kalimat perintah yang terdengar kurang sopan.",
+    "explanation": "Untuk meminta izin dengan sopan kepada guru, kita berkata 'Excuse me, Miss. May I go to the restroom?'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Kind Teacher",
+    "prompt": "Miss Ayu always smiles and greets every student happily every morning. She is ...",
+    "options": [
+      "rude",
+      "friendly",
+      "mean",
+      "sad"
+    ],
+    "correctAnswer": "friendly",
+    "hintLevel1": "Bu Ayu selalu tersenyum dan menyapa semua murid dengan ceria.",
+    "hintLevel2": "Kata sifat yang berkaitan dengan 'friend' (teman) artinya ramah.",
+    "explanation": "Selalu tersenyum dan menyapa dengan hangat menunjukkan sifat ramah ('friendly').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Kind Teacher",
+    "prompt": "Mr. Joko gives you a gold star sticker for your neat homework. What do you say?",
+    "options": [
+      "I am sorry, Sir.",
+      "Goodbye, Sir.",
+      "Go away, Sir.",
+      "Thank you, Sir!"
+    ],
+    "correctAnswer": "Thank you, Sir!",
+    "hintLevel1": "Apa yang kita ucapkan saat menerima hadiah atau pujian dari guru?",
+    "hintLevel2": "Bahasa Inggris untuk 'terima kasih' adalah 'Thank you'.",
+    "explanation": "Ketika guru memberi stiker bintang atas pekerjaan rumah kita, kita mengucapkan terima kasih ('Thank you, Sir!').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Kind Teacher",
+    "prompt": "You accidentally drop your teacher's book on the floor. What should you say?",
+    "options": [
+      "I am sorry, Miss.",
+      "Happy birthday!",
+      "You are welcome.",
+      "Good morning!"
+    ],
+    "correctAnswer": "I am sorry, Miss.",
+    "hintLevel1": "Jika kita tidak sengaja menjatuhkan buku guru, kita harus meminta maaf.",
+    "hintLevel2": "Dalam Bahasa Inggris, permintaan maaf memakai kata 'sorry'.",
+    "explanation": "Saat berbuat salah atau tidak sengaja menjatuhkan buku guru, kita mengucapkan 'I am sorry, Miss.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Kind Teacher",
+    "prompt": "Miss Ratna knows many fun games and can answer all our hard questions. She is very ...",
+    "options": [
+      "quiet",
+      "smart",
+      "hungry",
+      "tired"
+    ],
+    "correctAnswer": "smart",
+    "hintLevel1": "Bu Ratna bisa menjawab semua pertanyaan sulit dari murid-murid.",
+    "hintLevel2": "Kata sifat Bahasa Inggris untuk 'pintar' atau 'cerdas' diawali huruf S.",
+    "explanation": "Guru yang mampu menjawab pertanyaan sulit dengan baik adalah guru yang pintar ('smart').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Kind Teacher",
+    "prompt": "Mr. Bayu always comes to class five minutes before the bell rings. He is never late. He is ...",
+    "options": [
+      "noisy",
+      "late",
+      "sleepy",
+      "punctual"
+    ],
+    "correctAnswer": "punctual",
+    "hintLevel1": "'Never late' artinya tidak pernah terlambat.",
+    "hintLevel2": "Pilih kata sifat yang diawali huruf P yang artinya selalu tepat waktu.",
+    "explanation": "Datang sebelum bel berbunyi dan tidak pernah terlambat menunjukkan sifat tepat waktu ('punctual').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Kind Teacher",
+    "prompt": "Miss Clara always asks, \"Are you okay?\" when a student looks sick. She is a ... teacher.",
+    "options": [
+      "rude",
+      "noisy",
+      "caring",
+      "lazy"
+    ],
+    "correctAnswer": "caring",
+    "hintLevel1": "Menanyakan keadaan murid yang tampak sakit menunjukkan rasa peduli.",
+    "hintLevel2": "Kata sifat dari 'care' (peduli) berakhiran -ing.",
+    "explanation": "Guru yang peduli terhadap kondisi murid-muridnya disebut 'caring' (penuh perhatian/peduli).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Kind Teacher",
+    "prompt": "All students love Mr. Dani because he tells funny jokes and makes the class laugh. He is ...",
+    "options": [
+      "angry",
+      "funny",
+      "sad",
+      "strict"
+    ],
+    "correctAnswer": "funny",
+    "hintLevel1": "'Makes the class laugh' artinya membuat seisi kelas tertawa.",
+    "hintLevel2": "Kata sifat yang berarti 'lucu' diawali huruf F.",
+    "explanation": "Guru yang suka menceritakan lelucon dan membuat kelas tertawa memiliki sifat lucu/humoris ('funny').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+]

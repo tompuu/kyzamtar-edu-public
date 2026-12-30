@@ -1,0 +1,2705 @@
+[
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Social Media Purpose",
+    "prompt": "Read the dialogue snippet:\nNadia: 'I only keep my main account private for close friends, while my second account showcases my photography portfolio to design schools.'\nRafi: 'Smart move. That way, your casual memes won't distract a scholarship committee.'\nWhat can be inferred about Nadia's social media strategy?",
+    "options": [
+      "She separates her personal identity from her professional purpose across different audiences.",
+      "She plans to delete her photography portfolio before applying to design schools.",
+      "She uses her private account primarily to advertise paid photography services.",
+      "She disagrees with Rafi that online content can influence scholarship decisions."
+    ],
+    "correctAnswer": "She separates her personal identity from her professional purpose across different audiences.",
+    "hintLevel1": "Perhatikan alasan Nadia memiliki dua akun berbeda dan tanggapan Rafi tentang panitia beasiswa.",
+    "hintLevel2": "Bandingkan fungsi akun utama (private, teman dekat) dengan akun kedua (portofolio untuk sekolah desain).",
+    "explanation": "Nadia secara sadar memisahkan ruang personal (teman dekat) dan ruang profesional (portofolio sekolah desain). Ini menunjukkan pemahaman tujuan bermedia sosial dan manajemen jejak digital sesuai audiens.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Social Media Purpose",
+    "prompt": "In a class podcast, Maya says: 'Posting my study vlogs makes me feel accountable, though I sometimes worry whether I'm studying for myself or just for the views.' What tone best describes Maya's statement?",
+    "options": [
+      "Dismissive and sarcastic",
+      "Overconfident and boastful",
+      "Reflective and slightly conflicted",
+      "Indifferent and detached"
+    ],
+    "correctAnswer": "Reflective and slightly conflicted",
+    "hintLevel1": "Amati kata 'makes me feel accountable' lalu kontrasnya setelah kata 'though'.",
+    "hintLevel2": "Pembicara yang mengevaluasi motivasi dirinya sendiri secara jujur dan mengakui adanya keraguan menunjukkan nada reflektif.",
+    "explanation": "Maya melihat manfaat positif (merasa bertanggung jawab belajar) sekaligus mempertanyakan motivasinya (demi diri sendiri atau sekadar penonton). Itu mencerminkan nada reflektif dan sedikit dilematis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Social Media Purpose",
+    "prompt": "During a group discussion on digital identity, Bima claims, 'Filters never affect how teenagers see themselves.' Which response best expresses polite disagreement supported by reasoning?",
+    "options": [
+      "That's completely ridiculous; obviously you have never opened Instagram.",
+      "I see your point about creative fun, yet repeated exposure to edited photos can distort realistic body standards.",
+      "Maybe you're right, so let's stop talking about filters and move on.",
+      "You shouldn't be allowed to comment on teenagers' mental health."
+    ],
+    "correctAnswer": "I see your point about creative fun, yet repeated exposure to edited photos can distort realistic body standards.",
+    "hintLevel1": "Pilih respons yang tetap santun, mengakui sudut pandang lawan bicara, tetapi mengajukan alasan logis yang berbeda.",
+    "hintLevel2": "Ungkapan ketidaksetujuan sopan dalam diskusi formal sering memakai pola 'I see your point, yet...' diikuti bukti atau argumen.",
+    "explanation": "Opsi kedua mengakui sisi lain (kreativitas) lalu menolak klaim mutlak Bima dengan alasan dampak paparan foto teredit pada standar tubuh. Opsi lain bersifat menyerang, menyerah tanpa argumen, atau membungkam.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Social Media Purpose",
+    "prompt": "Listen to the following spoken remark from a youth forum:\n'Before you repost a viral thread about a classmate, ask yourself whether it informs, helps, or simply entertains at someone else's expense.'\nWhat is the speaker's main communicative purpose?",
+    "options": [
+      "To instruct students on how to gain more followers through viral threads",
+      "To entertain listeners with a funny anecdote about a classmate",
+      "To describe the technical algorithm behind reposting features",
+      "To urge listeners to evaluate the ethical purpose of sharing online content"
+    ],
+    "correctAnswer": "To urge listeners to evaluate the ethical purpose of sharing online content",
+    "hintLevel1": "Fokus pada kalimat tanya 'whether it informs, helps, or simply entertains at someone else's expense'.",
+    "hintLevel2": "Pembicara sedang memberi peringatan moral sebelum seseorang menekan tombol repost.",
+    "explanation": "Frasa 'at someone else's expense' (dengan mengorbankan orang lain) dan ajakan bertanya pada diri sendiri bertujuan mendorong pendengar mempertimbangkan etika dan tujuan sebelum menyebarkan konten viral.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Social Media Purpose",
+    "prompt": "Read the exchange:\nDina: 'Why did you archive all your 2021 posts?'\nTegar: 'Looking back, my jokes didn't reflect who I am now, and I don't want an old post to misrepresent me.'\nWhich concept from digital literacy is Tegar actively practicing?",
+    "options": [
+      "Bypassing privacy settings to increase engagement",
+      "Encouraging anonymous commenting to spark debate",
+      "Curating his digital footprint intentionally over time",
+      "Plagiarizing older content for a new audience"
+    ],
+    "correctAnswer": "Curating his digital footprint intentionally over time",
+    "hintLevel1": "Pikirkan istilah literasi digital untuk mengelola jejak unggahan lama agar sesuai dengan identitas saat ini.",
+    "hintLevel2": "Kata 'archive' dan 'don't want an old post to misrepresent me' mengacu pada pengelolaan rekam jejak daring.",
+    "explanation": "Tegar secara sadar mengarsipkan unggahan lama agar jejak digitalnya (digital footprint) selaras dengan nilai dan identitas dirinya saat ini. Ini adalah praktik kurasi identitas daring.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Social Media Purpose",
+    "prompt": "Read the short conversation:\nSari: 'I'm exhausted trying to respond to every negative comment under my art video.'\nLeo: 'If I were you, I'd limit comments to followers who engage constructively and mute repeat trolls.'\nWhat is Leo doing in this conversation?",
+    "options": [
+      "Offering a practical boundary-setting strategy for handling online criticism",
+      "Blaming Sari for posting her artwork on a public platform",
+      "Advising Sari to reply aggressively to every negative account",
+      "Dismissing Sari's feelings as an unnecessary overreaction"
+    ],
+    "correctAnswer": "Offering a practical boundary-setting strategy for handling online criticism",
+    "hintLevel1": "Perhatikan pola kalimat pengandaian 'If I were you, I'd...' yang sering dipakai untuk memberi saran.",
+    "hintLevel2": "Membatasi komentar dan membisukan akun troll adalah cara menetapkan batasan sehat di media sosial.",
+    "explanation": "Leo menggunakan struktur saran 'If I were you...' untuk menawarkan langkah nyata: membatasi komentar ke audiens konstruktif dan membisukan perundung digital.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Social Media Purpose",
+    "prompt": "In an interview, a local content creator explains: 'Short-form videos are great for sparking curiosity, while long-form discussions are where real nuance lives.' Which statement accurately paraphrases her view?",
+    "options": [
+      "Long-form discussions should completely replace short-form videos on every platform.",
+      "Short-form videos always contain more accurate details than long-form discussions.",
+      "Viewers lose curiosity whenever they watch videos longer than one minute.",
+      "Different video formats serve distinct communicative purposes, from grabbing attention to exploring depth."
+    ],
+    "correctAnswer": "Different video formats serve distinct communicative purposes, from grabbing attention to exploring depth.",
+    "hintLevel1": "Lihat perbandingan antara fungsi 'sparking curiosity' dan 'where real nuance lives'.",
+    "hintLevel2": "Parafrasa yang tepat tidak membuang salah satu format, melainkan merangkum perbedaan peran keduanya.",
+    "explanation": "Pernyataan tersebut menekankan bahwa video pendek efektif memantik rasa ingin tahu, sedangkan format panjang cocok untuk pembahasan mendalam dan bernuansa. Jadi tiap format memiliki tujuan berbeda.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Social Media Purpose",
+    "prompt": "You hear a student announce during a school assembly: 'Our robotics club's Instagram isn't just for trophy photos; we post weekly repair tutorials so younger students can learn for free.' What secondary benefit does this purpose imply?",
+    "options": [
+      "The club plans to stop competing in robotics tournaments.",
+      "The club uses social media for educational outreach beyond self-promotion.",
+      "The club only allows senior students to access its tutorials.",
+      "The club prefers keeping its repair techniques strictly secret."
+    ],
+    "correctAnswer": "The club uses social media for educational outreach beyond self-promotion.",
+    "hintLevel1": "Perhatikan kontras 'isn't just for trophy photos' dengan 'we post weekly repair tutorials so younger students can learn for free'.",
+    "hintLevel2": "Membagikan tutorial gratis bagi adik kelas menunjukkan tujuan berbagi pengetahuan, bukan sekadar pamer prestasi.",
+    "explanation": "Klub tersebut memperluas fungsi media sosial dari sekadar memamerkan piala menjadi sarana edukasi gratis (educational outreach) yang bermanfaat bagi komunitas siswa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Social Media Purpose",
+    "prompt": "Read the dialogue:\nKevin: 'Hey, I noticed you tagged me in a meme criticizing our coach.'\nRaka: 'Relax, it's just humor. Nobody takes memes seriously.'\nWhat communicative failure occurs in Raka's response?",
+    "options": [
+      "He ignores how context and audience perception can affect someone else's reputation.",
+      "He provides too much academic evidence to support his criticism.",
+      "He apologizes excessively without listening to Kevin's concern.",
+      "He uses overly formal diplomatic language suited for a business meeting."
+    ],
+    "correctAnswer": "He ignores how context and audience perception can affect someone else's reputation.",
+    "hintLevel1": "Pikirkan dampak menandai (tagging) seseorang dalam lelucon yang mengkritik figur otoritas di ruang publik.",
+    "hintLevel2": "Walau dianggap bercanda oleh pengunggah, audiens lain bisa memaknainya secara berbeda.",
+    "explanation": "Raka meremehkan dampak penandaan akun (tag) dengan alasan 'hanya humor'. Ia gagal mempertimbangkan bahwa konteks publik dan persepsi pembaca lain dapat memengaruhi reputasi Kevin dan pelatihnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Social Media Purpose",
+    "prompt": "Which spoken statement best asks for clarification about a peer's social media goal?",
+    "options": [
+      "You obviously copied that bio from a popular influencer.",
+      "Stop wasting time on your phone and finish the worksheet.",
+      "When you say you want to build a community, do you mean local readers or anyone interested in book reviews?",
+      "Social media has ruined everyone's attention span anyway."
+    ],
+    "correctAnswer": "When you say you want to build a community, do you mean local readers or anyone interested in book reviews?",
+    "hintLevel1": "Pertanyaan klarifikasi bertujuan memperjelas maksud pembicara tanpa menghakimi.",
+    "hintLevel2": "Cari kalimat tanya yang mengulang bagian pernyataan teman ('When you say...') lalu memberi pilihan makna.",
+    "explanation": "Opsi ketiga meminta kejelasan target audiens dengan sopan menggunakan pola 'When you say..., do you mean...?'. Opsi lain berupa tuduhan, perintah, atau generalisasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Digital Literacy Texts",
+    "prompt": "Read the excerpt:\n'Algorithmic feeds are engineered to maximize watch time, not necessarily truthfulness. Consequently, emotionally charged rumors often outpace sober fact-checks by several hours.'\nWhat is the author's main point?",
+    "options": [
+      "Fact-checking organizations are funded by social media companies.",
+      "Platform engagement incentives can unintentionally amplify sensational misinformation faster than verified facts.",
+      "Users should stop reading any content that triggers an emotional response.",
+      "Watch time is the most reliable indicator of journalistic accuracy."
+    ],
+    "correctAnswer": "Platform engagement incentives can unintentionally amplify sensational misinformation faster than verified facts.",
+    "hintLevel1": "Hubungkan kalimat pertama tentang tujuan algoritma (watch time) dengan akibat di kalimat kedua (consequently).",
+    "hintLevel2": "Kata 'outpace' berarti melaju lebih cepat. Apa yang melaju lebih cepat daripada pengecekan fakta?",
+    "explanation": "Penulis menjelaskan hubungan sebab-akibat: karena algoritma mengutamakan durasi tonton, rumor emosional menyebar lebih cepat dibanding fakta yang sudah diverifikasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Digital Literacy Texts",
+    "prompt": "A student encounters an article claiming a miracle herbal drink cures diabetes in three days. There is no author name, the website URL ends in '.info-news-now.click', and there are five pop-up ads selling the drink. Which digital literacy step is most effective to verify the claim?",
+    "options": [
+      "Reading the website's own 'About Us' page exclusively to see if it calls itself trustworthy",
+      "Checking how many likes and shares the post has accumulated on messaging apps",
+      "Memorizing the scientific-sounding terms used in the article to judge its accuracy",
+      "Performing lateral reading by leaving the site and checking independent medical or fact-checking sources"
+    ],
+    "correctAnswer": "Performing lateral reading by leaving the site and checking independent medical or fact-checking sources",
+    "hintLevel1": "Ingat metode verifikasi yang dilakukan pemeriksa fakta profesional ketika menemui situs meragukan.",
+    "hintLevel2": "Lateral reading berarti membuka tab baru untuk memeriksa reputasi situs dan klaim melalui sumber independen lain.",
+    "explanation": "Meninggalkan situs tersebut untuk mencari konfirmasi di lembaga medis tepercaya atau pemeriksa fakta independen (lateral reading) jauh lebih akurat daripada percaya halaman 'About Us' atau jumlah share.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Digital Literacy Texts",
+    "prompt": "Read the passage:\n'Echo chambers rarely begin with deliberate isolation. They form gradually as users click on content that validates existing beliefs, signaling recommendation systems to narrow future choices.'\nWhat does the word 'validates' most closely mean in this context?",
+    "options": [
+      "Confirms or reinforces",
+      "Contradicts forcefully",
+      "Translates into another language",
+      "Hides permanently from view"
+    ],
+    "correctAnswer": "Confirms or reinforces",
+    "hintLevel1": "Mengapa pengguna nyaman mengeklik konten yang membuat ruang gema (echo chamber) terbentuk?",
+    "hintLevel2": "Echo chamber terjadi karena kita terus melihat pendapat yang sejalan dan menguatkan keyakinan awal kita.",
+    "explanation": "Dalam konteks ini, 'validates existing beliefs' berarti mengonfirmasi atau memperkuat keyakinan yang sudah dimiliki pengguna, sehingga sistem rekomendasi menyempitkan variasi informasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Digital Literacy Texts",
+    "prompt": "Read the four sentences from a digital safety infographic. Which sentence states an opinion rather than a verifiable fact?",
+    "options": [
+      "Two-factor authentication requires a second verification step beyond a password.",
+      "Public Wi-Fi networks without encryption can expose unencrypted browsing data.",
+      "Teens who ignore privacy dashboards clearly care less about their futures than adults do.",
+      "Phishing messages often imitate official banks or delivery services to steal credentials."
+    ],
+    "correctAnswer": "Teens who ignore privacy dashboards clearly care less about their futures than adults do.",
+    "hintLevel1": "Bedakan pernyataan yang dapat dibuktikan secara teknis/objektif dengan pernyataan yang berisi penilaian subjektif.",
+    "hintLevel2": "Kata 'clearly care less' adalah penilaian pribadi yang tidak dapat diukur secara mutlak.",
+    "explanation": "Opsi ketiga bersifat menghakimi dan subjektif (opini). Tiga opsi lain menjelaskan fakta teknis keamanan siber yang dapat diverifikasi secara objektif.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Digital Literacy Texts",
+    "prompt": "Read the text:\n'Young Indonesians increasingly rely on video platforms as search engines. While these clips simplify complex topics quickly, their brevity can strip away historical nuance.'\nWhat does the pronoun 'their' refer to?",
+    "options": [
+      "Search engines",
+      "Young Indonesians",
+      "Complex topics",
+      "These clips"
+    ],
+    "correctAnswer": "These clips",
+    "hintLevel1": "Cari kata benda jamak terdekat sebelum kata 'their brevity' yang memiliki sifat singkat (brevity).",
+    "hintLevel2": "'Brevity' berarti keringkasan durasi. Di kalimat tersebut, apa yang berdurasi singkat?",
+    "explanation": "Kata ganti 'their' merujuk pada 'these clips' (video-video pendek tersebut) karena yang memiliki sifat ringkas ('brevity') adalah klip videonya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Digital Literacy Texts",
+    "prompt": "Read the short editorial:\n'Deleting an embarrassing comment after an argument rarely erases its impact. Screenshots travel faster than apologies, reminding us that digital permanence demands pause before typing.'\nWhich statement best captures the implied lesson?",
+    "options": [
+      "Screenshots should be banned on all mobile operating systems.",
+      "Careful reflection prior to posting is wiser than trying to fix damage afterward.",
+      "Apologies never have any value in real-world relationships.",
+      "Deleting comments guarantees complete privacy as long as done within one hour."
+    ],
+    "correctAnswer": "Careful reflection prior to posting is wiser than trying to fix damage afterward.",
+    "hintLevel1": "Perhatikan frasa 'digital permanence demands pause before typing'.",
+    "hintLevel2": "Sifat jejak digital yang permanen membuat pencegahan lebih penting daripada penghapusan.",
+    "explanation": "Frasa 'pause before typing' menegaskan pesan tersirat bahwa berpikir matang sebelum mengunggah jauh lebih bijak daripada mencoba memperbaiki akibat sesudahnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Digital Literacy Texts",
+    "prompt": "A digital literacy guide presents a comparison table:\n- Source A: Peer-reviewed journal, updated 2025, transparent citations.\n- Source B: Personal blog, undated, emotional headline, no links.\nFor an analytical essay on youth screen habits, why should a student choose Source A over Source B?",
+    "options": [
+      "Source A offers verified, current, and traceable evidence suitable for academic reasoning.",
+      "Source B is too recent to be trusted in school assignments.",
+      "Source A relies on emotional headlines that make essays more dramatic.",
+      "Source B requires readers to pay for peer-review access."
+    ],
+    "correctAnswer": "Source A offers verified, current, and traceable evidence suitable for academic reasoning.",
+    "hintLevel1": "Cocokkan kriteria penulisan esai analitis: teruji, mutakhir, dan memiliki rujukan jelas.",
+    "hintLevel2": "Istilah 'peer-reviewed' berarti ditelaah sejawat, dan 'transparent citations' berarti sumber rujukannya dapat ditelusuri.",
+    "explanation": "Untuk esai analitis, Source A lebih unggul karena telah melalui telaah sejawat (peer-reviewed), terbit mutakhir (2025), dan menyertakan sitasi yang bisa dilacak kebenarannya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Digital Literacy Texts",
+    "prompt": "Read the sentence:\n'Netiquette is not about censoring strong viewpoints; rather, it establishes shared norms so disagreements remain productive instead of turning abusive.'\nWhat is the author's attitude toward netiquette?",
+    "options": [
+      "Hostile, arguing it prevents honest conversation",
+      "Skeptical, doubting anyone follows online rules",
+      "Supportive, viewing it as a framework for constructive debate",
+      "Amused, treating online etiquette as an outdated joke"
+    ],
+    "correctAnswer": "Supportive, viewing it as a framework for constructive debate",
+    "hintLevel1": "Perhatikan penolakan 'not about censoring' diikuti fungsi positif setelah 'rather'.",
+    "hintLevel2": "Kata 'productive' menunjukkan sikap penulis bahwa etika digital memberi manfaat nyata.",
+    "explanation": "Penulis mendukung netiquette dengan meluruskan salah kaprah: etika daring bukan penyensoran, melainkan aturan bersama agar perbedaan pendapat tetap produktif.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Digital Literacy Texts",
+    "prompt": "A photo circulating online shows a flooded street with the caption: 'City drainage failed yesterday!' However, running a reverse image search shows the exact same photo was published in a news archive from 2018. What type of misleading information is this?",
+    "options": [
+      "Satirical fiction written clearly as comedy",
+      "An official government press release",
+      "A harmless typo in the date stamp",
+      "Recycled or out-of-context imagery misrepresented as a current event"
+    ],
+    "correctAnswer": "Recycled or out-of-context imagery misrepresented as a current event",
+    "hintLevel1": "Perhatikan perbedaan waktu: keterangan menyebut 'yesterday', tetapi arsip menunjukkan tahun 2018.",
+    "hintLevel2": "Foto lama yang dipakai ulang dengan konteks waktu palsu disebut konten di luar konteks (out-of-context).",
+    "explanation": "Menggunakan foto asli tahun 2018 namun diberi keterangan seolah terjadi kemarin merupakan manipulasi konteks (out-of-context / recycled imagery) yang dapat menyesatkan publik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Digital Literacy Texts",
+    "prompt": "Read the passage:\n'True digital literacy blends technical fluency with civic empathy. Knowing how to edit a video matters far less if a creator cannot anticipate how that clip might harm a vulnerable subject.'\nWhich pair of qualities does the text treat as essential?",
+    "options": [
+      "Viral speed and aggressive branding",
+      "Practical media skills and ethical awareness of human impact",
+      "Anonymous browsing and constant self-promotion",
+      "Expensive software and automated posting schedules"
+    ],
+    "correctAnswer": "Practical media skills and ethical awareness of human impact",
+    "hintLevel1": "Terjemahkan gagasan inti dari pasangan frasa 'technical fluency' dan 'civic empathy'.",
+    "hintLevel2": "Keduanya merujuk pada keterampilan teknis yang diimbangi empati dan tanggung jawab terhadap sesama.",
+    "explanation": "Teks menegaskan bahwa literasi digital sejati memadukan kecakapan teknis (technical fluency) dengan empati sosial atau kesadaran etis terhadap dampak unggahan bagi orang lain (civic empathy).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Multimodal Posts",
+    "prompt": "A student designs a 4-slide Instagram carousel introducing regional Indonesian woven fabrics (tenun). Which slide sequence best maintains logical flow and audience retention?",
+    "options": [
+      "Bibliography -> Long history essay -> Blurry uncaptioned photo -> Hashtag list",
+      "Price list -> Thank-you slide -> Random quote -> Cover title",
+      "Eye-catching visual hook -> Brief story & origin -> Close-up craftsmanship facts -> Question inviting comments",
+      "Dense paragraph of text -> Smaller paragraph of text -> Duplicate cover -> Blank ending slide"
+    ],
+    "correctAnswer": "Eye-catching visual hook -> Brief story & origin -> Close-up craftsmanship facts -> Question inviting comments",
+    "hintLevel1": "Pikirkan alur unggahan multimodal yang efektif: menarik perhatian dulu, memberi isi singkat yang kaya, lalu mengajak interaksi.",
+    "hintLevel2": "Struktur carousel ideal bergerak dari hook -> narasi/konteks -> detail visual -> ajakan berinteraksi (CTA).",
+    "explanation": "Urutan visual hook, cerita asal-usul singkat, fakta detail tenunan, lalu pertanyaan interaktif menjaga keterlibatan pembaca dari slide pertama hingga akhir.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Multimodal Posts",
+    "prompt": "You are posting an infographic summarizing teen digital habits. Which alt text description best improves accessibility for visually impaired users?",
+    "options": [
+      "Infographic comparing daily screen activities of 120 Indonesian high schoolers: 38% studying, 32% messaging, 20% entertainment, 10% creative hobbies.",
+      "Cool chart image made by me for school assignment.",
+      "Click link in bio to learn more #school #fyp #digital.",
+      "Picture.png uploaded at 9:14 AM."
+    ],
+    "correctAnswer": "Infographic comparing daily screen activities of 120 Indonesian high schoolers: 38% studying, 32% messaging, 20% entertainment, 10% creative hobbies.",
+    "hintLevel1": "Alt text yang baik menyampaikan informasi inti dan angka penting di dalam gambar secara ringkas dan objektif.",
+    "hintLevel2": "Bayangkan seseorang tidak dapat melihat grafik tersebut; deskripsi mana yang menyampaikan seluruh makna data?",
+    "explanation": "Opsi pertama menyajikan konteks gambar, sampel, serta persentase data utama sehingga pengguna pembaca layar (screen reader) memperoleh informasi yang setara.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Multimodal Posts",
+    "prompt": "Which sentence demonstrates accurate subject-verb agreement and clarity for a social media caption about digital identity?",
+    "options": [
+      "Each of the students in our workshop share their favorite tips online.",
+      "Neither the posters nor the short video explain how privacy settings works.",
+      "The collection of stories posted last week have inspired many readers.",
+      "Every curated profile, along with its captions, shapes how new audiences perceive you."
+    ],
+    "correctAnswer": "Every curated profile, along with its captions, shapes how new audiences perceive you.",
+    "hintLevel1": "Periksa subjek utama setiap kalimat; frasa seperti 'along with...' atau 'of the students' tidak mengubah bentuk tunggal subjek.",
+    "hintLevel2": "Kata 'Every', 'Each', dan 'The collection' adalah subjek tunggal sehingga memerlukan kata kerja berakhiran -s/-es.",
+    "explanation": "Subjek tunggal 'Every curated profile' tetap tunggal meskipun diikuti frasa 'along with its captions', sehingga tepat berpasangan dengan kata kerja tunggal 'shapes'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Multimodal Posts",
+    "prompt": "A student wants to repost a photo taken by an independent photographer for a school culture thread. Which caption practice reflects ethical digital attribution?",
+    "options": [
+      "Writing 'Image from Google' without naming the photographer",
+      "Obtaining permission when required, crediting the photographer by name, and linking to the original source",
+      "Cropping out the watermark so the layout looks cleaner",
+      "Using the photo silently because it was publicly visible online"
+    ],
+    "correctAnswer": "Obtaining permission when required, crediting the photographer by name, and linking to the original source",
+    "hintLevel1": "Foto publik di internet tetap memiliki hak cipta pemiliknya.",
+    "hintLevel2": "Atribusi etis mencakup izin (jika perlu), mencantumkan nama kreator asli, dan tautan sumber.",
+    "explanation": "Menghormati hak cipta dalam unggahan multimodal dilakukan dengan meminta izin jika perlu, menyebutkan nama fotografer, dan menyertakan tautan sumber asli.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Multimodal Posts",
+    "prompt": "Read the draft caption:\n'This post is about our digital literacy event yesterday. It was very good and everyone learned many things. Please like.'\nWhich revision creates a stronger hook and clearer call-to-action?",
+    "options": [
+      "Do you think you can spot a deepfake in 10 seconds? Swipe to see the 3 clues 80 students tested at yesterday's digital literacy lab, and comment which clue surprised you most.",
+      "Yesterday was our event and it was extremely good. Like and subscribe right now!",
+      "Event recap post: digital literacy is important. Many students attended. Thank you.",
+      "Our event happened yesterday. Here are some random pictures from our camera roll."
+    ],
+    "correctAnswer": "Do you think you can spot a deepfake in 10 seconds? Swipe to see the 3 clues 80 students tested at yesterday's digital literacy lab, and comment which clue surprised you most.",
+    "hintLevel1": "Hook yang kuat memicu rasa ingin tahu pembaca, dan CTA yang baik spesifik serta relevan dengan isi.",
+    "hintLevel2": "Pilih opsi yang mengganti kata umum ('very good', 'many things') dengan detail konkret dan pertanyaan interaktif.",
+    "explanation": "Revisi pertama membuka dengan pertanyaan tantangan spesifik (deepfake dalam 10 detik), menyajikan detail nyata (3 petunjuk, 80 siswa), dan menutup dengan ajakan berkomentar yang terarah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Multimodal Posts",
+    "prompt": "When designing a multimodal slide combining a short quote and a background photograph, why should a presenter avoid placing thin light-gray text over a busy, multicolored photo?",
+    "options": [
+      "Multicolored photos automatically erase written text after uploading.",
+      "Viewers prefer reading quotes only in black-and-white printed handouts.",
+      "Search engines penalize any slide that uses serif typography.",
+      "Poor visual contrast undermines legibility and prevents the text and image from reinforcing the same message."
+    ],
+    "correctAnswer": "Poor visual contrast undermines legibility and prevents the text and image from reinforcing the same message.",
+    "hintLevel1": "Pikirkan keterbacaan (legibility) ketika warna huruf hampir menyatu dengan latar yang ramai.",
+    "hintLevel2": "Teks multimodal harus bekerja selaras dengan gambar; kontras warna tinggi membantu audiens menangkap pesan dengan cepat.",
+    "explanation": "Teks abu-abu tipis di atas latar penuh warna memiliki kontras rendah sehingga sulit dibaca. Dalam desain multimodal, keterbacaan wajib dijaga agar elemen visual memperkuat pesan teks.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Multimodal Posts",
+    "prompt": "Read the multimodal post pairing:\nImage: Two smiling friends studying under a quiet library lamp with notebooks open.\nCaption Option: ?\nWhich caption achieves the strongest verbal-visual coherence for a post about healthy study identities?",
+    "options": [
+      "Just bought these flashy sneakers at the mall discount sale! #fashion",
+      "Real progress doesn't always look loud online; sometimes it's just two notebooks and a calm hour offline.",
+      "Why nobody invites me to weekend parties anymore, a 10-part rant.",
+      "Top 5 fastest racing games to download tonight while ignoring homework."
+    ],
+    "correctAnswer": "Real progress doesn't always look loud online; sometimes it's just two notebooks and a calm hour offline.",
+    "hintLevel1": "Koherensi verbal-visual berarti teks dan gambar menyampaikan suasana serta tema yang saling melengkapi.",
+    "hintLevel2": "Cocokkan isi gambar (dua teman belajar tenang di bawah lampu perpustakaan) dengan pesan refleksi belajar.",
+    "explanation": "Opsi kedua membangun makna selaras dengan foto dua teman belajar tenang: menegaskan bahwa kemajuan belajar tidak perlu selalu heboh di dunia maya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Multimodal Posts",
+    "prompt": "A student writes a formal LinkedIn-style post introducing her school debate project, but ends it with: 'Anyway lol follow me besties #slay #noCap #random.' What editing issue needs attention?",
+    "options": [
+      "The hashtag count is legally restricted on school projects.",
+      "The closing register and hashtags clash with the professional audience and purpose.",
+      "The post should be written entirely in slang to match academic expectations.",
+      "Adding more emojis is required to prove credibility to recruiters."
+    ],
+    "correctAnswer": "The closing register and hashtags clash with the professional audience and purpose.",
+    "hintLevel1": "Bandingkan gaya bahasa awal (formal, LinkedIn) dengan kalimat penutupnya ('lol', 'besties', '#slay').",
+    "hintLevel2": "Register bahasa harus konsisten dan menyesuaikan platform serta target audiens.",
+    "explanation": "Kalimat penutup dan tagar kasual tersebut tidak selaras (inconsistent register) dengan tujuan profesional dan audiens platform seperti LinkedIn.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Multimodal Posts",
+    "prompt": "Why is choosing specific, relevant hashtags such as #DigitalLiteracyID and #FactCheckYouth more effective than using #love #instagood #happy on an educational post?",
+    "options": [
+      "Specific hashtags make the image resolution automatically sharper.",
+      "General hashtags prevent captions from being translated by browsers.",
+      "Targeted hashtags connect the post with audiences actively seeking that topic rather than getting buried in unrelated feeds.",
+      "Educational platforms delete posts containing positive emotion hashtags."
+    ],
+    "correctAnswer": "Targeted hashtags connect the post with audiences actively seeking that topic rather than getting buried in unrelated feeds.",
+    "hintLevel1": "Bayangkan berapa juta unggahan memakai tagar umum seperti #happy dibanding tagar topik khusus.",
+    "hintLevel2": "Tagar bekerja sebagai alat kategorisasi agar konten ditemukan komunitas yang relevan.",
+    "explanation": "Tagar spesifik mengarahkan unggahan ke pembaca yang memang tertarik pada literasi digital, sedangkan tagar terlalu umum membuat unggahan tenggelam di lautan konten tak relevan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Multimodal Posts",
+    "prompt": "During a peer review of a presentation slide titled 'Teens Online', which feedback is the most actionable and constructive?",
+    "options": [
+      "This slide is boring and ugly, so you should start over.",
+      "Everything looks fine to me because I like blue backgrounds.",
+      "I think everyone already knows what teens do online.",
+      "Try replacing the three full paragraphs with a concise bar chart and one bold takeaway sentence so listeners focus on your voice."
+    ],
+    "correctAnswer": "Try replacing the three full paragraphs with a concise bar chart and one bold takeaway sentence so listeners focus on your voice.",
+    "hintLevel1": "Umpan balik konstruktif bersifat spesifik, menawarkan solusi konkret, dan menjelaskan alasannya.",
+    "hintLevel2": "Hindari komentar menghakimi tanpa arah atau pujian kosong tanpa rincian perbaikan.",
+    "explanation": "Opsi keempat spesifik menyebutkan masalah (tiga paragraf penuh), solusi (diagram batang dan satu kalimat inti), serta manfaatnya bagi fokus audiens.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+,
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Waste Management",
+    "prompt": "Read the dialogue:\nRina: 'Our school canteen keeps handing out foam boxes, yet simply banning them overnight might hurt small vendors.'\nArif: 'True. How about introducing a phased refillable-container discount while subsidizing compostable packaging during the transition?'\nWhat makes Arif's spoken proposal effective?",
+    "options": [
+      "He ignores Rina's economic concern to push an extreme immediate ban.",
+      "He suggests charging students triple without changing the packaging.",
+      "He proposes eliminating the school canteen completely to achieve zero waste.",
+      "He acknowledges the vendor impact and offers a gradual, balanced solution."
+    ],
+    "correctAnswer": "He acknowledges the vendor impact and offers a gradual, balanced solution.",
+    "hintLevel1": "Perhatikan kata 'True' diikuti solusi bertahap ('phased... during the transition').",
+    "hintLevel2": "Usulan kolaboratif mempertimbangkan hambatan ekonomi sekaligus tetap menuju target pengurangan sampah.",
+    "explanation": "Arif memvalidasi kekhawatiran Rina terhadap pedagang kecil, lalu menawarkan transisi bertahap berupa diskon wadah guna ulang dan subsidi kemasan ramah lingkungan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Waste Management",
+    "prompt": "In a school radio talk on waste sorting, a guest says: 'Recycling is actually the third line of defense, not the first. If we never reduce consumption or reuse items, recycling bins alone will quickly overflow.' What does the guest prioritize?",
+    "options": [
+      "Building larger landfills before educating households",
+      "Preventing waste generation before relying on recycling facilities",
+      "Banning recycling bins so people carry trash home",
+      "Replacing metal containers with single-use plastic bottles"
+    ],
+    "correctAnswer": "Preventing waste generation before relying on recycling facilities",
+    "hintLevel1": "Perhatikan urutan konsep 3R (Reduce, Reuse, Recycle) yang disiratkan oleh 'third line of defense'.",
+    "hintLevel2": "Daur ulang berada di urutan ketiga, jadi dua langkah sebelumnya harus didahulukan.",
+    "explanation": "Pembicara menekankan bahwa daur ulang hanyalah pertahanan ketiga; prioritas utamanya adalah mengurangi konsumsi (reduce) dan memakai ulang barang (reuse) sebelum sampah menumpuk.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Waste Management",
+    "prompt": "Read the exchange:\nFarah: 'Old phone batteries shouldn't go in the regular kitchen bin.'\nTono: 'Wait, why? They're tiny, so they won't take up space.'\nWhich response best corrects Tono's misconception using cause-and-effect reasoning?",
+    "options": [
+      "Even small batteries contain toxic heavy metals that can leach into soil and groundwater when crushed in landfills.",
+      "Tiny batteries actually multiply inside kitchen bins overnight.",
+      "Kitchen bins are strictly reserved for plastic bottles and cardboard.",
+      "Regular trash trucks refuse to pick up houses that own smartphones."
+    ],
+    "correctAnswer": "Even small batteries contain toxic heavy metals that can leach into soil and groundwater when crushed in landfills.",
+    "hintLevel1": "Cari alasan ilmiah mengenai bahaya limbah elektronik (e-waste) meski ukurannya kecil.",
+    "hintLevel2": "Logam berat dalam baterai bisa mencemari tanah dan air tanah jika berakhir di tempat pembuangan umum.",
+    "explanation": "Opsi pertama meluruskan salah kaprah ukuran dengan menjelaskan dampak kimiawi: logam berat beracun dari baterai dapat meresap ke tanah dan air tanah jika dibuang sembarangan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Waste Management",
+    "prompt": "Listen to a neighborhood leader speaking at a community meeting:\n'We could ask every household to separate organic scraps from dry plastics starting next Monday; however, providing labeled sacks first would make compliance much easier.'\nWhy does the speaker use the modal verb 'could' and the linker 'however'?",
+    "options": [
+      "To issue a strict legal command backed by heavy fines",
+      "To express complete hopelessness about neighborhood participation",
+      "To present a tentative suggestion and then introduce a practical precondition",
+      "To prove that organic waste can never be separated from plastics"
+    ],
+    "correctAnswer": "To present a tentative suggestion and then introduce a practical precondition",
+    "hintLevel1": "Bandingkan nuansa 'could' (saran terbuka) dengan 'must' (perintah mutlak).",
+    "hintLevel2": "Kata penghubung 'however' menandai syarat praktis agar saran tersebut berjalan lebih mudah.",
+    "explanation": "'Could' digunakan untuk mengajukan usulan yang sopan/terbuka, sedangkan 'however' menambahkan syarat pendukung agar warga lebih mudah mematuhi pemilahan sampah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Waste Management",
+    "prompt": "In a debate, a student says: 'Composting at school sounds messy, so it's probably not worth the effort.' Which counterargument is the most persuasive and realistic?",
+    "options": [
+      "Anyone who dislikes dirt does not care about the future of Indonesia.",
+      "Sealed aerobic composters minimize odor and pests while turning canteen scraps into free fertilizer for our school garden.",
+      "Schools in other countries never produce any vegetable peelings.",
+      "Composting instantly turns plastic wrappers into fertile soil within two days."
+    ],
+    "correctAnswer": "Sealed aerobic composters minimize odor and pests while turning canteen scraps into free fertilizer for our school garden.",
+    "hintLevel1": "Bantahan yang kuat langsung menjawab kekhawatiran lawan ('messy') sekaligus menunjukkan manfaat nyata.",
+    "hintLevel2": "Pilih opsi yang logis secara ilmiah dan relevan dengan konteks kebun sekolah.",
+    "explanation": "Opsi kedua meredam kekhawatiran soal kotor/bau dengan solusi teknis (komposter aerob tertutup) dan menawarkan manfaat konkret berupa pupuk gratis bagi kebun sekolah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Waste Management",
+    "prompt": "Read the short dialogue:\nGita: 'I bought a reusable bottle, so I'm basically saving the whole planet now.'\nBudi: 'That's a great start, though checking our food waste and energy habits matters too.'\nHow would you describe Budi's attitude?",
+    "options": [
+      "Envious and hostile toward Gita's purchase",
+      "Uninformed about single-use plastics",
+      "Indifferent to environmental issues",
+      "Encouraging yet realistically broadening the perspective"
+    ],
+    "correctAnswer": "Encouraging yet realistically broadening the perspective",
+    "hintLevel1": "Amati pujian di awal ('That's a great start') diikuti pengingat tenang setelah kata 'though'.",
+    "hintLevel2": "Budi tidak meremehkan langkah Gita, melainkan mengajak melihat kebiasaan lingkungan lain yang juga penting.",
+    "explanation": "Budi mengapresiasi upaya awal Gita secara positif, sekaligus memperluas sudut pandang bahwa menjaga lingkungan juga mencakup pengelolaan sisa makanan dan energi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Waste Management",
+    "prompt": "During a group presentation, a teammate accidentally says 'incinerating plastic solves pollution completely.' Which clarifying follow-up question from the audience encourages critical thinking?",
+    "options": [
+      "Could you clarify how your proposal addresses toxic air emissions and residual ash produced by burning plastic?",
+      "What color jacket are you wearing during next week's presentation?",
+      "Do you agree that plastic is made only from organic cotton?",
+      "Why didn't you make the presentation slides ten minutes shorter?"
+    ],
+    "correctAnswer": "Could you clarify how your proposal addresses toxic air emissions and residual ash produced by burning plastic?",
+    "hintLevel1": "Pertanyaan kritis menguji celah atau dampak sampingan dari klaim pembicara.",
+    "hintLevel2": "Membakar plastik memang mengurangi volume sampah, tetapi menimbulkan emisi udara beracun dan abu sisa.",
+    "explanation": "Pertanyaan pertama menyoroti efek samping nyata dari pembakaran plastik (emisi beracun dan abu sisa) sehingga mendorong pembicara menguji ulang klaimnya secara objektif.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Waste Management",
+    "prompt": "Read the spoken testimony from a community waste bank volunteer:\n'At first, residents laughed at trading empty bottles for notebook savings. Once two families paid part of their monthly electricity bill from the bank balance, thirty more households signed up.'\nWhat turning point changed the residents' attitude?",
+    "options": [
+      "A mandatory city fine forced everyone to attend meetings.",
+      "The volunteer donated brand-new motorcycles to every street.",
+      "Tangible economic benefits demonstrated by early participants built wider trust.",
+      "The waste bank stopped accepting plastic bottles altogether."
+    ],
+    "correctAnswer": "Tangible economic benefits demonstrated by early participants built wider trust.",
+    "hintLevel1": "Perhatikan klausa yang diawali kata 'Once...' sebagai pemicu perubahan sikap warga.",
+    "hintLevel2": "Bukti nyata berupa bantuan membayar tagihan listrik membuat warga lain yakin ikut bergabung.",
+    "explanation": "Sikap skeptis berubah setelah dua keluarga membuktikan manfaat ekonomi nyata dari saldo bank sampah, sehingga mendorong partisipasi puluhan rumah tangga lain.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Waste Management",
+    "prompt": "Which spoken sentence uses 'had better' appropriately to give urgent practical advice about hazardous waste?",
+    "options": [
+      "You had better painted the trash bin yellow last summer.",
+      "We had better label this bottle of used cooking oil clearly before someone mistakes it for tea.",
+      "She had better to buy more disposable cups for tomorrow's picnic.",
+      "They had better ignoring the broken fluorescent tube on the floor."
+    ],
+    "correctAnswer": "We had better label this bottle of used cooking oil clearly before someone mistakes it for tea.",
+    "hintLevel1": "Periksa struktur tata bahasa yang benar setelah ungkapan 'had better'.",
+    "hintLevel2": "Pola 'had better' selalu diikuti kata kerja dasar tanpa 'to' (bare infinitive): subject + had better + V1.",
+    "explanation": "Setelah 'had better', kata kerja harus berbentuk bare infinitive (V1 tanpa 'to'). Opsi kedua ('had better label') benar secara tata bahasa dan kontekstual memberi peringatan praktis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Listening & Speaking: Waste Management",
+    "prompt": "A student summarizes a panel discussion by saying: 'All three speakers disagreed on budgets, yet they converged on one urgency: cutting single-use plastics at the source.' What does 'converged on' mean here?",
+    "options": [
+      "Reached a shared point of agreement",
+      "Abandoned the topic completely",
+      "Refused to listen to each other",
+      "Postponed the discussion indefinitely"
+    ],
+    "correctAnswer": "Reached a shared point of agreement",
+    "hintLevel1": "Lihat kontras dengan kata 'disagreed' sebelum kata 'yet'.",
+    "hintLevel2": "Jika awalnya berbeda pendapat soal anggaran, kata setelah 'yet' berarti mereka akhirnya sepakat pada satu hal.",
+    "explanation": "Frasa 'converged on' bermakna bertemu atau sepakat pada satu titik gagasan yang sama, yaitu mengurangi plastik sekali pakai dari sumbernya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Descriptive Texts",
+    "prompt": "Read the descriptive passage:\n'Along the northern coast of Semarang, tangled mangrove roots arch above brackish water like quiet wooden bridges. At low tide, the mudflat glistens with tiny crabs darting into dark burrows while distant ships hum faintly beyond the breakwaters.'\nWhich structural element of a descriptive text does this paragraph primarily exemplify?",
+    "options": [
+      "Complication presenting a major narrative climax",
+      "Reiteration summarizing arguments with statistics",
+      "Description portraying vivid sensory details of a specific habitat",
+      "Procedure listing step-by-step instructions to plant trees"
+    ],
+    "correctAnswer": "Description portraying vivid sensory details of a specific habitat",
+    "hintLevel1": "Perhatikan penggunaan pancaindra (penglihatan, suara) dan kata sifat spesifik untuk menggambarkan satu tempat.",
+    "hintLevel2": "Teks deskriptif memiliki struktur utama: Identification dan Description.",
+    "explanation": "Paragraf ini kaya detail indrawi (akar bakau melengkung, lumpur berkilau, dengung kapal) untuk melukiskan ciri khas ekosistem pesisir. Itu adalah bagian Description dalam teks deskriptif.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Descriptive Texts",
+    "prompt": "Read the sentence:\n'Visitors are immediately greeted by a ___ forest canopy that shields the narrow trail from the midday heat.'\nWhich noun phrase follows standard English adjective order?",
+    "options": [
+      "green lush ancient towering",
+      "ancient towering green lush",
+      "green ancient towering lush",
+      "lush towering ancient green"
+    ],
+    "correctAnswer": "lush towering ancient green",
+    "hintLevel1": "Ingat urutan kata sifat (OSASCOMP): Opinion, Size, Age, Shape, Color, Origin, Material, Purpose.",
+    "hintLevel2": "Kelompokkan kata: 'lush' (opinion), 'towering' (size), 'ancient' (age), 'green' (color).",
+    "explanation": "Urutan adjective bahasa Inggris mengikuti pola Opinion (lush) -> Size (towering) -> Age (ancient) -> Color (green). Jadi frasa yang tepat adalah 'lush towering ancient green'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Descriptive Texts",
+    "prompt": "Read the passage:\n'Once a crystal-clear ribbon feeding three rice terraces, the river now winds sluggishly beneath a film of detergent foam and tangled sachets. Only near the upper spring does water still taste cool and alive.'\nWhat is the author's primary purpose in contrasting past and present imagery?",
+    "options": [
+      "To advertise laundry detergent brands sold near the village",
+      "To evoke awareness of environmental degradation through vivid sensory contrast",
+      "To instruct farmers on how to construct deeper rice terraces",
+      "To prove that mountain springs naturally produce detergent foam"
+    ],
+    "correctAnswer": "To evoke awareness of environmental degradation through vivid sensory contrast",
+    "hintLevel1": "Bandingkan citra 'crystal-clear ribbon' dengan 'sluggishly beneath a film of detergent foam'.",
+    "hintLevel2": "Kontras tajam antara kondisi dulu yang bersih dan sekarang yang tercemar dipakai penulis untuk menggugah kepedulian.",
+    "explanation": "Dengan menyandingkan keindahan masa lalu dan pencemaran masa kini secara visual, penulis bertujuan membangkitkan kesadaran pembaca terhadap kerusakan lingkungan sungai.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Descriptive Texts",
+    "prompt": "In the sentence 'The coral reef acts as an underwater city, sheltering hundreds of fragile species within its limestone towers,' what figurative device is used?",
+    "options": [
+      "Metaphor comparing the reef directly to a city",
+      "Hyperbole exaggerating the ocean's temperature",
+      "Irony implying reefs actually harm marine life",
+      "Alliteration repeating initial vowel sounds"
+    ],
+    "correctAnswer": "Metaphor comparing the reef directly to a city",
+    "hintLevel1": "Perhatikan perbandingan langsung antara 'coral reef' dan 'an underwater city' tanpa memakai 'like' atau 'as' dalam makna persamaan.",
+    "hintLevel2": "Perbandingan tak langsung (tidak memakai kata 'like/seperti' untuk menyerupakan) disebut metafora.",
+    "explanation": "Frasa 'an underwater city' dan 'its limestone towers' adalah metafora yang menyamakan fungsi terumbu karang dengan kota tempat tinggal beragam spesies.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Descriptive Texts",
+    "prompt": "Read the descriptive excerpt about Tanjung Puting:\n'Before dawn, mist hovers quietly over the peat-dark river. Suddenly, the high canopy trembles as an orangutan swings smoothly from branch to branch, sending a faint shower of dew onto our boat.'\nWhich word describes the river water's appearance?",
+    "options": [
+      "Treacherously shallow and boiling",
+      "Artificially dyed bright blue",
+      "Darkened naturally like peat soil",
+      "Completely frozen at sunrise"
+    ],
+    "correctAnswer": "Darkened naturally like peat soil",
+    "hintLevel1": "Amati kata majemuk 'peat-dark' pada frasa 'peat-dark river'.",
+    "hintLevel2": "'Peat' berarti lahan gambut, yang secara alami berwarna cokelat kehitaman.",
+    "explanation": "Frasa 'peat-dark river' menggambarkan air sungai yang berwarna gelap alami khas perairan hutan gambut Kalimantan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Descriptive Texts",
+    "prompt": "Read the two brief descriptions:\nSite A: 'A terraced urban park bordered by shade trees, permeable stone paths, and humming rain gardens that absorb storm runoff.'\nSite B: 'An asphalt lot glaring under noon sunlight, empty except for parked scooters and a lone wilted shrub.'\nWhich environmental function is clearly stronger at Site A?",
+    "options": [
+      "Maximizing heat reflection during sunny afternoons",
+      "Increasing motor vehicle storage capacity",
+      "Accelerating surface runoff into nearby streets",
+      "Managing rainwater naturally while moderating local heat"
+    ],
+    "correctAnswer": "Managing rainwater naturally while moderating local heat",
+    "hintLevel1": "Fokus pada kata kunci di Site A: 'shade trees', 'permeable stone paths', dan 'absorb storm runoff'.",
+    "hintLevel2": "'Permeable' berarti dapat menyerap air, dan 'shade' berarti memberi keteduhan.",
+    "explanation": "Site A memiliki pohon peneduh, jalur batu resapan (permeable), dan taman hujan yang menyerap limpasan air badai sekaligus menurunkan panas lokal.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Descriptive Texts",
+    "prompt": "Read the sentence:\n'Even during the dry season, the karst hills retain a surprising resilience, sprouting pale ferns along damp limestone crevices.'\nWhat does 'resilience' most closely mean here?",
+    "options": [
+      "Fragility when exposed to sunlight",
+      "Ability to endure and recover despite harsh conditions",
+      "Complete dependency on artificial irrigation",
+      "Tendency to erode within a single week"
+    ],
+    "correctAnswer": "Ability to endure and recover despite harsh conditions",
+    "hintLevel1": "Lihat petunjuk setelah kata 'resilience': bukit kapur tetap menumbuhkan pakis meski musim kemarau.",
+    "hintLevel2": "Kata 'Even during the dry season' menandakan ketangguhan atau daya tahan menghadapi kondisi sulit.",
+    "explanation": "'Resilience' bermakna ketangguhan atau kemampuan bertahan dan pulih di tengah kondisi lingkungan yang berat seperti musim kering.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Descriptive Texts",
+    "prompt": "Read the identification paragraph:\n'Located in East Nusa Tenggara, Komodo National Park encompasses rugged volcanic islands framed by turquoise bays. Famous for its prehistoric giant lizards, the park also protects seagrass meadows vital to sea turtles.'\nWhy is this paragraph classified as the 'Identification' section?",
+    "options": [
+      "It introduces the specific subject, its location, and its overarching significance.",
+      "It recounts a chronological story about a single tourist getting lost.",
+      "It argues that tourism fees should be raised by 50 percent immediately.",
+      "It gives exact driving directions and ferry ticket prices."
+    ],
+    "correctAnswer": "It introduces the specific subject, its location, and its overarching significance.",
+    "hintLevel1": "Identification dalam teks deskriptif selalu membuka paragraf pertama dengan memperkenalkan objek secara umum.",
+    "hintLevel2": "Perhatikan nama tempat, lokasi geografis, dan gambaran umum yang menjadi pembuka teks.",
+    "explanation": "Bagian Identification berfungsi mengenalkan objek spesifik yang akan dideskripsikan (Taman Nasional Komodo), letaknya, dan ciri/nilai utamanya secara ringkas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Descriptive Texts",
+    "prompt": "Which sentence from a nature essay uses spatial organization to guide the reader's gaze smoothly?",
+    "options": [
+      "First buy seeds, second dig a hole, and third water the pot every morning.",
+      "In 1998 volunteers planted trees, then in 2010 the park earned awards.",
+      "Recycling saves energy, whereas landfilling consumes valuable land.",
+      "At the valley floor gleams a narrow brook; rising above its banks are mossy cliffs crowned by misty pines."
+    ],
+    "correctAnswer": "At the valley floor gleams a narrow brook; rising above its banks are mossy cliffs crowned by misty pines.",
+    "hintLevel1": "Spatial organization menata deskripsi berdasarkan posisi ruang (bawah ke atas, kiri ke kanan, dekat ke jauh).",
+    "hintLevel2": "Cari kalimat yang memindahkan pandangan mata dari dasar lembah naik ke tebing hingga puncak pinus.",
+    "explanation": "Opsi keempat menggunakan urutan spasial (valley floor -> rising above its banks -> crowned by misty pines) sehingga pembaca dapat membayangkan tata ruang lanskap secara runtut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Reading & Viewing: Descriptive Texts",
+    "prompt": "Read the descriptive excerpt:\n'Beneath the seemingly quiet forest floor lies a tireless network of fungi threads transporting nutrients between neighboring trees.'\nWhat misconception does the word 'seemingly' challenge?",
+    "options": [
+      "That trees never grow near forest floors",
+      "That fungi are brighter than green leaves",
+      "That the forest floor is lifeless and inactive simply because it looks still",
+      "That sunlight cannot reach tall branches"
+    ],
+    "correctAnswer": "That the forest floor is lifeless and inactive simply because it looks still",
+    "hintLevel1": "Kata 'seemingly' (tampaknya/seolah-olah) memberi sinyal bahwa kenyataan sebenarnya berbeda dari penampilan luar.",
+    "hintLevel2": "Bandingkan kesan luar ('quiet') dengan fakta di bawahnya ('tireless network... transporting nutrients').",
+    "explanation": "'Seemingly quiet' menyangkal anggapan keliru bahwa lantai hutan yang tampak tenang itu pasif atau tidak hidup, padahal di bawahnya berlangsung jaringan pertukaran nutrisi yang aktif.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Environmental Campaigns",
+    "prompt": "Which campaign slogan is the most specific, memorable, and action-oriented for reducing single-use cups at a senior high school?",
+    "options": [
+      "Bring Your Tumbler, Skip 500 Plastic Cups a Week!",
+      "Maybe think about the environment whenever you have free time.",
+      "Our school cares a lot about sustainability and nice green things.",
+      "Water exists on planet Earth, so please consider drinking politely."
+    ],
+    "correctAnswer": "Bring Your Tumbler, Skip 500 Plastic Cups a Week!",
+    "hintLevel1": "Slogan kampanye kuat memakai kata kerja perintah yang jelas dan dampak terukur.",
+    "hintLevel2": "Bandingkan mana slogan yang singkat, konkret (angka 500 gelas), dan mudah diingat siswa.",
+    "explanation": "Opsi pertama langsung memberi perintah tindakan nyata ('Bring Your Tumbler') sekaligus menunjukkan dampak konkret ('Skip 500 Plastic Cups a Week'), sehingga persuasif dan mudah diingat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Environmental Campaigns",
+    "prompt": "A beverage company prints '100% Eco-Friendly Vibe' on a plastic bottle wrapper without any certification, recycling instructions, or material data. What campaign writing flaw does this illustrate?",
+    "options": [
+      "Evidence-based storytelling",
+      "Greenwashing through vague, unsubstantiated claims",
+      "Transparent lifecycle reporting",
+      "Academic citation formatting"
+    ],
+    "correctAnswer": "Greenwashing through vague, unsubstantiated claims",
+    "hintLevel1": "Istilah kampanye untuk klaim ramah lingkungan yang kabur atau menyesatkan tanpa bukti terukur.",
+    "hintLevel2": "Frasa 'Eco-Friendly Vibe' tidak punya dasar sertifikasi atau penjelasan teknis bahan kemasan.",
+    "explanation": "Klaim kabur seperti '100% Eco-Friendly Vibe' tanpa bukti maupun data daur ulang merupakan praktik greenwashing yang merusak kredibilitas kampanye lingkungan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Environmental Campaigns",
+    "prompt": "You are designing a printed campaign poster for a school plastic-free week. Which visual hierarchy order helps viewers grasp the message in under five seconds?",
+    "options": [
+      "Tiny legal disclaimer -> Full-page bibliography -> Small headline -> Hidden QR code",
+      "Uniform wall of 10-point text -> Border decorations -> Club logo covering the title",
+      "Three competing giant titles -> No blank space -> Blurred icon at the bottom",
+      "Bold headline hook -> Single impactful graphic/stat -> Short bullet actions -> Clear call-to-action with date/place"
+    ],
+    "correctAnswer": "Bold headline hook -> Single impactful graphic/stat -> Short bullet actions -> Clear call-to-action with date/place",
+    "hintLevel1": "Hierarki visual memandu mata pembaca dari elemen paling besar dan menarik menuju detail tindakan.",
+    "hintLevel2": "Urutan efektif poster: Judul utama -> Visual/fakta kunci -> Aksi singkat -> Ajakan bertindak dan waktu.",
+    "explanation": "Hierarki visual yang dimulai dari judul tebal, satu grafik/statistik mencolok, poin tindakan singkat, hingga CTA berisi waktu dan tempat membuat pesan langsung dipahami dalam hitungan detik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Environmental Campaigns",
+    "prompt": "Which sentence combines emotional appeal (pathos) with verifiable data (logos) effectively for a mangrove campaign pitch?",
+    "options": [
+      "Mangroves are very nice plants that some people happen to like visiting.",
+      "Planting trees fixes every social problem instantly without anyone spending money.",
+      "Every tide erodes another meter of Kampung Nelayan's shoreline; restoring 2 hectares of mangroves can buffer wave energy and shelter local fish nurseries.",
+      "Ignore the scientific reports and just feel terribly sad about coastlines today."
+    ],
+    "correctAnswer": "Every tide erodes another meter of Kampung Nelayan's shoreline; restoring 2 hectares of mangroves can buffer wave energy and shelter local fish nurseries.",
+    "hintLevel1": "Cari kalimat yang menyentuh kepedulian terhadap warga pesisir sekaligus mencantumkan fakta/skala nyata.",
+    "hintLevel2": "Keseimbangan persuasi yang kuat menggabungkan gambaran nyata kehidupan warga (pathos) dan ukuran spesifik (logos).",
+    "explanation": "Opsi ketiga memadukan urgensi nyata bagi warga Kampung Nelayan (emosi) dengan target terukur (2 hektar mangrove) serta fungsi ekologisnya (data/logika).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Environmental Campaigns",
+    "prompt": "Read the campaign copy:\n'To prevent clogged drains before the rainy season, ___.'\nWhich ending uses an active imperative verb for the clearest call-to-action?",
+    "options": [
+      "join Saturday's 7 AM canal cleanup outside the town hall with gloves and a sack",
+      "maybe canals might possibly be considered cleaner by residents someday",
+      "it has been historically noted that clean drains were appreciated by people",
+      "the issue of clogged drainage is an interesting topic worthy of long essays"
+    ],
+    "correctAnswer": "join Saturday's 7 AM canal cleanup outside the town hall with gloves and a sack",
+    "hintLevel1": "Kalimat imperatif (perintah/ajakan aktif) dimulai langsung dengan kata kerja bentuk dasar (V1).",
+    "hintLevel2": "Periksa juga kelengkapan informasi praktis: kapan, di mana, dan apa yang perlu dibawa.",
+    "explanation": "Opsi pertama diawali kata kerja imperatif aktif ('join') dan menyertakan rincian waktu, lokasi, serta perlengkapan sehingga mudah langsung ditindaklanjuti audiens.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Environmental Campaigns",
+    "prompt": "A team adapts its water-conservation campaign for two audiences: elementary students and city council members. Which adaptation strategy is the most appropriate?",
+    "options": [
+      "Using complex municipal budget spreadsheets for elementary students",
+      "Creating an interactive mascot story for elementary students, and a cost-saving infrastructure brief for council members",
+      "Reading the exact same technical policy document to both groups without edits",
+      "Using only cartoon stickers when presenting funding proposals to city officials"
+    ],
+    "correctAnswer": "Creating an interactive mascot story for elementary students, and a cost-saving infrastructure brief for council members",
+    "hintLevel1": "Pertimbangkan usia, minat, dan kewenangan masing-masing audiens.",
+    "hintLevel2": "Anak SD mudah terhubung lewat cerita interaktif, sedangkan pejabat kota perlu ringkasan biaya dan kebijakan.",
+    "explanation": "Kampanye efektif menyesuaikan format, bahasa, dan argumen dengan kebutuhan audiens: cerita maskot interaktif untuk anak SD, serta ringkasan efisiensi anggaran untuk pejabat kota.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Environmental Campaigns",
+    "prompt": "Which sentence in a campaign proposal uses a cohesive transition word accurately to introduce a practical result?",
+    "options": [
+      "We installed water-refill stations on every floor; however, bottle waste dropped immediately because nobody liked it.",
+      "We installed water-refill stations on every floor; although, plastic waste fell by 40 percent.",
+      "We installed water-refill stations on every floor; meanwhile, the school was painted blue ten years ago.",
+      "We installed water-refill stations on every floor; consequently, weekly plastic bottle waste dropped by 40 percent."
+    ],
+    "correctAnswer": "We installed water-refill stations on every floor; consequently, weekly plastic bottle waste dropped by 40 percent.",
+    "hintLevel1": "Cari kata penghubung yang menyatakan hubungan sebab -> akibat (result).",
+    "hintLevel2": "'However' dan 'although' menyatakan pertentangan, sedangkan 'consequently' berarti akibatnya.",
+    "explanation": "Kata penghubung 'consequently' tepat menautkan tindakan pemasangan stasiun isi ulang air dengan akibat nyata berupa penurunan 40 persen sampah botol plastik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Environmental Campaigns",
+    "prompt": "When revising a draft poster, a teacher says: 'Change passive phrasing like \"Plastic should be avoided by students\" into a punchier direct line.' Which revision best fulfills this advice?",
+    "options": [
+      "The avoidance of plastic by all students is being requested.",
+      "It is advised that plastic items be left unused by youths.",
+      "Choose reusable gear today and keep plastic out of our campus.",
+      "Plastic was unfortunately purchased by many people yesterday."
+    ],
+    "correctAnswer": "Choose reusable gear today and keep plastic out of our campus.",
+    "hintLevel1": "Pilih kalimat aktif langsung yang singkat, berenergi, dan tidak bertele-tele.",
+    "hintLevel2": "Kalimat aktif mengajak audiens langsung lewat kata kerja 'Choose' dan 'keep'.",
+    "explanation": "Revisi ketiga mengubah kalimat pasif kaku menjadi ajakan aktif langsung yang ringkas, bertenaga, dan mudah menggerakkan siswa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Environmental Campaigns",
+    "prompt": "A student writes: 'Our eco-club should track how many kilograms of paper we divert each month and share a public scoreboard.' Why does this strengthen the campaign?",
+    "options": [
+      "Visible progress metrics maintain momentum and build accountability among participants.",
+      "Monthly scoreboards guarantee that paper factories shut down permanently.",
+      "Hiding results from students usually encourages faster recycling habits.",
+      "Tracking kilograms removes the need to separate paper from wet food waste."
+    ],
+    "correctAnswer": "Visible progress metrics maintain momentum and build accountability among participants.",
+    "hintLevel1": "Pikirkan dampak psikologis ketika peserta kampanye dapat melihat hasil nyata usaha mereka secara berkala.",
+    "hintLevel2": "Angka progres yang transparan menumbuhkan rasa tanggung jawab dan semangat berkelanjutan.",
+    "explanation": "Mempublikasikan capaian terukur menjaga motivasi peserta dan membangun akuntabilitas karena komunitas melihat bahwa aksi kecil mereka menghasilkan dampak nyata.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 1,
+    "chapterTag": "Writing & Presenting: Environmental Campaigns",
+    "prompt": "Which sentence demonstrates correct modal usage to distinguish moral responsibility from mere possibility in an environmental campaign?",
+    "options": [
+      "Local markets could vanish tomorrow, so shoppers must ignore reusable bags.",
+      "We must protect neighborhood waterways from dumping, and expanding community cleanups could accelerate recovery.",
+      "Students might never throw trash in bins if we should ask politely.",
+      "Factories mustn't reduce waste because cleaner technology can cost money."
+    ],
+    "correctAnswer": "We must protect neighborhood waterways from dumping, and expanding community cleanups could accelerate recovery.",
+    "hintLevel1": "Cocokkan fungsi modal: 'must' menyatakan keharusan/tanggung jawab kuat, sedangkan 'could' menyatakan kemungkinan atau potensi hasil.",
+    "hintLevel2": "Periksa juga logika makna kalimat agar pesan tetap konsisten mendukung perlindungan lingkungan.",
+    "explanation": "Opsi kedua memakai 'must' secara tepat untuk kewajiban melindungi saluran air dan 'could' untuk kemungkinan positif perluasan aksi bersih-bersih komunitas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+,
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Healthy Habits Discussion",
+    "prompt": "Read the dialogue:\nSinta: 'I pull all-nighters before exams because extra study hours must help my grades.'\nDimas: 'Actually, skipping sleep weakens memory consolidation, so you might remember less even after studying longer.'\nWhat is Dimas's main argument?",
+    "options": [
+      "Exams should be canceled whenever students feel tired.",
+      "Sleep deprivation can counteract the benefits of extended studying by impairing memory.",
+      "Studying for only five minutes guarantees top scores on every test.",
+      "Students should never review notes the evening before an exam."
+    ],
+    "correctAnswer": "Sleep deprivation can counteract the benefits of extended studying by impairing memory.",
+    "hintLevel1": "Perhatikan istilah 'weakens memory consolidation' dan akibatnya 'remember less'.",
+    "hintLevel2": "Dimas tidak melarang belajar, melainkan mengingatkan bahwa begadang justru mengganggu daya ingat.",
+    "explanation": "Dimas menekankan bahwa kurang tidur mengganggu konsolidasi memori sehingga tambahan jam belajar malam hari justru tidak efektif untuk mengingat materi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Healthy Habits Discussion",
+    "prompt": "During a counseling podcast, a guest says: 'Taking a ten-minute walk after sitting for an hour isn't laziness; it resets focus and reduces eye strain.' Which speaker response best paraphrases and extends this point?",
+    "options": [
+      "So brief active breaks can boost concentration, which makes them useful during long study sessions too.",
+      "That means we should skip every afternoon class to walk around the neighborhood.",
+      "In other words, resting your eyes only helps professional athletes.",
+      "So sitting still for eight straight hours is the healthiest study habit."
+    ],
+    "correctAnswer": "So brief active breaks can boost concentration, which makes them useful during long study sessions too.",
+    "hintLevel1": "Parafrasa yang tepat mempertahankan ide pokok (jeda gerak singkat menyegarkan fokus) lalu mengembangkannya secara wajar.",
+    "hintLevel2": "Hindari kesimpulan ekstrem yang menyimpang dari maksud pembicara.",
+    "explanation": "Opsi pertama merangkum gagasan inti ('resets focus' -> 'boost concentration') dan menghubungkannya secara logis dengan sesi belajar panjang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Healthy Habits Discussion",
+    "prompt": "Read the exchange:\nAyu: 'I can't afford an expensive gym membership, so staying fit feels impossible.'\nFajar: '___'\nWhich spoken response demonstrates empathy and offers a realistic alternative?",
+    "options": [
+      "You just need to work harder and stop complaining about money.",
+      "Why don't you borrow money to buy luxury treadmill equipment?",
+      "I hear you, gym fees are steep; brisk walking, jumping rope, or bodyweight routines at home work just as well.",
+      "Staying fit is only for people who live near big fitness centers."
+    ],
+    "correctAnswer": "I hear you, gym fees are steep; brisk walking, jumping rope, or bodyweight routines at home work just as well.",
+    "hintLevel1": "Empati ditandai dengan mengakui perasaan lawan bicara terlebih dahulu sebelum menawarkan solusi.",
+    "hintLevel2": "Cari opsi yang menghargai keterbatasan biaya Ayu dan memberi alternatif olahraga murah/gratis.",
+    "explanation": "Fajar memvalidasi kendala biaya ('I hear you, gym fees are steep') lalu menyarankan latihan tanpa biaya mahal seperti jalan cepat, lompat tali, atau senam berat badan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Healthy Habits Discussion",
+    "prompt": "Which spoken statement correctly uses a conditional sentence to discuss realistic healthy habits?",
+    "options": [
+      "If you drank more water tomorrow, you would have never felt thirsty yesterday.",
+      "If students sleep seven to eight hours regularly, they felt much more energetic last year.",
+      "If I will stop eating sugary snacks, I would save money immediately.",
+      "If you swap one sugary drink for water each day, you will cut down your weekly sugar intake noticeably."
+    ],
+    "correctAnswer": "If you swap one sugary drink for water each day, you will cut down your weekly sugar intake noticeably.",
+    "hintLevel1": "Periksa kesesuaian bentuk kata kerja pada Conditional Type 1 (kebiasaan nyata/masa depan).",
+    "hintLevel2": "Pola Conditional Type 1: If + Simple Present (V1), subject + will + V1.",
+    "explanation": "Opsi keempat menggunakan pola Conditional Type 1 yang tepat: klausa syarat memakai Simple Present ('swap') dan klausa hasil memakai 'will cut down'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Healthy Habits Discussion",
+    "prompt": "In a discussion on balanced nutrition, Rehan states: 'Eating only salad all week is the smartest way to stay healthy.' What implicit assumption weakens his claim?",
+    "options": [
+      "He recognizes that adolescents need varied macronutrients including protein and healthy fats.",
+      "He assumes low-calorie raw vegetables alone provide complete energy and nutrition for active teenagers.",
+      "He cites a long-term clinical study conducted by pediatric nutritionists.",
+      "He encourages pairing meals with adequate sleep and hydration."
+    ],
+    "correctAnswer": "He assumes low-calorie raw vegetables alone provide complete energy and nutrition for active teenagers.",
+    "hintLevel1": "Asumsi tersirat adalah keyakinan tidak terucap yang menjadi dasar klaim seseorang.",
+    "hintLevel2": "Jika seseorang menganggap cukup makan salad saja, ia mengasumsikan salad memenuhi seluruh kebutuhan gizi remaja.",
+    "explanation": "Klaim Rehan lemah karena bertumpu pada asumsi keliru bahwa sayuran saja sudah mencukupi seluruh kebutuhan kalori, protein, lemak sehat, dan mikronutrien remaja aktif.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Healthy Habits Discussion",
+    "prompt": "Which expression best handles polite turn-taking when you want to contribute a different angle during a busy health roundtable?",
+    "options": [
+      "May I jump in briefly on the screen-time point? Mental fatigue matters as much as posture.",
+      "Be quiet for a second because my point is obviously smarter than yours.",
+      "Nobody here understands health, so let me take over the whole meeting.",
+      "Forget what everyone just said and stare at your notes."
+    ],
+    "correctAnswer": "May I jump in briefly on the screen-time point? Mental fatigue matters as much as posture.",
+    "hintLevel1": "Pilih ungkapan meminta izin berbicara secara santun dan langsung relevan dengan alur topik.",
+    "hintLevel2": "Frasa 'May I jump in briefly...' lazim digunakan dalam diskusi akademik berbahasa Inggris yang sopan.",
+    "explanation": "Opsi pertama menunjukkan etika giliran bicara (turn-taking) yang santun sekaligus menautkan argumen baru ke poin yang sedang dibahas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Healthy Habits Discussion",
+    "prompt": "Read the conversation:\nNabila: 'Do you prefer jogging outdoors or following indoor workout videos?'\nTari: 'I would rather jog in the park because morning sunlight lifts my mood more than staring at another screen.'\nWhat reason justifies Tari's preference?",
+    "options": [
+      "Indoor workout videos are banned in her neighborhood.",
+      "Jogging outdoors is always twice as fast as indoor exercise.",
+      "Natural daylight and a break from screens improve her emotional well-being.",
+      "She prefers watching television while running outdoors."
+    ],
+    "correctAnswer": "Natural daylight and a break from screens improve her emotional well-being.",
+    "hintLevel1": "Fokus pada alasan setelah kata 'because'.",
+    "hintLevel2": "'Morning sunlight lifts my mood' merujuk pada kesejahteraan emosional, ditambah menghindari menatap layar lagi.",
+    "explanation": "Tari memilih jogging di luar ruangan karena paparan cahaya pagi meningkatkan suasana hati dan mengurangi waktu menatap layar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Healthy Habits Discussion",
+    "prompt": "A school nurse remarks: 'Energy drinks promise instant alertness, yet they often leave students jittery and crashed by fifth period.' What does 'crashed' imply in this context?",
+    "options": [
+      "Achieved the highest grade in physical education",
+      "Improved deep concentration for the entire afternoon",
+      "Dropped a laptop onto the classroom floor",
+      "Experienced a sudden drop in energy and focus"
+    ],
+    "correctAnswer": "Experienced a sudden drop in energy and focus",
+    "hintLevel1": "Kontraskan 'instant alertness' (waspada seketika) dengan efek sesudah kata 'yet'.",
+    "hintLevel2": "Setelah lonjakan kafein dan gula mereda, tubuh mengalami penurunan energi mendadak (sugar/caffeine crash).",
+    "explanation": "Dalam bahasa percakapan tentang kesehatan, 'crashed' menggambarkan kelelahan dan penurunan fokus drastis setelah efek sementara minuman berenergi habis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Healthy Habits Discussion",
+    "prompt": "During peer feedback, a student says: 'When my friend feels overwhelmed, I usually suggest writing down three worries and tackling only the smallest one first.' What mental-health habit is being recommended?",
+    "options": [
+      "Suppressing stress completely without talking or reflecting",
+      "Avoiding all school responsibilities indefinitely",
+      "Breaking down overwhelming stress into manageable, concrete steps",
+      "Comparing one's anxiety with friends on social media"
+    ],
+    "correctAnswer": "Breaking down overwhelming stress into manageable, concrete steps",
+    "hintLevel1": "Lihat dua tindakan konkret: menuliskan kekhawatiran dan menyelesaikan yang paling kecil dulu.",
+    "hintLevel2": "Memecah masalah besar menjadi langkah kecil membuat stres lebih mudah dikendalikan.",
+    "explanation": "Saran tersebut membantu mengurangi rasa kewalahan (overwhelmed) dengan mengeksternalkan kekhawatiran ke tulisan lalu menyelesaikannya bertahap dari langkah terkecil.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Healthy Habits Discussion",
+    "prompt": "Read the snippet:\nCoach: 'Consistency beats intensity. Three moderate 30-minute sessions a week build stronger habits than one exhausting marathon you quit after Sunday.'\nWhich idiom best aligns with the Coach's advice?",
+    "options": [
+      "Burn the candle at both ends",
+      "Slow and steady wins the race",
+      "Bite off more than you can chew",
+      "Put all your eggs in one basket"
+    ],
+    "correctAnswer": "Slow and steady wins the race",
+    "hintLevel1": "Cocokkan pesan 'Consistency beats intensity' dengan peribahasa bahasa Inggris yang bermakna sama.",
+    "hintLevel2": "Melakukan kebiasaan secara bertahap dan konsisten lebih efektif daripada memforsir sekali lalu berhenti.",
+    "explanation": "Idiom 'Slow and steady wins the race' selaras dengan pesan pelatih bahwa konsistensi jangka panjang lebih unggul daripada latihan ekstrem yang cepat berhenti.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Analytical Exposition Texts",
+    "prompt": "Read the opening paragraph of an article:\n'Excessive late-night smartphone use undermines adolescents' academic readiness and mood regulation. Schools and families must therefore establish healthier evening screen routines before sleep disruption becomes chronic.'\nWhich element of an analytical exposition text is this paragraph?",
+    "options": [
+      "Orientation introducing fictional characters",
+      "Reiteration closing an earlier conclusion",
+      "Resolution solving a sudden plot conflict",
+      "Thesis clearly stating the writer's position on the issue"
+    ],
+    "correctAnswer": "Thesis clearly stating the writer's position on the issue",
+    "hintLevel1": "Ingat tiga struktur utama teks Analytical Exposition: Thesis, Arguments, dan Reiteration.",
+    "hintLevel2": "Paragraf pembuka yang menyampaikan sikap/posisi penulis atas suatu isu adalah Thesis.",
+    "explanation": "Paragraf ini memperkenalkan topik dan langsung menyatakan pendirian penulis (bahwa penggunaan ponsel larut malam berdampak buruk dan perlu ditata). Itu merupakan bagian Thesis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Analytical Exposition Texts",
+    "prompt": "Read the sentence:\n'Sugary packaged drinks spike blood glucose rapidly; ___, regular consumption increases the long-term risk of metabolic disorders.'\nWhich internal conjunction best completes the logical relationship?",
+    "options": [
+      "nevertheless",
+      "in contrast",
+      "consequently",
+      "similarly"
+    ],
+    "correctAnswer": "consequently",
+    "hintLevel1": "Tentukan hubungan logis antara klausa pertama (lonjakan glukosa darah) dan klausa kedua (risiko gangguan metabolik).",
+    "hintLevel2": "Klausa kedua adalah akibat langsung dari klausa pertama.",
+    "explanation": "'Consequently' (akibatnya/oleh karena itu) menautkan sebab dan akibat secara tepat. Konjungsi 'nevertheless' dan 'in contrast' menyatakan pertentangan, sedangkan 'similarly' menyatakan kesamaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Analytical Exposition Texts",
+    "prompt": "Read the argument excerpt:\n'Regular aerobic exercise stimulates endorphin release and lowers cortisol levels. In a 2024 survey of 600 urban teens, students who exercised four days weekly reported 28% fewer stress symptoms than sedentary peers.'\nHow does the second sentence strengthen the first?",
+    "options": [
+      "It supplies quantitative survey evidence that supports the physiological claim.",
+      "It contradicts the first sentence by showing exercise raises stress.",
+      "It replaces logical reasoning with a purely emotional personal anecdote.",
+      "It changes the topic from aerobic exercise to dietary supplements."
+    ],
+    "correctAnswer": "It supplies quantitative survey evidence that supports the physiological claim.",
+    "hintLevel1": "Perhatikan jenis informasi di kalimat kedua: tahun, jumlah sampel (600), dan persentase (28%).",
+    "hintLevel2": "Dalam teks eksposisi analitis, klaim teoretis diperkuat oleh data empiris atau bukti kuantitatif.",
+    "explanation": "Kalimat kedua menambahkan bukti kuantitatif dari survei 600 remaja (28% lebih sedikit gejala stres) untuk memperkuat klaim ilmiah pada kalimat pertama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Analytical Exposition Texts",
+    "prompt": "A writer argues: 'Everyone in my class hates running, so physical education classes are useless for teenagers.' What logical flaw weakens this argument?",
+    "options": [
+      "Accurate statistical sampling",
+      "Hasty generalization from a tiny, unrepresentative group to all teenagers",
+      "Balanced consideration of counterarguments",
+      "Transparent citation of medical journals"
+    ],
+    "correctAnswer": "Hasty generalization from a tiny, unrepresentative group to all teenagers",
+    "hintLevel1": "Perhatikan lompatan dari pengalaman satu kelas menuju kesimpulan untuk seluruh remaja.",
+    "hintLevel2": "Menarik kesimpulan besar dari sampel yang sangat kecil dan tidak mewakili disebut generalisasi tergesa-gesa.",
+    "explanation": "Penulis melakukan hasty generalization karena menyimpulkan bahwa pelajaran olahraga tidak berguna bagi semua remaja hanya berdasarkan ketidaksukaan satu kelas terhadap lari.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Analytical Exposition Texts",
+    "prompt": "Why do analytical exposition texts predominantly use the Simple Present Tense rather than the Simple Past Tense?",
+    "options": [
+      "Because they narrate fictional fairy tales set in ancient kingdoms",
+      "Because they list chronological biography events from childhood",
+      "Because they focus strictly on hypothetical wishes that never happened",
+      "Because they express ongoing facts, general truths, and the writer's current viewpoint"
+    ],
+    "correctAnswer": "Because they focus strictly on hypothetical wishes that never happened",
+    "hintLevel1": "Pikirkan jenis teks yang membahas argumen umum dan kebenaran yang masih berlaku saat ini.",
+    "hintLevel2": "Tunggu, periksa ulang: mana tense untuk kebenaran umum dan opini penulis saat ini?",
+    "explanation": "Teks analytical exposition didominasi Simple Present Tense karena memaparkan fakta umum, hubungan sebab-akibat yang terus berlaku, serta sikap penulis saat ini."
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Analytical Exposition Texts",
+    "prompt": "Read the closing paragraph:\n'In short, prioritizing balanced meals, adequate rest, and active breaks is not an optional luxury for students. These daily investments safeguard both mental clarity and lifelong health.'\nWhat is the rhetorical function of this paragraph?",
+    "options": [
+      "To introduce an unrelated medical controversy",
+      "To describe a hospital building floor plan",
+      "To reiterate the central thesis and reinforce its significance",
+      "To narrate a funny mishap in the school cafeteria"
+    ],
+    "correctAnswer": "To reiterate the central thesis and reinforce its significance",
+    "hintLevel1": "Amati frasa penanda kesimpulan 'In short' di awal paragraf penutup.",
+    "hintLevel2": "Bagian akhir teks analytical exposition disebut Reiteration karena menegaskan kembali tesis.",
+    "explanation": "Dengan penanda 'In short', paragraf ini menegaskan ulang gagasan utama (Reiteration) bahwa gaya hidup sehat adalah kebutuhan pokok bagi kejernihan pikiran dan kesehatan jangka panjang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Analytical Exposition Texts",
+    "prompt": "Read the excerpt:\n'Ultra-processed snacks are deliberately formulated with hyper-palatable blends of salt, sugar, and fat. This design encourages habitual overconsumption, even when consumers no longer feel genuinely hungry.'\nWhat does 'hyper-palatable' most closely mean?",
+    "options": [
+      "Extremely appetizing in a way that triggers cravings",
+      "Completely tasteless and difficult to swallow",
+      "Rich in natural fiber and vitamins",
+      "Strictly regulated by school nutrition boards"
+    ],
+    "correctAnswer": "Extremely appetizing in a way that triggers cravings",
+    "hintLevel1": "Lihat petunjuk setelah kata 'hyper-palatable': campuran garam, gula, dan lemak yang memicu makan berlebihan.",
+    "hintLevel2": "Awalan 'hyper-' berarti berlebihan, dan 'palatable' berkaitan dengan cita rasa yang nikmat di lidah.",
+    "explanation": "'Hyper-palatable' merujuk pada makanan olahan yang dirancang sangat menggugah selera secara berlebihan sehingga mendorong konsumsi terus-menerus meski tidak lagi lapar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Analytical Exposition Texts",
+    "prompt": "Read the passage:\n'Some argue that banning energy drinks at school restricts student choice. Nevertheless, schools already restrict other risky products to protect minors whose bodies are still developing.'\nWhat argumentative strategy is the writer employing?",
+    "options": [
+      "Attacking the opponent's personal appearance",
+      "Addressing a counterargument and refuting it with a relevant precedent",
+      "Ignoring opposing views entirely to simplify the essay",
+      "Quoting anonymous rumors without verifying them"
+    ],
+    "correctAnswer": "Addressing a counterargument and refuting it with a relevant precedent",
+    "hintLevel1": "Perhatikan pola kalimat 'Some argue that... Nevertheless,...'",
+    "hintLevel2": "Menyebut pandangan lawan terlebih dahulu lalu membantahnya dengan analogi kebijakan yang sudah ada adalah cara berargumen yang matang.",
+    "explanation": "Penulis menyebutkan argumen tandingan ('restricts student choice') lalu mematahkannya dengan preseden nyata: sekolah memang membatasi produk berisiko demi melindungi remaja.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Analytical Exposition Texts",
+    "prompt": "Read the excerpt:\n'Preventive care costs far less than emergency treatment. Clinics that invest early in nutrition education and immunization consistently relieve the financial burden placed on public hospitals.'\nWhat is the author's tone toward preventive healthcare?",
+    "options": [
+      "Pragmatic and strongly supportive",
+      "Sarcastic and dismissive",
+      "Nostalgic and mournful",
+      "Hesitant and confused"
+    ],
+    "correctAnswer": "Pragmatic and strongly supportive",
+    "hintLevel1": "Amati penekanan efisiensi biaya ('costs far less', 'relieve the financial burden') yang mendukung layanan preventif.",
+    "hintLevel2": "Sikap yang menilai kebijakan dari manfaat praktis dan dukungan jelas disebut pragmatis dan suportif.",
+    "explanation": "Penulis mendukung kuat layanan pencegahan dengan alasan praktis dan ekonomis karena mengurangi beban finansial rumah sakit umum.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Analytical Exposition Texts",
+    "prompt": "Identify the sentence that best distinguishes a 'mental verb' commonly used to express judgment in analytical exposition texts:",
+    "options": [
+      "The runner sprinted smoothly around the wet stadium track.",
+      "Vendors packed fresh oranges into wooden crates before sunrise.",
+      "Doctors poured cold water into clean glass beakers.",
+      "Nutritionists argue that skipping breakfast consistently reduces morning concentration."
+    ],
+    "correctAnswer": "Nutritionists argue that skipping breakfast consistently reduces morning concentration.",
+    "hintLevel1": "Kata kerja mental (mental/thinking verbs) menyatakan proses berpikir, berpendapat, atau menilai (mis. believe, argue, realize).",
+    "hintLevel2": "Bedakan kata kerja fisik (sprinted, packed, poured) dengan kata kerja menyatakan argumen/pemikiran.",
+    "explanation": "Kata kerja 'argue' menyatakan pendapat atau penilaian intelektual yang khas dalam teks analytical exposition. Pilihan lain memakai kata kerja tindakan fisik (action verbs).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Health Speech",
+    "prompt": "Which opening hook is the most compelling for a high school speech about teen sleep deprivation?",
+    "options": [
+      "Raise your hand if you checked your phone after midnight last night. Now imagine driving a scooter tomorrow on half a battery; that is how an exhausted brain enters first period.",
+      "Hello everyone, my name is Andi and today I will read my essay about sleeping.",
+      "Sleep is defined by dictionaries as a naturally recurring state of mind and body.",
+      "I am going to talk for five minutes about health because the teacher assigned it."
+    ],
+    "correctAnswer": "Raise your hand if you checked your phone after midnight last night. Now imagine driving a scooter tomorrow on half a battery; that is how an exhausted brain enters first period.",
+    "hintLevel1": "Hook pidato efektif langsung melibatkan audiens dan menggunakan analogi yang dekat dengan keseharian siswa.",
+    "hintLevel2": "Hindari pembukaan kaku seperti membacakan definisi kamus atau mengeluhkan tugas guru.",
+    "explanation": "Opsi pertama langsung melibatkan audiens ('Raise your hand') dan menggunakan analogi baterai setengah penuh untuk menggambarkan otak kurang tidur di jam pertama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Health Speech",
+    "prompt": "Which line from a student health speech demonstrates effective parallel structure for rhythmic impact?",
+    "options": [
+      "We need eating better food, to sleep longer, and regular exercise habits.",
+      "Health means choosing water, sleeping enough, and the act of going for walks.",
+      "We must nourish our bodies wisely, protect our sleep fiercely, and move our muscles daily.",
+      "Students should drink water, staying calm, and to rest properly every night."
+    ],
+    "correctAnswer": "We must nourish our bodies wisely, protect our sleep fiercely, and move our muscles daily.",
+    "hintLevel1": "Paralelisme (parallel structure) menuntut pola tata bahasa yang seragam pada setiap unsur berurutan.",
+    "hintLevel2": "Cocokkan pola: [kata kerja dasar] + [our + kata benda jamak] + [kata keterangan].",
+    "explanation": "Opsi ketiga memiliki struktur gramatikal paralel yang rapi dan berirama: nourish our bodies wisely, protect our sleep fiercely, move our muscles daily.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Health Speech",
+    "prompt": "Which transition sentence acts as the clearest verbal signpost when shifting from the problem section to the solution section of a speech?",
+    "options": [
+      "Anyway, moving right along to something completely random on my slide.",
+      "Now that we have seen why stress builds up during exam week, let us explore three simple habits that help us reset in under ten minutes.",
+      "Stress is very bad and also there are some tips somewhere on the next page.",
+      "Thank you for listening to my speech, have a nice day everyone."
+    ],
+    "correctAnswer": "Now that we have seen why stress builds up during exam week, let us explore three simple habits that help us reset in under ten minutes.",
+    "hintLevel1": "Signposting dalam pidato merangkum bagian yang baru selesai lalu memandu pendengar ke bagian berikutnya.",
+    "hintLevel2": "Pola efektif: 'Now that we have seen [masalah], let us explore [solusi]...'",
+    "explanation": "Opsi kedua menjadi penanda arah (signpost) yang jelas karena menjembatani rangkuman penyebab stres menuju tiga solusi praktis yang akan dipaparkan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Health Speech",
+    "prompt": "Why do skilled speakers use rhetorical questions like 'If we recharge our phones every single night, why do we deny our own minds the same care?'",
+    "options": [
+      "To force audience members to stand up and answer loudly during a formal speech",
+      "To fill awkward silence when the speaker forgets the main outline",
+      "To quiz the teacher on smartphone battery chemistry",
+      "To prompt silent reflection and emphasize an obvious contrast persuasively"
+    ],
+    "correctAnswer": "To prompt silent reflection and emphasize an obvious contrast persuasively",
+    "hintLevel1": "Pertanyaan retoris tidak dimaksudkan untuk dijawab langsung secara lisan oleh pendengar.",
+    "hintLevel2": "Tujuannya menggugah audiens merenungkan perbandingan antara merawat ponsel dan merawat diri sendiri.",
+    "explanation": "Pertanyaan retoris dipakai untuk mendorong perenungan dalam hati audiens dan menyoroti kontras ironis secara persuasif.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Health Speech",
+    "prompt": "Read the wordy draft sentence:\n'It is definitely very important and essential for each and every student to completely avoid not drinking enough water during the hot afternoon hours.'\nWhich revision is the most concise and direct for spoken delivery?",
+    "options": [
+      "In the afternoon, avoiding the failure to hydrate is something students must think carefully about.",
+      "Each student should definitely consider the importance of hydration completely during afternoons.",
+      "Drink enough water throughout hot afternoons to stay alert and hydrated.",
+      "Not drinking insufficient amounts of water is very essential for students every single afternoon."
+    ],
+    "correctAnswer": "Drink enough water throughout hot afternoons to stay alert and hydrated.",
+    "hintLevel1": "Hilangkan pengulangan kata ('definitely very important and essential') dan negasi ganda ('avoid not drinking').",
+    "hintLevel2": "Pilih kalimat terpendek yang mempertahankan seluruh pesan inti secara lugas.",
+    "explanation": "Revisi ketiga memangkas redundansi dan negasi ganda menjadi perintah langsung yang jernih, bertenaga, dan mudah diikuti saat disampaikan secara lisan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Health Speech",
+    "prompt": "When citing health statistics in a school speech, which phrasing reflects the most credible and transparent approach?",
+    "options": [
+      "A random post online promised that 99% of teens never drink water.",
+      "Everybody in the entire world basically agrees that sleep is underrated.",
+      "I made up a quick estimate earlier, so trust me when I say sugar hurts scores.",
+      "According to the Ministry of Health's 2024 youth survey, teenagers who sleep under seven hours report noticeably lower concentration."
+    ],
+    "correctAnswer": "According to the Ministry of Health's 2024 youth survey, teenagers who sleep under seven hours report noticeably lower concentration.",
+    "hintLevel1": "Sitasi pidato yang kredibel menyebutkan nama lembaga/sumber, tahun, dan temuan yang masuk akal.",
+    "hintLevel2": "Bandingkan rujukan resmi dengan klaim umum ('everybody agrees') atau unggahan acak.",
+    "explanation": "Opsi keempat membangun kredibilitas (ethos) pembicara dengan menyebut sumber tepercaya (survei Kementerian Kesehatan 2024) dan meringkas temuannya secara objektif.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Health Speech",
+    "prompt": "Which sentence demonstrates nominalization to create a more formal register suitable for an academic health presentation?",
+    "options": [
+      "We ate less sugar, so we felt way better.",
+      "Reducing daily sugar intake contributes directly to improved metabolic stability.",
+      "I really think eating lots of candy makes kids super hyper.",
+      "When you skip lunch, your stomach growls loudly in class."
+    ],
+    "correctAnswer": "Reducing daily sugar intake contributes directly to improved metabolic stability.",
+    "hintLevel1": "Nominalisasi mengubah kata kerja/sifat menjadi frasa benda (mis. stable -> stability, take in -> intake) untuk gaya formal.",
+    "hintLevel2": "Pilih opsi yang paling bernuansa akademik tanpa kata sifat kasual seperti 'way better' atau 'super hyper'.",
+    "explanation": "Opsi kedua memakai frasa nomina abstrak ('daily sugar intake', 'improved metabolic stability') yang lazim digunakan dalam register akademik dan presentasi formal.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Health Speech",
+    "prompt": "Which closing sentence leaves the audience with a memorable, realistic micro-action they can begin tonight?",
+    "options": [
+      "Tonight, leave your charger outside arm's reach thirty minutes before bed, and let tomorrow morning feel lighter.",
+      "Well, that's the end of my speech. Thank you and goodbye.",
+      "Change every single habit in your life immediately starting tomorrow morning or fail forever.",
+      "I hope this essay answered every question in the rubric properly."
+    ],
+    "correctAnswer": "Tonight, leave your charger outside arm's reach thirty minutes before bed, and let tomorrow morning feel lighter.",
+    "hintLevel1": "Penutup pidato persuasif yang kuat menawarkan satu langkah kecil konkret yang mudah langsung dilakukan pendengar.",
+    "hintLevel2": "Opsi yang menyebut waktu spesifik ('Tonight') dan tindakan sederhana ('leave your charger outside arm's reach') lebih mudah dijalankan.",
+    "explanation": "Opsi pertama menutup pidato dengan ajakan kecil yang spesifik, realistis, dan bernada positif sehingga mudah diingat dan diterapkan pendengar malam itu juga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Health Speech",
+    "prompt": "During speech rehearsal, Maya reads swiftly from her paper in a monotone without pausing or looking up. What delivery adjustment would most improve audience engagement?",
+    "options": [
+      "Adding even smaller text onto her script so she reads faster",
+      "Turning her back to the audience while reading her slide aloud",
+      "Memorizing only random statistics and skipping her main thesis",
+      "Using keyword cue cards, intentional pauses after key facts, and steady eye contact across the room"
+    ],
+    "correctAnswer": "Using keyword cue cards, intentional pauses after key facts, and steady eye contact across the room",
+    "hintLevel1": "Fokus pada teknik penyampaian lisan (vocal variety, pauses, eye contact) bukan menambah teks skrip.",
+    "hintLevel2": "Kartu kata kunci membantu pembicara berbicara alami dan menatap audiens.",
+    "explanation": "Kartu kata kunci, jeda terencana setelah fakta penting, dan kontak mata merata membuat pidato terdengar alami, menekankan poin penting, dan menjaga fokus audiens.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Health Speech",
+    "prompt": "Why should a student avoid fear-mongering exaggerations like 'Eating one instant noodle cup will ruin your organs immediately' in a health speech?",
+    "options": [
+      "Teenagers enjoy hearing unrealistic claims more than balanced evidence.",
+      "Overstated claims undermine speaker credibility and cause audiences to dismiss genuine health advice.",
+      "Instant noodles contain zero calories or sodium according to every label.",
+      "Exaggerations are required to keep persuasive speeches short and clear."
+    ],
+    "correctAnswer": "Overstated claims undermine speaker credibility and cause audiences to dismiss genuine health advice.",
+    "hintLevel1": "Bagaimana reaksi audiens SMA jika mendengar klaim menakut-nakuti yang jelas tidak realistis?",
+    "hintLevel2": "Ketidakakuratan fakta meruntuhkan kepercayaan (ethos) pembicara terhadap seluruh isi pidato.",
+    "explanation": "Klaim menakut-nakuti yang dilebih-lebihkan merusak kredibilitas pembicara sehingga audiens justru meragukan saran kesehatan lain yang benar-benar valid.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+,
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Environmental Champions",
+    "prompt": "Read the podcast excerpt:\nHost: 'What kept you planting mangroves on the eroded beach for seven years before anyone noticed?'\nGuest: 'I wasn't waiting for headlines; I watched my grandfather's fishpond disappear meter by meter, and I refused to let the next row vanish too.'\nWhat primarily motivated the guest's persistence?",
+    "options": [
+      "A desire to win international journalism awards quickly",
+      "Mandatory community service hours assigned by her university",
+      "Personal attachment to her family's livelihood and witnessing coastal loss firsthand",
+      "Generous monthly funding provided by a coastal hotel chain"
+    ],
+    "correctAnswer": "Personal attachment to her family's livelihood and witnessing coastal loss firsthand",
+    "hintLevel1": "Fokus pada penolakan 'wasn't waiting for headlines' diikuti pengalaman pribadi soal tambak kakeknya.",
+    "hintLevel2": "Rasa peduli terhadap mata pencaharian keluarga yang hilang menjadi pendorong batin utamanya.",
+    "explanation": "Narasumber bertahan tujuh tahun bukan demi popularitas, melainkan karena menyaksikan langsung tambak kakeknya terkikis abrasi dan ingin mencegah kerugian serupa terulang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Environmental Champions",
+    "prompt": "You are interviewing a local river guardian who spent decades organizing village cleanups. Which follow-up question shows active listening and invites deeper reflection?",
+    "options": [
+      "So, how many liters of water are in the Pacific Ocean?",
+      "You mentioned residents initially threw trash back after cleanups; what specific moment shifted them into becoming volunteers themselves?",
+      "Do you think rivers are wet during the rainy season?",
+      "Wait, let me tell you about my own school vacation near the beach instead."
+    ],
+    "correctAnswer": "You mentioned residents initially threw trash back after cleanups; what specific moment shifted them into becoming volunteers themselves?",
+    "hintLevel1": "Pertanyaan lanjutan yang baik mengutip detail yang baru disebut narasumber ('You mentioned...') lalu menggali alasan atau titik baliknya.",
+    "hintLevel2": "Pilih pertanyaan terbuka (open-ended) yang mendorong cerita bermakna, bukan pertanyaan ya/tidak atau pengalihan topik.",
+    "explanation": "Opsi kedua menunjukkan pendengaran aktif karena merujuk ucapan narasumber sebelumnya dan menanyakan titik balik perubahan perilaku warga secara terbuka.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Environmental Champions",
+    "prompt": "In a recorded interview, an Indonesian forest guardian says: 'People call me a hero, yet a single ranger cannot outrun illegal chainsaws. The real heroes are the village families who report fires at midnight.' What tone defines this remark?",
+    "options": [
+      "Arrogant and self-congratulatory",
+      "Bitter and resentful toward villagers",
+      "Sarcastic about forest fires",
+      "Humble and community-centered"
+    ],
+    "correctAnswer": "Humble and community-centered",
+    "hintLevel1": "Perhatikan bagaimana ia menolak sebutan 'hero' untuk dirinya sendiri lalu mengalihkannya kepada keluarga desa.",
+    "hintLevel2": "Membagi penghargaan kepada komunitas menunjukkan kerendahan hati.",
+    "explanation": "Narasumber merendah dengan menolak julukan pahlawan tunggal dan menekankan peran kolektif warga desa yang ikut menjaga hutan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Environmental Champions",
+    "prompt": "Read the short dialogue:\nEdo: 'I heard a farmer in Central Java turned barren hills green simply by planting banyan trees alone.'\nLaras: 'Amazing! Did he also protect natural springs so nearby villages finally regained water during dry months?'\nWhat achievement is Laras verifying?",
+    "options": [
+      "Restoring local groundwater reserves and dry-season water access through reforestation",
+      "Building concrete reservoirs using imported desalinated seawater",
+      "Replacing all rice fields with commercial pine plantations",
+      "Selling bottled mineral water to neighboring countries"
+    ],
+    "correctAnswer": "Restoring local groundwater reserves and dry-season water access through reforestation",
+    "hintLevel1": "Hubungkan frasa 'protect natural springs' dengan 'regained water during dry months'.",
+    "hintLevel2": "Penghijauan pohon beringin membantu akar menyimpan air tanah dan menjaga mata air tetap mengalir saat kemarau.",
+    "explanation": "Laras mengonfirmasi dampak ekologis penghijauan tersebut, yaitu terlindunginya mata air alami sehingga warga kembali memperoleh air saat musim kemarau.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Environmental Champions",
+    "prompt": "Which sentence spoken during an oral tribute accurately uses the Past Continuous and Simple Past together to narrate a turning point?",
+    "options": [
+      "While the village rebuilds the river bank, heavy rain destroyed the old bridge yesterday.",
+      "While villagers were burning dry leaves, a sudden wind will spread sparks into the forest.",
+      "While volunteers were sorting plastic along the shore, they discovered endangered turtle eggs hidden beneath the debris.",
+      "While she walks to the clinic in 2012, she noticed polluted water in the canal."
+    ],
+    "correctAnswer": "While volunteers were sorting plastic along the shore, they discovered endangered turtle eggs hidden beneath the debris.",
+    "hintLevel1": "Untuk aksi sedang berlangsung di masa lalu yang disela kejadian singkat, gunakan: While + was/were + V-ing, Simple Past (V2).",
+    "hintLevel2": "Periksa kesesuaian waktu lampau pada kedua klausa.",
+    "explanation": "Opsi ketiga memadukan Past Continuous ('were sorting') untuk latar aktivitas yang sedang berlangsung dengan Simple Past ('discovered') untuk peristiwa penemuan yang terjadi di tengah aktivitas itu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Environmental Champions",
+    "prompt": "A speaker recounts: 'My neighbors dismissed my seed nursery for two summers, saying rocky soil cannot grow anything. By the third rainy season, we harvested shaded seedlings for forty farms.' What obstacle did the speaker overcome?",
+    "options": [
+      "Overwhelming public praise that slowed down daily planting",
+      "Early skepticism from the community combined with challenging soil conditions",
+      "An excess of fertile land with too many eager volunteers",
+      "Strict international bans prohibiting local fruit seedlings"
+    ],
+    "correctAnswer": "Early skepticism from the community combined with challenging soil conditions",
+    "hintLevel1": "Identifikasi dua hambatan pada kalimat pertama: sikap tetangga ('dismissed') dan kondisi alam ('rocky soil').",
+    "hintLevel2": "Kata 'dismissed' berarti meremehkan atau meragukan.",
+    "explanation": "Pembicara berhasil melewati dua tantangan sekaligus: keraguan warga sekitar terhadap usahanya serta lahan berbatu yang dianggap mustahil ditanami.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Environmental Champions",
+    "prompt": "Which statement best summarizes an environmental champion's message: 'If we teach children only the names of rare animals without showing them the rivers behind their houses, conservation feels distant'?",
+    "options": [
+      "Schools should remove wildlife biology entirely from science lessons.",
+      "Rare animals exist only inside digital textbooks and documentaries.",
+      "Children cannot understand environmental issues until they reach university.",
+      "Environmental education should connect global conservation themes directly to students' immediate local surroundings."
+    ],
+    "correctAnswer": "Environmental education should connect global conservation themes directly to students' immediate local surroundings.",
+    "hintLevel1": "Kontraskan 'names of rare animals' (jauh/abstrak) dengan 'the rivers behind their houses' (dekat/nyata).",
+    "hintLevel2": "Konservasi terasa lebih dekat bila dikaitkan langsung dengan lingkungan sekitar tempat tinggal siswa.",
+    "explanation": "Pesan utamanya adalah pendidikan lingkungan perlu membumi dan mengaitkan konsep pelestarian dengan ekosistem lokal di sekitar siswa agar terasa relevan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Environmental Champions",
+    "prompt": "When introducing a guest activist at a school seminar, which opening line sounds respectful, concise, and informative?",
+    "options": [
+      "Please welcome Ibu Ratna, founder of the coastal mangrove cooperative that has safeguarded 18 hectares of shoreline since 2016.",
+      "Hey guys, some lady is here to talk about muddy trees for an hour.",
+      "Our guest is probably famous on TV, though I forgot to read her biography.",
+      "Everyone clap loudly even though we do not know what this activist does."
+    ],
+    "correctAnswer": "Please welcome Ibu Ratna, founder of the coastal mangrove cooperative that has safeguarded 18 hectares of shoreline since 2016.",
+    "hintLevel1": "Perkenalan narasumber seminar yang profesional menyebutkan nama, peran utama, dan pencapaian konkret secara santun.",
+    "hintLevel2": "Hindari gaya terlalu santai atau pernyataan yang merendahkan persiapan moderator.",
+    "explanation": "Opsi pertama sopan, ringkas, dan kredibel karena langsung menyebut nama, jabatan/inisiatif, skala dampak (18 hektar), dan konsistensi waktu (sejak 2016).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Environmental Champions",
+    "prompt": "Read the exchange:\nAlya: 'Should young people wait until they graduate before starting an environmental initiative?'\nRico: 'Not at all. Small campus projects build the credibility and networks you will rely on later.'\nWhat does Rico suggest about youth action?",
+    "options": [
+      "Graduating from college automatically solves local waste problems.",
+      "Early small-scale efforts serve as practical stepping stones for larger future impact.",
+      "Students should avoid collaborating with peers during high school.",
+      "Campus projects have zero influence on future community networks."
+    ],
+    "correctAnswer": "Early small-scale efforts serve as practical stepping stones for larger future impact.",
+    "hintLevel1": "Perhatikan alasan Rico: 'build the credibility and networks you will rely on later'.",
+    "hintLevel2": "Aksi kecil sejak muda menjadi fondasi kepercayaan dan jejaring untuk langkah yang lebih besar.",
+    "explanation": "Rico menegaskan bahwa siswa tidak perlu menunggu lulus karena proyek kecil di sekolah membangun kredibilitas dan jejaring berharga untuk dampak yang lebih besar kelak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Environmental Champions",
+    "prompt": "Listen to the spoken reflection: 'I used to measure success by how many speeches I delivered. Now I measure it by whether the riverbank stays clean six months after the cameras leave.' What shift in values does the speaker reveal?",
+    "options": [
+      "From protecting nature to becoming a television host",
+      "From prioritizing local villagers to seeking international fame",
+      "From valuing short-term publicity to valuing lasting, sustainable results",
+      "From organizing community cleanups to ignoring river pollution"
+    ],
+    "correctAnswer": "From valuing short-term publicity to valuing lasting, sustainable results",
+    "hintLevel1": "Bandingkan tolok ukur lama ('how many speeches') dengan tolok ukur baru ('clean six months after the cameras leave').",
+    "hintLevel2": "Fokus berubah dari sorotan sesaat menuju keberlanjutan nyata di lapangan.",
+    "explanation": "Pembicara menggeser ukuran keberhasilan dari banyaknya publikasi atau pidato menuju perubahan nyata yang tetap bertahan setelah sorotan kamera pergi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Narrative & Biography Texts",
+    "prompt": "Read the biography opening:\n'Born in a fishing hamlet on the edge of Java Sea, Pak Darma learned to read tides before he learned long division. By 2008, severe abrasion had swallowed his childhood yard, compelling him to experiment with woven bamboo breakwaters.'\nWhat is the narrative function of this paragraph?",
+    "options": [
+      "Orientation introducing the figure's background and the inciting crisis",
+      "Re-orientation delivering the final moral lesson after his retirement",
+      "Procedure detailing how to weave bamboo mats step by step",
+      "Argument listing statistical comparisons across five countries"
+    ],
+    "correctAnswer": "Orientation introducing the figure's background and the inciting crisis",
+    "hintLevel1": "Dalam biografi/narasi, paragraf awal mengenalkan tokoh, latar tempat, dan awal mula konflik.",
+    "hintLevel2": "Perhatikan kapan dan di mana cerita bermula serta masalah awal yang memicu aksinya.",
+    "explanation": "Paragraf ini memperkenalkan latar asal Pak Darma, waktu (2008), dan krisis awal berupa abrasi yang menelan halaman masa kecilnya. Ini merupakan bagian Orientation.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Narrative & Biography Texts",
+    "prompt": "In the sentence 'Before the district office funded her composting station, Bu Sari had already recycled kitchen waste for four consecutive winters,' why is the Past Perfect tense ('had already recycled') used?",
+    "options": [
+      "To describe an action that will happen sometime next decade",
+      "To show that both actions occurred at the exact same second",
+      "To express a universal scientific law that never changes",
+      "To clarify that Bu Sari's recycling began and continued prior to the district funding"
+    ],
+    "correctAnswer": "To clarify that Bu Sari's recycling began and continued prior to the district funding",
+    "hintLevel1": "Bandingkan urutan waktu antara dua kejadian masa lalu: 'funded' (Simple Past) dan 'had already recycled' (Past Perfect).",
+    "hintLevel2": "Past Perfect (had + V3) dipakai untuk menyatakan peristiwa lampau yang terjadi lebih dahulu daripada peristiwa lampau lainnya.",
+    "explanation": "Struktur Past Perfect ('had already recycled') mempertegas kronologi bahwa Bu Sari sudah mengolah sampah selama empat tahun sebelum pemerintah distrik memberi pendanaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Narrative & Biography Texts",
+    "prompt": "Read the narrative excerpt:\n'When the first batch of seedlings washed away overnight, Nisa stared at the bare mudflat in silence. By sunrise, she was already tying sturdier bamboo stakes to protect the next hundred saplings.'\nWhich character trait can best be inferred from Nisa's actions?",
+    "options": [
+      "Impulsive recklessness ignoring tidal patterns",
+      "Indifference toward the failure of her project",
+      "Resilience and determination to adapt after a setback",
+      "Reluctance to handle physical outdoor labor"
+    ],
+    "correctAnswer": "Resilience and determination to adapt after a setback",
+    "hintLevel1": "Amati respons Nisa dari malam gagal hingga fajar tiba.",
+    "hintLevel2": "Alih-alih menyerah, ia segera memperkuat metode dengan pancang bambu lebih kokoh.",
+    "explanation": "Meski sempat terdiam sedih akibat bibit tersapu ombak, keesokan paginya Nisa langsung memperbaiki teknik penanaman dengan pancang bambu yang lebih kuat. Ini mencerminkan ketangguhan (resilience).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Narrative & Biography Texts",
+    "prompt": "Read the biographical comparison:\nFigure A focused on lobbying local policymakers to outlaw illegal logging.\nFigure B trained former loggers to earn higher incomes through eco-tourism and forest honey.\nHow do their conservation strategies differ?",
+    "options": [
+      "Figure A prioritizes ecotourism, whereas Figure B lobbies parliament exclusively.",
+      "Figure A pursues legal regulation, whereas Figure B addresses the economic incentives behind forest loss.",
+      "Both figures encourage expanding logging operations for faster profit.",
+      "Neither figure attempts to influence human behavior near the forest."
+    ],
+    "correctAnswer": "Figure A pursues legal regulation, whereas Figure B addresses the economic incentives behind forest loss.",
+    "hintLevel1": "Bandingkan kata kunci: 'lobbying local policymakers to outlaw' vs 'earn higher incomes through eco-tourism'.",
+    "hintLevel2": "Tokoh A memakai jalur hukum/regulasi, sedangkan Tokoh B memakai jalur alternatif mata pencaharian.",
+    "explanation": "Strategi Figure A berfokus pada pelarangan melalui kebijakan hukum, sementara Figure B menangani akar masalah ekonomi dengan membuka sumber pendapatan ramah hutan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Narrative & Biography Texts",
+    "prompt": "Read the passage:\n'Years of industrial runoff had silenced the river's frogs. Yet one monsoon after community bio-filtering began, their chorus returned timidly along the reeds.'\nWhat does the word 'chorus' symbolize in this narrative?",
+    "options": [
+      "Signs of returning ecological life and gradual river recovery",
+      "A formal musical concert organized inside a stadium",
+      "Noise pollution caused by expanding factories",
+      "Warning sirens signaling another industrial spill"
+    ],
+    "correctAnswer": "Signs of returning ecological life and gradual river recovery",
+    "hintLevel1": "Hubungkan kembalinya suara katak ('chorus') dengan hilangnya katak akibat limbah industri sebelumnya.",
+    "hintLevel2": "Katak merupakan indikator alami kebersihan ekosistem perairan.",
+    "explanation": "Kembalinya paduan suara katak (chorus) di tepi alang-alang melambangkan mulai pulihnya kehidupan ekosistem sungai setelah penyaringan biologis warga berjalan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Narrative & Biography Texts",
+    "prompt": "A biography opens with the activist receiving a national award in 2024, then immediately jumps back to his childhood drought in 1997 to explain how his mission began. What narrative technique is this?",
+    "options": [
+      "Strict chronological listing without emotional framing",
+      "Objective laboratory report formatting",
+      "Persuasive slogan repetition",
+      "Flashback structure connecting present achievement to past motivation"
+    ],
+    "correctAnswer": "Flashback structure connecting present achievement to past motivation",
+    "hintLevel1": "Perhatikan lompatan waktu dari 2024 mundur ke masa kecil tahun 1997.",
+    "hintLevel2": "Teknik alur mundur untuk mengungkap latar belakang masa lalu disebut flashback.",
+    "explanation": "Membuka cerita dari puncak prestasi tahun 2024 lalu mundur ke pengalaman kekeringan 1997 merupakan teknik flashback yang efektif menjelaskan akar motivasi tokoh.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Narrative & Biography Texts",
+    "prompt": "Read the closing paragraph of a biography:\n'Today, the hillside once bare and cracked shades three elementary schools and supplies fresh water to six hundred homes. Pak Hasan rarely attends ceremonies, yet his quiet stubbornness reshaped an entire valley.'\nWhat is the author's tone in this re-orientation?",
+    "options": [
+      "Irritated by Pak Hasan's refusal to attend ceremonies",
+      "Skeptical that trees can supply water to nearby homes",
+      "Admiring and respectful of quiet, enduring impact",
+      "Humorous and mocking toward rural communities"
+    ],
+    "correctAnswer": "Admiring and respectful of quiet, enduring impact",
+    "hintLevel1": "Perhatikan bagaimana penulis memaknai kata 'quiet stubbornness' yang mampu mengubah seluruh lembah.",
+    "hintLevel2": "Kata 'stubbornness' di sini bermakna positif: kegigihan yang tenang dan tak mudah goyah.",
+    "explanation": "Bagian penutup (re-orientation) ini bernada kagum dan hormat, menyoroti warisan nyata dari kegigihan Pak Hasan meski tanpa sorotan seremonial.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Narrative & Biography Texts",
+    "prompt": "Read the sentence:\n'She refused to be deterred by bureaucratic delays, submitting revised land-protection proposals four times until the council signed.'\nWhat does 'deterred' most closely mean?",
+    "options": [
+      "Celebrated publicly",
+      "Discouraged or stopped from continuing",
+      "Promoted immediately",
+      "Reimbursed generously"
+    ],
+    "correctAnswer": "Discouraged or stopped from continuing",
+    "hintLevel1": "Lihat tindakannya sesudah menolak 'deterred': ia tetap mengirim proposal revisi hingga empat kali.",
+    "hintLevel2": "Karena ia tetap maju sampai berhasil, arti 'deterred' adalah dihalangi atau dibuat patah semangat.",
+    "explanation": "Kata 'deterred' bermakna dipatahkan semangatnya atau dihentikan oleh hambatan. Menolak untuk 'deterred' menegaskan kegigihannya menembus birokrasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Narrative & Biography Texts",
+    "prompt": "Which sentence uses a time connective accurately to link two sequential turning points in a biography?",
+    "options": [
+      "Subsequently, he secured community funding, allowing the waste bank to expand from one porch to five neighborhoods.",
+      "Nevertheless, he secured community funding because five neighborhoods disappeared.",
+      "Meanwhile, tomorrow afternoon the award ceremony took place in 2015.",
+      "In contrast, he opened the waste bank and therefore opened the waste bank."
+    ],
+    "correctAnswer": "Subsequently, he secured community funding, allowing the waste bank to expand from one porch to five neighborhoods.",
+    "hintLevel1": "Time connective menandai urutan waktu antarperistiwa (mis. subsequently, eventually, afterward).",
+    "hintLevel2": "Periksa juga logika waktu dan makna kata penghubung.",
+    "explanation": "'Subsequently' (kemudian/selanjutnya) secara akurat menghubungkan peristiwa perolehan dana dengan dampak perluasan bank sampah dalam alur kronologis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Narrative & Biography Texts",
+    "prompt": "Why do biographies of Indonesian environmental figures often highlight both their failures and their victories?",
+    "options": [
+      "To discourage young readers from ever volunteering outdoors",
+      "To fill extra pages when historical dates are missing",
+      "To prove that environmental science has no reliable methods",
+      "To portray activists realistically and emphasize that lasting change grows through perseverance"
+    ],
+    "correctAnswer": "To portray activists realistically and emphasize that lasting change grows through perseverance",
+    "hintLevel1": "Pikirkan bagaimana pembaca remaja terhubung dengan tokoh nyata dibanding tokoh 'sempurna tanpa gagal'.",
+    "hintLevel2": "Menampilkan perjuangan dan kegagalan membuat keberhasilan tampak realistis dan inspiratif.",
+    "explanation": "Menyajikan jatuh-bangun tokoh membuat biografi terasa manusiawi, kredibel, dan menekankan bahwa perubahan lingkungan lahir dari ketekunan, bukan keajaiban instan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Environmental Profile",
+    "prompt": "Which sentence provides the most credible, verifiable evidence for a written profile of a waste-bank founder?",
+    "options": [
+      "She is unquestionably the greatest human being who ever lived on Earth.",
+      "Everyone feels that her project is basically super magical and inspiring.",
+      "She always saves oceans effortlessly every single weekend forever.",
+      "Between 2019 and 2025, her cooperative diverted 14 tons of dry plastic and trained 220 households in sorting."
+    ],
+    "correctAnswer": "Between 2019 and 2025, her cooperative diverted 14 tons of dry plastic and trained 220 households in sorting.",
+    "hintLevel1": "Profil bermutu memakai data konkret yang dapat diverifikasi, bukan pujian hiperbolis.",
+    "hintLevel2": "Perhatikan rentang tahun, tonase plastik, dan jumlah rumah tangga terlatih.",
+    "explanation": "Opsi keempat menyajikan fakta terukur (2019-2025, 14 ton plastik, 220 rumah tangga) sehingga profil terasa objektif dan meyakinkan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Environmental Profile",
+    "prompt": "Which version integrates a direct quote from an interview smoothly and grammatically into an environmental profile?",
+    "options": [
+      "Reflecting on early skepticism, Hendra explained, 'I kept watering the saplings because silence never saved a watershed.'",
+      "Hendra said a quote. 'I kept watering the saplings because silence never saved a watershed.'",
+      "Hendra explained 'I kept watering the saplings because silence never saved a watershed'",
+      "According to Hendra, and he was talking loudly, 'watershed saplings silence saved.'"
+    ],
+    "correctAnswer": "Reflecting on early skepticism, Hendra explained, 'I kept watering the saplings because silence never saved a watershed.'",
+    "hintLevel1": "Periksa kelengkapan konteks pengantar kutipan, tanda koma sebelum kutipan, dan tanda baca akhir.",
+    "hintLevel2": "Kutipan harus menyatu mulus dengan kalimat pengantar (signal phrase) tanpa terasa ditempel terpisah.",
+    "explanation": "Opsi pertama memberi konteks ('Reflecting on early skepticism'), memakai signal phrase dan koma tepat, serta menempatkan tanda titik di akhir kutipan secara rapi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Environmental Profile",
+    "prompt": "Read the run-on draft sentence:\n'Bu Lestari started collecting used cooking oil in 2020 neighbors thought it was strange she soon supplied biofuel workshops across two cities.'\nWhich revision fixes the run-on cleanly while clarifying the relationship between ideas?",
+    "options": [
+      "Bu Lestari started collecting used cooking oil in 2020 neighbors thought it was strange, she soon supplied biofuel workshops across two cities.",
+      "When Bu Lestari began collecting used cooking oil in 2020, neighbors initially thought it strange; however, she soon supplied biofuel workshops across two cities.",
+      "Bu Lestari started collecting, used cooking oil in 2020, neighbors thought strange, biofuel workshops two cities.",
+      "In 2020 Bu Lestari started collecting used cooking oil and neighbors thought it was strange and she soon supplied biofuel workshops and two cities."
+    ],
+    "correctAnswer": "When Bu Lestari began collecting used cooking oil in 2020, neighbors initially thought it strange; however, she soon supplied biofuel workshops across two cities.",
+    "hintLevel1": "Run-on sentence menggabungkan beberapa klausa lengkap tanpa tanda baca atau kata hubung yang tepat.",
+    "hintLevel2": "Cari opsi yang memisahkan klausa dengan konjungsi subordinatif ('When') serta titik koma + transisi kontras ('; however,').",
+    "explanation": "Revisi kedua menghilangkan run-on sentence dan memperjelas kontras antara keraguan awal warga dengan keberhasilan distribusi ke dua kota.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Environmental Profile",
+    "prompt": "You want to replace weak phrasing ('She did a lot of good things for the damaged beach') with vivid action verbs in a profile article. Which revision is the strongest?",
+    "options": [
+      "She was very nice and helpful to the beach every week.",
+      "Good things happened to the damaged beach because of her presence.",
+      "She mobilized coastal youths, replanted 3,000 mangrove propagules, and monitored tide barriers weekly.",
+      "She did some useful activities near the ocean area."
+    ],
+    "correctAnswer": "She mobilized coastal youths, replanted 3,000 mangrove propagules, and monitored tide barriers weekly.",
+    "hintLevel1": "Strong action verbs (menggerakkan, menanam ulang, memantau) melukiskan kontribusi nyata alih-alih kata umum seperti 'did good things'.",
+    "hintLevel2": "Perhatikan juga paralelisme bentuk lampau (-ed) dan rincian angka konkret.",
+    "explanation": "Opsi ketiga mengganti frasa umum dengan tiga kata kerja aktif spesifik (mobilized, replanted, monitored) yang langsung menggambarkan aksi dan dampaknya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Environmental Profile",
+    "prompt": "When writing a third-person journalistic profile of an environmental activist, why should the writer avoid first-person cheering like 'OMG, I totally love how awesome he is!'?",
+    "options": [
+      "First-person pronouns are illegal in English grammar.",
+      "Activists forbid journalists from describing their work positively.",
+      "Journalistic profiles require short bullet lists instead of sentences.",
+      "Excessive personal bias distracts from factual reporting and weakens the profile's credibility."
+    ],
+    "correctAnswer": "Excessive personal bias distracts from factual reporting and weakens the profile's credibility.",
+    "hintLevel1": "Ingat ciri profil jurnalistik yang menarik namun tetap objektif.",
+    "hintLevel2": "Tunjukkan kekaguman lewat bukti tindakan tokoh, bukan sorakan pribadi penulis.",
+    "explanation": "Nada terlalu subjektif mengaburkan fakta dan menurunkan kepercayaan pembaca. Profil kuat membiarkan pencapaian dan kutipan tokoh yang berbicara.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Environmental Profile",
+    "prompt": "Which set of subheadings best structures a 4-section magazine profile about an Indonesian coral-reef restorer?",
+    "options": [
+      "Before the Reef Turned Pale -> From Doubt to Underwater Gardens -> Training the Next Divers -> A Living Legacy",
+      "Paragraph 1 -> Paragraph 2 -> Paragraph 3 -> Paragraph 4",
+      "Introduction -> Stuff He Did -> Random Facts -> The End",
+      "Fish List -> Boat Prices -> Weather Report -> Map Legend"
+    ],
+    "correctAnswer": "Before the Reef Turned Pale -> From Doubt to Underwater Gardens -> Training the Next Divers -> A Living Legacy",
+    "hintLevel1": "Subjudul profil majalah sebaiknya informatif, menggugah rasa ingin tahu, dan menggambarkan alur perkembangan tokoh.",
+    "hintLevel2": "Bandingkan subjudul naratif yang menggambarkan alur krisis -> proses -> regenerasi -> warisan.",
+    "explanation": "Rangkaian subjudul pada opsi pertama memandu pembaca mengikuti perjalanan tokoh secara naratif dari krisis awal hingga warisan jangka panjang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Environmental Profile",
+    "prompt": "Which lead sentence best hooks readers immediately into a profile about a community seed saver?",
+    "options": [
+      "This article is about a farmer named Pak Wira who saves seeds.",
+      "Inside sixty labeled glass jars on Pak Wira's porch rests the genetic memory of forgotten local rice varieties.",
+      "Rice is a staple food eaten by millions of people every day in Asia.",
+      "In this essay I will explain three facts about Pak Wira's hometown."
+    ],
+    "correctAnswer": "Inside sixty labeled glass jars on Pak Wira's porch rests the genetic memory of forgotten local rice varieties.",
+    "hintLevel1": "Lead (kalimat pembuka) jurnalistik yang kuat langsung menghadirkan visual konkret dan memicu rasa ingin tahu.",
+    "hintLevel2": "Bandingkan pembukaan meta-tekstual ('This article is about...') dengan gambaran visual konkret (enam puluh stoples kaca berlabel).",
+    "explanation": "Opsi kedua memakai descriptive lead yang memikat: langsung membawa pembaca ke teras Pak Wira dan menyingkap makna besar di balik enam puluh stoples benih.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Environmental Profile",
+    "prompt": "A student includes a photograph of an environmental activist inspecting young mangroves inside her profile slide. Which caption adds genuine informational value instead of merely repeating what is obvious?",
+    "options": [
+      "A man standing next to some green leaves outside.",
+      "Photo taken with a camera during the daytime.",
+      "Pak Arman inspects six-month-old Rhizophora saplings planted by coastal students in Demak after the 2023 tidal flood.",
+      "Nice picture showing nature and water together."
+    ],
+    "correctAnswer": "Pak Arman inspects six-month-old Rhizophora saplings planted by coastal students in Demak after the 2023 tidal flood.",
+    "hintLevel1": "Caption jurnalistik menjawab informasi yang tidak terlihat mata langsung: siapa, jenis tanaman/kegiatan, lokasi, dan konteks waktu.",
+    "hintLevel2": "Hindari menjelaskan ulang hal yang sudah jelas tampak seperti 'pria berdiri dekat daun'.",
+    "explanation": "Opsi ketiga memperkaya foto dengan detail tak kasat mata: nama tokoh, umur/spesies bibit (Rhizophora 6 bulan), lokasi (Demak), dan konteks pascabanjir rob 2023.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Environmental Profile",
+    "prompt": "Which sentence demonstrates correct punctuation of an appositive phrase inside an environmental profile?",
+    "options": [
+      "Ibu Dewi an experienced botanist leads the weekend seed workshop.",
+      "Ibu Dewi, an experienced botanist leads, the weekend seed workshop.",
+      "Ibu Dewi, an experienced botanist, leads the weekend seed workshop.",
+      "Ibu Dewi an experienced, botanist leads the weekend seed workshop."
+    ],
+    "correctAnswer": "Ibu Dewi, an experienced botanist, leads the weekend seed workshop.",
+    "hintLevel1": "Appositive adalah frasa keterangan tambahan yang menjelaskan kata benda di sebelahnya (mis. profesi atau peran).",
+    "hintLevel2": "Jika informasi tambahan tersebut dapat dihilangkan tanpa merusak inti kalimat, apit dengan sepasang koma.",
+    "explanation": "Frasa appositive 'an experienced botanist' wajib diapit sepasang koma sebelum dan sesudahnya agar memisahkan keterangan tambahan dari predikat utama 'leads'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Environmental Profile",
+    "prompt": "Which closing sentence creates the strongest sense of enduring legacy in a written environmental profile?",
+    "options": [
+      "Long after the first saplings outgrew her reach, the village youth club now maintains the coastal belt on its own, turning one person's stubborn hope into a shared habit.",
+      "In conclusion, thank you very much for reading all four pages of my profile.",
+      "That covers her birthplace, her favorite hobby, and her awards list.",
+      "Now I will move on to a different assignment about banking procedures."
+    ],
+    "correctAnswer": "Long after the first saplings outgrew her reach, the village youth club now maintains the coastal belt on its own, turning one person's stubborn hope into a shared habit.",
+    "hintLevel1": "Penutup profil berkesan menunjukkan bagaimana dampak tokoh terus hidup melalui generasi berikutnya.",
+    "hintLevel2": "Cari kalimat yang menyimpulkan transformasi dari usaha pribadi menjadi kebiasaan kolektif.",
+    "explanation": "Opsi pertama menutup profil dengan kuat lewat citra bibit yang tumbuh tinggi dan regenerasi kepemudaan desa yang melanjutkan warisan sang tokoh.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+,
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Saving and Transactions",
+    "prompt": "Read the dialogue:\nRaka: 'That flash-sale jacket is 40% off right now. I'd feel silly not buying it!'\nDina: 'Remember, spending Rp300,000 on something you didn't plan to buy isn't saving Rp200,000; it's losing Rp300,000 from your laptop fund.'\nWhat behavioral trap is Dina warning Raka about?",
+    "options": [
+      "Comparing unit prices accurately across competing stores",
+      "Impulse buying triggered by perceived discount urgency",
+      "Setting aside emergency savings before discretionary spending",
+      "Negotiating a lower service fee at a local bank"
+    ],
+    "correctAnswer": "Impulse buying triggered by perceived discount urgency",
+    "hintLevel1": "Perhatikan kalimat Raka tentang 'flash-sale' dan peringatan Dina soal 'something you didn't plan to buy'.",
+    "hintLevel2": "Membeli barang tak terencana hanya karena tergoda diskon disebut pembelian impulsif (impulse buying).",
+    "explanation": "Dina mengingatkan Raka agar tidak terjebak impulse buying akibat efek psikologis diskon besar, karena pembelian tak terencana tetap mengurangi dana tujuan utamanya (tabungan laptop).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Saving and Transactions",
+    "prompt": "At a bank counter, a student wants to ask politely about hidden monthly maintenance charges before opening a savings account. Which spoken question is the clearest and most polite?",
+    "options": [
+      "Why do banks always steal students' money every month?",
+      "Give me the cheapest account immediately and skip the paperwork.",
+      "Could you please clarify whether this student account carries a monthly admin fee or a minimum balance requirement?",
+      "I guess there are zero rules or fees here, right?"
+    ],
+    "correctAnswer": "Could you please clarify whether this student account carries a monthly admin fee or a minimum balance requirement?",
+    "hintLevel1": "Pilih ungkapan sopan ('Could you please clarify...') yang menanyakan dua biaya utama rekening bank secara spesifik.",
+    "hintLevel2": "Dalam transaksi perbankan, biaya admin bulanan dan saldo minimum adalah informasi penting untuk dikonfirmasi sejak awal.",
+    "explanation": "Opsi ketiga sopan, jelas, dan tepat guna karena langsung menanyakan kepastian biaya administrasi bulanan serta ketentuan saldo minimum rekening pelajar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Saving and Transactions",
+    "prompt": "Listen to a peer advising on the 50/30/20 budgeting rule:\n'With Rp600,000 in monthly allowance, putting Rp300,000 toward transport and lunch, Rp180,000 toward hobbies, and Rp120,000 into savings keeps you flexible without going broke.'\nWhich category receives Rp180,000 in this breakdown?",
+    "options": [
+      "Wants or discretionary spending (30%)",
+      "Essential needs such as transport and meals (50%)",
+      "Long-term savings or goals (20%)",
+      "Bank penalty charges and late fees (10%)"
+    ],
+    "correctAnswer": "Wants or discretionary spending (30%)",
+    "hintLevel1": "Hitung persentase Rp180.000 dari Rp600.000.",
+    "hintLevel2": "180.000 / 600.000 = 0,30 atau 30%. Dalam aturan 50/30/20, porsi 30% adalah keinginan (wants/hobbies).",
+    "explanation": "Rp180.000 setara dengan 30% dari Rp600.000 dan dialokasikan untuk hobi atau keinginan (wants/discretionary spending) sesuai aturan anggaran 50/30/20.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Saving and Transactions",
+    "prompt": "You receive a sudden phone call: 'Congratulations! You won a cashback prize. Please read me the six-digit OTP code sent to your SMS within 30 seconds to claim it.' Which spoken response protects your account?",
+    "options": [
+      "Sure, it's 482910; please transfer the prize quickly!",
+      "Let me share my bank PIN too just to speed up verification.",
+      "I will forward the SMS screenshot to your personal chat account.",
+      "I never share OTP codes over the phone; I will hang up and verify directly through the bank's official app."
+    ],
+    "correctAnswer": "I never share OTP codes over the phone; I will hang up and verify directly through the bank's official app.",
+    "hintLevel1": "Ingat aturan keamanan transaksi: kode OTP bersifat rahasia dan tidak pernah diminta petugas resmi lewat telepon.",
+    "hintLevel2": "Tekanan waktu singkat ('within 30 seconds') adalah taktik penipuan (social engineering/phishing).",
+    "explanation": "Menolak memberikan kode OTP, menutup telepon, dan memverifikasi langsung melalui aplikasi resmi adalah langkah paling aman menghadapi upaya penipuan perbankan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Saving and Transactions",
+    "prompt": "Read the market exchange:\nBuyer: 'Do you accept QRIS payments for this Rp45,000 notebook set?'\nSeller: 'Yes, please scan here and double-check that the merchant name matches \"Toko Buku Harmoni\" before confirming.'\nWhy does the seller advise checking the merchant name?",
+    "options": [
+      "To increase the notebook price after scanning",
+      "To prevent misdirected transfers or spoofed QR code scams",
+      "To convert Indonesian rupiah automatically into foreign currency",
+      "To delete the buyer's transaction receipt permanently"
+    ],
+    "correctAnswer": "To prevent misdirected transfers or spoofed QR code scams",
+    "hintLevel1": "Pikirkan risiko jika seseorang mengganti stiker QR dengan kode milik pihak lain.",
+    "hintLevel2": "Memastikan nama merchant cocok sebelum menekan bayar menjamin dana masuk ke penjual yang benar.",
+    "explanation": "Memeriksa nama merchant sebelum konfirmasi pembayaran QRIS mencegah kesalahan transfer atau penipuan akibat pemalsuan kode QR.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Saving and Transactions",
+    "prompt": "In a dialogue about buying a second-hand bicycle, Yoga says: 'I'll pay Rp900,000 cash if we can inspect the brakes together and you include the receipt.' What negotiating approach is Yoga practicing?",
+    "options": [
+      "Agreeing blindly to pay before inspecting the item's condition",
+      "Walking away angrily without stating any offer",
+      "Making a conditional offer that pairs price with quality assurance and proof of purchase",
+      "Demanding the bicycle for free because it is second-hand"
+    ],
+    "correctAnswer": "Making a conditional offer that pairs price with quality assurance and proof of purchase",
+    "hintLevel1": "Amati kata penghubung 'if' setelah penawaran harga Rp900.000.",
+    "hintLevel2": "Tawaran bersyarat melindungi pembeli dengan memastikan barang aman (cek rem) dan legal/jelas (kuitansi).",
+    "explanation": "Yoga melakukan negosiasi cerdas berupa tawaran bersyarat: harga disepakati asalkan kondisi rem diperiksa bersama dan bukti pembelian disertakan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Saving and Transactions",
+    "prompt": "Read the conversation:\nNadia: 'I save whatever money happens to be left at the end of the month, yet somehow there is always zero left.'\nBagas: 'Try flipping the order: set aside your savings goal the day you get your allowance, then spend what remains.'\nWhich personal finance principle is Bagas recommending?",
+    "options": [
+      "Pay yourself first by automating or prioritizing savings before discretionary spending",
+      "Spend first on entertainment and borrow if transport runs short",
+      "Keep all cash hidden inside textbooks without tracking totals",
+      "Stop tracking monthly expenses completely to feel less stressed"
+    ],
+    "correctAnswer": "Pay yourself first by automating or prioritizing savings before discretionary spending",
+    "hintLevel1": "Bandingkan urutan lama Nadia (belanja dulu, sisa ditabung) dengan saran Bagas (sisihkan tabungan dulu, sisa dibelanjakan).",
+    "hintLevel2": "Prinsip menyisihkan tabungan di awal penerimaan uang dikenal sebagai 'pay yourself first'.",
+    "explanation": "Bagas menyarankan prinsip 'pay yourself first': memisahkan tabungan begitu uang saku diterima sehingga tujuan finansial tidak kalah oleh pengeluaran harian.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Saving and Transactions",
+    "prompt": "A student compares two debit transfer options with a friend:\n- Option A: Instant interbank transfer, fee Rp2,500.\n- Option B: Free transfer within the same bank, arrives instantly.\nIf both buyer and seller hold accounts at the same bank, which spoken summary gives the most rational advice?",
+    "options": [
+      "Pick Option A anyway because paying an extra fee always speeds up delivery.",
+      "Avoid transferring money altogether and send paper coins inside an envelope.",
+      "Always choose whichever method charges higher administrative fees.",
+      "Use Option B since it reaches the seller instantly while saving the Rp2,500 fee."
+    ],
+    "correctAnswer": "Use Option B since it reaches the seller instantly while saving the Rp2,500 fee.",
+    "hintLevel1": "Bandingkan kecepatan dan biaya ketika keduanya sama-sama instan.",
+    "hintLevel2": "Jika manfaat sama (sama-sama instan), pilihan paling rasional adalah biaya terendah (gratis).",
+    "explanation": "Opsi B sama cepatnya (instan) namun menghemat biaya Rp2.500 karena dilakukan sesama bank, sehingga lebih efisien secara finansial.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Saving and Transactions",
+    "prompt": "Read the exchange:\nBima: 'Why keep an emergency jar separate from my concert fund?'\nSari: 'Because if your bike tire bursts, you shouldn't have to borrow money or erase your long-term savings.'\nWhat purpose does an emergency fund serve?",
+    "options": [
+      "Acting as a financial buffer against unexpected essential expenses",
+      "Maximizing spending on weekend streaming subscriptions",
+      "Replacing the need to earn or budget income carefully",
+      "Encouraging frequent impulse purchases at shopping malls"
+    ],
+    "correctAnswer": "Acting as a financial buffer against unexpected essential expenses",
+    "hintLevel1": "Lihat contoh yang disebut Sari: ban sepeda pecah (biaya mendadak yang tak terduga).",
+    "hintLevel2": "Dana darurat melindungi anggaran dari utang atau membongkar tabungan tujuan utama.",
+    "explanation": "Dana darurat berfungsi sebagai penyangga (buffer) untuk kebutuhan mendesak tak terduga tanpa harus berutang atau merusak tabungan jangka panjang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Listening & Speaking: Saving and Transactions",
+    "prompt": "When confirming a transaction at a bookstore cashier, which spoken remark demonstrates attentive checking before leaving the counter?",
+    "options": [
+      "Just throw the receipt in the trash before I look at the price.",
+      "I never check change because cashiers cannot possibly make arithmetic errors.",
+      "Excuse me, the shelf tag listed Rp68,000, yet the receipt shows Rp78,000; could we verify the barcode scan?",
+      "I already walked three blocks away, so I won't mention any pricing issue."
+    ],
+    "correctAnswer": "Excuse me, the shelf tag listed Rp68,000, yet the receipt shows Rp78,000; could we verify the barcode scan?",
+    "hintLevel1": "Pilih sikap santun namun teliti yang membandingkan harga rak dengan struk langsung di kasir.",
+    "hintLevel2": "Meminta pengecekan ulang selisih Rp10.000 dengan sopan mencegah kesalahan transaksi.",
+    "explanation": "Opsi ketiga menunjukkan ketelitian konsumen dan komunikasi sopan dengan menanyakan selisih harga rak dan struk sebelum meninggalkan kasir.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Procedure Texts & Banking",
+    "prompt": "Read the procedure excerpt:\n'How to Enable Cardless ATM Withdrawal:\n1. Open your mobile banking app and select \"Cardless\".\n2. Choose the withdrawal amount and tap \"Generate Code\".\n3. Enter the six-digit temporary token at the ATM within 60 minutes.'\nWhat generic structure section is represented by 'How to Enable Cardless ATM Withdrawal'?",
+    "options": [
+      "Orientation introducing fictional bank customers",
+      "Arguments defending why ATMs use paper receipts",
+      "Troubleshooting appendix covering damaged banknotes",
+      "Goal stating the intended outcome of the procedure"
+    ],
+    "correctAnswer": "Goal stating the intended outcome of the procedure",
+    "hintLevel1": "Ingat tiga struktur utama teks prosedur: Goal (tujuan), Materials/Requirements (alat/syarat), dan Steps (langkah).",
+    "hintLevel2": "Judul yang diawali 'How to...' menyatakan hasil akhir yang ingin dicapai pembaca.",
+    "explanation": "Judul 'How to Enable Cardless ATM Withdrawal' adalah bagian Goal karena merumuskan tujuan atau hasil yang akan dicapai melalui langkah-langkah berikut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Procedure Texts & Banking",
+    "prompt": "Read the banking warning note:\n'If a transfer remains \"Pending\" for more than 10 minutes, do NOT resend the payment immediately. Capture the transaction reference ID and check your account mutation first.'\nWhy is this conditional warning included?",
+    "options": [
+      "To prevent accidental duplicate debits if the original transfer later settles",
+      "To encourage users to uninstall their mobile banking app permanently",
+      "To double the bank's profit from instant transfers",
+      "To guarantee that pending transfers automatically turn into gifts"
+    ],
+    "correctAnswer": "To prevent accidental duplicate debits if the original transfer later settles",
+    "hintLevel1": "Bayangkan apa yang terjadi jika kamu transfer ulang padahal transfer pertama ternyata berhasil diproses jaringan.",
+    "hintLevel2": "Mengecek mutasi dan menyimpan nomor referensi mencegah pembayaran terpotong dua kali.",
+    "explanation": "Larangan mengirim ulang secara tergesa-gesa bertujuan mencegah pendebitan ganda (duplicate transfer) apabila transaksi berstatus 'Pending' sebenarnya sedang diproses.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Procedure Texts & Banking",
+    "prompt": "Which instruction sentence from a banking procedure guide uses an imperative verb and sequence connective correctly?",
+    "options": [
+      "Yesterday you clicking \"Confirm\" after you had forgotten the password.",
+      "Should verify the recipient name before maybe thinking to press next.",
+      "Next, review the recipient's full name and account number carefully before tapping \"Confirm\".",
+      "Finally, opening the application first after finishing the entire transfer."
+    ],
+    "correctAnswer": "Next, review the recipient's full name and account number carefully before tapping \"Confirm\".",
+    "hintLevel1": "Teks prosedur memakai kata penghubung urutan (First, Next, Then, Finally) diikuti kata kerja perintah bentuk dasar (V1).",
+    "hintLevel2": "Periksa juga kelogisan urutan waktunya (periksa nama penerima SEBELUM menekan Confirm).",
+    "explanation": "Opsi ketiga menggunakan sequence connective 'Next', kata kerja imperatif 'review', serta urutan logis yang mencegah salah transfer.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Procedure Texts & Banking",
+    "prompt": "Read the step-by-step snippet:\n'Requirements: Student ID card (Kartu Pelajar), parent consent letter, initial deposit of Rp50,000.\nStep 1: Take a queue ticket at the customer service kiosk.\nStep 2: Submit the signed documents to the teller.\nStep 3: Create a six-digit PIN not linked to your birth date.'\nWhich unstated prerequisite must occur BEFORE Step 2 can succeed?",
+    "options": [
+      "Closing the bank branch for the weekend",
+      "Preparing and signing the parent consent letter ahead of the visit",
+      "Spending the Rp50,000 initial deposit at a nearby cafe",
+      "Sharing the new six-digit PIN with classmates on social media"
+    ],
+    "correctAnswer": "Preparing and signing the parent consent letter ahead of the visit",
+    "hintLevel1": "Cocokkan kata 'signed documents' pada Step 2 dengan daftar 'Requirements' di atas.",
+    "hintLevel2": "Langkah penyerahan dokumen bertanda tangan hanya berhasil bila surat persetujuan orang tua sudah disiapkan dan ditandatangani sebelumnya.",
+    "explanation": "Step 2 mensyaratkan dokumen yang sudah ditandatangani ('signed documents'), sehingga surat persetujuan orang tua wajib disiapkan dan ditandatangani sebelum tiba di loket.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Procedure Texts & Banking",
+    "prompt": "Read the banking terms excerpt:\n'Annual interest of 2% is calculated daily and credited monthly. Accounts remaining below the minimum balance for three consecutive months incur a maintenance fee.'\nWhat does 'consecutive' mean in this policy?",
+    "options": [
+      "Scattered randomly across five different years",
+      "Discounted by half during school holidays",
+      "Replaced automatically with a credit card",
+      "Following one right after another without interruption"
+    ],
+    "correctAnswer": "Following one right after another without interruption",
+    "hintLevel1": "Konteksnya adalah syarat denda/biaya bila saldo di bawah batas selama tiga bulan 'consecutive'.",
+    "hintLevel2": "'Consecutive months' berarti bulan yang berurutan terus-menerus tanpa jeda.",
+    "explanation": "Dalam ketentuan perbankan, 'three consecutive months' bermakna tiga bulan berturut-turut tanpa diselingi bulan bersaldo di atas batas minimum.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Procedure Texts & Banking",
+    "prompt": "A guide on creating strong banking passwords warns: 'Avoid sequential digits like 123456 or personal birth dates.' What security flaw does this rule specifically prevent?",
+    "options": [
+      "Predictable patterns that attackers can easily guess through automated or social-engineering attempts",
+      "Screen brightness dropping too low inside bright rooms",
+      "Bank servers forgetting a user's legal home address",
+      "Monthly interest rates shrinking below zero percent"
+    ],
+    "correctAnswer": "Predictable patterns that attackers can easily guess through automated or social-engineering attempts",
+    "hintLevel1": "Mengapa 123456 atau tanggal lahir berbahaya dibanding kombinasi acak?",
+    "hintLevel2": "Data pribadi seperti tanggal lahir sering terpampang di media sosial sehingga mudah ditebak peretas.",
+    "explanation": "Angka berurutan atau tanggal lahir sangat mudah ditebak oleh pelaku kejahatan siber maupun skrip tebakan otomatis (brute force/social engineering).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Procedure Texts & Banking",
+    "prompt": "Read the rearranged procedure steps for setting up an e-wallet budget cap:\n(1) Save the monthly limit and confirm with your PIN.\n(2) Open the app's Profile menu and choose \"Spending Controls\".\n(3) Enter the maximum amount you want to spend each month.\n(4) Launch the e-wallet application and log in.\nWhich sequence orders these steps logically?",
+    "options": [
+      "(2) -> (4) -> (1) -> (3)",
+      "(1) -> (3) -> (2) -> (4)",
+      "(4) -> (2) -> (3) -> (1)",
+      "(3) -> (1) -> (4) -> (2)"
+    ],
+    "correctAnswer": "(4) -> (2) -> (3) -> (1)",
+    "hintLevel1": "Cari langkah paling awal (membuka aplikasi) dan langkah paling akhir (menyimpan serta konfirmasi PIN).",
+    "hintLevel2": "Urutan logis: buka & login -> masuk menu kontrol -> ketik batas -> simpan & konfirmasi.",
+    "explanation": "Urutan yang tepat adalah membuka aplikasi dan login (4), membuka menu Spending Controls (2), memasukkan batas belanja (3), lalu menyimpan dan konfirmasi PIN (1).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Procedure Texts & Banking",
+    "prompt": "Read the excerpt from a bank statement guide:\n'Reconcile your e-wallet receipts against your monthly bank statement every four weeks. Prompt reporting enables faster investigation of unauthorized charges.'\nWhat does 'reconcile' most closely mean here?",
+    "options": [
+      "Delete all financial history permanently",
+      "Cross-check and match records to confirm accuracy",
+      "Apologize politely to an online merchant",
+      "Forward private statements to public group chats"
+    ],
+    "correctAnswer": "Cross-check and match records to confirm accuracy",
+    "hintLevel1": "Tujuan aktivitas ini adalah mendeteksi 'unauthorized charges' (transaksi tak dikenal) lebih cepat.",
+    "hintLevel2": "Membandingkan struk belanja dengan mutasi rekening bulanan berarti mencocokkan catatan.",
+    "explanation": "Dalam konteks akuntansi/perbankan, 'reconcile' berarti mencocokkan dan memverifikasi dua catatan transaksi agar tidak ada selisih atau tagihan tak sah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Procedure Texts & Banking",
+    "prompt": "An ATM procedure poster says 'Shield the keypad with your free hand while entering your PIN, and collect your card before stepping away.' What two distinct risks does this instruction address?",
+    "options": [
+      "Internet lag and expired student IDs",
+      "Rising inflation and currency exchange fees",
+      "Overdraft interest and torn paper receipts",
+      "Visual spying (shoulder surfing) and leaving a debit card forgotten in the machine"
+    ],
+    "correctAnswer": "Visual spying (shoulder surfing) and leaving a debit card forgotten in the machine",
+    "hintLevel1": "Pisahkan dua klausa instruksi tersebut: 'Shield the keypad' dan 'collect your card before stepping away'.",
+    "hintLevel2": "Menutup tombol mencegah pengintipan PIN, sementara mengambil kartu mencegah kartu tertinggal.",
+    "explanation": "Menutup keypad melindungi PIN dari pengintipan (shoulder surfing), sedangkan mengambil kartu sebelum melangkah pergi mencegah kehilangan kartu di mesin ATM.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Reading & Viewing: Procedure Texts & Banking",
+    "prompt": "Why is passive ambiguity like 'The button might perhaps be pushed at some point' unsuitable for a banking procedure text?",
+    "options": [
+      "Banking guides are required to rhyme like traditional poetry.",
+      "Users need exact, unambiguous action verbs and clear timing to avoid costly financial errors.",
+      "Mobile applications refuse to render passive-voice verbs on screen.",
+      "Ambiguous language always makes transactions settle twice as fast."
+    ],
+    "correctAnswer": "Users need exact, unambiguous action verbs and clear timing to avoid costly financial errors.",
+    "hintLevel1": "Bandingkan akibat salah paham instruksi resep kue dengan salah paham instruksi transfer uang.",
+    "hintLevel2": "Teks prosedur perbankan menuntut kejelasan tinggi agar pengguna tidak mengalami kerugian finansial.",
+    "explanation": "Dalam prosedur keuangan, kalimat kabur berisiko menimbulkan kesalahan fatal seperti salah nominal atau salah transfer. Karena itu diperlukan kata kerja perintah yang tegas dan urutan waktu jelas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Financial Plan Presentation",
+    "prompt": "Which student savings goal best meets the SMART framework (Specific, Measurable, Achievable, Relevant, Time-bound)?",
+    "options": [
+      "I want to become really rich someday maybe.",
+      "I will save lots of money whenever I feel motivated.",
+      "I will save Rp1,200,000 for a study laptop upgrade by setting aside Rp200,000 monthly for six months.",
+      "I will earn Rp500,000,000 next Tuesday without changing my habits."
+    ],
+    "correctAnswer": "I will save Rp1,200,000 for a study laptop upgrade by setting aside Rp200,000 monthly for six months.",
+    "hintLevel1": "Periksa kelima unsur SMART: nominal jelas, cara terukur, realistis, relevan bagi pelajar, dan tenggat waktu pasti.",
+    "hintLevel2": "200.000 x 6 bulan = 1.200.000 (konsisten dan tercapai).",
+    "explanation": "Opsi ketiga memenuhi seluruh kriteria SMART: spesifik (laptop belajar), terukur (Rp1.200.000), realistis (Rp200.000/bulan), relevan, dan berbatas waktu (6 bulan).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Financial Plan Presentation",
+    "prompt": "You are presenting how a monthly Rp500,000 allowance is divided among four categories (transport, meals, savings, hobbies) totaling 100%. Which visual aid communicates the proportional share most clearly?",
+    "options": [
+      "A four-paragraph narrative essay pasted onto one slide",
+      "A decorative photograph of random banknotes without labels",
+      "A blurry screenshot of calculator buttons",
+      "A cleanly labeled pie chart or horizontal stacked bar chart showing exact percentages and rupiah totals"
+    ],
+    "correctAnswer": "A cleanly labeled pie chart or horizontal stacked bar chart showing exact percentages and rupiah totals",
+    "hintLevel1": "Grafik proporsi bagian-terhadap-keseluruhan (part-to-whole) paling tepat untuk total 100%.",
+    "hintLevel2": "Label persentase sekaligus nominal rupiah membantu audiens memahami skala dan proporsi seketika.",
+    "explanation": "Diagram lingkaran (pie chart) atau batang bertumpuk (stacked bar) berlabel persentase dan nominal paling jelas menampilkan pembagian anggaran terhadap total 100%.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Financial Plan Presentation",
+    "prompt": "In a financial plan presentation, a student states: 'Skipping two Rp25,000 iced coffees weekly frees up Rp200,000 per month for my coding course.' Which economic concept is being illustrated?",
+    "options": [
+      "Opportunity cost and conscious trade-offs between short-term wants and long-term goals",
+      "Hyperinflation caused by beverage stores",
+      "Mandatory government income taxation",
+      "Automatic debt forgiveness without repayment"
+    ],
+    "correctAnswer": "Opportunity cost and conscious trade-offs between short-term wants and long-term goals",
+    "hintLevel1": "Perhatikan pengorbanan yang dipilih siswa (dua kopi per minggu) demi memperoleh tujuan lain (kursus coding).",
+    "hintLevel2": "Nilai pilihan terbaik yang dilepas saat mengambil keputusan finansial disebut biaya peluang (opportunity cost).",
+    "explanation": "Pernyataan tersebut menjelaskan opportunity cost dan trade-off: mengorbankan konsumsi kopi jangka pendek untuk membiayai peningkatan keterampilan jangka panjang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Financial Plan Presentation",
+    "prompt": "Which sentence demonstrates honest hedging when presenting future financial projections to an audience?",
+    "options": [
+      "This budget guarantees zero unexpected costs for the rest of my lifetime.",
+      "Based on last semester's expenses, this projection assumes transport fares remain steady, so I added a 10% buffer.",
+      "My Excel table predicts stock market prices with 100% mathematical perfection.",
+      "I am certain nothing can ever go wrong with any financial estimate."
+    ],
+    "correctAnswer": "Based on last semester's expenses, this projection assumes transport fares remain steady, so I added a 10% buffer.",
+    "hintLevel1": "Presentasi keuangan yang matang mengakui asumsi dan ketidakpastian masa depan dengan menambahkan cadangan (buffer).",
+    "hintLevel2": "Hindari kata mutlak seperti 'guarantees zero', '100% perfection', atau 'nothing can ever go wrong'.",
+    "explanation": "Opsi kedua secara transparan menyebutkan dasar asumsi (pengeluaran semester lalu), potensi perubahan (tarif transportasi), dan mitigasi risiko (cadangan 10%).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Financial Plan Presentation",
+    "prompt": "Read the slide draft containing 90 words of dense text describing five expense rules. How should the student redesign it for an effective oral presentation?",
+    "options": [
+      "Change the font color to bright yellow on a white background so nobody reads it.",
+      "Copy an extra 60 words from a textbook to make the slide look fuller.",
+      "Distill the rules into five crisp bullet phrases (5 to 7 words each) and explain examples verbally.",
+      "Read every single word silently while standing beside the projector."
+    ],
+    "correctAnswer": "Distill the rules into five crisp bullet phrases (5 to 7 words each) and explain examples verbally.",
+    "hintLevel1": "Slide presentasi mendukung suara pembicara, bukan menggantikan peran naskah bacaan.",
+    "hintLevel2": "Poin pendek yang padat mudah dipindai audiens sambil mendengarkan penjelasan contoh secara lisan.",
+    "explanation": "Meringkas teks panjang menjadi lima poin singkat dan menjelaskan contohnya secara lisan menjaga fokus audiens pada pembicara serta meningkatkan kejelasan pesan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Financial Plan Presentation",
+    "prompt": "A student explains her side-project profit projection: 'Selling 20 tote bags at Rp35,000 yields Rp700,000 in revenue; after Rp460,000 in material costs, my net profit is Rp240,000.' Why is separating 'revenue' from 'net profit' crucial?",
+    "options": [
+      "Confusing total sales with actual profit causes presenters to overestimate how much money they can truly save or reinvest.",
+      "Revenue and net profit always represent the exact same rupiah number.",
+      "Material costs should never be subtracted when calculating business earnings.",
+      "Presenters should display only revenue so the business sounds larger than reality."
+    ],
+    "correctAnswer": "Confusing total sales with actual profit causes presenters to overestimate how much money they can truly save or reinvest.",
+    "hintLevel1": "Bandingkan uang masuk kotor (Rp700.000) dengan uang bersih setelah dikurangi biaya bahan (Rp240.000).",
+    "hintLevel2": "Menganggap seluruh omzet sebagai tabungan bisa membuat rencana keuangan meleset jauh.",
+    "explanation": "Membedakan revenue (pendapatan kotor) dan net profit (laba bersih setelah biaya) memastikan presenter hanya mengalokasikan uang yang benar-benar tersisa untuk ditabung atau diputar ulang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Financial Plan Presentation",
+    "prompt": "Which sentence uses precise financial vocabulary accurately to describe comparing a fixed cost against a variable cost?",
+    "options": [
+      "Both my monthly bus pass and my random snack purchases are completely impossible to write down.",
+      "My Rp150,000 monthly bus pass is a fixed cost, whereas weekend snacks and stationery act as variable costs that fluctuate each month.",
+      "Weekend snacks never change price, so they are considered permanent fixed assets.",
+      "Variable costs are legally forbidden inside personal student budgets."
+    ],
+    "correctAnswer": "My Rp150,000 monthly bus pass is a fixed cost, whereas weekend snacks and stationery act as variable costs that fluctuate each month.",
+    "hintLevel1": "Fixed cost = biaya tetap setiap periode; Variable cost = biaya yang berubah-ubah sesuai pemakaian.",
+    "hintLevel2": "Cocokkan contoh konkret: langganan bus bulanan vs camilan akhir pekan dan alat tulis.",
+    "explanation": "Opsi kedua memakai istilah keuangan secara akurat: biaya tetap (fixed cost) untuk tiket bus bulanan yang nominalnya pasti, dan biaya variabel (variable cost) untuk pengeluaran yang berubah tiap bulan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Financial Plan Presentation",
+    "prompt": "When concluding a financial plan presentation, a student adds a review schedule: 'I will audit actual spending on the last Sunday of every month and adjust next month's caps.' Why does this impress evaluators?",
+    "options": [
+      "It proves the budget never needs to adapt even when school expenses rise.",
+      "It hides any accidental overspending from the student's own records.",
+      "It replaces actual bookkeeping with casual guesswork once a year.",
+      "It builds a realistic feedback loop that turns a static plan into a sustainable habit."
+    ],
+    "correctAnswer": "It builds a realistic feedback loop that turns a static plan into a sustainable habit.",
+    "hintLevel1": "Rencana keuangan yang baik tidak berhenti di kertas, melainkan dievaluasi secara berkala.",
+    "hintLevel2": "Audit bulanan berfungsi sebagai mekanisme koreksi (feedback loop) agar rencana tetap relevan.",
+    "explanation": "Menambahkan jadwal evaluasi bulanan menciptakan umpan balik berkelanjutan (feedback loop) sehingga rencana keuangan dapat disesuaikan dengan realitas lapangan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Financial Plan Presentation",
+    "prompt": "During Q&A, an evaluator asks: 'What is your backup plan if your tutoring income drops by 30% during exam month?' Which answer demonstrates financial agility and composure?",
+    "options": [
+      "Oh, that would totally ruin my whole slide, so I refuse to answer.",
+      "If income drops 30%, I will pause non-essential hobby spending, draw briefly from my Rp150,000 buffer, and resume full savings next month.",
+      "I will borrow money immediately from high-interest apps without checking repayment terms.",
+      "Exam month won't happen if I believe hard enough in my revenue chart."
+    ],
+    "correctAnswer": "If income drops 30%, I will pause non-essential hobby spending, draw briefly from my Rp150,000 buffer, and resume full savings next month.",
+    "hintLevel1": "Jawaban Q&A terbaik tetap tenang, mengakui risiko realistis, dan menyebut penyesuaian terukur (skenario kontinjensi).",
+    "hintLevel2": "Menunda belanja keinginan dan memakai dana cadangan adalah respons finansial sehat.",
+    "explanation": "Opsi kedua menunjukkan kesiapan menghadapi risiko dengan langkah konkret: menghentikan sementara pos tersier, memakai penyangga terukur, lalu kembali menabung normal bulan berikutnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "literasi",
+    "semester": 2,
+    "chapterTag": "Writing & Presenting: Financial Plan Presentation",
+    "prompt": "Which closing takeaway sentence best unifies the theme of a student's personal money management presentation?",
+    "options": [
+      "Budgeting is not about depriving yourself today; it is about directing limited rupiah deliberately toward the future you actually want.",
+      "Thank you for watching my slides; please remember that math is hard.",
+      "Never spend a single rupiah on food, books, or transport ever again.",
+      "End of presentation. Press Escape on the keyboard to close PowerPoint."
+    ],
+    "correctAnswer": "Budgeting is not about depriving yourself today; it is about directing limited rupiah deliberately toward the future you actually want.",
+    "hintLevel1": "Kalimat penutup berkesan merangkum filosofi utama dengan struktur kontras yang jernih ('not about..., it is about...').",
+    "hintLevel2": "Pilih pesan yang positif, memberdayakan, dan relevan dengan tujuan pengelolaan uang.",
+    "explanation": "Opsi pertama menutup presentasi dengan refleksi kuat menggunakan kontras ('not about depriving... it is about directing...'), menegaskan bahwa anggaran memberi kendali atas masa depan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+]

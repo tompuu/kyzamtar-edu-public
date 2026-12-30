@@ -1,0 +1,2882 @@
+[
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Konsep Luas Daerah Bangun Datar",
+    "prompt": "Pernyataan yang paling tepat untuk menjelaskan pengertian luas daerah suatu bangun datar adalah ....",
+    "options": [
+      "banyaknya satuan persegi yang menutupi seluruh permukaan bangun tanpa tumpang tindih",
+      "panjang seluruh garis tepi yang mengelilingi bagian luar bangun datar",
+      "jarak terpanjang dari satu titik sudut ke titik sudut yang berhadapan",
+      "banyaknya titik sudut yang dimiliki oleh suatu bangun datar"
+    ],
+    "correctAnswer": "banyaknya satuan persegi yang menutupi seluruh permukaan bangun tanpa tumpang tindih",
+    "hintLevel1": "Bayangkan ubin-ubin yang dipasang rapat menutupi seluruh lantai kamar.",
+    "hintLevel2": "Garis tepi luar disebut keliling, sedangkan bagian permukaan di dalamnya yang tertutup penuh disebut luas.",
+    "explanation": "Luas daerah bangun datar menyatakan ukuran permukaan yang dibatasi sisi-sisi bangun tersebut, biasanya diukur dengan banyaknya persegi satuan yang menutupinya tanpa celah dan tanpa tumpang tindih.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Konsep Luas Daerah Bangun Datar",
+    "prompt": "Lantai dapur rumah Lutfi ditutupi rapat oleh ubin persegi satuan sebanyak 5 baris dan 6 kolom. Luas lantai dapur tersebut adalah ... persegi satuan.",
+    "options": [
+      "11",
+      "22",
+      "30",
+      "36"
+    ],
+    "correctAnswer": "30",
+    "hintLevel1": "Hitung seluruh ubin dengan cara mengalikan banyak baris dan banyak kolom.",
+    "hintLevel2": "Misalnya 4 baris dan 3 kolom berisi 4 x 3 = 12 persegi satuan.",
+    "explanation": "Banyak persegi satuan = 5 baris x 6 kolom = 30 persegi satuan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Konsep Luas Daerah Bangun Datar",
+    "prompt": "Sebuah gambar bangun pada kertas berpetak menutupi 12 petak persegi utuh dan 6 petak segitiga yang masing-masing bernilai setengah persegi. Luas gambar tersebut adalah ... persegi satuan.",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "18"
+    ],
+    "correctAnswer": "15",
+    "hintLevel1": "Ingat bahwa dua petak setengah persegi bergabung menjadi satu persegi utuh.",
+    "hintLevel2": "Jika ada 4 petak setengah persegi, nilainya sama dengan 4 : 2 = 2 persegi utuh.",
+    "explanation": "6 setengah persegi = 6 : 2 = 3 persegi utuh. Jadi luas seluruhnya = 12 + 3 = 15 persegi satuan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Konsep Luas Daerah Bangun Datar",
+    "prompt": "Satu meter persegi (1 m²) sama dengan ... sentimeter persegi (cm²).",
+    "options": [
+      "10 cm²",
+      "100 cm²",
+      "1.000 cm²",
+      "10.000 cm²"
+    ],
+    "correctAnswer": "10.000 cm²",
+    "hintLevel1": "Ubah terlebih dahulu panjang sisi 1 m ke dalam satuan cm, lalu kalikan dua sisi tersebut.",
+    "hintLevel2": "Karena 1 m = 100 cm, maka luas persegi bersisi 1 m adalah 100 cm x 100 cm.",
+    "explanation": "1 m² = 1 m x 1 m = 100 cm x 100 cm = 10.000 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Konsep Luas Daerah Bangun Datar",
+    "prompt": "Tiga bangun digambar pada kertas berpetak: Bangun P menutupi 8 petak utuh dan 4 setengah petak, Bangun Q menutupi 7 petak utuh dan 8 setengah petak, Bangun R menutupi 9 petak utuh dan 2 setengah petak. Bangun yang paling luas adalah ....",
+    "options": [
+      "Bangun Q",
+      "Bangun P",
+      "Bangun R",
+      "Bangun P dan Bangun R sama-sama paling luas"
+    ],
+    "correctAnswer": "Bangun Q",
+    "hintLevel1": "Ubah setiap pasang setengah petak menjadi satu petak utuh untuk tiap bangun, lalu bandingkan.",
+    "hintLevel2": "Contoh: 6 petak utuh + 4 setengah petak = 6 + 2 = 8 petak satuan.",
+    "explanation": "Bangun P = 8 + 2 = 10 petak; Bangun Q = 7 + 4 = 11 petak; Bangun R = 9 + 1 = 10 petak. Jadi Bangun Q paling luas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Konsep Luas Daerah Bangun Datar",
+    "prompt": "Permukaan meja belajar tertutup rapat oleh 24 lembar kertas origami berukuran sama tanpa celah. Jika luas 1 lembar kertas origami adalah 100 cm², maka luas permukaan meja belajar adalah ....",
+    "options": [
+      "1.200 cm²",
+      "2.400 cm²",
+      "2.040 cm²",
+      "24.000 cm²"
+    ],
+    "correctAnswer": "2.400 cm²",
+    "hintLevel1": "Kalikan jumlah lembar kertas dengan luas masing-masing kertas.",
+    "hintLevel2": "Jika ada 15 kertas masing-masing 100 cm², luasnya 15 x 100 = 1.500 cm².",
+    "explanation": "Luas meja = 24 x 100 cm² = 2.400 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Konsep Luas Daerah Bangun Datar",
+    "prompt": "Satuan luas baku yang paling sesuai untuk menyatakan luas lapangan sepak bola di kampung adalah ....",
+    "options": [
+      "milimeter persegi (mm²)",
+      "sentimeter persegi (cm²)",
+      "meter persegi (m²)",
+      "kilometer persegi (km²)"
+    ],
+    "correctAnswer": "meter persegi (m²)",
+    "hintLevel1": "Pikirkan satuan panjang yang biasa dipakai untuk mengukur panjang dan lebar lapangan sepak bola.",
+    "hintLevel2": "Luas buku tulis memakai cm², luas pulau atau kota memakai km², sedangkan ruangan dan lapangan memakai satuan sedang.",
+    "explanation": "Panjang dan lebar lapangan sepak bola diukur dalam meter, sehingga luasnya paling tepat dinyatakan dalam meter persegi (m²).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Konsep Luas Daerah Bangun Datar",
+    "prompt": "Hasil konversi dari 3 dm² ke dalam satuan cm² adalah ....",
+    "options": [
+      "30 cm²",
+      "3.000 cm²",
+      "0,3 cm²",
+      "300 cm²"
+    ],
+    "correctAnswer": "300 cm²",
+    "hintLevel1": "Setiap turun satu tangga pada satuan luas, kalikan dengan 100.",
+    "hintLevel2": "1 dm² = 10 cm x 10 cm = 100 cm², jadi 2 dm² = 200 cm².",
+    "explanation": "Karena 1 dm² = 100 cm², maka 3 dm² = 3 x 100 cm² = 300 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Konsep Luas Daerah Bangun Datar",
+    "prompt": "Sebuah papan catur terdiri atas 8 baris dan 8 kolom petak persegi berukuran sama. Jika setengah dari seluruh petak berwarna putih, luas bagian berwarna putih adalah ... petak satuan.",
+    "options": [
+      "32",
+      "16",
+      "48",
+      "64"
+    ],
+    "correctAnswer": "32",
+    "hintLevel1": "Cari dulu jumlah seluruh petak pada papan catur, lalu bagi dua.",
+    "hintLevel2": "Jika sebuah papan berukuran 4 x 4 = 16 petak, setengahnya adalah 8 petak.",
+    "explanation": "Jumlah seluruh petak = 8 x 8 = 64 petak. Bagian berwarna putih = 64 : 2 = 32 petak satuan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Konsep Luas Daerah Bangun Datar",
+    "prompt": "Luas sebuah karpet ruang tamu adalah 40.000 cm². Luas karpet tersebut jika dinyatakan dalam meter persegi (m²) adalah ....",
+    "options": [
+      "40 m²",
+      "4 m²",
+      "400 m²",
+      "0,4 m²"
+    ],
+    "correctAnswer": "4 m²",
+    "hintLevel1": "Naik dari cm² ke m² melewati dua tangga satuan luas.",
+    "hintLevel2": "Karena 10.000 cm² = 1 m², bagi angka cm² dengan 10.000.",
+    "explanation": "40.000 cm² : 10.000 = 4 m².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Luas Daerah Bangun Datar",
+    "prompt": "Sebuah ubin keramik berbentuk persegi memiliki panjang sisi 14 cm. Luas ubin keramik tersebut adalah ....",
+    "options": [
+      "56 cm²",
+      "196 cm²",
+      "184 cm²",
+      "280 cm²"
+    ],
+    "correctAnswer": "196 cm²",
+    "hintLevel1": "Gunakan rumus luas persegi: sisi x sisi.",
+    "hintLevel2": "Untuk sisi 12 cm, luasnya = 12 x 12 = 144 cm².",
+    "explanation": "Luas persegi = s x s = 14 cm x 14 cm = 196 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Luas Daerah Bangun Datar",
+    "prompt": "Sebuah papan tulis mini berbentuk persegi panjang memiliki panjang 18 cm dan lebar 12 cm. Luas permukaan papan tulis tersebut adalah ....",
+    "options": [
+      "60 cm²",
+      "196 cm²",
+      "216 cm²",
+      "226 cm²"
+    ],
+    "correctAnswer": "216 cm²",
+    "hintLevel1": "Kalikan panjang dengan lebarnya.",
+    "hintLevel2": "Hitung (18 x 10) + (18 x 2) untuk memudahkan perkalian.",
+    "explanation": "Luas persegi panjang = p x l = 18 cm x 12 cm = 216 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Luas Daerah Bangun Datar",
+    "prompt": "Sebuah bendera hias berbentuk segitiga memiliki panjang alas 16 cm dan tinggi 9 cm. Luas bendera tersebut adalah ....",
+    "options": [
+      "72 cm²",
+      "144 cm²",
+      "50 cm²",
+      "81 cm²"
+    ],
+    "correctAnswer": "72 cm²",
+    "hintLevel1": "Ingat rumus luas segitiga: 1/2 x alas x tinggi.",
+    "hintLevel2": "Bagi alas dengan 2 dulu agar hitungan lebih cepat, lalu kalikan tinggi.",
+    "explanation": "Luas segitiga = 1/2 x 16 cm x 9 cm = 8 x 9 = 72 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Luas Daerah Bangun Datar",
+    "prompt": "Sebuah potongan kain berbentuk jajargenjang mempunyai alas 15 cm dan tinggi 8 cm. Luas potongan kain tersebut adalah ....",
+    "options": [
+      "46 cm²",
+      "60 cm²",
+      "110 cm²",
+      "120 cm²"
+    ],
+    "correctAnswer": "120 cm²",
+    "hintLevel1": "Luas jajargenjang sama dengan alas dikalikan tinggi tegak lurusnya.",
+    "hintLevel2": "Tidak perlu dibagi dua seperti segitiga; cukup kalikan 15 dengan 8.",
+    "explanation": "Luas jajargenjang = a x t = 15 cm x 8 cm = 120 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Luas Daerah Bangun Datar",
+    "prompt": "Sebuah trapesium memiliki dua sisi sejajar dengan panjang 10 cm dan 18 cm. Jika tingginya 7 cm, maka luas daerah trapesium tersebut adalah ....",
+    "options": [
+      "196 cm²",
+      "84 cm²",
+      "98 cm²",
+      "126 cm²"
+    ],
+    "correctAnswer": "98 cm²",
+    "hintLevel1": "Jumlahkan kedua sisi sejajar, bagi dua, lalu kalikan dengan tinggi.",
+    "hintLevel2": "Rumus luas trapesium = 1/2 x (a + b) x t.",
+    "explanation": "Luas trapesium = 1/2 x (10 + 18) x 7 = 1/2 x 28 x 7 = 14 x 7 = 98 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Luas Daerah Bangun Datar",
+    "prompt": "Hiasan dinding berbentuk belah ketupat mempunyai panjang diagonal masing-masing 12 cm dan 16 cm. Luas hiasan dinding tersebut adalah ....",
+    "options": [
+      "192 cm²",
+      "96 cm²",
+      "56 cm²",
+      "84 cm²"
+    ],
+    "correctAnswer": "96 cm²",
+    "hintLevel1": "Gunakan rumus luas belah ketupat: 1/2 x d1 x d2.",
+    "hintLevel2": "Bagi salah satu diagonal dengan 2 terlebih dahulu, lalu kalikan dengan diagonal lainnya.",
+    "explanation": "Luas belah ketupat = 1/2 x 12 cm x 16 cm = 6 x 16 = 96 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Luas Daerah Bangun Datar",
+    "prompt": "Lutfi membuat layang-layang dengan panjang rangka diagonal 20 cm dan 15 cm. Luas kertas yang dibutuhkan untuk menutupi permukaan layang-layang itu adalah ....",
+    "options": [
+      "150 cm²",
+      "300 cm²",
+      "175 cm²",
+      "70 cm²"
+    ],
+    "correctAnswer": "150 cm²",
+    "hintLevel1": "Rumus luas layang-layang sama dengan rumus luas belah ketupat.",
+    "hintLevel2": "Hitung 1/2 x 20 lalu kalikan dengan 15.",
+    "explanation": "Luas layang-layang = 1/2 x 20 cm x 15 cm = 10 x 15 = 150 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Luas Daerah Bangun Datar",
+    "prompt": "Sebuah kartu ucapan berbentuk persegi panjang memiliki luas 180 cm² dan lebar 12 cm. Panjang kartu ucapan tersebut adalah ....",
+    "options": [
+      "12 cm",
+      "14 cm",
+      "15 cm",
+      "18 cm"
+    ],
+    "correctAnswer": "15 cm",
+    "hintLevel1": "Jika luas dan lebar diketahui, cari panjang dengan membagi luas oleh lebar.",
+    "hintLevel2": "Contoh: jika luas 120 cm² dan lebar 10 cm, maka panjang = 120 : 10 = 12 cm.",
+    "explanation": "Panjang = Luas : lebar = 180 : 12 = 15 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Luas Daerah Bangun Datar",
+    "prompt": "Luas sebuah segitiga siku-siku adalah 84 cm². Jika panjang alasnya 14 cm, maka tinggi segitiga tersebut adalah ....",
+    "options": [
+      "6 cm",
+      "12 cm",
+      "14 cm",
+      "24 cm"
+    ],
+    "correctAnswer": "12 cm",
+    "hintLevel1": "Kalikan luas dengan 2 terlebih dahulu sebelum dibagi dengan alas.",
+    "hintLevel2": "Dari rumus L = 1/2 x a x t, diperoleh t = (2 x L) : a.",
+    "explanation": "Tinggi = (2 x 84) : 14 = 168 : 14 = 12 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Luas Daerah Bangun Datar",
+    "prompt": "Sebuah kebun sayur berbentuk trapesium sama kaki mempunyai sisi sejajar sepanjang 12 m dan 20 m serta tinggi 9 m. Luas kebun sayur tersebut adalah ....",
+    "options": [
+      "288 m²",
+      "180 m²",
+      "108 m²",
+      "144 m²"
+    ],
+    "correctAnswer": "144 m²",
+    "hintLevel1": "Jumlahkan kedua sisi sejajar kebun, lalu gunakan rumus luas trapesium.",
+    "hintLevel2": "Hitung 12 + 20 = 32, kemudian 1/2 x 32 x 9.",
+    "explanation": "Luas kebun = 1/2 x (12 + 20) x 9 = 1/2 x 32 x 9 = 16 x 9 = 144 m².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Luas Daerah Bangun Gabungan",
+    "prompt": "Sebuah bangun berbentuk huruf L tersusun dari persegi panjang berukuran 12 cm x 8 cm yang digabungkan dengan sebuah persegi bersisi 5 cm tanpa tumpang tindih. Luas bangun gabungan tersebut adalah ....",
+    "options": [
+      "96 cm²",
+      "116 cm²",
+      "121 cm²",
+      "141 cm²"
+    ],
+    "correctAnswer": "121 cm²",
+    "hintLevel1": "Hitung luas masing-masing bangun secara terpisah, kemudian jumlahkan.",
+    "hintLevel2": "Luas persegi panjang = 12 x 8 dan luas persegi = 5 x 5.",
+    "explanation": "Luas persegi panjang = 96 cm². Luas persegi = 25 cm². Luas gabungan = 96 + 25 = 121 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Luas Daerah Bangun Gabungan",
+    "prompt": "Tampak depan sebuah rumah berbentuk persegi panjang dengan lebar 10 m dan tinggi dinding 8 m, serta atap berbentuk segitiga dengan alas 10 m dan tinggi 6 m. Luas seluruh tampak depan rumah itu adalah ....",
+    "options": [
+      "140 m²",
+      "80 m²",
+      "100 m²",
+      "110 m²"
+    ],
+    "correctAnswer": "110 m²",
+    "hintLevel1": "Pisahkan menjadi dinding persegi panjang dan atap segitiga, lalu jumlahkan luasnya.",
+    "hintLevel2": "Jangan lupa rumus luas segitiga memakai faktor 1/2.",
+    "explanation": "Luas dinding = 10 x 8 = 80 m². Luas atap segitiga = 1/2 x 10 x 6 = 30 m². Total luas = 80 + 30 = 110 m².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Luas Daerah Bangun Gabungan",
+    "prompt": "Sebuah taman berbentuk persegi panjang berukuran 15 m x 10 m. Di bagian tengah taman terdapat kolam ikan berbentuk persegi dengan sisi 4 m. Sisa luas taman yang ditanami rumput adalah ....",
+    "options": [
+      "134 m²",
+      "150 m²",
+      "146 m²",
+      "166 m²"
+    ],
+    "correctAnswer": "134 m²",
+    "hintLevel1": "Kurangi luas seluruh taman dengan luas kolam ikan.",
+    "hintLevel2": "Luas rumput = (15 x 10) - (4 x 4).",
+    "explanation": "Luas taman = 15 x 10 = 150 m². Luas kolam = 4 x 4 = 16 m². Luas rumput = 150 - 16 = 134 m².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Luas Daerah Bangun Gabungan",
+    "prompt": "Sebuah papan petunjuk berbentuk huruf T tersusun dari bagian atas berukuran 14 cm x 4 cm dan bagian batang bawah berukuran 6 cm x 8 cm. Luas seluruh papan petunjuk tersebut adalah ....",
+    "options": [
+      "96 cm²",
+      "104 cm²",
+      "112 cm²",
+      "124 cm²"
+    ],
+    "correctAnswer": "104 cm²",
+    "hintLevel1": "Hitung luas bagian atas dan bagian bawah lalu jumlahkan.",
+    "hintLevel2": "14 x 4 = 56 cm². Sekarang hitung 6 x 8 lalu tambahkan ke 56.",
+    "explanation": "Luas bagian atas = 14 x 4 = 56 cm². Luas bagian bawah = 6 x 8 = 48 cm². Total luas = 56 + 48 = 104 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Luas Daerah Bangun Gabungan",
+    "prompt": "Bangun datar gabungan terdiri atas sebuah persegi panjang berukuran 16 cm x 6 cm dan sebuah jajargenjang beralas 10 cm dan tinggi 5 cm yang menempel di sisinya. Luas total bangun tersebut adalah ....",
+    "options": [
+      "121 cm²",
+      "136 cm²",
+      "146 cm²",
+      "156 cm²"
+    ],
+    "correctAnswer": "146 cm²",
+    "hintLevel1": "Gunakan rumus masing-masing bangun: p x l untuk persegi panjang dan a x t untuk jajargenjang.",
+    "hintLevel2": "Luas persegi panjang = 96 cm². Tambahkan hasil perkalian 10 x 5.",
+    "explanation": "Luas persegi panjang = 16 x 6 = 96 cm². Luas jajargenjang = 10 x 5 = 50 cm². Luas total = 96 + 50 = 146 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Luas Daerah Bangun Gabungan",
+    "prompt": "Selembar kertas berbentuk persegi bersisi 12 cm digunting salah satu sisinya membentuk lubang segitiga dengan alas 12 cm dan tinggi 5 cm. Luas kertas yang tersisa adalah ....",
+    "options": [
+      "84 cm²",
+      "94 cm²",
+      "104 cm²",
+      "114 cm²"
+    ],
+    "correctAnswer": "114 cm²",
+    "hintLevel1": "Karena bagian segitiga digunting dan dibuang, kurangi luas persegi dengan luas segitiga.",
+    "hintLevel2": "Luas persegi = 12 x 12 = 144 cm². Hitung luas segitiga = 1/2 x 12 x 5.",
+    "explanation": "Luas persegi = 144 cm². Luas segitiga yang digunting = 1/2 x 12 x 5 = 30 cm². Sisa kertas = 144 - 30 = 114 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Luas Daerah Bangun Gabungan",
+    "prompt": "Sebuah panggung acara berbentuk gabungan dua persegi panjang berukuran 9 m x 6 m dan 5 m x 4 m. Jika biaya pemasangan karpet adalah Rp10.000 per m², maka total biaya karpet untuk menutup seluruh panggung adalah ....",
+    "options": [
+      "Rp540.000",
+      "Rp640.000",
+      "Rp740.000",
+      "Rp940.000"
+    ],
+    "correctAnswer": "Rp740.000",
+    "hintLevel1": "Cari total luas panggung terlebih dahulu, lalu kalikan dengan harga per m².",
+    "hintLevel2": "Luas panggung = (9 x 6) + (5 x 4) m².",
+    "explanation": "Luas panggung = 54 + 20 = 74 m². Total biaya = 74 x Rp10.000 = Rp740.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Luas Daerah Bangun Gabungan",
+    "prompt": "Sebuah bingkai foto dibuat dari karton berukuran 25 cm x 18 cm. Bagian tengahnya dilubangi berbentuk persegi panjang berukuran 19 cm x 12 cm untuk tempat foto. Luas karton bingkai yang tersisa adalah ....",
+    "options": [
+      "222 cm²",
+      "228 cm²",
+      "232 cm²",
+      "450 cm²"
+    ],
+    "correctAnswer": "222 cm²",
+    "hintLevel1": "Hitung luas karton awal dan luas lubang, lalu cari selisihnya.",
+    "hintLevel2": "25 x 18 = 450 dan 19 x 12 = 228.",
+    "explanation": "Luas karton awal = 450 cm². Luas lubang foto = 228 cm². Luas sisa bingkai = 450 - 228 = 222 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Luas Daerah Bangun Gabungan",
+    "prompt": "Sebuah penunjuk arah di sekolah tersusun dari badan persegi panjang berukuran 10 cm x 6 cm dan ujung segitiga sama kaki dengan alas 10 cm dan tinggi 6 cm. Luas keseluruhan penunjuk arah itu adalah ....",
+    "options": [
+      "60 cm²",
+      "90 cm²",
+      "120 cm²",
+      "76 cm²"
+    ],
+    "correctAnswer": "90 cm²",
+    "hintLevel1": "Perhatikan bahwa luas segitiga sama dengan setengah luas persegi panjang tersebut.",
+    "hintLevel2": "Luas badan = 10 x 6 = 60 cm². Hitung luas segitiga lalu jumlahkan.",
+    "explanation": "Luas persegi panjang = 60 cm². Luas segitiga = 1/2 x 10 x 6 = 30 cm². Total luas = 60 + 30 = 90 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Luas Daerah Bangun Gabungan",
+    "prompt": "Lahan kebun keluarga terdiri atas sebidang trapesium dengan sisi sejajar 8 m dan 14 m serta tinggi 6 m, bersambung dengan sebidang tanah persegi bersisi 8 m. Total luas lahan kebun tersebut adalah ....",
+    "options": [
+      "96 m²",
+      "114 m²",
+      "120 m²",
+      "130 m²"
+    ],
+    "correctAnswer": "130 m²",
+    "hintLevel1": "Hitung luas trapesium dan luas persegi secara terpisah, kemudian jumlahkan.",
+    "hintLevel2": "Luas trapesium = 1/2 x (8 + 14) x 6. Luas persegi = 8 x 8.",
+    "explanation": "Luas trapesium = 1/2 x 22 x 6 = 66 m². Luas persegi = 64 m². Total luas = 66 + 64 = 130 m².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Keliling dan Luas Daerah Bangun Datar",
+    "prompt": "Sebuah sapu tangan berbentuk persegi memiliki keliling 36 cm. Luas sapu tangan tersebut adalah ....",
+    "options": [
+      "36 cm²",
+      "72 cm²",
+      "144 cm²",
+      "81 cm²"
+    ],
+    "correctAnswer": "81 cm²",
+    "hintLevel1": "Tentukan dulu panjang sisi persegi dengan membagi keliling oleh 4.",
+    "hintLevel2": "Jika keliling 20 cm, sisi = 20 : 4 = 5 cm, sehingga luas = 5 x 5 = 25 cm².",
+    "explanation": "Panjang sisi = 36 : 4 = 9 cm. Luas persegi = 9 x 9 = 81 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Keliling dan Luas Daerah Bangun Datar",
+    "prompt": "Dua bangun segi empat sama-sama memiliki keliling 24 cm. Bangun A berbentuk persegi berukuran 6 cm x 6 cm, sedangkan Bangun B berbentuk persegi panjang berukuran 9 cm x 3 cm. Selisih luas kedua bangun adalah ....",
+    "options": [
+      "9 cm²",
+      "0 cm²",
+      "6 cm²",
+      "12 cm²"
+    ],
+    "correctAnswer": "9 cm²",
+    "hintLevel1": "Meskipun kelilingnya sama, hitung luas masing-masing bangun untuk melihat perbedaannya.",
+    "hintLevel2": "Luas A = 6 x 6 dan Luas B = 9 x 3, lalu kurangkan yang besar dengan yang kecil.",
+    "explanation": "Luas A = 36 cm². Luas B = 27 cm². Selisih luas = 36 - 27 = 9 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Keliling dan Luas Daerah Bangun Datar",
+    "prompt": "Sebuah papan permainan berbentuk persegi mempunyai luas 144 cm². Keliling papan permainan tersebut adalah ....",
+    "options": [
+      "36 cm",
+      "48 cm",
+      "56 cm",
+      "72 cm"
+    ],
+    "correctAnswer": "48 cm",
+    "hintLevel1": "Cari bilangan yang jika dikalikan dengan dirinya sendiri menghasilkan 144.",
+    "hintLevel2": "Panjang sisi persegi itu adalah 12 cm. Kalikan dengan 4 untuk memperoleh keliling.",
+    "explanation": "Karena 12 x 12 = 144, panjang sisi = 12 cm. Keliling persegi = 4 x 12 cm = 48 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Keliling dan Luas Daerah Bangun Datar",
+    "prompt": "Di antara ukuran persegi panjang berikut yang memiliki luas 48 cm², ukuran yang menghasilkan keliling paling kecil adalah ....",
+    "options": [
+      "24 cm x 2 cm",
+      "12 cm x 4 cm",
+      "8 cm x 6 cm",
+      "16 cm x 3 cm"
+    ],
+    "correctAnswer": "8 cm x 6 cm",
+    "hintLevel1": "Semakin dekat panjang dan lebar suatu persegi panjang, semakin kecil kelilingnya.",
+    "hintLevel2": "Hitung K = 2 x (p + l) untuk setiap pilihan, lalu pilih yang paling kecil.",
+    "explanation": "Keliling 24x2 = 52 cm; 16x3 = 38 cm; 12x4 = 32 cm; 8x6 = 28 cm. Jadi 8 cm x 6 cm memiliki keliling paling kecil.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Keliling dan Luas Daerah Bangun Datar",
+    "prompt": "Pak Hasan memiliki kawat sepanjang 40 m untuk memagari seluruh tepi kebun berbentuk segi empat siku-siku. Ukuran kebun yang menghasilkan luas paling besar adalah ....",
+    "options": [
+      "10 m x 10 m",
+      "12 m x 8 m",
+      "14 m x 6 m",
+      "15 m x 5 m"
+    ],
+    "correctAnswer": "10 m x 10 m",
+    "hintLevel1": "Untuk keliling tetap, bangun yang paling mendekati bentuk persegi memberi luas paling besar.",
+    "hintLevel2": "Kalikan panjang dan lebar pada setiap pilihan lalu bandingkan hasilnya.",
+    "explanation": "Semua pilihan memiliki keliling 40 m. Luasnya: 10x10 = 100 m², 12x8 = 96 m², 14x6 = 84 m², 15x5 = 75 m². Luas terbesar adalah 10 m x 10 m.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Keliling dan Luas Daerah Bangun Datar",
+    "prompt": "Sebuah taplak meja berbentuk persegi panjang memiliki keliling 50 cm. Jika panjangnya 15 cm, maka luas taplak meja tersebut adalah ....",
+    "options": [
+      "75 cm²",
+      "125 cm²",
+      "135 cm²",
+      "150 cm²"
+    ],
+    "correctAnswer": "150 cm²",
+    "hintLevel1": "Cari lebar terlebih dahulu memakai setengah keliling: p + l = K : 2.",
+    "hintLevel2": "Setengah keliling = 25 cm. Karena p = 15 cm, maka l = 25 - 15 = 10 cm.",
+    "explanation": "p + l = 50 : 2 = 25 cm. Lebar = 25 - 15 = 10 cm. Luas = 15 x 10 = 150 cm².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Keliling dan Luas Daerah Bangun Datar",
+    "prompt": "Dua bangun sama-sama memiliki luas 36 cm²: persegi bersisi 6 cm dan persegi panjang berukuran 12 cm x 3 cm. Kesimpulan yang benar adalah ....",
+    "options": [
+      "dua bangun dengan luas sama dapat memiliki keliling yang berbeda",
+      "dua bangun dengan luas sama pasti memiliki keliling yang sama",
+      "keliling persegi lebih besar daripada keliling persegi panjang tersebut",
+      "luas persegi panjang lebih besar daripada luas persegi tersebut"
+    ],
+    "correctAnswer": "dua bangun dengan luas sama dapat memiliki keliling yang berbeda",
+    "hintLevel1": "Hitung keliling masing-masing bangun, lalu bandingkan dengan luas keduanya.",
+    "hintLevel2": "Keliling persegi = 4 x 6 = 24 cm; keliling persegi panjang = 2 x (12 + 3) = 30 cm.",
+    "explanation": "Kedua bangun sama-sama berluas 36 cm², tetapi keliling persegi 24 cm dan keliling persegi panjang 30 cm. Jadi luas sama tidak menjamin keliling sama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Keliling dan Luas Daerah Bangun Datar",
+    "prompt": "Di antara persegi panjang berikut yang sama-sama memiliki luas 60 cm², manakah yang memiliki keliling paling besar?",
+    "options": [
+      "10 cm x 6 cm",
+      "15 cm x 4 cm",
+      "20 cm x 3 cm",
+      "30 cm x 2 cm"
+    ],
+    "correctAnswer": "30 cm x 2 cm",
+    "hintLevel1": "Bangun yang paling memanjang dan tipis memiliki keliling paling besar untuk luas yang sama.",
+    "hintLevel2": "Hitung 2 x (p + l) untuk setiap pilihan.",
+    "explanation": "Keliling: 10x6 = 32 cm; 15x4 = 38 cm; 20x3 = 46 cm; 30x2 = 64 cm. Jadi 30 cm x 2 cm memiliki keliling paling besar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Keliling dan Luas Daerah Bangun Datar",
+    "prompt": "Taman bermain berbentuk persegi panjang memiliki keliling 64 m dan lebar 12 m. Luas taman bermain tersebut adalah ....",
+    "options": [
+      "192 m²",
+      "240 m²",
+      "256 m²",
+      "320 m²"
+    ],
+    "correctAnswer": "240 m²",
+    "hintLevel1": "Bagi keliling dengan 2 untuk mendapat jumlah panjang dan lebar, lalu kurangi dengan lebar.",
+    "hintLevel2": "p + l = 32 m, jadi panjang = 32 - 12 = 20 m.",
+    "explanation": "p = (64 : 2) - 12 = 32 - 12 = 20 m. Luas = 20 x 12 = 240 m².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Hubungan Keliling dan Luas Daerah Bangun Datar",
+    "prompt": "Rani dan Dodi masing-masing memakai pita sepanjang 28 cm untuk membentuk bangun segi empat siku-siku. Rani membuat ukuran 7 cm x 7 cm, sedangkan Dodi membuat ukuran 10 cm x 4 cm. Pernyataan yang tepat adalah ....",
+    "options": [
+      "luas bangun Dodi lebih besar 9 cm² dari bangun Rani",
+      "luas bangun Rani dan Dodi sama besar",
+      "luas bangun Rani lebih besar 9 cm² dari bangun Dodi",
+      "keliling bangun Rani lebih pendek dari bangun Dodi"
+    ],
+    "correctAnswer": "luas bangun Rani lebih besar 9 cm² dari bangun Dodi",
+    "hintLevel1": "Bandingkan hasil perkalian ukuran Rani dengan hasil perkalian ukuran Dodi.",
+    "hintLevel2": "Luas Rani = 7 x 7 = 49 cm². Hitung luas Dodi = 10 x 4.",
+    "explanation": "Luas Rani = 49 cm² dan luas Dodi = 40 cm². Jadi luas bangun Rani lebih besar 49 - 40 = 9 cm² dibandingkan bangun Dodi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sudut Siku-Siku",
+    "prompt": "Besar sebuah sudut siku-siku tepat adalah ....",
+    "options": [
+      "45°",
+      "90°",
+      "120°",
+      "180°"
+    ],
+    "correctAnswer": "90°",
+    "hintLevel1": "Ingat berapa besar seperempat dari satu putaran penuh.",
+    "hintLevel2": "Satu putaran penuh adalah 360°, maka 1/4 putaran = 360° : 4.",
+    "explanation": "Sudut siku-siku merupakan seperempat putaran penuh, yaitu 360° : 4 = 90°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sudut Siku-Siku",
+    "prompt": "Pasangan sisi benda sehari-hari berikut yang selalu membentuk sudut siku-siku adalah ....",
+    "options": [
+      "sisi panjang dan sisi lebar pada pojok buku tulis",
+      "ujung atap rumah berbentuk segitiga sama sisi",
+      "jarum jam dinding saat menunjukkan pukul 02.00",
+      "bilah gunting yang sedang dibuka sedikit"
+    ],
+    "correctAnswer": "sisi panjang dan sisi lebar pada pojok buku tulis",
+    "hintLevel1": "Cari benda yang kedua tepinya bertemu tegak lurus seperti huruf L.",
+    "hintLevel2": "Contoh lain sudut siku-siku adalah sudut jendela dan pojok ubin lantai.",
+    "explanation": "Buku tulis berbentuk persegi panjang sehingga sisi panjang dan lebarnya berpotongan tegak lurus membentuk sudut siku-siku 90°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sudut Siku-Siku",
+    "prompt": "Sudut terkecil yang dibentuk oleh jarum pendek dan jarum panjang pada jam dinding saat tepat menunjukkan pukul 09.00 adalah ....",
+    "options": [
+      "sudut lancip",
+      "sudut tumpul",
+      "sudut lurus",
+      "sudut siku-siku"
+    ],
+    "correctAnswer": "sudut siku-siku",
+    "hintLevel1": "Bayangkan posisi jarum pendek di angka 9 dan jarum panjang di angka 12.",
+    "hintLevel2": "Jarak antara angka 9 dan 12 adalah 3 jam, yaitu 1/4 dari putaran penuh jam.",
+    "explanation": "Pada pukul 09.00, jarum pendek menunjuk 9 dan jarum panjang menunjuk 12 sehingga membentuk 1/4 putaran = 90° (sudut siku-siku).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sudut Siku-Siku",
+    "prompt": "Banyaknya sudut siku-siku pada sebuah bangun persegi panjang adalah ....",
+    "options": [
+      "2 sudut",
+      "3 sudut",
+      "4 sudut",
+      "6 sudut"
+    ],
+    "correctAnswer": "4 sudut",
+    "hintLevel1": "Perhatikan setiap pojok pada gambar papan tulis berbentuk persegi panjang.",
+    "hintLevel2": "Setiap pojok persegi panjang berukuran 90°. Hitung berapa jumlah pojoknya.",
+    "explanation": "Persegi panjang memiliki 4 pojok yang semuanya tegak lurus, sehingga memiliki 4 buah sudut siku-siku.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sudut Siku-Siku",
+    "prompt": "Jika jarum pendek jam dinding berputar searah jarum jam dari angka 3 ke angka 6, maka sudut putar yang dilaluinya adalah ....",
+    "options": [
+      "90° (sudut siku-siku)",
+      "60° (sudut lancip)",
+      "120° (sudut tumpul)",
+      "180° (sudut lurus)"
+    ],
+    "correctAnswer": "90° (sudut siku-siku)",
+    "hintLevel1": "Hitung berapa langkah jam dari angka 3 ke angka 6, lalu ingat 1 jam = 30°.",
+    "hintLevel2": "Dari 3 ke 6 melewati 3 angka, yaitu seperempat lingkaran penuh.",
+    "explanation": "Dari angka 3 ke angka 6 adalah 3 jam = 3 x 30° = 90°, yaitu sudut siku-siku.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sudut Siku-Siku",
+    "prompt": "Lutfi berjalan lurus menghadap ke arah Utara, lalu berputar 90° ke kanan (searah jarum jam). Sekarang Lutfi menghadap ke arah ....",
+    "options": [
+      "Barat",
+      "Timur",
+      "Selatan",
+      "Tenggara"
+    ],
+    "correctAnswer": "Timur",
+    "hintLevel1": "Ingat urutan empat arah mata angin utama searah jarum jam: Utara, Timur, Selatan, Barat.",
+    "hintLevel2": "Setiap berpindah satu arah mata angin utama berarti berputar 90° (sudut siku-siku).",
+    "explanation": "Berputar 90° ke kanan dari arah Utara mengarah tepat ke arah Timur.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sudut Siku-Siku",
+    "prompt": "Berapa banyak sudut siku-siku yang harus digabungkan berdampingan agar membentuk sebuah sudut lurus (180°)?",
+    "options": [
+      "4 sudut siku-siku",
+      "3 sudut siku-siku",
+      "2 sudut siku-siku",
+      "1 sudut siku-siku"
+    ],
+    "correctAnswer": "2 sudut siku-siku",
+    "hintLevel1": "Bagi besar sudut lurus (180°) dengan besar satu sudut siku-siku (90°).",
+    "hintLevel2": "90° + 90° menghasilkan berapa derajat?",
+    "explanation": "2 x 90° = 180°. Jadi dibutuhkan 2 sudut siku-siku untuk membentuk sudut lurus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sudut Siku-Siku",
+    "prompt": "Dalam satu putaran penuh (360°), banyaknya sudut siku-siku yang terbentuk adalah ....",
+    "options": [
+      "1 buah",
+      "2 buah",
+      "3 buah",
+      "4 buah"
+    ],
+    "correctAnswer": "4 buah",
+    "hintLevel1": "Bagi 360° dengan 90°.",
+    "hintLevel2": "Satu lingkaran penuh dapat dibagi menjadi empat kuadran yang sama besar.",
+    "explanation": "360° : 90° = 4 buah sudut siku-siku.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sudut Siku-Siku",
+    "prompt": "Banyaknya sudut siku-siku yang terdapat pada sebuah segitiga siku-siku adalah tepat ....",
+    "options": [
+      "1 sudut siku-siku",
+      "2 sudut siku-siku",
+      "3 sudut siku-siku",
+      "tidak ada sudut siku-siku"
+    ],
+    "correctAnswer": "1 sudut siku-siku",
+    "hintLevel1": "Ingat bahwa jumlah ketiga sudut dalam segitiga selalu 180°.",
+    "hintLevel2": "Jika sudah ada 1 sudut 90°, sisa untuk dua sudut lainnya adalah 90°, sehingga tidak mungkin ada 90° kedua.",
+    "explanation": "Segitiga siku-siku memiliki tepat 1 sudut siku-siku (90°), sedangkan dua sudut lainnya merupakan sudut lancip.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Sudut Siku-Siku",
+    "prompt": "Sebuah lipatan kertas berbentuk pojok penggaris segitiga siku-siku dibuka tepat berdampingan dengan pojok segitiga siku-siku lainnya. Bentuk sudut gabungan keduanya adalah ....",
+    "options": [
+      "sudut lancip",
+      "sudut lurus",
+      "sudut tumpul",
+      "sudut refleks"
+    ],
+    "correctAnswer": "sudut lurus",
+    "hintLevel1": "Jumlahkan besar kedua sudut siku-siku tersebut.",
+    "hintLevel2": "90° + 90° = 180°. Apa nama sudut sebesar 180°?",
+    "explanation": "Dua sudut siku-siku yang digabungkan menghasilkan sudut 90° + 90° = 180°, yang disebut sudut lurus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pengertian Sudut",
+    "prompt": "Daerah yang dibentuk oleh dua sinar garis yang bertemu pada satu titik pangkal yang sama disebut ....",
+    "options": [
+      "garis sejajar",
+      "diagonal",
+      "sudut",
+      "keliling"
+    ],
+    "correctAnswer": "sudut",
+    "hintLevel1": "Perhatikan bagian pojok tempat dua sisi bertemu membentuk bukaan.",
+    "hintLevel2": "Bagian pembentuknya terdiri atas dua kaki sudut dan satu titik sudut.",
+    "explanation": "Sudut terbentuk ketika dua sinar garis berpotongan atau bertemu di satu titik pangkal yang disebut titik sudut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pengertian Sudut",
+    "prompt": "Pada sebuah sudut, bagian yang menjadi tempat bertemunya kedua kaki sudut disebut ....",
+    "options": [
+      "sisi tegak",
+      "titik sudut",
+      "sumbu simetri",
+      "bidang datar"
+    ],
+    "correctAnswer": "titik sudut",
+    "hintLevel1": "Kata kuncinya adalah lokasi pertemuan dua garis berupa sebuah titik.",
+    "hintLevel2": "Jika sudut ditulis sebagai ∠ABC, bagian itu ditunjukkan oleh huruf B.",
+    "explanation": "Titik sudut adalah titik pangkal perpotongan tempat kedua kaki sudut bertemu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pengertian Sudut",
+    "prompt": "Pada penamaan sudut ∠ABC, huruf yang menunjukkan titik sudutnya adalah ....",
+    "options": [
+      "titik B",
+      "titik A",
+      "titik C",
+      "titik A dan C"
+    ],
+    "correctAnswer": "titik B",
+    "hintLevel1": "Dalam penulisan tiga huruf nama sudut, titik sudut selalu diletakkan di tengah.",
+    "hintLevel2": "Pada sudut ∠KLM, titik sudutnya adalah L.",
+    "explanation": "Huruf yang berada di posisi tengah pada ∠ABC adalah B, sehingga titik sudutnya adalah titik B.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pengertian Sudut",
+    "prompt": "Sudut yang besarnya kurang dari 90° tetapi lebih dari 0° disebut sudut ....",
+    "options": [
+      "sudut lurus",
+      "sudut tumpul",
+      "sudut siku-siku",
+      "sudut lancip"
+    ],
+    "correctAnswer": "sudut lancip",
+    "hintLevel1": "Bentuknya runcing seperti ujung pensil atau ujung panah.",
+    "hintLevel2": "Contoh besar sudut ini adalah 30°, 45°, dan 65°.",
+    "explanation": "Sudut lancip memiliki ukuran di antara 0° dan 90°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pengertian Sudut",
+    "prompt": "Sebuah sudut yang memiliki besar 65° termasuk jenis sudut ....",
+    "options": [
+      "sudut tumpul",
+      "sudut lancip",
+      "sudut siku-siku",
+      "sudut lurus"
+    ],
+    "correctAnswer": "sudut lancip",
+    "hintLevel1": "Bandingkan 65° dengan batas sudut siku-siku yaitu 90°.",
+    "hintLevel2": "Karena 65° lebih kecil daripada 90°, sudut ini berbentuk agak runcing.",
+    "explanation": "65° berada di antara 0° dan 90°, sehingga tergolong sudut lancip.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pengertian Sudut",
+    "prompt": "Sebuah sudut yang memiliki besar 125° termasuk jenis sudut ....",
+    "options": [
+      "sudut lancip",
+      "sudut siku-siku",
+      "sudut tumpul",
+      "sudut lurus"
+    ],
+    "correctAnswer": "sudut tumpul",
+    "hintLevel1": "Bandingkan 125° dengan 90° dan 180°.",
+    "hintLevel2": "Sudut yang lebih lebar dari 90° namun kurang dari 180° memiliki nama khusus.",
+    "explanation": "125° lebih besar dari 90° dan lebih kecil dari 180°, sehingga termasuk sudut tumpul.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pengertian Sudut",
+    "prompt": "Sudut yang besarnya tepat 180° sehingga kedua kaki sudut membentuk garis lurus disebut ....",
+    "options": [
+      "sudut lurus",
+      "sudut tumpul",
+      "sudut refleks",
+      "sudut penuh"
+    ],
+    "correctAnswer": "sudut lurus",
+    "hintLevel1": "Namanya sesuai dengan bentuk garis yang terbentuk oleh kedua kaki sudutnya.",
+    "hintLevel2": "Sudut ini sama besar dengan gabungan dua sudut siku-siku.",
+    "explanation": "Sudut yang tepat berukuran 180° disebut sudut lurus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pengertian Sudut",
+    "prompt": "Besar suatu sudut yang berada di antara 180° dan 360° disebut sudut ....",
+    "options": [
+      "sudut tumpul",
+      "sudut lurus",
+      "sudut refleks",
+      "sudut lancip"
+    ],
+    "correctAnswer": "sudut refleks",
+    "hintLevel1": "Sudut ini lebih besar daripada sudut lurus tetapi belum mencapai satu putaran penuh.",
+    "hintLevel2": "Contoh besarnya adalah 210° atau 270°.",
+    "explanation": "Sudut refleks memiliki ukuran lebih dari 180° dan kurang dari 360°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pengertian Sudut",
+    "prompt": "Pada sudut ∠PQR, pasangan kaki sudut yang membentuk sudut tersebut adalah ....",
+    "options": [
+      "sinar garis PQ dan PR",
+      "sinar garis PR dan QR",
+      "titik P dan titik R",
+      "sinar garis QP dan QR"
+    ],
+    "correctAnswer": "sinar garis QP dan QR",
+    "hintLevel1": "Kaki sudut selalu berpangkal dari titik sudut di tengah nama sudut.",
+    "hintLevel2": "Titik sudut ∠PQR adalah Q, maka kedua kaki sudutnya dimulai dari huruf Q.",
+    "explanation": "Pada ∠PQR, titik sudutnya adalah Q sehingga kedua kaki sudutnya adalah sinar garis QP dan QR.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Pengertian Sudut",
+    "prompt": "Dua sudut memiliki lebar bukaan yang sama, tetapi sudut pertama digambar dengan kaki lebih panjang daripada sudut kedua. Pernyataan yang benar adalah ....",
+    "options": [
+      "sudut pertama lebih besar karena kakinya lebih panjang",
+      "kedua sudut sama besar karena panjang kaki tidak memengaruhi besar sudut",
+      "sudut kedua lebih besar karena lebih ringkas",
+      "besar kedua sudut tidak bisa dibandingkan"
+    ],
+    "correctAnswer": "kedua sudut sama besar karena panjang kaki tidak memengaruhi besar sudut",
+    "hintLevel1": "Ingat apa yang sebenarnya diukur pada sebuah sudut.",
+    "hintLevel2": "Panjang jarum jam panjang dan pendek tidak mengubah derajat sudut pukul 03.00.",
+    "explanation": "Besar sudut hanya ditentukan oleh lebar bukaan (daerah putar) di antara kedua kaki sudut, bukan oleh panjang kaki sudutnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Mengukur dan Membandingkan Sudut",
+    "prompt": "Alat ukur baku yang paling tepat digunakan untuk mengukur besar suatu sudut dalam satuan derajat adalah ....",
+    "options": [
+      "jangka",
+      "penggaris lurus",
+      "meteran pita",
+      "busur derajat"
+    ],
+    "correctAnswer": "busur derajat",
+    "hintLevel1": "Alat ini biasanya berbentuk setengah lingkaran dari plastik bening dengan angka 0° sampai 180°.",
+    "hintLevel2": "Jangka dipakai membuat lingkaran, sedangkan penggaris dipakai mengukur panjang.",
+    "explanation": "Busur derajat adalah alat baku untuk mengukur dan melukis sudut dalam satuan derajat (°).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Mengukur dan Membandingkan Sudut",
+    "prompt": "Saat mengukur sudut menggunakan busur derajat, titik pusat busur harus diletakkan tepat pada ....",
+    "options": [
+      "ujung paling jauh salah satu kaki sudut",
+      "bagian tengah ruang di dalam sudut",
+      "titik sudut yang sedang diukur",
+      "luar gambar sudut"
+    ],
+    "correctAnswer": "titik sudut yang sedang diukur",
+    "hintLevel1": "Pastikan pertemuan kedua kaki sudut berada tepat di tengah garis dasar busur.",
+    "hintLevel2": "Salah satu kaki sudut juga harus berimpit dengan garis angka 0° pada busur.",
+    "explanation": "Agar hasil pengukuran tepat, titik pusat busur derajat harus berimpit dengan titik sudut dan salah satu kakinya sejajar dengan garis 0°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Mengukur dan Membandingkan Sudut",
+    "prompt": "Besar sudut M adalah 130° dan besar sudut N adalah 45°. Selisih besar kedua sudut tersebut adalah ....",
+    "options": [
+      "75°",
+      "85°",
+      "95°",
+      "175°"
+    ],
+    "correctAnswer": "85°",
+    "hintLevel1": "Kurangkan sudut yang lebih besar dengan sudut yang lebih kecil.",
+    "hintLevel2": "Hitung 130 - 40 = 90, lalu kurangkan 5 lagi.",
+    "explanation": "Selisih sudut M dan N = 130° - 45° = 85°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Mengukur dan Membandingkan Sudut",
+    "prompt": "Diketahui besar empat sudut: ∠A = 75°, ∠B = 90°, ∠C = 110°, dan ∠D = 60°. Urutan sudut dari yang paling kecil ke yang paling besar adalah ....",
+    "options": [
+      "∠D, ∠A, ∠B, ∠C",
+      "∠A, ∠D, ∠B, ∠C",
+      "∠C, ∠B, ∠A, ∠D",
+      "∠D, ∠B, ∠A, ∠C"
+    ],
+    "correctAnswer": "∠D, ∠A, ∠B, ∠C",
+    "hintLevel1": "Urutkan angka derajatnya dari yang paling kecil: 60, 75, 90, 110.",
+    "hintLevel2": "Sudut terkecil adalah ∠D (60°) dan terbesar adalah ∠C (110°).",
+    "explanation": "Karena 60° < 75° < 90° < 110°, urutannya dari terkecil adalah ∠D, ∠A, ∠B, ∠C.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Mengukur dan Membandingkan Sudut",
+    "prompt": "Besar sudut terkecil yang dibentuk oleh kedua jarum jam dinding pada pukul 02.00 adalah ....",
+    "options": [
+      "30°",
+      "45°",
+      "90°",
+      "60°"
+    ],
+    "correctAnswer": "60°",
+    "hintLevel1": "Pada jam dinding, setiap jarak 1 angka bernilai 360° : 12 = 30°.",
+    "hintLevel2": "Pukul 02.00 berjarak 2 angka dari angka 12 ke angka 2.",
+    "explanation": "Sudut terkecil pukul 02.00 = 2 x 30° = 60°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Mengukur dan Membandingkan Sudut",
+    "prompt": "Besar sudut terkecil antara jarum pendek dan jarum panjang jam dinding saat pukul 04.00 adalah ....",
+    "options": [
+      "90°",
+      "100°",
+      "120°",
+      "150°"
+    ],
+    "correctAnswer": "120°",
+    "hintLevel1": "Hitung jarak angka dari 12 ke 4 lalu kalikan dengan 30°.",
+    "hintLevel2": "4 x 30° menghasilkan sudut tumpul.",
+    "explanation": "Jarak angka 12 ke angka 4 adalah 4 langkah, sehingga sudutnya = 4 x 30° = 120°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Mengukur dan Membandingkan Sudut",
+    "prompt": "Jarum panjang sebuah jam dinding bergerak dari angka 12 menuju angka 5. Besar sudut putar jarum tersebut adalah ....",
+    "options": [
+      "150°",
+      "120°",
+      "135°",
+      "180°"
+    ],
+    "correctAnswer": "150°",
+    "hintLevel1": "Setiap perpindahan 1 angka pada jam setara dengan putaran 30°.",
+    "hintLevel2": "Dari 12 ke 5 ada 5 langkah angka, kalikan 5 dengan 30°.",
+    "explanation": "Besar sudut putar = 5 x 30° = 150°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Mengukur dan Membandingkan Sudut",
+    "prompt": "Ketika mengukur sebuah sudut tumpul dengan busur derajat, satu kaki sudut berimpit di angka 0° skala luar, dan kaki lainnya menunjuk garis yang bertuliskan 120° (skala luar) serta 60° (skala dalam). Besar sudut tersebut adalah ....",
+    "options": [
+      "60°",
+      "120°",
+      "180°",
+      "90°"
+    ],
+    "correctAnswer": "120°",
+    "hintLevel1": "Gunakan skala yang sama dari tempat kaki pertama dimulai (0° skala luar).",
+    "hintLevel2": "Sudut tumpul selalu lebih besar daripada 90°.",
+    "explanation": "Karena dimulai dari 0° skala luar, pembacaan juga mengikuti skala luar yaitu 120°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Mengukur dan Membandingkan Sudut",
+    "prompt": "Lutfi mengukur sudut dengan cara meletakkan kaki pertama di angka 20° dan kaki kedua di angka 95° pada skala yang sama di busur derajat. Besar sudut yang diukur Lutfi adalah ....",
+    "options": [
+      "115°",
+      "85°",
+      "65°",
+      "75°"
+    ],
+    "correctAnswer": "75°",
+    "hintLevel1": "Jika kaki pertama tidak mulai di 0°, hitung selisih kedua angka yang ditunjuk.",
+    "hintLevel2": "Hitung 95 - 20.",
+    "explanation": "Besar sudut = 95° - 20° = 75°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Mengukur dan Membandingkan Sudut",
+    "prompt": "Dua sudut berdampingan membentuk sebuah sudut siku-siku (90°). Jika salah satu sudut berukuran 35°, maka besar sudut pasangannya adalah ....",
+    "options": [
+      "45°",
+      "65°",
+      "55°",
+      "145°"
+    ],
+    "correctAnswer": "55°",
+    "hintLevel1": "Jumlah kedua sudut adalah 90°. Kurangkan 90° dengan sudut yang sudah diketahui.",
+    "hintLevel2": "90 - 30 = 60, lalu kurangi 5.",
+    "explanation": "Besar sudut pasangan = 90° - 35° = 55°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Melukis Sudut",
+    "prompt": "Sepasang alat yang paling tepat untuk melukis sudut ∠ABC sebesar 65° secara akurat di buku gambar adalah ....",
+    "options": [
+      "penggaris dan busur derajat",
+      "penggaris dan jangka saja",
+      "penghapus dan pensil warna",
+      "penggaris segitiga sama sisi saja"
+    ],
+    "correctAnswer": "penggaris dan busur derajat",
+    "hintLevel1": "Kamu perlu alat untuk membuat garis lurus dan alat untuk menentukan angka 65°.",
+    "hintLevel2": "Alat setengah lingkaran bernomor derajat dipakai bersama penggaris lurus.",
+    "explanation": "Penggaris digunakan untuk menggambar kaki-kaki sudut yang lurus, sedangkan busur derajat menentukan bukaan tepat 65°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Melukis Sudut",
+    "prompt": "Langkah pertama yang paling benar saat akan melukis sudut ∠ABC sebesar 70° adalah ....",
+    "options": [
+      "langsung menandai angka 70° di udara tanpa garis acuan",
+      "memutar busur derajat sambil menutup mata",
+      "menghubungkan titik A dan C terlebih dahulu",
+      "menggambar satu garis lurus sebagai kaki sudut BA"
+    ],
+    "correctAnswer": "menggambar satu garis lurus sebagai kaki sudut BA",
+    "hintLevel1": "Busur derajat memerlukan satu garis dasar untuk menyejajarkan angka 0°.",
+    "hintLevel2": "Gambarlah sinar garis BA dulu sebelum menempelkan titik pusat busur di titik B.",
+    "explanation": "Langkah awal melukis sudut adalah menggambar salah satu kaki sudut lurus sebagai acuan garis 0°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Melukis Sudut",
+    "prompt": "Setelah menggambar garis BA dan menaruh pusat busur tepat di titik B dengan kaki BA sejajar angka 0°, langkah selanjutnya untuk melukis sudut 70° adalah ....",
+    "options": [
+      "menggeser pusat busur ke titik A",
+      "memberi tanda titik di tepi busur tepat pada angka 70° di skala yang dimulai dari 0°",
+      "langsung menghubungkan kedua ujung busur derajat",
+      "memberi tanda titik pada angka 170° di skala luar"
+    ],
+    "correctAnswer": "memberi tanda titik di tepi busur tepat pada angka 70° di skala yang dimulai dari 0°",
+    "hintLevel1": "Pastikan mengikuti urutan angka 0, 10, 20, ... hingga 70 pada skala yang sama.",
+    "hintLevel2": "Setelah titik 70° ditandai, hubungkan titik B ke titik tersebut memakai penggaris.",
+    "explanation": "Kita menandai posisi angka 70° pada skala yang sama dengan 0°, lalu menarik garis lurus dari titik sudut B menuju tanda tersebut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Melukis Sudut",
+    "prompt": "Raka diminta melukis sudut lancip sebesar 40°, tetapi hasil gambarnya tampak sangat terbuka lebar seperti sudut tumpul 140°. Kesalahan yang kemungkinan dilakukan Raka adalah ....",
+    "options": [
+      "memakai pensil yang terlalu runcing",
+      "menggambar kaki sudut terlalu pendek",
+      "membaca angka 40° pada skala busur yang berlawanan dari posisi 0°",
+      "meletakkan kertas gambar di atas meja kayu"
+    ],
+    "correctAnswer": "membaca angka 40° pada skala busur yang berlawanan dari posisi 0°",
+    "hintLevel1": "Perhatikan pasangan angka 40° dan 140° yang berada di satu garis yang sama pada busur.",
+    "hintLevel2": "40° + 140° = 180°, artinya keduanya berada pada tanda yang sama di skala dalam dan luar.",
+    "explanation": "Pada busur derajat, garis 40° di satu skala berimpit dengan 140° di skala lain. Salah memilih skala membuat sudut lancip tergambar menjadi tumpul.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Melukis Sudut",
+    "prompt": "Jika seseorang melukis sudut sebesar 180° dari sebuah titik sudut, hasil gambar yang akan terbentuk adalah ....",
+    "options": [
+      "sudut runcing yang sangat kecil",
+      "sebuah segitiga sama sisi",
+      "sebuah kotak persegi tertutup",
+      "sebuah garis lurus dengan titik sudut di tengahnya"
+    ],
+    "correctAnswer": "sebuah garis lurus dengan titik sudut di tengahnya",
+    "hintLevel1": "Ingat nama jenis sudut yang besarnya tepat 180°.",
+    "hintLevel2": "Kedua kaki sudut membuka penuh ke arah yang saling berlawanan.",
+    "explanation": "Sudut 180° adalah sudut lurus, sehingga kedua sinar garisnya membentuk satu garis lurus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Melukis Sudut",
+    "prompt": "Lutfi melukis sudut 45°, lalu tepat berdampingan di sampingnya dari titik sudut yang sama ia melukis lagi sudut 45°. Besar sudut gabungan seluruhnya adalah ....",
+    "options": [
+      "90° (sudut siku-siku)",
+      "60° (sudut lancip)",
+      "100° (sudut tumpul)",
+      "180° (sudut lurus)"
+    ],
+    "correctAnswer": "90° (sudut siku-siku)",
+    "hintLevel1": "Jumlahkan besar kedua sudut yang berdampingan.",
+    "hintLevel2": "Hitung 45 + 45.",
+    "explanation": "Gabungan kedua sudut = 45° + 45° = 90°, membentuk sudut siku-siku.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Melukis Sudut",
+    "prompt": "Pada saat melukis sudut 135° menggunakan busur derajat, posisi tanda angka 135° terletak tepat di tengah-tengah antara angka ....",
+    "options": [
+      "120° dan 130°",
+      "100° dan 120°",
+      "130° dan 140°",
+      "140° dan 150°"
+    ],
+    "correctAnswer": "130° dan 140°",
+    "hintLevel1": "Lihat kelipatan sepuluh yang paling dekat di bawah dan di atas 135°.",
+    "hintLevel2": "Sama seperti angka 35 berada tepat di antara 30 dan 40.",
+    "explanation": "Angka 135° berada tepat di garis tengah antara 130° dan 140° pada skala busur derajat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Melukis Sudut",
+    "prompt": "Setelah selesai melukis sudut 90°, cara praktis untuk memeriksa apakah sudut tersebut benar-benar siku-siku adalah ....",
+    "options": [
+      "menempelkan pojok tegak lurus penggaris segitiga siku-siku tepat pada titik dan kaki sudutnya",
+      "mengukur panjang kedua kaki sudut apakah sama panjang",
+      "mewarnai bagian dalam sudut dengan krayon biru",
+      "menjumlahkan panjang kedua garis yang tergambar"
+    ],
+    "correctAnswer": "menempelkan pojok tegak lurus penggaris segitiga siku-siku tepat pada titik dan kaki sudutnya",
+    "hintLevel1": "Gunakan benda acuan yang sudah pasti memiliki sudut 90°.",
+    "hintLevel2": "Pojok penggaris segitiga siku-siku atau pojok buku tulis berukuran 90°.",
+    "explanation": "Pojok tegak lurus penggaris segitiga siku-siku dapat digunakan untuk mengecek apakah kedua kaki sudut benar-benar berimpit tepat 90°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Melukis Sudut",
+    "prompt": "Ketika melukis sudut ∠KLM sebesar 110°, huruf titik yang wajib ditempatkan tepat pada pusat busur derajat adalah ....",
+    "options": [
+      "titik K",
+      "titik M",
+      "titik K dan M bergantian",
+      "titik L"
+    ],
+    "correctAnswer": "titik L",
+    "hintLevel1": "Titik pusat busur selalu diletakkan di titik sudutnya.",
+    "hintLevel2": "Perhatikan huruf yang berada di tengah pada ∠KLM.",
+    "explanation": "Titik sudut dari ∠KLM adalah L, sehingga pusat busur derajat wajib diletakkan tepat pada titik L.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "D. Melukis Sudut",
+    "prompt": "Sinta melukis sebuah sudut sebesar 120°, lalu membaginya menjadi dua sudut sama besar dengan sebuah sinar garis di tengahnya. Besar masing-masing sudut hasil pembagian adalah ....",
+    "options": [
+      "45°",
+      "60°",
+      "50°",
+      "75°"
+    ],
+    "correctAnswer": "60°",
+    "hintLevel1": "Bagi besar sudut mula-mula dengan 2.",
+    "hintLevel2": "Hitung 120° : 2.",
+    "explanation": "120° : 2 = 60°. Jadi masing-masing sudut hasil pembagian berukuran 60° (sudut lancip).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membandingkan Ciri-Ciri Segitiga",
+    "prompt": "Sebuah segitiga memiliki ketiga sisi yang sama panjang dan ketiga sudutnya sama-sama besar 60°. Jenis segitiga tersebut adalah ....",
+    "options": [
+      "segitiga siku-siku",
+      "segitiga sama kaki",
+      "segitiga sama sisi",
+      "segitiga sembarang"
+    ],
+    "correctAnswer": "segitiga sama sisi",
+    "hintLevel1": "Perhatikan jumlah sisi yang memiliki panjang sama.",
+    "hintLevel2": "Karena 180° : 3 = 60°, ketiga sudutnya identik dan ketiga sisinya sama panjang.",
+    "explanation": "Segitiga sama sisi ditandai dengan 3 sisi sama panjang dan 3 sudut sama besar masing-masing 60°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membandingkan Ciri-Ciri Segitiga",
+    "prompt": "Perbedaan utama antara segitiga sama sisi dan segitiga sama kaki terletak pada ....",
+    "options": [
+      "segitiga sama sisi memiliki 3 sisi sama panjang, sedangkan segitiga sama kaki memiliki 2 sisi sama panjang",
+      "segitiga sama sisi memiliki 4 sisi, sedangkan segitiga sama kaki memiliki 3 sisi",
+      "segitiga sama kaki selalu memiliki satu sudut siku-siku",
+      "jumlah sudut segitiga sama sisi lebih besar dari segitiga sama kaki"
+    ],
+    "correctAnswer": "segitiga sama sisi memiliki 3 sisi sama panjang, sedangkan segitiga sama kaki memiliki 2 sisi sama panjang",
+    "hintLevel1": "Bandingkan banyaknya sisi yang sama panjang dan sudut yang sama besar.",
+    "hintLevel2": "Jumlah sudut dalam semua jenis segitiga selalu sama, yaitu 180°.",
+    "explanation": "Segitiga sama sisi punya 3 sisi sama panjang dan 3 simetri lipat, sedangkan segitiga sama kaki punya 2 sisi sama panjang dan 1 simetri lipat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membandingkan Ciri-Ciri Segitiga",
+    "prompt": "Sebuah segitiga mempunyai panjang sisi masing-masing 6 cm, 8 cm, dan 10 cm serta tidak memiliki simetri lipat. Jenis segitiga berdasarkan panjang sisinya adalah ....",
+    "options": [
+      "segitiga sama kaki",
+      "segitiga sembarang",
+      "segitiga sama sisi",
+      "segitiga tumpul"
+    ],
+    "correctAnswer": "segitiga sembarang",
+    "hintLevel1": "Lihat apakah ada pasangan sisi yang memiliki ukuran panjang sama.",
+    "hintLevel2": "6 cm, 8 cm, dan 10 cm semuanya berbeda panjang.",
+    "explanation": "Karena ketiga sisinya berbeda panjang dan tidak memiliki sumbu simetri lipat, segitiga itu termasuk segitiga sembarang (berdasarkan panjang sisinya).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membandingkan Ciri-Ciri Segitiga",
+    "prompt": "Pernyataan yang benar tentang segitiga tumpul adalah ....",
+    "options": [
+      "ketiga sudutnya berukuran lebih dari 90°",
+      "memiliki dua buah sudut siku-siku",
+      "ketiga sudutnya masing-masing tepat 60°",
+      "memiliki tepat satu sudut tumpul dan dua sudut lancip"
+    ],
+    "correctAnswer": "memiliki tepat satu sudut tumpul dan dua sudut lancip",
+    "hintLevel1": "Ingat bahwa jumlah ketiga sudut segitiga harus selalu tepat 180°.",
+    "hintLevel2": "Jika satu sudut sudah lebih dari 90° (misalnya 110°), dua sudut sisanya pasti kecil (<90°).",
+    "explanation": "Segitiga tumpul hanya mungkin memiliki tepat satu sudut tumpul (>90°), sedangkan dua sudut lainnya wajib lancip (<90°).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membandingkan Ciri-Ciri Segitiga",
+    "prompt": "Dua sudut dalam sebuah segitiga masing-masing berukuran 50° dan 60°. Besar sudut ketiga dan jenis segitiga berdasarkan sudutnya adalah ....",
+    "options": [
+      "70° (segitiga lancip)",
+      "80° (segitiga lancip)",
+      "70° (segitiga tumpul)",
+      "90° (segitiga siku-siku)"
+    ],
+    "correctAnswer": "70° (segitiga lancip)",
+    "hintLevel1": "Kurangkan 180° dengan jumlah dua sudut yang diketahui.",
+    "hintLevel2": "50° + 60° = 110°. Hitung 180° - 110°, lalu cek apakah ketiga sudut kurang dari 90°.",
+    "explanation": "Sudut ketiga = 180° - (50° + 60°) = 70°. Karena 50°, 60°, dan 70° semuanya kurang dari 90°, segitiga tersebut adalah segitiga lancip.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membandingkan Ciri-Ciri Segitiga",
+    "prompt": "Sebuah segitiga sama kaki memiliki besar sudut puncak 80°. Besar masing-masing dari kedua sudut alasnya adalah ....",
+    "options": [
+      "40°",
+      "60°",
+      "50°",
+      "100°"
+    ],
+    "correctAnswer": "50°",
+    "hintLevel1": "Dua sudut alas pada segitiga sama kaki selalu sama besar.",
+    "hintLevel2": "Cari sisa sudut 180° - 80° = 100°, lalu bagi 2.",
+    "explanation": "Jumlah dua sudut alas = 180° - 80° = 100°. Besar masing-masing sudut alas = 100° : 2 = 50°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membandingkan Ciri-Ciri Segitiga",
+    "prompt": "Perhatikan segitiga dengan panjang sisi 7 cm, 7 cm, dan 10 cm. Segitiga tersebut merupakan jenis ....",
+    "options": [
+      "segitiga sama sisi",
+      "segitiga sama kaki",
+      "segitiga sembarang",
+      "segitiga siku-siku"
+    ],
+    "correctAnswer": "segitiga sama kaki",
+    "hintLevel1": "Ada berapa sisi yang panjangnya sama?",
+    "hintLevel2": "Dua sisi sama panjang yaitu 7 cm dan 7 cm.",
+    "explanation": "Karena terdapat tepat dua sisi yang sama panjang (7 cm dan 7 cm), bangun tersebut adalah segitiga sama kaki.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membandingkan Ciri-Ciri Segitiga",
+    "prompt": "Banyaknya simetri lipat pada segitiga sama sisi, segitiga sama kaki, dan segitiga sembarang secara berurutan adalah ....",
+    "options": [
+      "3, 1, dan 0",
+      "3, 2, dan 1",
+      "1, 2, dan 3",
+      "3, 1, dan 1"
+    ],
+    "correctAnswer": "3, 1, dan 0",
+    "hintLevel1": "Simetri lipat adalah lipatan yang membuat kedua bagian bangun saling menutupi tepat.",
+    "hintLevel2": "Segitiga sembarang tidak bisa dilipat simetris sama sekali (0).",
+    "explanation": "Segitiga sama sisi memiliki 3 simetri lipat, segitiga sama kaki memiliki 1 simetri lipat, dan segitiga sembarang memiliki 0 simetri lipat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membandingkan Ciri-Ciri Segitiga",
+    "prompt": "Jika sebuah segitiga siku-siku memiliki salah satu sudut lancip berukuran 35°, maka besar sudut lancip lainnya adalah ....",
+    "options": [
+      "45°",
+      "65°",
+      "75°",
+      "55°"
+    ],
+    "correctAnswer": "55°",
+    "hintLevel1": "Segitiga siku-siku pasti memiliki satu sudut 90°.",
+    "hintLevel2": "Hitung 180° - (90° + 35°), atau cukup 90° - 35°.",
+    "explanation": "Sudut lancip lainnya = 180° - 90° - 35° = 55°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membandingkan Ciri-Ciri Segitiga",
+    "prompt": "Manakah persamaan sifat yang dimiliki oleh segitiga lancip, segitiga siku-siku, dan segitiga tumpul?",
+    "options": [
+      "ketiganya memiliki satu sudut siku-siku",
+      "jumlah ketiga sudut dalam masing-masing segitiga adalah 180°",
+      "ketiga sisinya selalu sama panjang",
+      "ketiganya memiliki 3 buah simetri lipat"
+    ],
+    "correctAnswer": "jumlah ketiga sudut dalam masing-masing segitiga adalah 180°",
+    "hintLevel1": "Cari sifat umum yang selalu berlaku untuk semua segitiga tanpa kecuali.",
+    "hintLevel2": "Sudut-sudut segitiga bila digunting dan dijajarkan selalu membentuk satu garis lurus.",
+    "explanation": "Setiap segitiga, baik lancip, siku-siku, maupun tumpul, memiliki jumlah besar ketiga sudut dalam sebesar 180°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Membandingkan Ciri-Ciri Segi Empat",
+    "prompt": "Persamaan ciri antara bangun persegi dan belah ketupat adalah ....",
+    "options": [
+      "keempat sudutnya selalu siku-siku",
+      "memiliki 4 buah sumbu simetri lipat",
+      "kedua diagonalnya selalu sama panjang",
+      "keempat sisinya sama panjang dan kedua diagonalnya berpotongan tegak lurus"
+    ],
+    "correctAnswer": "keempat sisinya sama panjang dan kedua diagonalnya berpotongan tegak lurus",
+    "hintLevel1": "Bayangkan persegi yang dimiringkan sudutnya menjadi belah ketupat: apa yang tetap sama?",
+    "hintLevel2": "Panjang semua sisi tetap sama dan kedua diagonalnya tetap saling tegak lurus (90°).",
+    "explanation": "Baik persegi maupun belah ketupat sama-sama memiliki 4 sisi sama panjang dan diagonal yang berpotongan tegak lurus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Membandingkan Ciri-Ciri Segi Empat",
+    "prompt": "Perbedaan ciri yang membedakan persegi dengan persegi panjang adalah ....",
+    "options": [
+      "persegi tidak memiliki sudut siku-siku",
+      "persegi memiliki 4 sisi sama panjang dan 4 simetri lipat, sedangkan persegi panjang hanya sisi berhadapan sama panjang dan 2 simetri lipat",
+      "persegi panjang memiliki diagonal yang saling tegak lurus",
+      "persegi hanya memiliki sepasang sisi sejajar"
+    ],
+    "correctAnswer": "persegi memiliki 4 sisi sama panjang dan 4 simetri lipat, sedangkan persegi panjang hanya sisi berhadapan sama panjang dan 2 simetri lipat",
+    "hintLevel1": "Bandingkan panjang semua sisi serta banyaknya lipatan simetris pada persegi dan persegi panjang.",
+    "hintLevel2": "Keduanya sama-sama memiliki 4 sudut siku-siku (90°).",
+    "explanation": "Persegi punya 4 sisi sama panjang dan 4 simetri lipat (bahkan diagonalnya tegak lurus), sedangkan persegi panjang punya 2 pasang sisi sama panjang dan 2 simetri lipat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Membandingkan Ciri-Ciri Segi Empat",
+    "prompt": "Bangun datar segi empat yang memiliki TEPAT sepasang sisi yang sejajar disebut ....",
+    "options": [
+      "jajargenjang",
+      "belah ketupat",
+      "trapesium",
+      "layang-layang"
+    ],
+    "correctAnswer": "trapesium",
+    "hintLevel1": "Jajargenjang memiliki dua pasang sisi sejajar, sedangkan bangun ini hanya punya satu pasang.",
+    "hintLevel2": "Contoh bentuknya sering ditemui pada atap rumah tampak samping atau bagian rok/pot bunga.",
+    "explanation": "Trapesium adalah segi empat yang memiliki tepat satu pasang sisi berhadapan yang sejajar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Membandingkan Ciri-Ciri Segi Empat",
+    "prompt": "Banyaknya sudut siku-siku yang terdapat pada sebuah trapesium siku-siku adalah ....",
+    "options": [
+      "2 sudut siku-siku",
+      "1 sudut siku-siku",
+      "3 sudut siku-siku",
+      "4 sudut siku-siku"
+    ],
+    "correctAnswer": "2 sudut siku-siku",
+    "hintLevel1": "Satu sisi tegak lurus memotong kedua sisi sejajar atas dan bawah.",
+    "hintLevel2": "Pada sisi tegak itu terbentuk satu sudut 90° di atas dan satu sudut 90° di bawah.",
+    "explanation": "Trapesium siku-siku memiliki tepat 2 sudut siku-siku pada kedua ujung sisi tegaknya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Membandingkan Ciri-Ciri Segi Empat",
+    "prompt": "Ciri khusus yang membedakan jajargenjang dengan layang-layang adalah ....",
+    "options": [
+      "layang-layang memiliki dua pasang sisi sejajar",
+      "jajargenjang memiliki sisi berhadapan sama panjang dan sejajar, sedangkan layang-layang memiliki dua pasang sisi berdekatan sama panjang",
+      "jajargenjang memiliki diagonal yang saling tegak lurus",
+      "layang-layang memiliki 4 sudut siku-siku"
+    ],
+    "correctAnswer": "jajargenjang memiliki sisi berhadapan sama panjang dan sejajar, sedangkan layang-layang memiliki dua pasang sisi berdekatan sama panjang",
+    "hintLevel1": "Amati letak pasangan sisi yang sama panjang pada kedua bangun tersebut.",
+    "hintLevel2": "Pada layang-layang, dua sisi pendek bertemu di atas dan dua sisi panjang bertemu di bawah.",
+    "explanation": "Jajargenjang memiliki 2 pasang sisi berhadapan yang sejajar dan sama panjang, sedangkan layang-layang tidak memiliki sisi sejajar melainkan 2 pasang sisi berdekatan sama panjang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Membandingkan Ciri-Ciri Segi Empat",
+    "prompt": "Bangun segi empat yang memiliki ciri kedua diagonal sama panjang sekaligus berpotongan tegak lurus adalah ....",
+    "options": [
+      "persegi panjang",
+      "jajargenjang",
+      "persegi",
+      "trapesium sama kaki"
+    ],
+    "correctAnswer": "persegi",
+    "hintLevel1": "Cari bangun yang menggabungkan sifat diagonal persegi panjang dan belah ketupat.",
+    "hintLevel2": "Diagonal persegi panjang sama panjang tetapi tidak tegak lurus; diagonal belah ketupat tegak lurus tetapi tidak sama panjang.",
+    "explanation": "Persegi memiliki diagonal yang sama panjang, saling membagi dua sama panjang, dan berpotongan tegak lurus.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Membandingkan Ciri-Ciri Segi Empat",
+    "prompt": "Tiga buah sudut pada sebuah segi empat masing-masing besarnya 90°, 90°, dan 115°. Besar sudut keempatnya adalah ....",
+    "options": [
+      "45°",
+      "55°",
+      "75°",
+      "65°"
+    ],
+    "correctAnswer": "65°",
+    "hintLevel1": "Jumlah seluruh sudut dalam sebuah segi empat selalu 360°.",
+    "hintLevel2": "Jumlahkan 90 + 90 + 115 = 295, lalu kurangkan 360 - 295.",
+    "explanation": "Sudut keempat = 360° - (90° + 90° + 115°) = 360° - 295° = 65°.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Membandingkan Ciri-Ciri Segi Empat",
+    "prompt": "Bangun datar segi empat yang memiliki 0 (tidak ada) simetri lipat adalah ....",
+    "options": [
+      "layang-layang",
+      "belah ketupat",
+      "jajargenjang",
+      "trapesium sama kaki"
+    ],
+    "correctAnswer": "jajargenjang",
+    "hintLevel1": "Coba lipat bangun tersebut secara mendatar, tegak, atau diagonal; apakah kedua bagiannya tepat berimpit?",
+    "hintLevel2": "Jajargenjang memiliki 2 simetri putar, tetapi tidak bisa dilipat simetris.",
+    "explanation": "Jajargenjang tidak memiliki simetri lipat (0), sedangkan layang-layang dan trapesium sama kaki punya 1, dan belah ketupat punya 2.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Membandingkan Ciri-Ciri Segi Empat",
+    "prompt": "Sebuah trapesium sama kaki memiliki sifat khusus yaitu ....",
+    "options": [
+      "kedua sisi miringnya (kakinya) sama panjang dan kedua diagonalnya sama panjang",
+      "keempat sisinya sama panjang",
+      "keempat sudutnya siku-siku",
+      "memiliki dua pasang sisi sejajar"
+    ],
+    "correctAnswer": "kedua sisi miringnya (kakinya) sama panjang dan kedua diagonalnya sama panjang",
+    "hintLevel1": "Bayangkan segitiga sama kaki yang dipotong sejajar alasnya bagian puncaknya.",
+    "hintLevel2": "Bangun itu memiliki 1 simetri lipat tepat di tengah.",
+    "explanation": "Trapesium sama kaki mempunyai dua kaki sama panjang, sepasang sudut alas sama besar, sepasang sudut atas sama besar, serta kedua diagonalnya sama panjang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Membandingkan Ciri-Ciri Segi Empat",
+    "prompt": "Diketahui ciri-ciri suatu segi empat: (1) memiliki 2 pasang sisi berdekatan sama panjang, (2) kedua diagonalnya berpotongan tegak lurus, (3) hanya memiliki 1 simetri lipat. Bangun datar yang dimaksud adalah ....",
+    "options": [
+      "belah ketupat",
+      "layang-layang",
+      "persegi",
+      "jajargenjang"
+    ],
+    "correctAnswer": "layang-layang",
+    "hintLevel1": "Belah ketupat memiliki 2 simetri lipat dan semua sisinya sama panjang.",
+    "hintLevel2": "Bangun mana yang hanya dapat dilipat simetris melalui satu diagonal terpanjangnya saja?",
+    "explanation": "Layang-layang memiliki 2 pasang sisi berdekatan sama panjang, diagonal berpotongan tegak lurus, dan tepat 1 simetri lipat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengumpulkan Data",
+    "prompt": "Kegiatan mengumpulkan data tentang buah kesukaan teman-teman sekelas dengan cara menanyakannya langsung satu per satu disebut metode ....",
+    "options": [
+      "wawancara",
+      "eksperimen",
+      "pengukuran",
+      "pencatatan ulang dari koran"
+    ],
+    "correctAnswer": "wawancara",
+    "hintLevel1": "Metode ini melibatkan tanya jawab langsung antara pengumpul data dan narasumber.",
+    "hintLevel2": "Penggunaan lembar pertanyaan tertulis disebut angket/kuesioner, sedangkan bertanya langsung secara lisan punya nama sendiri.",
+    "explanation": "Wawancara adalah cara mengumpulkan data dengan melakukan tanya jawab secara langsung kepada responden.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengumpulkan Data",
+    "prompt": "Berikut data ukuran sepatu 10 siswa kelas 5: 35, 36, 37, 36, 35, 36, 38, 36, 37, 36. Banyaknya siswa yang memakai sepatu ukuran 36 adalah ....",
+    "options": [
+      "3 siswa",
+      "4 siswa",
+      "5 siswa",
+      "6 siswa"
+    ],
+    "correctAnswer": "5 siswa",
+    "hintLevel1": "Coret atau tandai setiap angka 36 dalam daftar dari kiri ke kanan.",
+    "hintLevel2": "Ada 2 siswa ukuran 35, 2 siswa ukuran 37, dan 1 siswa ukuran 38. Sisanya ukuran 36.",
+    "explanation": "Frekuensi ukuran sepatu 36 muncul sebanyak 5 kali dari 10 data siswa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengumpulkan Data",
+    "prompt": "Dalam tabel turus hasil pemilihan ketua kelas, perolehan suara Nadira tercatat sebanyak 3 ikat penuh (masing-masing ikat berisi 5 garis turus) ditambah 2 garis turus lepas. Jumlah suara Nadira adalah ....",
+    "options": [
+      "12 suara",
+      "13 suara",
+      "15 suara",
+      "17 suara"
+    ],
+    "correctAnswer": "17 suara",
+    "hintLevel1": "Setiap ikat turus penuh bernilai 5. Kalikan jumlah ikat dengan 5 lalu tambahkan sisanya.",
+    "hintLevel2": "Hitung (3 x 5) + 2.",
+    "explanation": "Jumlah suara Nadira = (3 x 5) + 2 = 15 + 2 = 17 suara.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengumpulkan Data",
+    "prompt": "Nilai ulangan Matematika 7 siswa adalah: 80, 75, 90, 65, 85, 95, 70. Selisih antara nilai tertinggi dan nilai terendah adalah ....",
+    "options": [
+      "25",
+      "30",
+      "35",
+      "20"
+    ],
+    "correctAnswer": "30",
+    "hintLevel1": "Temukan angka paling besar dan angka paling kecil dalam daftar terlebih dahulu.",
+    "hintLevel2": "Nilai tertinggi adalah 95 dan nilai terendah adalah 65.",
+    "explanation": "Selisih = nilai tertinggi - nilai terendah = 95 - 65 = 30.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengumpulkan Data",
+    "prompt": "Data nilai kuis IPA 10 siswa adalah: 80, 75, 90, 85, 95, 70, 85, 90, 80, 75. Banyak siswa yang memperoleh nilai di atas 80 adalah ....",
+    "options": [
+      "3 siswa",
+      "4 siswa",
+      "5 siswa",
+      "7 siswa"
+    ],
+    "correctAnswer": "5 siswa",
+    "hintLevel1": "Nilai 'di atas 80' artinya lebih besar daripada 80, jadi angka 80 tidak ikut dihitung.",
+    "hintLevel2": "Hitung berapa kali angka 85, 90, dan 95 muncul.",
+    "explanation": "Nilai di atas 80 adalah 90, 85, 95, 85, dan 90, sehingga seluruhnya berjumlah 5 siswa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengumpulkan Data",
+    "prompt": "Hasil survei jajanan favorit siswa mencatat: pisang goreng (6), risoles (9), lemper (4), donat (8). Jajanan yang paling banyak dipilih (modus data) adalah ....",
+    "options": [
+      "pisang goreng",
+      "lemper",
+      "donat",
+      "risoles"
+    ],
+    "correctAnswer": "risoles",
+    "hintLevel1": "Cari jenis jajanan dengan frekuensi angka paling besar.",
+    "hintLevel2": "Bandingkan 6, 9, 4, dan 8.",
+    "explanation": "Risoles dipilih oleh 9 siswa, jumlah terbanyak dibandingkan jajanan lain.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengumpulkan Data",
+    "prompt": "Lutfi ingin mengetahui olahraga favorit seluruh siswa kelas 5. Data tersebut tercatat: sepak bola 8 siswa, bulu tangkis 6 siswa, renang 5 siswa, dan bersepeda 7 siswa. Jumlah seluruh siswa yang didata adalah ....",
+    "options": [
+      "26 siswa",
+      "24 siswa",
+      "25 siswa",
+      "28 siswa"
+    ],
+    "correctAnswer": "26 siswa",
+    "hintLevel1": "Jumlahkan semua frekuensi jenis olahraga.",
+    "hintLevel2": "8 + 6 = 14, lalu tambahkan 5 dan 7.",
+    "explanation": "Total siswa = 8 + 6 + 5 + 7 = 26 siswa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengumpulkan Data",
+    "prompt": "Untuk mengumpulkan data berat badan teman sekelas secara akurat, alat dan cara yang paling tepat adalah ....",
+    "options": [
+      "memperkirakan ukuran baju memakai penggaris",
+      "bertanya kepada guru tanpa menimbang",
+      "melakukan pengukuran langsung menggunakan timbangan badan",
+      "menghitung banyak sepatu yang dipakai siswa"
+    ],
+    "correctAnswer": "melakukan pengukuran langsung menggunakan timbangan badan",
+    "hintLevel1": "Pilih alat ukur baku untuk besaran berat badan.",
+    "hintLevel2": "Data kuantitatif berat badan diperoleh dari pengukuran langsung.",
+    "explanation": "Berat badan yang akurat dikumpulkan melalui pengukuran langsung memakai timbangan badan dalam satuan kilogram.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengumpulkan Data",
+    "prompt": "Pengumpulan data menggunakan lembar daftar pertanyaan tertulis yang diisi oleh banyak responden sekaligus disebut ....",
+    "options": [
+      "pengamatan",
+      "kuesioner (angket)",
+      "percobaan laboratorium",
+      "menggambar grafik"
+    ],
+    "correctAnswer": "kuesioner (angket)",
+    "hintLevel1": "Metode ini cocok jika jumlah orang yang ditanya cukup banyak dan dilakukan bersamaan.",
+    "hintLevel2": "Contohnya formulir kertas atau formulir daring berisi pertanyaan pilihan.",
+    "explanation": "Kuesioner atau angket adalah lembar berisi daftar pertanyaan tertulis yang diisi responden untuk mengumpulkan data.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Mengumpulkan Data",
+    "prompt": "Sebuah kelas terdiri atas 30 siswa. Hasil pendataan makanan siang favorit mencatat: 7 siswa memilih bakso, 9 siswa memilih soto, 8 siswa memilih mie ayam, dan sisanya memilih nasi goreng. Banyak siswa yang memilih nasi goreng adalah ....",
+    "options": [
+      "4 siswa",
+      "5 siswa",
+      "7 siswa",
+      "6 siswa"
+    ],
+    "correctAnswer": "6 siswa",
+    "hintLevel1": "Jumlahkan dulu siswa yang memilih bakso, soto, dan mie ayam, lalu kurangkan dari 30.",
+    "hintLevel2": "7 + 9 + 8 = 24. Hitung 30 - 24.",
+    "explanation": "Jumlah tiga menu pertama = 7 + 9 + 8 = 24 siswa. Siswa yang memilih nasi goreng = 30 - 24 = 6 siswa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Piktogram",
+    "prompt": "Penyajian data yang menggunakan gambar atau simbol tertentu untuk mewakili sejumlah data disebut ....",
+    "options": [
+      "tabel turus",
+      "piktogram (diagram gambar)",
+      "diagram garis",
+      "diagram batang"
+    ],
+    "correctAnswer": "piktogram (diagram gambar)",
+    "hintLevel1": "Kata 'pikto' berarti gambar.",
+    "hintLevel2": "Contohnya 1 gambar apel mewakili 5 buah apel.",
+    "explanation": "Piktogram atau diagram gambar menyajikan data dalam bentuk gambar/simbol dengan keterangan nilai setiap satu gambar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Piktogram",
+    "prompt": "Pada sebuah piktogram penjualan apel, 1 gambar apel mewakili 5 buah apel. Jika Senin ada 4 gambar, Selasa 6 gambar, Rabu 3 gambar, dan Kamis 5 gambar, maka total apel yang terjual selama empat hari tersebut adalah ....",
+    "options": [
+      "18 buah",
+      "80 buah",
+      "85 buah",
+      "90 buah"
+    ],
+    "correctAnswer": "90 buah",
+    "hintLevel1": "Hitung seluruh gambar apel dari Senin sampai Kamis, lalu kalikan 5.",
+    "hintLevel2": "Jumlah gambar = 4 + 6 + 3 + 5 = 18 gambar.",
+    "explanation": "Total gambar = 18. Karena 1 gambar = 5 buah, total apel terjual = 18 x 5 = 90 buah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Piktogram",
+    "prompt": "Dalam piktogram peminjaman buku, 1 gambar buku utuh mewakili 10 buku. Jika Kelas 5A menampilkan 3 gambar buku utuh dan 1 gambar setengah buku, maka banyak buku yang dipinjam Kelas 5A adalah ....",
+    "options": [
+      "35 buku",
+      "30 buku",
+      "31 buku",
+      "40 buku"
+    ],
+    "correctAnswer": "35 buku",
+    "hintLevel1": "Setengah gambar mewakili setengah dari 10 buku, yaitu 5 buku.",
+    "hintLevel2": "Hitung (3 x 10) + 5.",
+    "explanation": "3 gambar utuh = 30 buku dan setengah gambar = 5 buku. Total = 30 + 5 = 35 buku.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Piktogram",
+    "prompt": "Pada piktogram perolehan poin lomba kebersihan, 1 gambar bintang mewakili 4 poin. Tim A memperoleh 7 bintang, sedangkan Tim B memperoleh 5 bintang. Selisih poin Tim A dan Tim B adalah ....",
+    "options": [
+      "2 poin",
+      "4 poin",
+      "8 poin",
+      "12 poin"
+    ],
+    "correctAnswer": "8 poin",
+    "hintLevel1": "Cari selisih banyak bintang terlebih dahulu, lalu kalikan dengan 4 poin.",
+    "hintLevel2": "7 - 5 = 2 bintang. Berapa nilai 2 bintang?",
+    "explanation": "Selisih bintang = 7 - 5 = 2 bintang. Selisih poin = 2 x 4 = 8 poin.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Piktogram",
+    "prompt": "Lutfi membuat piktogram penanaman pohon dengan keterangan 1 gambar pohon mewakili 20 pohon. Jika sebuah desa menanam 120 pohon, maka banyak gambar pohon yang harus dibuat adalah ....",
+    "options": [
+      "6 gambar",
+      "5 gambar",
+      "8 gambar",
+      "10 gambar"
+    ],
+    "correctAnswer": "6 gambar",
+    "hintLevel1": "Bagi jumlah seluruh pohon dengan nilai 1 gambar pohon.",
+    "hintLevel2": "Hitung 120 : 20.",
+    "explanation": "Banyak gambar pohon = 120 : 20 = 6 gambar pohon.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Piktogram",
+    "prompt": "Piktogram penjualan es krim menunjukkan (1 simbol = 8 cup): rasa cokelat 5 simbol, vanila 3 simbol, stroberi 4 simbol, dan mangga 6 simbol. Rasa es krim yang paling sedikit terjual beserta jumlahnya adalah ....",
+    "options": [
+      "stroberi, 32 cup",
+      "cokelat, 40 cup",
+      "mangga, 48 cup",
+      "vanila, 24 cup"
+    ],
+    "correctAnswer": "vanila, 24 cup",
+    "hintLevel1": "Lihat rasa dengan jumlah simbol paling sedikit, lalu kalikan 8.",
+    "hintLevel2": "Simbol paling sedikit adalah 3 simbol milik rasa vanila.",
+    "explanation": "Rasa vanila paling sedikit dengan 3 simbol = 3 x 8 = 24 cup.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Piktogram",
+    "prompt": "Dalam piktogram hasil tangkapan ikan, 1 gambar ikan mewakili 8 ekor. Jika Pak Budi berhasil menangkap 56 ekor ikan, banyak gambar ikan untuk data Pak Budi adalah ....",
+    "options": [
+      "6 gambar",
+      "7 gambar",
+      "8 gambar",
+      "9 gambar"
+    ],
+    "correctAnswer": "7 gambar",
+    "hintLevel1": "Bagi 56 dengan 8.",
+    "hintLevel2": "Ingat perkalian 8 x 7.",
+    "explanation": "Banyak gambar ikan = 56 : 8 = 7 gambar ikan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Piktogram",
+    "prompt": "Piktogram donasi beras (1 simbol karung = 5 kg) mencatat: RT 1 sebanyak 4 simbol, RT 2 sebanyak 6 simbol, RT 3 sebanyak 5 simbol, dan RT 4 sebanyak 3 simbol. Berat seluruh beras yang terkumpul adalah ....",
+    "options": [
+      "18 kg",
+      "75 kg",
+      "85 kg",
+      "90 kg"
+    ],
+    "correctAnswer": "90 kg",
+    "hintLevel1": "Jumlahkan dulu seluruh simbol karung dari RT 1 sampai RT 4.",
+    "hintLevel2": "4 + 6 + 5 + 3 = 18 simbol. Kalikan 18 dengan 5 kg.",
+    "explanation": "Total simbol = 18 karung. Berat total = 18 x 5 kg = 90 kg.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Piktogram",
+    "prompt": "Pada sebuah piktogram parkir kendaraan, 6 buah gambar sepeda mewakili 90 sepeda. Artinya, 1 gambar sepeda mewakili ....",
+    "options": [
+      "10 sepeda",
+      "12 sepeda",
+      "15 sepeda",
+      "18 sepeda"
+    ],
+    "correctAnswer": "15 sepeda",
+    "hintLevel1": "Bagi total sepeda dengan banyaknya gambar sepeda.",
+    "hintLevel2": "Hitung 90 : 6.",
+    "explanation": "Nilai 1 gambar sepeda = 90 : 6 = 15 sepeda.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Piktogram",
+    "prompt": "Sebuah piktogram panen mangga memakai aturan 1 gambar = 6 buah. Rani memperoleh 3 gambar mangga dan Dito memperoleh 6 gambar mangga. Pernyataan yang tepat adalah ....",
+    "options": [
+      "banyak mangga Dito tepat dua kali lipat mangga Rani",
+      "selisih mangga Dito dan Rani adalah 3 buah",
+      "jumlah mangga mereka berdua adalah 9 buah",
+      "mangga Rani lebih banyak 18 buah daripada mangga Dito"
+    ],
+    "correctAnswer": "banyak mangga Dito tepat dua kali lipat mangga Rani",
+    "hintLevel1": "Hitung jumlah mangga Rani dan Dito, lalu bandingkan.",
+    "hintLevel2": "Rani = 3 x 6 = 18 buah; Dito = 6 x 6 = 36 buah.",
+    "explanation": "Mangga Rani = 18 buah dan mangga Dito = 36 buah. Karena 36 = 2 x 18, mangga Dito dua kali lipat mangga Rani.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Diagram Batang",
+    "prompt": "Hal penting yang wajib diperhatikan saat menggambar diagram batang adalah ....",
+    "options": [
+      "batang harus dibuat miring agar terlihat menarik",
+      "lebar setiap batang dibuat berbeda-beda sesuai besar data",
+      "jarak antarskala pada sumbu tegak seragam serta lebar setiap batang sama",
+      "setiap batang wajib saling menempel tanpa celah sama sekali"
+    ],
+    "correctAnswer": "jarak antarskala pada sumbu tegak seragam serta lebar setiap batang sama",
+    "hintLevel1": "Diagram batang yang baik harus adil dan mudah dibaca secara visual.",
+    "hintLevel2": "Tinggi batang mewakili nilai data, sedangkan lebar batang dan jarak antarbatang dibuat konsisten.",
+    "explanation": "Pada diagram batang, skala sumbu nilai harus berjarak sama/seragam, sedangkan setiap batang memiliki lebar sama dan terpisah oleh jarak yang teratur.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Diagram Batang",
+    "prompt": "Diagram batang penjualan roti sebuah toko mencatat: Senin 25 roti, Selasa 40 roti, Rabu 35 roti, Kamis 50 roti, dan Jumat 30 roti. Penjualan terbanyak terjadi pada hari ....",
+    "options": [
+      "Selasa",
+      "Kamis",
+      "Rabu",
+      "Jumat"
+    ],
+    "correctAnswer": "Kamis",
+    "hintLevel1": "Carilah batang yang paling tinggi atau angka penjualan paling besar.",
+    "hintLevel2": "Bandingkan 25, 40, 35, 50, dan 30.",
+    "explanation": "Penjualan tertinggi adalah 50 roti yang terjadi pada hari Kamis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Diagram Batang",
+    "prompt": "Berdasarkan data penjualan roti (Senin 25, Selasa 40, Rabu 35, Kamis 50, Jumat 30), selisih penjualan tertinggi dan terendah adalah ....",
+    "options": [
+      "25 roti",
+      "20 roti",
+      "30 roti",
+      "15 roti"
+    ],
+    "correctAnswer": "25 roti",
+    "hintLevel1": "Kurangkan nilai batang tertinggi dengan nilai batang terendah.",
+    "hintLevel2": "Tertinggi = 50 (Kamis), terendah = 25 (Senin).",
+    "explanation": "Selisih = 50 - 25 = 25 roti.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Diagram Batang",
+    "prompt": "Dari diagram batang penjualan roti selama 5 hari (Senin 25, Selasa 40, Rabu 35, Kamis 50, Jumat 30), total seluruh roti yang terjual adalah ....",
+    "options": [
+      "150 roti",
+      "160 roti",
+      "170 roti",
+      "180 roti"
+    ],
+    "correctAnswer": "180 roti",
+    "hintLevel1": "Jumlahkan tinggi kelima batang tersebut.",
+    "hintLevel2": "Kelompokkan (25 + 35) = 60, dan (40 + 50 + 30) = 120.",
+    "explanation": "Total penjualan = 25 + 40 + 35 + 50 + 30 = 180 roti.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Diagram Batang",
+    "prompt": "Pada suatu diagram batang, sumbu tegak diberi label angka kelipatan 20 (0, 20, 40, 60, 80). Jika ujung atas sebuah batang berhenti tepat di tengah-tengah antara 40 dan 60, maka nilai data tersebut adalah ....",
+    "options": [
+      "45",
+      "50",
+      "55",
+      "48"
+    ],
+    "correctAnswer": "50",
+    "hintLevel1": "Cari bilangan yang tepat berada di pertengahan 40 dan 60.",
+    "hintLevel2": "Hitung (40 + 60) : 2.",
+    "explanation": "Titik tengah antara 40 dan 60 adalah 50.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Diagram Batang",
+    "prompt": "Diagram batang pengunjung perpustakaan sekolah menampilkan: Januari 120 orang, Februari 150 orang, Maret 110 orang, dan April 140 orang. Kenaikan pengunjung dari bulan Maret ke bulan April adalah ....",
+    "options": [
+      "30 orang",
+      "20 orang",
+      "40 orang",
+      "10 orang"
+    ],
+    "correctAnswer": "30 orang",
+    "hintLevel1": "Kurangkan jumlah pengunjung bulan April dengan bulan Maret.",
+    "hintLevel2": "April = 140, Maret = 110.",
+    "explanation": "Kenaikan pengunjung = 140 - 110 = 30 orang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Diagram Batang",
+    "prompt": "Data jumlah bibit tanaman di lima pot besar adalah 15, 30, 45, 60, dan 75. Skala kelipatan pada sumbu tegak diagram batang yang paling efisien dan pas dengan semua data tersebut adalah kelipatan ....",
+    "options": [
+      "1",
+      "100",
+      "15",
+      "200"
+    ],
+    "correctAnswer": "15",
+    "hintLevel1": "Perhatikan pola kelipatan bilangan 15, 30, 45, 60, 75.",
+    "hintLevel2": "Setiap angka dapat dibagi habis oleh bilangan skala tersebut tanpa menyisakan desimal.",
+    "explanation": "Semua data merupakan kelipatan 15, sehingga skala kelipatan 15 membuat grafik rapi, proporsional, dan tepat di garis skala.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Diagram Batang",
+    "prompt": "Diagram batang pengunjung kebun binatang menunjukkan 240 orang pada hari Sabtu dan 320 orang pada hari Minggu. Jumlah seluruh pengunjung selama akhir pekan (Sabtu dan Minggu) adalah ....",
+    "options": [
+      "560 orang",
+      "460 orang",
+      "540 orang",
+      "660 orang"
+    ],
+    "correctAnswer": "560 orang",
+    "hintLevel1": "Jumlahkan data hari Sabtu dan hari Minggu.",
+    "hintLevel2": "240 + 320 = (200 + 300) + (40 + 20).",
+    "explanation": "Jumlah pengunjung = 240 + 320 = 560 orang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Diagram Batang",
+    "prompt": "Diagram batang olahraga favorit 40 siswa kelas 5 menunjukkan: sepak bola 14 siswa, bulu tangkis 10 siswa, renang 8 siswa, dan sisanya memilih basket. Tinggi batang untuk olahraga basket adalah ....",
+    "options": [
+      "6 siswa",
+      "10 siswa",
+      "12 siswa",
+      "8 siswa"
+    ],
+    "correctAnswer": "8 siswa",
+    "hintLevel1": "Kurangkan 40 dengan jumlah siswa yang menyukai sepak bola, bulu tangkis, dan renang.",
+    "hintLevel2": "14 + 10 + 8 = 32. Hitung 40 - 32.",
+    "explanation": "Jumlah siswa basket = 40 - (14 + 10 + 8) = 40 - 32 = 8 siswa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Diagram Batang",
+    "prompt": "Diagram batang hasil panen padi sebuah desa mencatat: tahun 2022 sebanyak 18 ton, tahun 2023 sebanyak 22 ton, tahun 2024 sebanyak 26 ton, dan tahun 2025 sebanyak 24 ton. Pernyataan yang tepat adalah ....",
+    "options": [
+      "hasil panen selalu meningkat setiap tahunnya",
+      "hasil panen tahun 2025 mengalami penurunan sebesar 2 ton dari tahun 2024",
+      "hasil panen terendah terjadi pada tahun 2024",
+      "selisih panen tahun 2022 dan 2024 adalah 6 ton"
+    ],
+    "correctAnswer": "hasil panen tahun 2025 mengalami penurunan sebesar 2 ton dari tahun 2024",
+    "hintLevel1": "Bandingkan nilai setiap tahun berurutan dari 2022 hingga 2025.",
+    "hintLevel2": "Dari 2024 (26 ton) ke 2025 (24 ton), tinggi batangnya berkurang berapa ton?",
+    "explanation": "Pada tahun 2024 panen 26 ton lalu tahun 2025 menjadi 24 ton, berarti terjadi penurunan 26 - 24 = 2 ton.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 1.000.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Bilangan 452.308 dibaca ....",
+    "options": [
+      "empat ratus lima puluh dua ribu tiga ratus delapan puluh",
+      "empat ratus dua puluh lima ribu tiga ratus delapan",
+      "empat puluh lima ribu dua ratus tiga ratus delapan",
+      "empat ratus lima puluh dua ribu tiga ratus delapan"
+    ],
+    "correctAnswer": "empat ratus lima puluh dua ribu tiga ratus delapan",
+    "hintLevel1": "Pisahkan pembacaan menjadi kelompok ribuan (sebelum titik) dan kelompok satuan (sesudah titik).",
+    "hintLevel2": "452 dibaca 'empat ratus lima puluh dua' lalu tambah 'ribu', dan 308 dibaca 'tiga ratus delapan'.",
+    "explanation": "452.308 dibaca empat ratus lima puluh dua ribu tiga ratus delapan (angka 0 di puluhan tidak dibaca).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 1.000.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Lambang bilangan dari 'tujuh ratus delapan ribu lima puluh empat' adalah ....",
+    "options": [
+      "780.054",
+      "708.504",
+      "708.054",
+      "708.540"
+    ],
+    "correctAnswer": "708.054",
+    "hintLevel1": "Tuliskan 3 angka kelompok ribuan, beri titik, lalu 3 angka kelompok satuan.",
+    "hintLevel2": "'Tujuh ratus delapan' ditulis 708; 'lima puluh empat' ditulis 054 karena ratusannya tidak ada (0).",
+    "explanation": "Kelompok ribuan = 708 dan kelompok ratusan-puluhan-satuan = 054. Jadi ditulis 708.054.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 1.000.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Pada bilangan 643.219, angka 6 menempati nilai tempat ....",
+    "options": [
+      "puluh ribuan",
+      "ratus ribuan",
+      "ribuan",
+      "jutaan"
+    ],
+    "correctAnswer": "ratus ribuan",
+    "hintLevel1": "Urutkan nilai tempat dari paling kanan: satuan, puluhan, ratusan, ribuan, puluh ribuan, ratus ribuan.",
+    "hintLevel2": "Bilangan ini terdiri atas 6 digit, sehingga angka paling depan adalah ratus ribuan.",
+    "explanation": "Pada bilangan 643.219, angka 6 berada di posisi ke-6 dari kanan sehingga menempati nilai tempat ratus ribuan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 1.000.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Nilai angka 8 pada bilangan 385.420 adalah ....",
+    "options": [
+      "80.000",
+      "8.000",
+      "800.000",
+      "800"
+    ],
+    "correctAnswer": "80.000",
+    "hintLevel1": "Lihat ada berapa angka di sebelah kanan angka 8, lalu ganti semuanya dengan 0.",
+    "hintLevel2": "Angka 8 menempati nilai tempat puluh ribuan.",
+    "explanation": "Angka 8 berada di tempat puluh ribuan sehingga nilainya 8 x 10.000 = 80.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 1.000.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Lambang bilangan untuk 'sembilan ratus ribu sembilan ratus sembilan' adalah ....",
+    "options": [
+      "909.909",
+      "900.099",
+      "900.909",
+      "900.990"
+    ],
+    "correctAnswer": "900.909",
+    "hintLevel1": "Tuliskan bagian sebelum 'ribu' dan bagian sesudah 'ribu' masing-masing 3 digit.",
+    "hintLevel2": "Sembilan ratus = 900, sembilan ratus sembilan = 909.",
+    "explanation": "Lambang bilangan sembilan ratus ribu sembilan ratus sembilan adalah 900.909.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 1.000.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Pada bilangan 734.512, selisih antara nilai angka 7 dan nilai angka 4 adalah ....",
+    "options": [
+      "690.000",
+      "696.000",
+      "660.000",
+      "704.000"
+    ],
+    "correctAnswer": "696.000",
+    "hintLevel1": "Tentukan nilai angka 7 dan nilai angka 4 terlebih dahulu, lalu kurangkan.",
+    "hintLevel2": "Nilai 7 = 700.000 dan nilai 4 = 4.000.",
+    "explanation": "700.000 - 4.000 = 696.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 1.000.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Jumlah nilai kedua angka 5 pada bilangan 525.100 adalah ....",
+    "options": [
+      "550.000",
+      "500.500",
+      "50.500",
+      "505.000"
+    ],
+    "correctAnswer": "505.000",
+    "hintLevel1": "Tentukan nilai angka 5 di depan (ratus ribuan) dan angka 5 di tengah (ribuan).",
+    "hintLevel2": "Hitung 500.000 + 5.000.",
+    "explanation": "Angka 5 pertama bernilai 500.000 dan angka 5 kedua bernilai 5.000. Jumlahnya = 505.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 1.000.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Pada bilangan 860.415, angka 0 menempati nilai tempat ....",
+    "options": [
+      "puluh ribuan",
+      "ratusan",
+      "ribuan",
+      "puluhan"
+    ],
+    "correctAnswer": "ribuan",
+    "hintLevel1": "Lihat posisi angka 0 tepat sebelum tanda titik pemisah ribuan.",
+    "hintLevel2": "Digit ke-4 dari kanan selalu merupakan nilai tempat ribuan.",
+    "explanation": "Angka 0 terletak di urutan ke-4 dari kanan (860.415), sehingga menempati nilai tempat ribuan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 1.000.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Bilangan 1.000.000 dibaca 'satu juta', dan angka 1 pada bilangan tersebut menempati nilai tempat ....",
+    "options": [
+      "jutaan",
+      "ratus ribuan",
+      "puluh jutaan",
+      "puluh ribuan"
+    ],
+    "correctAnswer": "jutaan",
+    "hintLevel1": "Ada berapa angka nol di belakang angka 1 pada 1.000.000?",
+    "hintLevel2": "Nilai tempat satu tingkat di atas ratus ribuan adalah jutaan.",
+    "explanation": "Bilangan 1.000.000 memiliki 7 digit, sehingga angka 1 menempati nilai tempat jutaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 1.000.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Label harga sebuah tas sekolah bermerek di toko bertuliskan Rp825.500. Cara membaca jumlah uang tersebut yang benar adalah ....",
+    "options": [
+      "delapan ratus lima puluh dua ribu lima ratus rupiah",
+      "delapan ratus dua puluh lima ribu lima ratus rupiah",
+      "delapan puluh dua ribu lima ratus rupiah",
+      "delapan ratus dua puluh lima ribu lima puluh rupiah"
+    ],
+    "correctAnswer": "delapan ratus dua puluh lima ribu lima ratus rupiah",
+    "hintLevel1": "Baca bagian ribuan 825 terlebih dahulu, lalu baca bagian ratusan 500.",
+    "hintLevel2": "Pastikan urutan angka 2 dan 5 tidak tertukar.",
+    "explanation": "Rp825.500 dibaca delapan ratus dua puluh lima ribu lima ratus rupiah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Mengurutkan dan Membandingkan Bilangan Sampai 1.000.000",
+    "prompt": "Tanda perbandingan yang tepat untuk mengisi titik-titik pada 485.320 ... 458.999 adalah ....",
+    "options": [
+      ">",
+      "<",
+      "=",
+      "<="
+    ],
+    "correctAnswer": ">",
+    "hintLevel1": "Bandingkan dari nilai tempat paling kiri (ratus ribuan, lalu puluh ribuan).",
+    "hintLevel2": "Ratus ribuannya sama (4), maka bandingkan puluh ribuannya: 8 dengan 5.",
+    "explanation": "Pada nilai tempat puluh ribuan, 8 > 5. Jadi 485.320 > 458.999.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Mengurutkan dan Membandingkan Bilangan Sampai 1.000.000",
+    "prompt": "Tanda perbandingan yang tepat untuk 703.409 ... 703.490 adalah ....",
+    "options": [
+      ">",
+      "=",
+      ">=",
+      "<"
+    ],
+    "correctAnswer": "<",
+    "hintLevel1": "Karena 703.4 sama, langsung bandingkan dua digit terakhirnya.",
+    "hintLevel2": "Bandingkan angka 09 dengan angka 90.",
+    "explanation": "Pada nilai tempat puluhan, 0 < 9. Jadi 703.409 < 703.490.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Mengurutkan dan Membandingkan Bilangan Sampai 1.000.000",
+    "prompt": "Urutan bilangan berikut dari yang paling kecil ke yang paling besar adalah .... (325.400; 352.100; 324.900; 350.800)",
+    "options": [
+      "324.900; 325.400; 352.100; 350.800",
+      "325.400; 324.900; 350.800; 352.100",
+      "324.900; 325.400; 350.800; 352.100",
+      "352.100; 350.800; 325.400; 324.900"
+    ],
+    "correctAnswer": "324.900; 325.400; 350.800; 352.100",
+    "hintLevel1": "Kelompokkan dulu yang berawalan 32 dan yang berawalan 35.",
+    "hintLevel2": "Pada kelompok 32: 324.900 < 325.400. Pada kelompok 35: 350.800 < 352.100.",
+    "explanation": "Urutan dari yang terkecil: 324.900; 325.400; 350.800; 352.100.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Mengurutkan dan Membandingkan Bilangan Sampai 1.000.000",
+    "prompt": "Urutan bilangan 612.000; 621.000; 609.500; 620.800 dari yang paling besar ke yang paling kecil adalah ....",
+    "options": [
+      "620.800; 621.000; 612.000; 609.500",
+      "621.000; 620.800; 612.000; 609.500",
+      "621.000; 612.000; 620.800; 609.500",
+      "609.500; 612.000; 620.800; 621.000"
+    ],
+    "correctAnswer": "621.000; 620.800; 612.000; 609.500",
+    "hintLevel1": "Lihat tiga digit pertama (kelompok ribuan) untuk mengurutkannya dengan cepat.",
+    "hintLevel2": "Urutan kelompok ribuan dari terbesar: 621, 620, 612, 609.",
+    "explanation": "Dari terbesar ke terkecil: 621.000; 620.800; 612.000; 609.500.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Mengurutkan dan Membandingkan Bilangan Sampai 1.000.000",
+    "prompt": "Bilangan berikut yang terletak di antara 540.200 dan 541.000 adalah ....",
+    "options": [
+      "540.150",
+      "541.050",
+      "539.900",
+      "540.750"
+    ],
+    "correctAnswer": "540.750",
+    "hintLevel1": "Bilangan tersebut harus lebih besar dari 540.200 dan lebih kecil dari 541.000.",
+    "hintLevel2": "Cari bilangan berawalan 540 dengan tiga angka belakang di antara 200 dan 999.",
+    "explanation": "540.200 < 540.750 < 541.000, sehingga 540.750 berada di antara kedua bilangan tersebut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Mengurutkan dan Membandingkan Bilangan Sampai 1.000.000",
+    "prompt": "Data jumlah penduduk empat kecamatan adalah sebagai berikut: Kecamatan A = 145.600 jiwa, Kecamatan B = 154.200 jiwa, Kecamatan C = 145.950 jiwa, dan Kecamatan D = 154.180 jiwa. Kecamatan dengan penduduk paling banyak adalah ....",
+    "options": [
+      "Kecamatan B",
+      "Kecamatan A",
+      "Kecamatan C",
+      "Kecamatan D"
+    ],
+    "correctAnswer": "Kecamatan B",
+    "hintLevel1": "Bandingkan dua kecamatan terbesar yaitu B dan D.",
+    "hintLevel2": "B = 154.200 sedangkan D = 154.180.",
+    "explanation": "Kecamatan B (154.200 jiwa) memiliki jumlah penduduk terbesar di antara keempat kecamatan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Mengurutkan dan Membandingkan Bilangan Sampai 1.000.000",
+    "prompt": "Dari enam kartu angka 3, 0, 8, 5, 2, dan 9 yang masing-masing digunakan satu kali, bilangan 6 angka paling besar yang dapat dibentuk adalah ....",
+    "options": [
+      "985.230",
+      "983.520",
+      "985.320",
+      "985.302"
+    ],
+    "correctAnswer": "985.320",
+    "hintLevel1": "Susun seluruh angka dari yang paling besar ke paling kecil mulai dari kiri.",
+    "hintLevel2": "Urutan angka dari terbesar: 9, 8, 5, 3, 2, 0.",
+    "explanation": "Menempatkan angka terbesar pada nilai tempat tertinggi menghasilkan 985.320.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Mengurutkan dan Membandingkan Bilangan Sampai 1.000.000",
+    "prompt": "Dari enam kartu angka 4, 0, 7, 1, 6, dan 3 yang digunakan sekali masing-masing, bilangan 6 angka paling kecil yang dapat dibentuk (angka paling depan tidak boleh 0) adalah ....",
+    "options": [
+      "013.467",
+      "130.467",
+      "103.647",
+      "103.467"
+    ],
+    "correctAnswer": "103.467",
+    "hintLevel1": "Letakkan angka terkecil selain 0 di posisi paling depan, lalu baru 0 di posisi kedua.",
+    "hintLevel2": "Dua angka awal adalah 1 dan 0. Sisa angka 3, 4, 6, 7 diurutkan dari terkecil.",
+    "explanation": "Angka paling depan = 1, diikuti 0, lalu 3, 4, 6, 7 sehingga terbentuk 103.467.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Mengurutkan dan Membandingkan Bilangan Sampai 1.000.000",
+    "prompt": "Pernyataan perbandingan antara bilangan 900.000 dan 899.999 yang benar adalah ....",
+    "options": [
+      "899.999 lebih besar dari 900.000",
+      "900.000 lebih besar 1 satuan daripada 899.999",
+      "900.000 sama dengan 899.999",
+      "900.000 lebih kecil 1 satuan daripada 899.999"
+    ],
+    "correctAnswer": "900.000 lebih besar 1 satuan daripada 899.999",
+    "hintLevel1": "Tambahkan 1 ke bilangan 899.999.",
+    "hintLevel2": "Bandingkan digit ratus ribuan: 9 dengan 8.",
+    "explanation": "899.999 + 1 = 900.000, sehingga 900.000 lebih besar 1 satuan daripada 899.999.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "B. Mengurutkan dan Membandingkan Bilangan Sampai 1.000.000",
+    "prompt": "Empat anak menabung dengan jumlah berikut: Lutfi Rp275.500, Bima Rp257.900, Cici Rp275.050, dan Dita Rp258.000. Urutan pemilik tabungan dari yang paling sedikit adalah ....",
+    "options": [
+      "Bima, Dita, Lutfi, Cici",
+      "Dita, Bima, Cici, Lutfi",
+      "Bima, Dita, Cici, Lutfi",
+      "Cici, Lutfi, Dita, Bima"
+    ],
+    "correctAnswer": "Bima, Dita, Cici, Lutfi",
+    "hintLevel1": "Urutkan angka 275.500, 257.900, 275.050, 258.000 dari yang terkecil.",
+    "hintLevel2": "Kelompok Rp257 ribu dan Rp258 ribu lebih kecil daripada Rp275 ribu.",
+    "explanation": "Rp257.900 (Bima) < Rp258.000 (Dita) < Rp275.050 (Cici) < Rp275.500 (Lutfi).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 1.000.000",
+    "prompt": "Hasil komposisi dari 500.000 + 30.000 + 4.000 + 600 + 20 + 7 adalah ....",
+    "options": [
+      "534.267",
+      "534.627",
+      "543.627",
+      "534.672"
+    ],
+    "correctAnswer": "534.627",
+    "hintLevel1": "Susun setiap angka sesuai nilai tempatnya dari ratus ribuan hingga satuan.",
+    "hintLevel2": "5 ratus ribuan, 3 puluh ribuan, 4 ribuan, 6 ratusan, 2 puluhan, 7 satuan.",
+    "explanation": "500.000 + 30.000 + 4.000 + 600 + 20 + 7 = 534.627.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 1.000.000",
+    "prompt": "Bentuk dekomposisi (penguraian) yang benar dari bilangan 642.805 adalah ....",
+    "options": [
+      "600.000 + 40.000 + 2.000 + 800 + 5",
+      "600.000 + 4.000 + 200 + 80 + 5",
+      "600.000 + 40.000 + 2.000 + 80 + 5",
+      "60.000 + 40.000 + 2.000 + 800 + 50"
+    ],
+    "correctAnswer": "600.000 + 40.000 + 2.000 + 800 + 5",
+    "hintLevel1": "Uraikan setiap angka bukan nol sesuai nilai tempatnya.",
+    "hintLevel2": "Angka 0 di puluhan boleh tidak ditulis.",
+    "explanation": "642.805 diuraikan menjadi 600.000 + 40.000 + 2.000 + 800 + 5.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 1.000.000",
+    "prompt": "Bilangan yang terbentuk dari penjumlahan 800.000 + 5.000 + 70 + 3 adalah ....",
+    "options": [
+      "850.073",
+      "805.703",
+      "85.073",
+      "805.073"
+    ],
+    "correctAnswer": "805.073",
+    "hintLevel1": "Perhatikan nilai tempat mana yang kosong dan harus diisi angka 0.",
+    "hintLevel2": "Puluh ribuan kosong (0) dan ratusan kosong (0).",
+    "explanation": "800.000 + 0 + 5.000 + 0 + 70 + 3 = 805.073.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 1.000.000",
+    "prompt": "Suatu bilangan terdiri atas 4 ratus ribuan, 0 puluh ribuan, 7 ribuan, 3 ratusan, 5 puluhan, dan 9 satuan. Bilangan tersebut adalah ....",
+    "options": [
+      "470.359",
+      "407.539",
+      "407.359",
+      "47.359"
+    ],
+    "correctAnswer": "407.359",
+    "hintLevel1": "Tuliskan angkanya secara berurutan dari ratus ribuan sampai satuan.",
+    "hintLevel2": "Jangan lupakan angka 0 pada tempat puluh ribuan.",
+    "explanation": "Susunan angka: 4-0-7 . 3-5-9, yaitu 407.359.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 1.000.000",
+    "prompt": "Ibu memiliki uang pecahan: 3 lembar Rp100.000, 4 lembar Rp50.000, 2 lembar Rp20.000, dan 5 lembar Rp1.000. Jumlah seluruh uang Ibu adalah ....",
+    "options": [
+      "Rp545.000",
+      "Rp525.000",
+      "Rp565.000",
+      "Rp445.000"
+    ],
+    "correctAnswer": "Rp545.000",
+    "hintLevel1": "Hitung nilai masing-masing kelompok pecahan uang lalu jumlahkan.",
+    "hintLevel2": "300.000 + 200.000 + 40.000 + 5.000.",
+    "explanation": "Total uang = Rp300.000 + Rp200.000 + Rp40.000 + Rp5.000 = Rp545.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 1.000.000",
+    "prompt": "Bilangan yang tepat untuk melengkapi persamaan 726.481 = 700.000 + ... + 6.000 + 400 + 80 + 1 adalah ....",
+    "options": [
+      "200.000",
+      "2.000",
+      "200",
+      "20.000"
+    ],
+    "correctAnswer": "20.000",
+    "hintLevel1": "Lihat angka mana pada 726.481 yang belum ditulis di ruas kanan.",
+    "hintLevel2": "Angka 2 menempati nilai tempat puluh ribuan.",
+    "explanation": "Angka 2 pada 726.481 bernilai 20.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 1.000.000",
+    "prompt": "Manakah bentuk dekomposisi lain yang benar dan setara dengan bilangan 350.000?",
+    "options": [
+      "200.000 + 120.000 + 30.000",
+      "200.000 + 100.000 + 30.000",
+      "150.000 + 150.000 + 40.000",
+      "300.000 + 25.000 + 15.000"
+    ],
+    "correctAnswer": "200.000 + 120.000 + 30.000",
+    "hintLevel1": "Jumlahkan ketiga bilangan pada setiap pilihan hingga menemukan hasil 350.000.",
+    "hintLevel2": "Pada pilihan yang benar: 200 + 120 + 30 = 350 (dalam ribuan).",
+    "explanation": "200.000 + 120.000 + 30.000 = 350.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 1.000.000",
+    "prompt": "Hasil dari komposisi (9 x 100.000) + (6 x 10.000) + (8 x 100) + (4 x 10) adalah ....",
+    "options": [
+      "968.040",
+      "906.840",
+      "960.840",
+      "960.804"
+    ],
+    "correctAnswer": "960.840",
+    "hintLevel1": "Hitung setiap perkalian dalam kurung terlebih dahulu, lalu jumlahkan.",
+    "hintLevel2": "900.000 + 60.000 + 800 + 40. Perhatikan tempat ribuan dan satuan bernilai 0.",
+    "explanation": "900.000 + 60.000 + 800 + 40 = 960.840.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 1.000.000",
+    "prompt": "Bilangan 418.250 dikurangi 1 puluh ribuan (10.000) kemudian ditambah 2 ratusan (200). Bilangan baru yang terbentuk adalah ....",
+    "options": [
+      "408.050",
+      "428.450",
+      "418.450",
+      "408.450"
+    ],
+    "correctAnswer": "408.450",
+    "hintLevel1": "Ubah hanya angka pada nilai tempat puluh ribuan dan ratusan.",
+    "hintLevel2": "Angka 1 di puluh ribuan berkurang 1 menjadi 0, dan angka 2 di ratusan bertambah 2 menjadi 4.",
+    "explanation": "418.250 - 10.000 = 408.250; lalu 408.250 + 200 = 408.450.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 2,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 1.000.000",
+    "prompt": "Seorang pedagang menerima pembayaran berupa 6 lembar Rp100.000, 3 lembar Rp10.000, dan 7 lembar Rp2.000. Total uang yang diterima pedagang tersebut adalah ....",
+    "options": [
+      "Rp637.000",
+      "Rp644.000",
+      "Rp647.000",
+      "Rp634.000"
+    ],
+    "correctAnswer": "Rp644.000",
+    "hintLevel1": "Kalikan banyak lembar dengan nilai nominalnya masing-masing, lalu jumlahkan.",
+    "hintLevel2": "7 lembar Rp2.000 sama dengan Rp14.000.",
+    "explanation": "Rp600.000 + Rp30.000 + Rp14.000 = Rp644.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+]

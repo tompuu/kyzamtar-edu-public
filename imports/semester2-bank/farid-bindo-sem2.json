@@ -1,0 +1,277 @@
+[
+  {
+    "prompt": "Andi dan Rina berteman sejak kecil. Pertanyaan yang tepat untuk jawaban seperti di atas adalah....",
+    "options": [
+      "Siapa teman Andi sejak kecil?",
+      "Dimana Andi dan Rina berteman?",
+      "Sejak kapan Andi dan Rina Berteman?",
+      "Bagaimana pertemanan Andi dan Rina?"
+    ],
+    "correctAnswer": "Sejak kapan Andi dan Rina Berteman?",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Putri : \"Din, apakah kamu suka berenang?\" Dina : \"Ya, tentu.\" Putri : \"Maukan besok berenang bersamaku?\" Resti : \"Oke Put, kebetulan besok aku tidak ada acara.\" Inti dari percakapan Putri dan Dina adalah....",
+    "options": [
+      "Rencana pulang sekolah",
+      "Rencana berenang",
+      "Mengajak liburan",
+      "Mengisi waktu liburan"
+    ],
+    "correctAnswer": "Rencana berenang",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Riko : \"Bagaimana keadaanmu disana Don?\" Doni : \".....\" Jawaban yang tepat untuk melengkapi titik-titik di atas adalah....",
+    "options": [
+      "Aku sedang menunggumu Riko",
+      "Aku disini sejak bulan lalu",
+      "Aku disini baik-baik saja",
+      "Aku akan mengajakmu kesini"
+    ],
+    "correctAnswer": "Aku disini baik-baik saja",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Kalimat yang menggunakan tanda seru yang tepat adalah....",
+    "options": [
+      "Siapa nama kamu!",
+      "Sinta, tolong ambilkan bukuku!",
+      "Andi sedang membaca buku!",
+      "Radio itu suaranya keras sekali!"
+    ],
+    "correctAnswer": "Sinta, tolong ambilkan bukuku!",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Begitu besar perhatian dan jasamu Engkau dengan sabar mengajarku Membuatku bisa membaca Membuatku bisa menulis Terima kasih kamu ucapkan Atas segala jasa-jasamu Puisi di atas menggambarkan ketulusan hati dari seorang....",
+    "options": [
+      "Guru",
+      "Ibu",
+      "Polisi",
+      "Teman"
+    ],
+    "correctAnswer": "Guru",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Ibu sedang sakit, ia harus minum obat sesuai dengan......dokter",
+    "options": [
+      "Kemampuan",
+      "Resep",
+      "Larangan",
+      "Kewajiban"
+    ],
+    "correctAnswer": "Resep",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Informasi yang berisi tentang penjelasan yang berupa tata cara untuk melakukan atau mengunakan sesuatu dinamakan....",
+    "options": [
+      "Resep",
+      "Pengumuman",
+      "Reklame",
+      "Petunjuk"
+    ],
+    "correctAnswer": "Petunjuk",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Penggunaan kata \"Meskipun\" yang tepat adalah pada kalimat....",
+    "options": [
+      "Rudi anak yang pintar meskipun ia rajin belajar.",
+      "Sinta tidak pernah belajar meskipun dirinya pandai.",
+      "Andi tetap rendah hati meskipun dia anak yang sangat pintar",
+      "Rino menjadi kesayangan orang tua meskipun dirinya selalu ramah."
+    ],
+    "correctAnswer": "Andi tetap rendah hati meskipun dia anak yang sangat pintar",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Penggunaan kata \"sehingga\" yang tepat adalah pada kalimat....",
+    "options": [
+      "Andi anak yang pintar sehingga adiknya malas",
+      "Andi selalu rajin belajar sehingga dirinya bodoh",
+      "Andi selalu rendah hati karena dirinya sering dapat juara kelas",
+      "Andi selalu sopan sehingga dia punya banyak teman"
+    ],
+    "correctAnswer": "Andi selalu sopan sehingga dia punya banyak teman",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Cerita yang menceritkan tentang kehidupan binatang dinamakan....",
+    "options": [
+      "Fabel",
+      "Legenda",
+      "Cerpen",
+      "Mitos"
+    ],
+    "correctAnswer": "Fabel",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Cerita komedi adalah cerita yang bisa membuat kita menjadi....",
+    "options": [
+      "Menangis",
+      "Tertawa",
+      "Murung",
+      "Takut"
+    ],
+    "correctAnswer": "Tertawa",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Jika sedang ulangan kita tidak boleh (contek) Kata dalam kurung yang benar adalah....",
+    "options": [
+      "Contekan",
+      "Mencontek",
+      "Dicontekkan",
+      "kecontek"
+    ],
+    "correctAnswer": "Mencontek",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Budi pamit kepada orang tua Budi bangun pukul 05.00 Setelah mandi budi lalu sarapan Pukul 05.30 Budi Mandi Setelah sarapan budi siap-siap berangkat ke sekolah Urutan yang tepat dari kalimat-kalimat di atas adalah....",
+    "options": [
+      "3 – 1 – 5 – 4 – 2",
+      "4 – 3 – 5 – 2 - 1",
+      "2 – 3 – 4 – 5 - 1",
+      "2 – 4 – 3 – 5 – 1"
+    ],
+    "correctAnswer": "2 – 4 – 3 – 5 – 1",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Judul yang tepat untuk cerita di atas adalah....",
+    "options": [
+      "Ahmad si penggemar buku",
+      "Ahmad anak yang rajin belajar",
+      "Cita-cita besar Ahmad",
+      "Rajin pangkal pandai"
+    ],
+    "correctAnswer": "Ahmad anak yang rajin belajar",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Berikut ini adalah pernyataan yang tidak tepat dari cerita di atas....",
+    "options": [
+      "Ahmad bercita-cita jadi guru",
+      "Ahmad adalah anak yang rajin belajar",
+      "Ahmad adalah seorang kolektor buku",
+      "Ahmad selalu teratur dalam belajar"
+    ],
+    "correctAnswer": "Ahmad adalah seorang kolektor buku",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Apakah cita-cita dari Ahmad?",
+    "options": [
+      "Ingin mengoleksi buku",
+      "Sebagai juara kelas",
+      "Ingin menjadi pecinta buku",
+      "Ingin menjadi guru"
+    ],
+    "correctAnswer": "Ingin menjadi guru",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Bacalah puisi berikut ini: Kulihat engkau terbang di taman Kesana kemari di atas bunga-bunga Warnamu sungguh indah Sayapmu penuh warna-warni Melihatmu terbang membuatku senang Memandangmu terbang hatiku jadi riang’ Tetaplah terbang Tetaplah hinggap di bunga-bunga Judul yang tepat untuk puisi di atas adalah....",
+    "options": [
+      "Burung merpati",
+      "Bunga di taman",
+      "Kupu-kupu",
+      "Bunga mawar"
+    ],
+    "correctAnswer": "Kupu-kupu",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Tokoh utama pada cerita di atas adalah....",
+    "options": [
+      "Nenek tua",
+      "Kakek tua",
+      "Rudi",
+      "Soni"
+    ],
+    "correctAnswer": "Rudi",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Latar waktu pada cerita di atas adalah....",
+    "options": [
+      "Taman bermain",
+      "Trotoar jalan",
+      "Jalan raya",
+      "Sore hari"
+    ],
+    "correctAnswer": "Sore hari",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Sifat yang dimiliki Rudi adalah....",
+    "options": [
+      "Suka meminta imblan",
+      "Suka menolong",
+      "Acuh kepada orang lain",
+      "Peduli pada teman"
+    ],
+    "correctAnswer": "Suka menolong",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Sifat yang dimiliki Soni dalam cerita di atas adalah....",
+    "options": [
+      "Acuh",
+      "Berani",
+      "Penolong",
+      "Pemarah"
+    ],
+    "correctAnswer": "Acuh",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Pelajaran yang bisa diambil dari cerita di atas adalah....",
+    "options": [
+      "Jika menolong orang harus pilih-pilih",
+      "Jika menolong orang haru tanpa pamrih",
+      "Menolong orang tua harus minta imbalan",
+      "Suka menolong jika di sore hari"
+    ],
+    "correctAnswer": "Jika menolong orang haru tanpa pamrih",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Anak itu adalah anak yang keras kepala. Arti keras kepala adalah....",
+    "options": [
+      "Anak yang kepalanya seperti batu",
+      "Anak yang kepala yang susah luka",
+      "Anak yang susah diberi tahu",
+      "Anak yang suka menggeleng-geleng"
+    ],
+    "correctAnswer": "Anak yang susah diberi tahu",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Setiap pedagang ingin memperoleh keuntungan. Sinonim kata keuntungan adalah....",
+    "options": [
+      "Rugi",
+      "Bonus",
+      "Diskon",
+      "Laba"
+    ],
+    "correctAnswer": "Laba",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  },
+  {
+    "prompt": "Ayo! Mari kita selalu menjaga kebersihan! Kalimat di atas termasuk....",
+    "options": [
+      "Ajakan",
+      "Perintah",
+      "Larangan",
+      "Pengumuman"
+    ],
+    "correctAnswer": "Ajakan",
+    "sourceLabel": "Defantri.com B. Indonesia Kelas 3 Sem 2 (KM)"
+  }
+]

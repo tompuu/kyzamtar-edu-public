@@ -1,0 +1,3062 @@
+[
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 100.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Bilangan 43.705 dibaca ....",
+    "options": [
+      "empat puluh tiga ribu tujuh ratus lima",
+      "empat puluh tiga ribu tujuh ratus lima puluh",
+      "empat ratus tiga ribu tujuh ratus lima",
+      "empat puluh tiga ribu lima ratus tujuh"
+    ],
+    "correctAnswer": "empat puluh tiga ribu tujuh ratus lima",
+    "hintLevel1": "Pisahkan bilangan menjadi kelompok ribuan (sebelum titik) dan satuan (sesudah titik).",
+    "hintLevel2": "Di depan titik ada 43 (dibaca empat puluh tiga ribu). Di belakang titik ada 705 (angka puluhannya nol).",
+    "explanation": "Bilangan 43.705 terdiri dari 43 ribuan dan 705 satuan sehingga dibaca empat puluh tiga ribu tujuh ratus lima.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 100.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Lambang bilangan dari \"tujuh puluh dua ribu tiga ratus sembilan belas\" adalah ....",
+    "options": [
+      "72.319",
+      "72.391",
+      "70.319",
+      "27.319"
+    ],
+    "correctAnswer": "72.319",
+    "hintLevel1": "Tulis dulu kelompok ribuannya sebelum titik, lalu kelompok ratusannya sesudah titik.",
+    "hintLevel2": "Tujuh puluh dua ribu ditulis 72., lalu tiga ratus sembilan belas ditulis 319.",
+    "explanation": "Tujuh puluh dua ribu (72.000) + tiga ratus (300) + sembilan belas (19) = 72.319.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 100.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Pada bilangan 64.285, angka 6 menempati nilai tempat ....",
+    "options": [
+      "ribuan",
+      "puluh ribuan",
+      "ratusan",
+      "puluhan"
+    ],
+    "correctAnswer": "puluh ribuan",
+    "hintLevel1": "Hitung posisi angka 6 dari sebelah kanan: satuan, puluhan, ratusan, ribuan, lalu apa?",
+    "hintLevel2": "Pada 64.285: 5 satuan, 8 puluhan, 2 ratusan, 4 ribuan, dan 6 berada di paling kiri.",
+    "explanation": "Angka 6 berada di posisi kelima dari kanan sehingga menempati nilai tempat puluh ribuan (bernilai 60.000).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 100.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Nilai angka 8 pada bilangan 38.450 adalah ....",
+    "options": [
+      "8.000",
+      "80.000",
+      "800",
+      "80"
+    ],
+    "correctAnswer": "8.000",
+    "hintLevel1": "Tentukan dulu nilai tempat angka 8, baru ubah menjadi nilainya dalam bilangan.",
+    "hintLevel2": "Angka 8 terletak tepat di sebelah kiri tanda titik ribuan. Contoh lain: angka 5 pada 25.100 bernilai 5.000.",
+    "explanation": "Pada 38.450, angka 8 menempati nilai tempat ribuan sehingga nilainya adalah 8.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 100.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Harga satu set buku paket Matematika di koperasi sekolah adalah lima puluh enam ribu delapan puluh rupiah. Penulisan harga yang tepat adalah ....",
+    "options": [
+      "Rp56.800",
+      "Rp56.008",
+      "Rp50.680",
+      "Rp56.080"
+    ],
+    "correctAnswer": "Rp56.080",
+    "hintLevel1": "Perhatikan kata \"delapan puluh\" tanpa ratusan. Angka ratusan harus diisi nol.",
+    "hintLevel2": "Lima puluh enam ribu = 56.000, delapan puluh = 80. Gabungkan keduanya.",
+    "explanation": "Rp56.000 + Rp80 = Rp56.080. Angka 0 menempati tempat ratusan dan satuan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 100.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Pada bilangan 91.547, angka yang menempati nilai tempat ribuan adalah ....",
+    "options": [
+      "9",
+      "5",
+      "4",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "hintLevel1": "Nilai tempat ribuan berada tepat di sebelah kiri tanda titik pemisah ribuan.",
+    "hintLevel2": "Lihat urutan nilai tempat pada 91.547: 9 puluh ribuan, 1 ribuan, 5 ratusan, 4 puluhan, 7 satuan.",
+    "explanation": "Angka yang tepat berada di tempat ribuan pada 91.547 adalah angka 1.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 100.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Lambang bilangan dari \"delapan puluh ribu empat puluh lima\" adalah ....",
+    "options": [
+      "80.450",
+      "84.005",
+      "80.045",
+      "8.045"
+    ],
+    "correctAnswer": "80.045",
+    "hintLevel1": "Pastikan ada 5 digit karena bilangannya mencapai puluh ribuan.",
+    "hintLevel2": "Delapan puluh ribu = 80.000, ratusan = 0, puluhan = 40, satuan = 5.",
+    "explanation": "80.000 + 40 + 5 = 80.045. Dua angka nol mengisi tempat ribuan dan ratusan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 100.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Selisih nilai kedua angka 5 pada bilangan 52.530 adalah ....",
+    "options": [
+      "49.500",
+      "49.950",
+      "45.000",
+      "50.500"
+    ],
+    "correctAnswer": "49.500",
+    "hintLevel1": "Cari dulu nilai masing-masing angka 5 sesuai tempatnya.",
+    "hintLevel2": "Angka 5 pertama di puluh ribuan (50.000). Angka 5 kedua di ratusan (500). Lalu kurangkan.",
+    "explanation": "Nilai angka 5 pertama = 50.000 dan angka 5 kedua = 500. Selisihnya adalah 50.000 - 500 = 49.500.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 100.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Jumlah pengunjung pameran buku selama seminggu tercatat 90.064 orang. Bilangan tersebut dibaca ....",
+    "options": [
+      "sembilan puluh ribu enam ratus empat",
+      "sembilan puluh ribu enam puluh empat",
+      "sembilan ribu enam puluh empat",
+      "sembilan puluh enam ribu empat"
+    ],
+    "correctAnswer": "sembilan puluh ribu enam puluh empat",
+    "hintLevel1": "Perhatikan ada dua angka nol di tengah, yaitu di tempat ribuan dan ratusan.",
+    "hintLevel2": "Di depan titik adalah 90 (sembilan puluh ribu). Di belakang titik adalah 064 (enam puluh empat).",
+    "explanation": "Bilangan 90.064 dibaca sembilan puluh ribu enam puluh empat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membaca dan Menulis Bilangan Cacah Sampai 100.000 dan Menentukan Nilai Tempatnya",
+    "prompt": "Suatu bilangan 5 angka memiliki angka 4 di tempat puluh ribuan, angka 7 di tempat ratusan, angka 3 di tempat satuan, serta angka 0 di tempat lainnya. Bilangan itu adalah ....",
+    "options": [
+      "47.003",
+      "40.730",
+      "40.073",
+      "40.703"
+    ],
+    "correctAnswer": "40.703",
+    "hintLevel1": "Siapkan lima kotak nilai tempat: puluh ribuan, ribuan, ratusan, puluhan, satuan.",
+    "hintLevel2": "Isi kotak 1 = 4, kotak 2 = 0, kotak 3 = 7, kotak 4 = 0, kotak 5 = 3.",
+    "explanation": "40.000 + 700 + 3 = 40.703.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Membandingkan dan Mengurutkan Bilangan Cacah Sampai 100.000",
+    "prompt": "Tanda perbandingan yang tepat untuk mengisi 48.290 ... 48.209 adalah ....",
+    "options": [
+      "<",
+      ">",
+      "=",
+      "≤"
+    ],
+    "correctAnswer": ">",
+    "hintLevel1": "Bandingkan angka dari yang paling kiri (puluh ribuan) ke kanan satu per satu.",
+    "hintLevel2": "Angka puluh ribuan (4), ribuan (8), dan ratusan (2) sama. Bandingkan angka puluhannya: 9 dan 0.",
+    "explanation": "Karena angka puluhan 9 lebih besar dari 0, maka 48.290 > 48.209.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Membandingkan dan Mengurutkan Bilangan Cacah Sampai 100.000",
+    "prompt": "Data jumlah penduduk empat desa adalah Desa Melati 23.450, Desa Mawar 23.540, Desa Kenanga 22.980, dan Desa Anggrek 23.405. Urutan desa dari yang paling sedikit penduduknya adalah ....",
+    "options": [
+      "Kenanga, Melati, Anggrek, Mawar",
+      "Kenanga, Anggrek, Melati, Mawar",
+      "Mawar, Melati, Anggrek, Kenanga",
+      "Anggrek, Kenanga, Melati, Mawar"
+    ],
+    "correctAnswer": "Kenanga, Anggrek, Melati, Mawar",
+    "hintLevel1": "Cari bilangan dengan angka ribuan paling kecil terlebih dahulu.",
+    "hintLevel2": "22.980 paling kecil. Lalu bandingkan tiga bilangan 23 ribuan: 23.405, 23.450, dan 23.540.",
+    "explanation": "Urutannya: 22.980 (Kenanga) < 23.405 (Anggrek) < 23.450 (Melati) < 23.540 (Mawar).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Membandingkan dan Mengurutkan Bilangan Cacah Sampai 100.000",
+    "prompt": "Harga empat jenis perlengkapan sekolah adalah tas Rp89.500, sepatu Rp92.000, tempat pensil Rp24.750, dan buku paket Rp89.900. Barang yang harganya paling mahal adalah ....",
+    "options": [
+      "sepatu",
+      "tas",
+      "buku paket",
+      "tempat pensil"
+    ],
+    "correctAnswer": "sepatu",
+    "hintLevel1": "Bandingkan angka puluh ribuan dari keempat harga tersebut.",
+    "hintLevel2": "Tiga barang berharga 80 ribuan atau 20 ribuan, sedangkan satu barang berharga 90 ribuan.",
+    "explanation": "Rp92.000 adalah harga terbesar sehingga sepatu adalah barang yang paling mahal.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Membandingkan dan Mengurutkan Bilangan Cacah Sampai 100.000",
+    "prompt": "Bilangan di bawah ini yang lebih besar dari 65.430 tetapi lebih kecil dari 65.480 adalah ....",
+    "options": [
+      "65.425",
+      "65.485",
+      "65.500",
+      "65.455"
+    ],
+    "correctAnswer": "65.455",
+    "hintLevel1": "Perhatikan angka puluhan dan satuannya harus berada di antara 30 dan 80.",
+    "hintLevel2": "Ratusan dan ribuannya tetap 65.4__, jadi cari akhiran di antara 30 dan 80.",
+    "explanation": "65.430 < 65.455 < 65.480 karena 30 < 55 < 80.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Membandingkan dan Mengurutkan Bilangan Cacah Sampai 100.000",
+    "prompt": "Jumlah langkah kaki empat siswa dalam sehari tercatat: Lutfi 12.640, Bima 12.460, Citra 13.020, dan Dini 12.805. Urutan dari yang paling banyak langkahnya adalah ....",
+    "options": [
+      "Citra, Lutfi, Dini, Bima",
+      "Citra, Dini, Lutfi, Bima",
+      "Bima, Lutfi, Dini, Citra",
+      "Dini, Citra, Lutfi, Bima"
+    ],
+    "correctAnswer": "Citra, Dini, Lutfi, Bima",
+    "hintLevel1": "Urutkan mulai dari bilangan terbesar ke terkecil.",
+    "hintLevel2": "13.020 terbesar. Di antara bilangan 12 ribuan, bandingkan angka ratusannya: 8, 6, dan 4.",
+    "explanation": "13.020 (Citra) > 12.805 (Dini) > 12.640 (Lutfi) > 12.460 (Bima).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Membandingkan dan Mengurutkan Bilangan Cacah Sampai 100.000",
+    "prompt": "Tanda perbandingan yang tepat untuk mengisi 70.512 ... 75.012 adalah ....",
+    "options": [
+      "<",
+      ">",
+      "=",
+      "≥"
+    ],
+    "correctAnswer": "<",
+    "hintLevel1": "Lihat angka pada nilai tempat ribuan di kedua bilangan.",
+    "hintLevel2": "Angka puluh ribuan sama-sama 7. Bandingkan angka ribuan: 0 dan 5.",
+    "explanation": "Karena 0 < 5 pada nilai tempat ribuan, maka 70.512 < 75.012.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Membandingkan dan Mengurutkan Bilangan Cacah Sampai 100.000",
+    "prompt": "Agar pernyataan 5□.420 > 57.999 bernilai benar, angka terkecil yang dapat menggantikan tanda □ adalah ....",
+    "options": [
+      "8",
+      "7",
+      "9",
+      "6"
+    ],
+    "correctAnswer": "8",
+    "hintLevel1": "Coba bandingkan jika kotak diisi angka 7 terlebih dahulu.",
+    "hintLevel2": "Jika diisi 7, menjadi 57.420 yang masih lebih kecil dari 57.999. Coba angka satu lebih besar.",
+    "explanation": "Agar lebih besar dari 57.999, angka ribuan minimal harus 8 sehingga menjadi 58.420 > 57.999.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Membandingkan dan Mengurutkan Bilangan Cacah Sampai 100.000",
+    "prompt": "Hasil panen jeruk di empat kebun tercatat 34.800 gram, 34.080 gram, 38.040 gram, dan 30.840 gram. Hasil panen yang paling ringan adalah ....",
+    "options": [
+      "34.080 gram",
+      "34.800 gram",
+      "30.840 gram",
+      "38.040 gram"
+    ],
+    "correctAnswer": "30.840 gram",
+    "hintLevel1": "Cari bilangan yang memiliki angka ribuan paling kecil.",
+    "hintLevel2": "Angka puluh ribuan sama-sama 3. Bandingkan angka ribuannya: 4, 4, 8, dan 0.",
+    "explanation": "Angka ribuan 0 adalah yang terkecil, sehingga 30.840 gram adalah hasil panen paling ringan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Membandingkan dan Mengurutkan Bilangan Cacah Sampai 100.000",
+    "prompt": "Diberikan empat bilangan: 81.250, 81.095, 80.999, dan 81.520. Bilangan terkecil kedua adalah ....",
+    "options": [
+      "80.999",
+      "81.250",
+      "81.095",
+      "81.520"
+    ],
+    "correctAnswer": "81.095",
+    "hintLevel1": "Urutkan keempat bilangan dari yang paling kecil dulu.",
+    "hintLevel2": "Terkecil pertama adalah 80.999. Bandingkan sisanya: 81.095, 81.250, 81.520.",
+    "explanation": "Urutan terkecil ke terbesar: 80.999, 81.095, 81.250, 81.520. Terkecil kedua adalah 81.095.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Membandingkan dan Mengurutkan Bilangan Cacah Sampai 100.000",
+    "prompt": "Pernyataan perbandingan bilangan di bawah ini yang BENAR adalah ....",
+    "options": [
+      "63.450 > 63.540",
+      "49.999 > 50.001",
+      "72.308 = 72.380",
+      "54.090 < 54.109"
+    ],
+    "correctAnswer": "54.090 < 54.109",
+    "hintLevel1": "Periksa setiap pasangan mulai dari angka paling kiri sampai menemukan perbedaan.",
+    "hintLevel2": "Bandingkan angka ratusan pada 54.090 dan 54.109 (0 < 1). Cek juga pilihan lain apakah salah.",
+    "explanation": "Pada 54.090 < 54.109, angka ratusan 0 < 1 sehingga benar. Pilihan lain salah karena 4<5, 4<5, dan 0≠8.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 100.000",
+    "prompt": "Hasil komposisi dari 60.000 + 4.000 + 300 + 20 + 5 adalah ....",
+    "options": [
+      "64.352",
+      "63.425",
+      "60.435",
+      "64.325"
+    ],
+    "correctAnswer": "64.325",
+    "hintLevel1": "Susun angka di depan tiap bilangan sesuai nilai tempatnya.",
+    "hintLevel2": "6 puluh ribuan, 4 ribuan, 3 ratusan, 2 puluhan, dan 5 satuan.",
+    "explanation": "60.000 + 4.000 + 300 + 20 + 5 = 64.325.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 100.000",
+    "prompt": "Bentuk dekomposisi yang tepat dari bilangan 52.809 adalah ....",
+    "options": [
+      "50.000 + 2.000 + 800 + 9",
+      "50.000 + 2.000 + 80 + 9",
+      "50.000 + 200 + 800 + 9",
+      "5.000 + 200 + 80 + 9"
+    ],
+    "correctAnswer": "50.000 + 2.000 + 800 + 9",
+    "hintLevel1": "Uraikan setiap angka bukan nol berdasarkan nilai tempatnya.",
+    "hintLevel2": "5 di puluh ribuan (50.000), 2 di ribuan (2.000), 8 di ratusan (800), 0 di puluhan, 9 di satuan.",
+    "explanation": "52.809 diuraikan menjadi 50.000 + 2.000 + 800 + 9 (angka 0 puluhan tidak perlu ditulis).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 100.000",
+    "prompt": "Bilangan yang terbentuk dari 3 puluh ribuan + 7 ribuan + 5 ratusan + 9 satuan adalah ....",
+    "options": [
+      "37.590",
+      "37.059",
+      "37.509",
+      "30.759"
+    ],
+    "correctAnswer": "37.509",
+    "hintLevel1": "Hati-hati, tidak ada keterangan puluhan sehingga tempat puluhan bernilai 0.",
+    "hintLevel2": "30.000 + 7.000 + 500 + 0 + 9.",
+    "explanation": "30.000 + 7.000 + 500 + 9 = 37.509.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 100.000",
+    "prompt": "Perhatikan dekomposisi berikut: 84.620 = 80.000 + ... + 600 + 20. Bilangan yang tepat untuk mengisi titik-titik adalah ....",
+    "options": [
+      "40.000",
+      "4.000",
+      "400",
+      "40"
+    ],
+    "correctAnswer": "4.000",
+    "hintLevel1": "Lihat angka mana pada 84.620 yang belum dituliskan nilainya.",
+    "hintLevel2": "80.000 mewakili 8, 600 mewakili 6, dan 20 mewakili 2. Sisa angka 4 berada di tempat ribuan.",
+    "explanation": "Angka 4 menempati nilai tempat ribuan sehingga bernilai 4.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 100.000",
+    "prompt": "Di dompet Ibu terdapat 1 lembar uang Rp50.000, 2 lembar uang Rp10.000, 1 lembar uang Rp5.000, dan 3 keping uang Rp500. Jumlah seluruh uang Ibu adalah ....",
+    "options": [
+      "Rp76.500",
+      "Rp75.500",
+      "Rp66.500",
+      "Rp76.000"
+    ],
+    "correctAnswer": "Rp76.500",
+    "hintLevel1": "Hitung nilai masing-masing kelompok pecahan uang terlebih dahulu.",
+    "hintLevel2": "2 lembar Rp10.000 = Rp20.000 dan 3 keping Rp500 = Rp1.500. Lalu jumlahkan semuanya.",
+    "explanation": "Rp50.000 + Rp20.000 + Rp5.000 + Rp1.500 = Rp76.500.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 100.000",
+    "prompt": "Dekomposisi bilangan 90.470 dalam bentuk perkalian nilai tempat yang benar adalah ....",
+    "options": [
+      "(9 × 10.000) + (4 × 100) + (7 × 10)",
+      "(9 × 10.000) + (4 × 1.000) + (7 × 10)",
+      "(9 × 1.000) + (4 × 100) + (7 × 10)",
+      "(9 × 10.000) + (4 × 100) + (7 × 1)"
+    ],
+    "correctAnswer": "(9 × 10.000) + (4 × 100) + (7 × 10)",
+    "hintLevel1": "Kalikan setiap angka bukan nol dengan satuan nilai tempatnya (10.000, 1.000, 100, 10, 1).",
+    "hintLevel2": "Angka 9 di tempat 10.000, angka 4 di tempat 100, dan angka 7 di tempat 10.",
+    "explanation": "90.470 = (9 × 10.000) + (4 × 100) + (7 × 10) = 90.000 + 400 + 70.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 100.000",
+    "prompt": "Hasil komposisi dari 7 puluh ribuan + 12 ratusan + 4 puluhan + 8 satuan adalah ....",
+    "options": [
+      "70.124",
+      "71.248",
+      "71.428",
+      "82.048"
+    ],
+    "correctAnswer": "71.248",
+    "hintLevel1": "Ubah 12 ratusan menjadi nilai bilangan biasa terlebih dahulu.",
+    "hintLevel2": "12 ratusan sama dengan 12 × 100 = 1.200. Lalu tambahkan dengan 70.000 + 40 + 8.",
+    "explanation": "70.000 + 1.200 + 40 + 8 = 71.248.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 100.000",
+    "prompt": "Hasil dari (8 × 10.000) + (5 × 1.000) + (3 × 10) + (6 × 1) adalah ....",
+    "options": [
+      "85.306",
+      "85.360",
+      "80.536",
+      "85.036"
+    ],
+    "correctAnswer": "85.036",
+    "hintLevel1": "Kerjakan setiap perkalian di dalam kurung dulu sebelum dijumlahkan.",
+    "hintLevel2": "80.000 + 5.000 + 30 + 6. Perhatikan tidak ada nilai ratusan.",
+    "explanation": "80.000 + 5.000 + 30 + 6 = 85.036.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 100.000",
+    "prompt": "Jika bilangan 46.725 didekomposisi menjadi 40.000 + A + 700 + 20 + 5, maka nilai A adalah ....",
+    "options": [
+      "600",
+      "6.000",
+      "60.000",
+      "6"
+    ],
+    "correctAnswer": "6.000",
+    "hintLevel1": "Bandingkan setiap suku penjumlahan dengan angka-angka pada 46.725.",
+    "hintLevel2": "A menggantikan nilai tempat angka 6 pada 46.725.",
+    "explanation": "Angka 6 menempati tempat ribuan sehingga nilai A adalah 6.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Komposisi dan Dekomposisi Bilangan Sampai 100.000",
+    "prompt": "Tabungan Lutfi terdiri atas 4 lembar Rp10.000, 3 lembar Rp2.000, 4 keping Rp500, dan 2 keping Rp100. Total tabungan Lutfi adalah ....",
+    "options": [
+      "Rp48.200",
+      "Rp48.000",
+      "Rp46.200",
+      "Rp49.200"
+    ],
+    "correctAnswer": "Rp48.200",
+    "hintLevel1": "Hitung satu per satu nilai dari setiap jenis uang kertas dan koin.",
+    "hintLevel2": "40.000 + 6.000 + 2.000 + 200.",
+    "explanation": "Rp40.000 + Rp6.000 + Rp2.000 + Rp200 = Rp48.200.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Operasi Hitung pada Bilangan Cacah Sampai 100.000",
+    "prompt": "Hasil dari 34.675 + 28.548 adalah ....",
+    "options": [
+      "63.223",
+      "62.223",
+      "63.123",
+      "53.223"
+    ],
+    "correctAnswer": "63.223",
+    "hintLevel1": "Susun ke bawah sejajar sesuai nilai tempat, lalu jumlahkan dari satuan dengan teknik menyimpan.",
+    "hintLevel2": "5 + 8 = 13 (tulis 3, simpan 1); 7 + 4 + 1 = 12 (tulis 2, simpan 1); lanjutkan hingga puluh ribuan.",
+    "explanation": "34.675 + 28.548 = 63.223.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Operasi Hitung pada Bilangan Cacah Sampai 100.000",
+    "prompt": "Hasil dari 72.400 - 38.675 adalah ....",
+    "options": [
+      "33.825",
+      "33.725",
+      "34.725",
+      "33.735"
+    ],
+    "correctAnswer": "33.725",
+    "hintLevel1": "Gunakan pengurangan bersusun dengan teknik meminjam dari nilai tempat di sebelah kiri.",
+    "hintLevel2": "Pinjam dari angka 4 pada ratusan: 400 menjadi 300 + 90 + 10. Lalu 10 - 5 = 5, 9 - 7 = 2, dan seterusnya.",
+    "explanation": "72.400 - 38.675 = 33.725. Cek balik: 33.725 + 38.675 = 72.400.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Operasi Hitung pada Bilangan Cacah Sampai 100.000",
+    "prompt": "Hasil dari 245 × 36 adalah ....",
+    "options": [
+      "8.720",
+      "7.820",
+      "8.820",
+      "8.840"
+    ],
+    "correctAnswer": "8.820",
+    "hintLevel1": "Pecah perkalian menjadi (245 × 30) + (245 × 6).",
+    "hintLevel2": "245 × 6 = 1.470 dan 245 × 30 = 7.350. Jumlahkan kedua hasilnya.",
+    "explanation": "245 × 36 = 1.470 + 7.350 = 8.820.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Operasi Hitung pada Bilangan Cacah Sampai 100.000",
+    "prompt": "Hasil dari 8.640 : 12 adalah ....",
+    "options": [
+      "720",
+      "702",
+      "620",
+      "740"
+    ],
+    "correctAnswer": "720",
+    "hintLevel1": "Gunakan pembagian bersusun. Mulai dengan membagi 86 oleh 12.",
+    "hintLevel2": "86 : 12 = 7 sisa 2 (karena 7 × 12 = 84). Turunkan 4 menjadi 24, lalu 24 : 12 = 2, dan tambahkan 0.",
+    "explanation": "8.640 : 12 = 720. Cek balik: 720 × 12 = 8.640.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Operasi Hitung pada Bilangan Cacah Sampai 100.000",
+    "prompt": "Sebuah perpustakaan daerah memiliki 45.250 buku. Bulan ini ditambah 12.800 buku baru, lalu 9.450 buku sedang dipinjam pembaca. Banyak buku yang ada di rak sekarang adalah ....",
+    "options": [
+      "48.500 buku",
+      "48.600 buku",
+      "47.600 buku",
+      "49.600 buku"
+    ],
+    "correctAnswer": "48.600 buku",
+    "hintLevel1": "Jumlahkan buku awal dengan buku baru, kemudian kurangkan dengan buku yang dipinjam.",
+    "hintLevel2": "45.250 + 12.800 = 58.050. Setelah itu hitung 58.050 - 9.450.",
+    "explanation": "45.250 + 12.800 - 9.450 = 58.050 - 9.450 = 48.600 buku.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Operasi Hitung pada Bilangan Cacah Sampai 100.000",
+    "prompt": "Seorang perajin membuat 1.450 manik-manik setiap hari selama 28 hari. Total manik-manik yang dihasilkan adalah ....",
+    "options": [
+      "40.600 buah",
+      "40.200 buah",
+      "39.600 buah",
+      "41.600 buah"
+    ],
+    "correctAnswer": "40.600 buah",
+    "hintLevel1": "Kalikan banyak manik-manik per hari dengan banyak hari.",
+    "hintLevel2": "Hitung 1.450 × 20 = 29.000 dan 1.450 × 8 = 11.600, lalu jumlahkan.",
+    "explanation": "1.450 × 28 = 29.000 + 11.600 = 40.600 buah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Operasi Hitung pada Bilangan Cacah Sampai 100.000",
+    "prompt": "Hadiah lomba cerdas cermat sebesar Rp96.000 dibagi rata kepada 16 siswa peserta. Setiap siswa menerima uang sebesar ....",
+    "options": [
+      "Rp5.500",
+      "Rp6.500",
+      "Rp6.000",
+      "Rp7.000"
+    ],
+    "correctAnswer": "Rp6.000",
+    "hintLevel1": "Bagi 96 dengan 16 terlebih dahulu, lalu kembalikan tiga angka nol.",
+    "hintLevel2": "Cari bilangan yang jika dikali 16 hasilnya 96.",
+    "explanation": "96 : 16 = 6, sehingga Rp96.000 : 16 = Rp6.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Operasi Hitung pada Bilangan Cacah Sampai 100.000",
+    "prompt": "Hasil dari (15.400 + 8.600) - 9.750 adalah ....",
+    "options": [
+      "14.350",
+      "15.250",
+      "14.250",
+      "13.250"
+    ],
+    "correctAnswer": "14.250",
+    "hintLevel1": "Kerjakan operasi di dalam tanda kurung terlebih dahulu.",
+    "hintLevel2": "15.400 + 8.600 = 24.000. Lalu kurangkan 9.750 dari 24.000.",
+    "explanation": "(15.400 + 8.600) - 9.750 = 24.000 - 9.750 = 14.250.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Operasi Hitung pada Bilangan Cacah Sampai 100.000",
+    "prompt": "Hasil dari 12.500 + 18 × 2.500 adalah ....",
+    "options": [
+      "75.750",
+      "47.500",
+      "55.000",
+      "57.500"
+    ],
+    "correctAnswer": "57.500",
+    "hintLevel1": "Ingat urutan operasi hitung: perkalian dikerjakan sebelum penjumlahan.",
+    "hintLevel2": "Hitung dulu 18 × 2.500 = 45.000. Setelah itu tambahkan dengan 12.500.",
+    "explanation": "12.500 + (18 × 2.500) = 12.500 + 45.000 = 57.500.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Operasi Hitung pada Bilangan Cacah Sampai 100.000",
+    "prompt": "Rani membeli buku tulis Rp24.500, pensil warna Rp18.750, dan penggaris besi Rp32.000. Jika ia membayar dengan selembar uang Rp100.000, uang kembaliannya adalah ....",
+    "options": [
+      "Rp25.750",
+      "Rp24.750",
+      "Rp24.250",
+      "Rp23.750"
+    ],
+    "correctAnswer": "Rp24.750",
+    "hintLevel1": "Jumlahkan harga ketiga barang terlebih dahulu, lalu kurangkan dari Rp100.000.",
+    "hintLevel2": "Rp24.500 + Rp18.750 = Rp43.250. Ditambah Rp32.000 = Rp75.250.",
+    "explanation": "Total belanja Rp75.250. Kembalian = Rp100.000 - Rp75.250 = Rp24.750.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kelipatan",
+    "prompt": "Empat kelipatan pertama dari 7 adalah ....",
+    "options": [
+      "7, 12, 19, 26",
+      "7, 14, 21, 28",
+      "1, 7, 14, 21",
+      "14, 21, 28, 35"
+    ],
+    "correctAnswer": "7, 14, 21, 28",
+    "hintLevel1": "Kelipatan suatu bilangan diperoleh dengan mengalikan bilangan itu dengan 1, 2, 3, 4, dan seterusnya.",
+    "hintLevel2": "Hitung 7 × 1, 7 × 2, 7 × 3, dan 7 × 4.",
+    "explanation": "Empat kelipatan pertama dari 7 adalah 7, 14, 21, dan 28.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kelipatan",
+    "prompt": "Kelipatan 8 yang terletak di antara 30 dan 60 adalah ....",
+    "options": [
+      "24, 32, 40, 48",
+      "32, 40, 48, 56",
+      "32, 40, 48, 54",
+      "30, 38, 46, 54"
+    ],
+    "correctAnswer": "32, 40, 48, 56",
+    "hintLevel1": "Mulai dari kelipatan 8 yang pertama kali lebih besar dari 30.",
+    "hintLevel2": "8 × 4 = 32. Lalu tambahkan 8 terus-menerus selama masih kurang dari 60.",
+    "explanation": "Kelipatan 8 antara 30 dan 60 adalah 32, 40, 48, dan 56 (64 sudah lebih dari 60).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kelipatan",
+    "prompt": "Banyaknya kelipatan 12 yang kurang dari 50 adalah ....",
+    "options": [
+      "3 bilangan",
+      "4 bilangan",
+      "5 bilangan",
+      "6 bilangan"
+    ],
+    "correctAnswer": "4 bilangan",
+    "hintLevel1": "Daftarkan kelipatan 12 satu per satu sampai melewati 50.",
+    "hintLevel2": "Mulai dari 12, 24, 36, 48. Berikutnya 60 sudah melebihi 50.",
+    "explanation": "Kelipatan 12 yang kurang dari 50 adalah 12, 24, 36, dan 48, seluruhnya ada 4 bilangan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kelipatan",
+    "prompt": "Di antara bilangan berikut, yang merupakan kelipatan dari 9 adalah ....",
+    "options": [
+      "72",
+      "64",
+      "74",
+      "82"
+    ],
+    "correctAnswer": "72",
+    "hintLevel1": "Kelipatan 9 habis dibagi 9 tanpa sisa (jumlah angka penyusunnya juga kelipatan 9).",
+    "hintLevel2": "Coba jumlahkan angka penyusun tiap pilihan: misalnya 7 + 2 = 9.",
+    "explanation": "72 = 9 × 8 sehingga 72 adalah kelipatan 9. Pilihan lain tidak habis dibagi 9.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kelipatan",
+    "prompt": "Kelipatan ke-6 dari 15 adalah ....",
+    "options": [
+      "75",
+      "90",
+      "85",
+      "105"
+    ],
+    "correctAnswer": "90",
+    "hintLevel1": "Kelipatan ke-6 artinya bilangan tersebut dikalikan 6.",
+    "hintLevel2": "Hitung 15 × 6 atau jumlahkan 15 sebanyak enam kali.",
+    "explanation": "15 × 6 = 90. Urutannya: 15, 30, 45, 60, 75, 90.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kelipatan",
+    "prompt": "Seekor katak melompat di garis bilangan dari titik 0. Setiap kali melompat, katak maju 6 satuan. Pada lompatan ke-5, katak berada di titik ....",
+    "options": [
+      "24",
+      "36",
+      "11",
+      "30"
+    ],
+    "correctAnswer": "30",
+    "hintLevel1": "Setiap lompatan menambah 6 satuan, sehingga posisinya merupakan kelipatan 6.",
+    "hintLevel2": "Lompatan 1 di 6, lompatan 2 di 12, dan seterusnya hingga lompatan ke-5 (6 × 5).",
+    "explanation": "6 × 5 = 30. Jadi pada lompatan ke-5 katak berada di titik 30.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kelipatan",
+    "prompt": "Bilangan di bawah ini yang BUKAN kelipatan 7 adalah ....",
+    "options": [
+      "42",
+      "49",
+      "54",
+      "63"
+    ],
+    "correctAnswer": "54",
+    "hintLevel1": "Periksa mana bilangan yang tidak ada pada tabel perkalian 7.",
+    "hintLevel2": "42 = 7 × 6, 49 = 7 × 7, 63 = 7 × 9. Periksa apakah 54 habis dibagi 7.",
+    "explanation": "54 : 7 = 7 sisa 5, sehingga 54 bukan kelipatan 7.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kelipatan",
+    "prompt": "Kelipatan 11 yang berada di antara 50 dan 80 adalah ....",
+    "options": [
+      "44, 55, 66",
+      "55, 65, 75",
+      "55, 66, 77",
+      "51, 62, 73"
+    ],
+    "correctAnswer": "55, 66, 77",
+    "hintLevel1": "Ingat kelipatan 11 di bawah 100 selalu memiliki dua angka kembar.",
+    "hintLevel2": "Cek perkalian 11 × 5, 11 × 6, dan 11 × 7.",
+    "explanation": "11 × 5 = 55, 11 × 6 = 66, dan 11 × 7 = 77 berada di antara 50 dan 80.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kelipatan",
+    "prompt": "Perhatikan barisan kelipatan berikut: 14, 28, 42, ..., 70. Bilangan yang tepat untuk mengisi titik-titik adalah ....",
+    "options": [
+      "56",
+      "52",
+      "54",
+      "60"
+    ],
+    "correctAnswer": "56",
+    "hintLevel1": "Cari selisih antar bilangan yang berdekatan pada barisan tersebut.",
+    "hintLevel2": "28 - 14 = 14 dan 42 - 28 = 14. Jadi tambahkan 14 pada bilangan 42.",
+    "explanation": "42 + 14 = 56 (kelipatan ke-4 dari 14).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Kelipatan",
+    "prompt": "Jumlah dari tiga kelipatan pertama bilangan 13 adalah ....",
+    "options": [
+      "65",
+      "72",
+      "78",
+      "91"
+    ],
+    "correctAnswer": "78",
+    "hintLevel1": "Tentukan dulu tiga kelipatan pertama dari 13 sebelum menjumlahkannya.",
+    "hintLevel2": "13 × 1 = 13, 13 × 2 = 26, dan 13 × 3 = 39. Lalu jumlahkan ketiganya.",
+    "explanation": "13 + 26 + 39 = 78.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kelipatan Persekutuan",
+    "prompt": "Dua kelipatan persekutuan pertama dari 4 dan 6 adalah ....",
+    "options": [
+      "12 dan 24",
+      "6 dan 12",
+      "8 dan 12",
+      "24 dan 48"
+    ],
+    "correctAnswer": "12 dan 24",
+    "hintLevel1": "Tuliskan daftar kelipatan 4 dan kelipatan 6, lalu cari dua bilangan pertama yang sama.",
+    "hintLevel2": "Kelipatan 4: 4, 8, 12, 16, 20, 24. Kelipatan 6: 6, 12, 18, 24.",
+    "explanation": "Bilangan sama pertama dan kedua dari kelipatan 4 dan 6 adalah 12 dan 24.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kelipatan Persekutuan",
+    "prompt": "Kelipatan persekutuan terkecil (KPK) dari 5 dan 8 adalah ....",
+    "options": [
+      "20",
+      "40",
+      "35",
+      "80"
+    ],
+    "correctAnswer": "40",
+    "hintLevel1": "Daftarkan kelipatan 8 sampai menemukan bilangan yang berakhiran 0 atau 5.",
+    "hintLevel2": "Kelipatan 8: 8, 16, 24, 32, 40. Kelipatan 5 selalu berakhiran 0 atau 5.",
+    "explanation": "Bilangan terkecil yang merupakan kelipatan 5 sekaligus 8 adalah 40.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kelipatan Persekutuan",
+    "prompt": "Kelipatan persekutuan dari 3 dan 4 yang kurang dari 40 adalah ....",
+    "options": [
+      "12, 24",
+      "12, 18, 24, 36",
+      "12, 24, 36, 48",
+      "12, 24, 36"
+    ],
+    "correctAnswer": "12, 24, 36",
+    "hintLevel1": "Temukan kelipatan persekutuan terkecil dari 3 dan 4 terlebih dahulu.",
+    "hintLevel2": "KPK dari 3 dan 4 adalah 12. Lalu cari kelipatan 12 yang kurang dari 40.",
+    "explanation": "Kelipatan 12 yang kurang dari 40 adalah 12, 24, dan 36.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kelipatan Persekutuan",
+    "prompt": "Lampu merah berkedip setiap 6 detik, sedangkan lampu kuning berkedip setiap 8 detik. Jika awalnya berkedip bersama, kedua lampu akan berkedip bersama lagi pada detik ke- ....",
+    "options": [
+      "14",
+      "18",
+      "24",
+      "48"
+    ],
+    "correctAnswer": "24",
+    "hintLevel1": "Cari kelipatan persekutuan terkecil dari 6 dan 8.",
+    "hintLevel2": "Kelipatan 6: 6, 12, 18, 24. Kelipatan 8: 8, 16, 24.",
+    "explanation": "KPK dari 6 dan 8 adalah 24, sehingga kedua lampu berkedip bersama lagi pada detik ke-24.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kelipatan Persekutuan",
+    "prompt": "Di antara bilangan berikut, yang merupakan kelipatan persekutuan dari 6 dan 9 adalah ....",
+    "options": [
+      "24",
+      "27",
+      "42",
+      "36"
+    ],
+    "correctAnswer": "36",
+    "hintLevel1": "Bilangan tersebut harus habis dibagi 6 sekaligus habis dibagi 9.",
+    "hintLevel2": "Cek setiap pilihan apakah ada di kelipatan 6 dan juga kelipatan 9.",
+    "explanation": "36 = 6 × 6 dan 36 = 9 × 4, sehingga 36 adalah kelipatan persekutuan dari 6 dan 9.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kelipatan Persekutuan",
+    "prompt": "Kelipatan persekutuan dari 4 dan 10 yang berada di antara 30 dan 70 adalah ....",
+    "options": [
+      "20, 40, 60",
+      "30, 40, 50, 60",
+      "40 dan 60",
+      "40, 50, 60"
+    ],
+    "correctAnswer": "40 dan 60",
+    "hintLevel1": "Temukan dulu kelipatan persekutuan pertama dari 4 dan 10.",
+    "hintLevel2": "Kelipatan persekutuan 4 dan 10 adalah kelipatan 20: 20, 40, 60, 80.",
+    "explanation": "Kelipatan 20 yang terletak di antara 30 dan 70 adalah 40 dan 60.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kelipatan Persekutuan",
+    "prompt": "Sinta bertugas piket perpustakaan setiap 4 hari sekali dan Budi setiap 6 hari sekali. Jika mereka piket bersama pada tanggal 2 Maret, mereka akan piket bersama lagi pada tanggal ....",
+    "options": [
+      "12 Maret",
+      "10 Maret",
+      "14 Maret",
+      "26 Maret"
+    ],
+    "correctAnswer": "14 Maret",
+    "hintLevel1": "Cari KPK dari 4 dan 6, lalu tambahkan ke tanggal 2 Maret.",
+    "hintLevel2": "KPK dari 4 dan 6 adalah 12 hari. Hitung 2 + 12.",
+    "explanation": "KPK(4, 6) = 12. Jadi mereka piket bersama lagi pada 2 + 12 = 14 Maret.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kelipatan Persekutuan",
+    "prompt": "Kelipatan persekutuan ketiga dari 3 dan 5 adalah ....",
+    "options": [
+      "15",
+      "30",
+      "60",
+      "45"
+    ],
+    "correctAnswer": "45",
+    "hintLevel1": "Kelipatan persekutuan 3 dan 5 merupakan kelipatan 15.",
+    "hintLevel2": "Urutan kelipatan persekutuan 3 dan 5: pertama 15, kedua 30, ketiga berapa?",
+    "explanation": "15 × 3 = 45 adalah kelipatan persekutuan ketiga dari 3 dan 5.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kelipatan Persekutuan",
+    "prompt": "Pasangan bilangan di bawah ini yang memiliki kelipatan persekutuan terkecil 24 adalah ....",
+    "options": [
+      "6 dan 8",
+      "4 dan 6",
+      "6 dan 12",
+      "8 dan 16"
+    ],
+    "correctAnswer": "6 dan 8",
+    "hintLevel1": "Cek KPK dari setiap pasangan bilangan pada pilihan jawaban.",
+    "hintLevel2": "KPK(4, 6) = 12, KPK(6, 12) = 12, KPK(8, 16) = 16. Cek KPK(6, 8).",
+    "explanation": "Kelipatan 6 (6, 12, 18, 24) dan kelipatan 8 (8, 16, 24) bertemu pertama kali di 24.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Kelipatan Persekutuan",
+    "prompt": "Lutfi mengikuti les renang setiap 5 hari sekali dan les musik setiap 4 hari sekali. Jika ia mengikuti keduanya bersama-sama pada tanggal 1 Mei, kapan ia akan kembali mengikuti keduanya di hari yang sama?",
+    "options": [
+      "10 Mei",
+      "21 Mei",
+      "20 Mei",
+      "25 Mei"
+    ],
+    "correctAnswer": "21 Mei",
+    "hintLevel1": "Cari kelipatan persekutuan terkecil dari 5 dan 4 terlebih dahulu.",
+    "hintLevel2": "KPK dari 5 dan 4 adalah 20 hari. Tambahkan 20 ke tanggal 1 Mei.",
+    "explanation": "1 + 20 = 21 Mei.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Faktor",
+    "prompt": "Semua faktor dari bilangan 18 adalah ....",
+    "options": [
+      "1, 2, 3, 6, 18",
+      "2, 3, 6, 9",
+      "1, 2, 3, 6, 9, 18",
+      "1, 2, 4, 6, 9, 18"
+    ],
+    "correctAnswer": "1, 2, 3, 6, 9, 18",
+    "hintLevel1": "Cari semua pasangan perkalian bilangan asli yang hasilnya 18.",
+    "hintLevel2": "1 × 18 = 18, 2 × 9 = 18, 3 × 6 = 18. Urutkan dari yang terkecil.",
+    "explanation": "Faktor dari 18 adalah semua pembagi habisnya: 1, 2, 3, 6, 9, dan 18.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Faktor",
+    "prompt": "Semua faktor dari bilangan 24 adalah ....",
+    "options": [
+      "1, 2, 3, 4, 6, 8, 12, 24",
+      "1, 2, 3, 4, 6, 12, 24",
+      "1, 2, 4, 6, 8, 12, 24",
+      "1, 2, 3, 6, 8, 12, 24"
+    ],
+    "correctAnswer": "1, 2, 3, 4, 6, 8, 12, 24",
+    "hintLevel1": "Gunakan tabel perkalian yang menghasilkan 24 mulai dari 1 × 24.",
+    "hintLevel2": "Pasangan faktor 24: (1, 24), (2, 12), (3, 8), (4, 6).",
+    "explanation": "Seluruh faktor dari 24 ada 8 bilangan, yaitu 1, 2, 3, 4, 6, 8, 12, dan 24.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Faktor",
+    "prompt": "Banyaknya seluruh faktor dari bilangan 30 adalah ....",
+    "options": [
+      "8",
+      "6",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "8",
+    "hintLevel1": "Daftarkan dulu semua pasangan bilangan yang hasil kalinya 30.",
+    "hintLevel2": "1 × 30, 2 × 15, 3 × 10, 5 × 6. Hitung berapa banyak bilangan berbeda yang muncul.",
+    "explanation": "Faktor 30 adalah 1, 2, 3, 5, 6, 10, 15, 30. Jumlahnya ada 8 faktor.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Faktor",
+    "prompt": "Bilangan di bawah ini yang BUKAN faktor dari 36 adalah ....",
+    "options": [
+      "4",
+      "9",
+      "8",
+      "12"
+    ],
+    "correctAnswer": "8",
+    "hintLevel1": "Faktor dari 36 harus membagi 36 habis tanpa sisa.",
+    "hintLevel2": "36 : 4 = 9, 36 : 9 = 4, 36 : 12 = 3. Coba bagi 36 dengan 8.",
+    "explanation": "36 : 8 = 4 sisa 4, sehingga 8 bukan faktor dari 36.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Faktor",
+    "prompt": "Pasangan bilangan yang keduanya merupakan faktor dari 42 dan hasil kalinya 42 adalah ....",
+    "options": [
+      "6 dan 8",
+      "4 dan 11",
+      "6 dan 7",
+      "3 dan 12"
+    ],
+    "correctAnswer": "6 dan 7",
+    "hintLevel1": "Kalikan masing-masing pasangan bilangan di pilihan jawaban.",
+    "hintLevel2": "Cek mana pasangan yang jika dikalikan tepat menghasilkan 42.",
+    "explanation": "6 × 7 = 42, sehingga 6 dan 7 adalah pasangan faktor dari 42.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Faktor",
+    "prompt": "Faktor prima dari bilangan 20 adalah ....",
+    "options": [
+      "2 dan 5",
+      "1, 2, dan 5",
+      "2, 4, dan 5",
+      "4 dan 5"
+    ],
+    "correctAnswer": "2 dan 5",
+    "hintLevel1": "Cari semua faktor dari 20, lalu pilih yang merupakan bilangan prima saja.",
+    "hintLevel2": "Faktor 20: 1, 2, 4, 5, 10, 20. Ingat angka 1 dan 4 bukan bilangan prima.",
+    "explanation": "Di antara faktor 20, hanya 2 dan 5 yang merupakan bilangan prima.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Faktor",
+    "prompt": "Faktor dari 28 yang nilainya lebih besar dari 5 adalah ....",
+    "options": [
+      "7, 14",
+      "7, 14, 28",
+      "6, 7, 14, 28",
+      "7, 12, 28"
+    ],
+    "correctAnswer": "7, 14, 28",
+    "hintLevel1": "Cari semua faktor 28 terlebih dahulu: (1, 28), (2, 14), (4, 7).",
+    "hintLevel2": "Dari daftar 1, 2, 4, 7, 14, 28, ambil yang lebih dari 5.",
+    "explanation": "Faktor 28 yang lebih besar dari 5 adalah 7, 14, dan 28.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Faktor",
+    "prompt": "Ibu membuat 32 kue bolu dan ingin memasukkannya ke dalam kotak dengan isi sama banyak tanpa tersisa. Berikut ini jumlah kotak yang MUNGKIN digunakan adalah ....",
+    "options": [
+      "6 kotak",
+      "5 kotak",
+      "8 kotak",
+      "7 kotak"
+    ],
+    "correctAnswer": "8 kotak",
+    "hintLevel1": "Jumlah kotak harus merupakan faktor (pembagi habis) dari 32.",
+    "hintLevel2": "Coba bagi 32 dengan setiap pilihan: mana yang tidak bersisa?",
+    "explanation": "32 : 8 = 4 tanpa sisa. Jadi 8 kotak bisa digunakan (masing-masing berisi 4 kue).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Faktor",
+    "prompt": "Jumlah seluruh faktor dari bilangan 12 adalah ....",
+    "options": [
+      "24",
+      "27",
+      "30",
+      "28"
+    ],
+    "correctAnswer": "28",
+    "hintLevel1": "Daftarkan dulu semua faktor dari 12 (jangan lupa 1 dan 12).",
+    "hintLevel2": "Faktor 12 adalah 1, 2, 3, 4, 6, 12. Jumlahkan semuanya.",
+    "explanation": "1 + 2 + 3 + 4 + 6 + 12 = 28.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Faktor",
+    "prompt": "Suatu bilangan memiliki faktor lengkap yaitu 1, 2, 4, 8, dan 16. Bilangan tersebut adalah ....",
+    "options": [
+      "8",
+      "12",
+      "24",
+      "16"
+    ],
+    "correctAnswer": "16",
+    "hintLevel1": "Faktor terbesar dari suatu bilangan selalu sama dengan bilangan itu sendiri.",
+    "hintLevel2": "Lihat bilangan paling kanan pada daftar faktor tersebut.",
+    "explanation": "Bilangan dengan faktor 1, 2, 4, 8, 16 adalah 16.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Faktor Persekutuan",
+    "prompt": "Faktor persekutuan dari 12 dan 18 adalah ....",
+    "options": [
+      "1, 2, 3, 4, 6",
+      "2, 3, 6, 9",
+      "1, 2, 6",
+      "1, 2, 3, 6"
+    ],
+    "correctAnswer": "1, 2, 3, 6",
+    "hintLevel1": "Tuliskan faktor dari 12 dan faktor dari 18, lalu lingkari bilangan yang sama.",
+    "hintLevel2": "Faktor 12: 1, 2, 3, 4, 6, 12. Faktor 18: 1, 2, 3, 6, 9, 18.",
+    "explanation": "Bilangan yang muncul di kedua daftar adalah 1, 2, 3, dan 6.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Faktor Persekutuan",
+    "prompt": "Faktor persekutuan dari 16 dan 24 adalah ....",
+    "options": [
+      "1, 2, 4, 8",
+      "1, 2, 4, 6, 8",
+      "1, 2, 4",
+      "2, 4, 8, 16"
+    ],
+    "correctAnswer": "1, 2, 4, 8",
+    "hintLevel1": "Cari faktor masing-masing bilangan lalu pilih yang ada di keduanya.",
+    "hintLevel2": "Faktor 16: 1, 2, 4, 8, 16. Faktor 24: 1, 2, 3, 4, 6, 8, 12, 24.",
+    "explanation": "Faktor yang sama dari 16 dan 24 adalah 1, 2, 4, dan 8.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Faktor Persekutuan",
+    "prompt": "Banyaknya faktor persekutuan dari 20 dan 30 adalah ....",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "hintLevel1": "Tentukan faktor 20 dan faktor 30, kemudian hitung yang sama.",
+    "hintLevel2": "Faktor persekutuan 20 dan 30 adalah 1, 2, 5, dan 10.",
+    "explanation": "Faktor persekutuan 20 dan 30 adalah {1, 2, 5, 10}, banyaknya 4 bilangan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Faktor Persekutuan",
+    "prompt": "Faktor persekutuan terbesar (FPB) dari 18 dan 27 adalah ....",
+    "options": [
+      "9",
+      "3",
+      "6",
+      "18"
+    ],
+    "correctAnswer": "9",
+    "hintLevel1": "Cari faktor persekutuan dari 18 dan 27 lalu pilih yang paling besar.",
+    "hintLevel2": "Faktor 18: 1, 2, 3, 6, 9, 18. Faktor 27: 1, 3, 9, 27.",
+    "explanation": "Faktor persekutuannya 1, 3, dan 9. Yang terbesar (FPB) adalah 9.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Faktor Persekutuan",
+    "prompt": "Bilangan di bawah ini yang BUKAN faktor persekutuan dari 24 dan 36 adalah ....",
+    "options": [
+      "4",
+      "6",
+      "9",
+      "12"
+    ],
+    "correctAnswer": "9",
+    "hintLevel1": "Bilangan tersebut harus gagal membagi habis salah satu dari 24 atau 36.",
+    "hintLevel2": "Cek apakah 24 habis dibagi 9, dan cek pula pilihan 4, 6, 12.",
+    "explanation": "9 memang faktor 36, tetapi 24 tidak habis dibagi 9. Jadi 9 bukan faktor persekutuan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Faktor Persekutuan",
+    "prompt": "Faktor persekutuan dari 15 dan 25 adalah ....",
+    "options": [
+      "1, 3, dan 5",
+      "5 dan 15",
+      "1 dan 5",
+      "1 dan 3"
+    ],
+    "correctAnswer": "1 dan 5",
+    "hintLevel1": "Daftarkan faktor 15 dan faktor 25 secara lengkap.",
+    "hintLevel2": "Faktor 15: 1, 3, 5, 15. Faktor 25: 1, 5, 25.",
+    "explanation": "Faktor yang sama dari 15 dan 25 hanyalah 1 dan 5.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Faktor Persekutuan",
+    "prompt": "Faktor persekutuan terbesar dari 16 dan 20 adalah ....",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "10"
+    ],
+    "correctAnswer": "4",
+    "hintLevel1": "Cari bilangan terbesar yang dapat membagi habis 16 sekaligus 20.",
+    "hintLevel2": "Faktor 16: 1, 2, 4, 8, 16. Faktor 20: 1, 2, 4, 5, 10, 20.",
+    "explanation": "Faktor persekutuan 16 dan 20 adalah 1, 2, 4 sehingga yang terbesar adalah 4.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Faktor Persekutuan",
+    "prompt": "Lina memiliki 12 buah apel dan 18 buah jeruk. Ia ingin membagi semua buah ke beberapa piring dengan isi apel dan jeruk sama banyak di setiap piring. Jumlah piring terbanyak yang dapat digunakan adalah ....",
+    "options": [
+      "3 piring",
+      "4 piring",
+      "12 piring",
+      "6 piring"
+    ],
+    "correctAnswer": "6 piring",
+    "hintLevel1": "Banyak piring terbanyak sama dengan FPB dari 12 dan 18.",
+    "hintLevel2": "Faktor persekutuan 12 dan 18 adalah 1, 2, 3, 6. Pilih yang terbesar.",
+    "explanation": "FPB(12, 18) = 6, sehingga jumlah piring terbanyak adalah 6 piring (tiap piring 2 apel dan 3 jeruk).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Faktor Persekutuan",
+    "prompt": "Jumlah semua faktor persekutuan dari 8 dan 12 adalah ....",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "10"
+    ],
+    "correctAnswer": "7",
+    "hintLevel1": "Cari dulu faktor persekutuan dari 8 dan 12, lalu jumlahkan.",
+    "hintLevel2": "Faktor 8: 1, 2, 4, 8. Faktor 12: 1, 2, 3, 4, 6, 12. Yang sama: 1, 2, 4.",
+    "explanation": "1 + 2 + 4 = 7.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Faktor Persekutuan",
+    "prompt": "Pasangan bilangan yang hanya memiliki satu faktor persekutuan yaitu angka 1 adalah ....",
+    "options": [
+      "9 dan 12",
+      "10 dan 15",
+      "8 dan 15",
+      "6 dan 14"
+    ],
+    "correctAnswer": "8 dan 15",
+    "hintLevel1": "Cari pasangan yang tidak keduanya genap dan tidak punya pembagi prima yang sama.",
+    "hintLevel2": "9 dan 12 sama-sama dibagi 3; 10 dan 15 dibagi 5; 6 dan 14 dibagi 2.",
+    "explanation": "Faktor 8 = {1,2,4,8} dan faktor 15 = {1,3,5,15}. Faktor persekutuannya hanya 1.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Menentukan KPK dan FPB dengan Menggunakan Faktor Prima",
+    "prompt": "Faktorisasi prima dari bilangan 36 adalah ....",
+    "options": [
+      "2² × 3²",
+      "2 × 3²",
+      "2² × 3",
+      "2³ × 3"
+    ],
+    "correctAnswer": "2² × 3²",
+    "hintLevel1": "Buat pohon faktor untuk 36 dengan membagi terus menggunakan bilangan prima terkecil.",
+    "hintLevel2": "36 = 2 × 18 = 2 × 2 × 9 = 2 × 2 × 3 × 3.",
+    "explanation": "Faktorisasi prima dari 36 adalah 2 × 2 × 3 × 3 = 2² × 3².",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Menentukan KPK dan FPB dengan Menggunakan Faktor Prima",
+    "prompt": "Faktorisasi prima dari bilangan 60 adalah ....",
+    "options": [
+      "2 × 3 × 5",
+      "2² × 3² × 5",
+      "2² × 3 × 5",
+      "2 × 3² × 5"
+    ],
+    "correctAnswer": "2² × 3 × 5",
+    "hintLevel1": "Bagi 60 secara berurutan dengan bilangan prima 2, 3, dan 5.",
+    "hintLevel2": "60 = 2 × 30 = 2 × 2 × 15 = 2 × 2 × 3 × 5.",
+    "explanation": "Faktorisasi prima dari 60 adalah 2² × 3 × 5.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Menentukan KPK dan FPB dengan Menggunakan Faktor Prima",
+    "prompt": "Dengan faktorisasi prima, KPK dari 12 dan 18 adalah ....",
+    "options": [
+      "6",
+      "36",
+      "24",
+      "72"
+    ],
+    "correctAnswer": "36",
+    "hintLevel1": "Tulis faktorisasi prima 12 dan 18, lalu kalikan semua faktor prima dengan pangkat tertinggi.",
+    "hintLevel2": "12 = 2² × 3 dan 18 = 2 × 3². Ambil 2² dan 3².",
+    "explanation": "KPK = 2² × 3² = 4 × 9 = 36.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Menentukan KPK dan FPB dengan Menggunakan Faktor Prima",
+    "prompt": "Dengan faktorisasi prima, FPB dari 24 dan 36 adalah ....",
+    "options": [
+      "6",
+      "18",
+      "72",
+      "12"
+    ],
+    "correctAnswer": "12",
+    "hintLevel1": "Untuk FPB, ambil faktor prima yang SAMA saja dengan pangkat TERKECIL.",
+    "hintLevel2": "24 = 2³ × 3 dan 36 = 2² × 3². Faktor sama berpangkat kecil: 2² dan 3.",
+    "explanation": "FPB = 2² × 3 = 4 × 3 = 12.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Menentukan KPK dan FPB dengan Menggunakan Faktor Prima",
+    "prompt": "KPK dari 15 dan 20 adalah ....",
+    "options": [
+      "30",
+      "40",
+      "300",
+      "60"
+    ],
+    "correctAnswer": "60",
+    "hintLevel1": "Uraikan faktorisasi prima dari 15 dan 20.",
+    "hintLevel2": "15 = 3 × 5 dan 20 = 2² × 5. KPK = 2² × 3 × 5.",
+    "explanation": "KPK(15, 20) = 2² × 3 × 5 = 4 × 3 × 5 = 60.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Menentukan KPK dan FPB dengan Menggunakan Faktor Prima",
+    "prompt": "FPB dari 40 dan 60 adalah ....",
+    "options": [
+      "10",
+      "15",
+      "120",
+      "20"
+    ],
+    "correctAnswer": "20",
+    "hintLevel1": "Tulis 40 dan 60 dalam bentuk perkalian faktor prima.",
+    "hintLevel2": "40 = 2³ × 5 dan 60 = 2² × 3 × 5. Ambil yang sama dengan pangkat terkecil.",
+    "explanation": "FPB = 2² × 5 = 4 × 5 = 20.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Menentukan KPK dan FPB dengan Menggunakan Faktor Prima",
+    "prompt": "KPK dari 8, 12, dan 16 adalah ....",
+    "options": [
+      "24",
+      "36",
+      "96",
+      "48"
+    ],
+    "correctAnswer": "48",
+    "hintLevel1": "Tulis faktorisasi prima ketiga bilangan: 8 = 2³, 12 = 2² × 3, 16 = 2⁴.",
+    "hintLevel2": "Ambil semua faktor prima yang muncul dengan pangkat paling tinggi: 2⁴ dan 3.",
+    "explanation": "KPK = 2⁴ × 3 = 16 × 3 = 48.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Menentukan KPK dan FPB dengan Menggunakan Faktor Prima",
+    "prompt": "FPB dari 18, 24, dan 30 adalah ....",
+    "options": [
+      "6",
+      "3",
+      "12",
+      "18"
+    ],
+    "correctAnswer": "6",
+    "hintLevel1": "Tulis faktorisasi prima 18, 24, dan 30.",
+    "hintLevel2": "18 = 2 × 3², 24 = 2³ × 3, 30 = 2 × 3 × 5. Yang ada di ketiganya adalah 2 dan 3.",
+    "explanation": "FPB = 2 × 3 = 6.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Menentukan KPK dan FPB dengan Menggunakan Faktor Prima",
+    "prompt": "Di terminal, bus jurusan A berangkat setiap 15 menit, bus B setiap 20 menit, dan bus C setiap 30 menit. Jika ketiganya berangkat bersama pukul 06.00, kapan ketiganya akan berangkat bersama lagi?",
+    "options": [
+      "Pukul 06.30",
+      "Pukul 06.45",
+      "Pukul 07.30",
+      "Pukul 07.00"
+    ],
+    "correctAnswer": "Pukul 07.00",
+    "hintLevel1": "Cari KPK dari 15, 20, dan 30 dalam satuan menit.",
+    "hintLevel2": "15 = 3 × 5, 20 = 2² × 5, 30 = 2 × 3 × 5. Maka KPK = 2² × 3 × 5.",
+    "explanation": "KPK = 60 menit = 1 jam. Jadi ketiga bus berangkat bersama lagi pukul 06.00 + 1 jam = 07.00.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Menentukan KPK dan FPB dengan Menggunakan Faktor Prima",
+    "prompt": "Sekolah membagikan 48 buku tulis dan 64 pensil ke dalam paket bantuan terbanyak dengan isi sama rata. Banyak buku tulis dan pensil di setiap paket berturut-turut adalah ....",
+    "options": [
+      "4 buku tulis dan 3 pensil",
+      "6 buku tulis dan 8 pensil",
+      "3 buku tulis dan 4 pensil",
+      "2 buku tulis dan 3 pensil"
+    ],
+    "correctAnswer": "3 buku tulis dan 4 pensil",
+    "hintLevel1": "Cari FPB dari 48 dan 64 terlebih dahulu untuk mengetahui banyak paket terbanyak.",
+    "hintLevel2": "48 = 2⁴ × 3 dan 64 = 2⁶, sehingga FPB = 2⁴ = 16 paket. Bagi masing-masing barang dengan 16.",
+    "explanation": "FPB(48, 64) = 16 paket. Tiap paket berisi 48 : 16 = 3 buku tulis dan 64 : 16 = 4 pensil.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membandingkan dan Mengurutkan Pecahan",
+    "prompt": "Tanda perbandingan yang tepat untuk 5/9 ... 7/9 adalah ....",
+    "options": [
+      ">",
+      "=",
+      "≥",
+      "<"
+    ],
+    "correctAnswer": "<",
+    "hintLevel1": "Jika penyebut kedua pecahan sudah sama, langsung bandingkan pembilangnya.",
+    "hintLevel2": "Bandingkan angka 5 dan 7 di bagian atas pecahan.",
+    "explanation": "Karena penyebut sama (9) dan 5 < 7, maka 5/9 < 7/9.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membandingkan dan Mengurutkan Pecahan",
+    "prompt": "Tanda perbandingan yang tepat untuk 3/5 ... 3/8 adalah ....",
+    "options": [
+      "<",
+      "=",
+      "≤",
+      ">"
+    ],
+    "correctAnswer": ">",
+    "hintLevel1": "Jika pembilang sama, semakin kecil penyebut maka semakin besar nilai pecahannya.",
+    "hintLevel2": "Bayangkan 3 potong kue dari 5 bagian dibandingkan 3 potong kue dari 8 bagian yang lebih kecil.",
+    "explanation": "Karena pembilang sama (3) dan 5 < 8, maka bagian 1/5 lebih besar dari 1/8 sehingga 3/5 > 3/8.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membandingkan dan Mengurutkan Pecahan",
+    "prompt": "Tanda perbandingan yang tepat untuk 2/3 ... 3/5 adalah ....",
+    "options": [
+      "<",
+      "=",
+      ">",
+      "≤"
+    ],
+    "correctAnswer": ">",
+    "hintLevel1": "Samakan penyebutnya menggunakan KPK dari 3 dan 5 yaitu 15.",
+    "hintLevel2": "2/3 = 10/15 dan 3/5 = 9/15. Bandingkan pembilangnya.",
+    "explanation": "10/15 > 9/15, sehingga 2/3 > 3/5.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membandingkan dan Mengurutkan Pecahan",
+    "prompt": "Urutan pecahan 1/2, 2/5, dan 3/4 dari yang terkecil ke terbesar adalah ....",
+    "options": [
+      "1/2, 2/5, 3/4",
+      "3/4, 1/2, 2/5",
+      "2/5, 1/2, 3/4",
+      "2/5, 3/4, 1/2"
+    ],
+    "correctAnswer": "2/5, 1/2, 3/4",
+    "hintLevel1": "Samakan penyebut ketiga pecahan menjadi 20.",
+    "hintLevel2": "1/2 = 10/20, 2/5 = 8/20, dan 3/4 = 15/20.",
+    "explanation": "8/20 < 10/20 < 15/20, sehingga urutan dari terkecil adalah 2/5, 1/2, 3/4.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membandingkan dan Mengurutkan Pecahan",
+    "prompt": "Urutan pecahan 5/6, 2/3, dan 7/12 dari yang terbesar ke terkecil adalah ....",
+    "options": [
+      "7/12, 2/3, 5/6",
+      "5/6, 7/12, 2/3",
+      "2/3, 5/6, 7/12",
+      "5/6, 2/3, 7/12"
+    ],
+    "correctAnswer": "5/6, 2/3, 7/12",
+    "hintLevel1": "Ubah penyebut semua pecahan menjadi 12.",
+    "hintLevel2": "5/6 = 10/12, 2/3 = 8/12, dan 7/12 tetap 7/12.",
+    "explanation": "10/12 > 8/12 > 7/12, sehingga urutan terbesar ke terkecil adalah 5/6, 2/3, 7/12.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membandingkan dan Mengurutkan Pecahan",
+    "prompt": "Tanda perbandingan yang tepat untuk pecahan campuran 2 1/4 ... 2 2/5 adalah ....",
+    "options": [
+      ">",
+      "=",
+      "<",
+      "≥"
+    ],
+    "correctAnswer": "<",
+    "hintLevel1": "Bilangan bulatnya sama-sama 2, jadi cukup bandingkan 1/4 dan 2/5.",
+    "hintLevel2": "Samakan penyebut ke 20: 1/4 = 5/20 dan 2/5 = 8/20.",
+    "explanation": "Karena 5/20 < 8/20, maka 2 1/4 < 2 2/5.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membandingkan dan Mengurutkan Pecahan",
+    "prompt": "Lutfi memiliki pita 3/4 meter, Budi memiliki pita 5/6 meter, dan Citra memiliki pita 2/3 meter. Pita yang paling panjang adalah milik ....",
+    "options": [
+      "Budi",
+      "Lutfi",
+      "Citra",
+      "Lutfi dan Budi sama panjang"
+    ],
+    "correctAnswer": "Budi",
+    "hintLevel1": "Samakan penyebut ketiga panjang pita menjadi 12.",
+    "hintLevel2": "3/4 = 9/12, 5/6 = 10/12, dan 2/3 = 8/12.",
+    "explanation": "Pecahan terbesar adalah 10/12 = 5/6 meter, yaitu milik Budi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membandingkan dan Mengurutkan Pecahan",
+    "prompt": "Pecahan di bawah ini yang senilai dengan 3/4 adalah ....",
+    "options": [
+      "6/10",
+      "9/12",
+      "9/16",
+      "12/15"
+    ],
+    "correctAnswer": "9/12",
+    "hintLevel1": "Kalikan pembilang dan penyebut dengan bilangan yang sama.",
+    "hintLevel2": "Coba kalikan 3 dan 4 dengan 3: (3 × 3)/(4 × 3).",
+    "explanation": "3/4 × 3/3 = 9/12.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membandingkan dan Mengurutkan Pecahan",
+    "prompt": "Pecahan yang nilainya terletak di antara 1/3 dan 2/3 adalah ....",
+    "options": [
+      "1/4",
+      "1/2",
+      "3/4",
+      "5/6"
+    ],
+    "correctAnswer": "1/2",
+    "hintLevel1": "Samakan penyebut semua bilangan menjadi 12 agar mudah dilihat posisinya.",
+    "hintLevel2": "1/3 = 4/12 dan 2/3 = 8/12. Ubah setiap opsi ke per-12.",
+    "explanation": "1/2 = 6/12 berada tepat di antara 4/12 (1/3) dan 8/12 (2/3).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Membandingkan dan Mengurutkan Pecahan",
+    "prompt": "Perbandingan yang benar antara 4/7 dan 5/8 adalah ....",
+    "options": [
+      "4/7 > 5/8",
+      "4/7 = 5/8",
+      "5/8 < 4/7",
+      "4/7 < 5/8"
+    ],
+    "correctAnswer": "4/7 < 5/8",
+    "hintLevel1": "Gunakan perkalian silang atau samakan penyebut ke 56.",
+    "hintLevel2": "4 × 8 = 32 dan 5 × 7 = 35. (Atau 32/56 dibandingkan 35/56).",
+    "explanation": "Karena 32/56 < 35/56, maka 4/7 < 5/8.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Penjumlahan Bilangan Pecahan",
+    "prompt": "Hasil dari 2/9 + 5/9 adalah ....",
+    "options": [
+      "7/18",
+      "3/9",
+      "10/9",
+      "7/9"
+    ],
+    "correctAnswer": "7/9",
+    "hintLevel1": "Karena penyebut sudah sama, cukup jumlahkan pembilangnya saja.",
+    "hintLevel2": "Penyebut tetap 9. Hitung 2 + 5.",
+    "explanation": "2/9 + 5/9 = (2 + 5)/9 = 7/9.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Penjumlahan Bilangan Pecahan",
+    "prompt": "Hasil dari 1/3 + 1/4 adalah ....",
+    "options": [
+      "2/7",
+      "1/12",
+      "7/12",
+      "5/12"
+    ],
+    "correctAnswer": "7/12",
+    "hintLevel1": "Samakan penyebut menggunakan KPK dari 3 dan 4 yaitu 12.",
+    "hintLevel2": "1/3 = 4/12 dan 1/4 = 3/12. Lalu jumlahkan pembilangnya.",
+    "explanation": "1/3 + 1/4 = 4/12 + 3/12 = 7/12.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Penjumlahan Bilangan Pecahan",
+    "prompt": "Hasil dari 3/8 + 1/4 adalah ....",
+    "options": [
+      "4/12",
+      "4/8",
+      "7/8",
+      "5/8"
+    ],
+    "correctAnswer": "5/8",
+    "hintLevel1": "KPK dari 8 dan 4 adalah 8, sehingga cukup ubah pecahan 1/4.",
+    "hintLevel2": "1/4 = 2/8. Setelah itu jumlahkan 3/8 + 2/8.",
+    "explanation": "3/8 + 1/4 = 3/8 + 2/8 = 5/8.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Penjumlahan Bilangan Pecahan",
+    "prompt": "Hasil dari 2/3 + 3/4 dalam bentuk pecahan campuran paling sederhana adalah ....",
+    "options": [
+      "1 1/12",
+      "1 5/12",
+      "5/7",
+      "1 7/12"
+    ],
+    "correctAnswer": "1 5/12",
+    "hintLevel1": "Samakan penyebut ke 12, jumlahkan, lalu ubah menjadi pecahan campuran.",
+    "hintLevel2": "2/3 = 8/12 dan 3/4 = 9/12. Hasilnya 17/12; 17 : 12 = 1 sisa 5.",
+    "explanation": "8/12 + 9/12 = 17/12 = 1 5/12.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Penjumlahan Bilangan Pecahan",
+    "prompt": "Hasil dari 1 2/5 + 2 1/5 adalah ....",
+    "options": [
+      "3 3/5",
+      "3 3/10",
+      "2 3/5",
+      "3 2/5"
+    ],
+    "correctAnswer": "3 3/5",
+    "hintLevel1": "Jumlahkan bilangan bulat dengan bilangan bulat, dan pecahan dengan pecahan.",
+    "hintLevel2": "1 + 2 = 3 dan 2/5 + 1/5 = 3/5.",
+    "explanation": "1 2/5 + 2 1/5 = (1 + 2) + (2/5 + 1/5) = 3 3/5.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Penjumlahan Bilangan Pecahan",
+    "prompt": "Hasil dari 2 1/2 + 1 2/3 adalah ....",
+    "options": [
+      "3 1/6",
+      "4 1/6",
+      "3 3/5",
+      "4 5/6"
+    ],
+    "correctAnswer": "4 1/6",
+    "hintLevel1": "Jumlahkan bagian bulatnya dulu, lalu samakan penyebut bagian pecahannya ke 6.",
+    "hintLevel2": "2 + 1 = 3. Lalu 1/2 + 2/3 = 3/6 + 4/6 = 7/6 = 1 1/6.",
+    "explanation": "3 + 1 1/6 = 4 1/6.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Penjumlahan Bilangan Pecahan",
+    "prompt": "Ibu membeli 3/4 kg tepung terigu, lalu membeli lagi 1/2 kg tepung terigu. Jumlah seluruh tepung terigu Ibu adalah ....",
+    "options": [
+      "1 kg",
+      "4/6 kg",
+      "1 1/2 kg",
+      "1 1/4 kg"
+    ],
+    "correctAnswer": "1 1/4 kg",
+    "hintLevel1": "Samakan penyebut menjadi 4.",
+    "hintLevel2": "1/2 = 2/4. Jadi 3/4 + 2/4 = 5/4 kg. Ubah ke pecahan campuran.",
+    "explanation": "3/4 + 1/2 = 3/4 + 2/4 = 5/4 = 1 1/4 kg.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Penjumlahan Bilangan Pecahan",
+    "prompt": "Pada hari Sabtu Lutfi berlari sejauh 1 1/4 km, dan hari Minggu berlari sejauh 2 1/2 km. Total jarak yang ditempuh Lutfi adalah ....",
+    "options": [
+      "3 3/4 km",
+      "3 1/3 km",
+      "3 1/2 km",
+      "4 1/4 km"
+    ],
+    "correctAnswer": "3 3/4 km",
+    "hintLevel1": "Tambahkan bilangan bulat (1 + 2), lalu tambahkan pecahannya (1/4 + 1/2).",
+    "hintLevel2": "1/2 = 2/4, sehingga 1/4 + 2/4 = 3/4.",
+    "explanation": "1 1/4 + 2 1/2 = (1 + 2) + (1/4 + 2/4) = 3 3/4 km.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Penjumlahan Bilangan Pecahan",
+    "prompt": "Hasil dari 1/2 + 1/3 + 1/6 adalah ....",
+    "options": [
+      "3/11",
+      "5/6",
+      "1 1/6",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "hintLevel1": "Samakan penyebut ketiga pecahan menjadi 6.",
+    "hintLevel2": "1/2 = 3/6, 1/3 = 2/6, dan 1/6 tetap. Jumlahkan pembilangnya.",
+    "explanation": "3/6 + 2/6 + 1/6 = 6/6 = 1.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Penjumlahan Bilangan Pecahan",
+    "prompt": "Bilangan pecahan yang tepat untuk mengisi ... + 2/5 = 7/10 adalah ....",
+    "options": [
+      "5/5",
+      "3/10",
+      "5/10",
+      "9/10"
+    ],
+    "correctAnswer": "3/10",
+    "hintLevel1": "Untuk mencari bilangan yang hilang, kurangkan 7/10 dengan 2/5.",
+    "hintLevel2": "Ubah 2/5 menjadi per-10 yaitu 4/10. Lalu hitung 7/10 - 4/10.",
+    "explanation": "7/10 - 2/5 = 7/10 - 4/10 = 3/10. Cek: 3/10 + 4/10 = 7/10.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Pengurangan Bilangan Pecahan",
+    "prompt": "Hasil paling sederhana dari 7/10 - 3/10 adalah ....",
+    "options": [
+      "2/5",
+      "4/20",
+      "3/5",
+      "1/5"
+    ],
+    "correctAnswer": "2/5",
+    "hintLevel1": "Kurangkan pembilangnya dulu, lalu sederhanakan hasilnya.",
+    "hintLevel2": "7/10 - 3/10 = 4/10. Bagi pembilang dan penyebut dengan 2.",
+    "explanation": "7/10 - 3/10 = 4/10 = 2/5.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Pengurangan Bilangan Pecahan",
+    "prompt": "Hasil paling sederhana dari 5/6 - 1/3 adalah ....",
+    "options": [
+      "4/3",
+      "1/2",
+      "2/6",
+      "2/3"
+    ],
+    "correctAnswer": "1/2",
+    "hintLevel1": "Ubah 1/3 agar berpenyebut 6.",
+    "hintLevel2": "1/3 = 2/6. Hitung 5/6 - 2/6, lalu sederhanakan.",
+    "explanation": "5/6 - 2/6 = 3/6 = 1/2.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Pengurangan Bilangan Pecahan",
+    "prompt": "Hasil dari 3/4 - 2/5 adalah ....",
+    "options": [
+      "1/1",
+      "1/20",
+      "7/20",
+      "9/20"
+    ],
+    "correctAnswer": "7/20",
+    "hintLevel1": "Samakan penyebutnya ke KPK dari 4 dan 5 yaitu 20.",
+    "hintLevel2": "3/4 = 15/20 dan 2/5 = 8/20. Kurangkan pembilangnya.",
+    "explanation": "15/20 - 8/20 = 7/20.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Pengurangan Bilangan Pecahan",
+    "prompt": "Hasil dari 3 - 3/4 adalah ....",
+    "options": [
+      "2 3/4",
+      "3 1/4",
+      "2 1/4",
+      "1 1/4"
+    ],
+    "correctAnswer": "2 1/4",
+    "hintLevel1": "Pinjam 1 dari bilangan 3, ubah menjadi pecahan 4/4.",
+    "hintLevel2": "3 = 2 4/4. Lalu hitung 2 4/4 - 3/4.",
+    "explanation": "2 4/4 - 3/4 = 2 1/4.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Pengurangan Bilangan Pecahan",
+    "prompt": "Hasil dari 4 5/7 - 2 2/7 adalah ....",
+    "options": [
+      "2 3/14",
+      "2 3/7",
+      "2 7/7",
+      "1 3/7"
+    ],
+    "correctAnswer": "2 3/7",
+    "hintLevel1": "Kurangkan bilangan bulat dengan bilangan bulat, dan pecahan dengan pecahan.",
+    "hintLevel2": "4 - 2 = 2 dan 5/7 - 2/7 = 3/7.",
+    "explanation": "4 5/7 - 2 2/7 = (4 - 2) + (5/7 - 2/7) = 2 3/7.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Pengurangan Bilangan Pecahan",
+    "prompt": "Hasil dari 3 3/4 - 1 1/2 adalah ....",
+    "options": [
+      "2 2/2",
+      "2 1/4",
+      "2 1/2",
+      "1 1/4"
+    ],
+    "correctAnswer": "2 1/4",
+    "hintLevel1": "Ubah pecahan 1/2 menjadi 2/4 agar penyebutnya sama.",
+    "hintLevel2": "(3 - 1) + (3/4 - 2/4).",
+    "explanation": "3 3/4 - 1 2/4 = 2 1/4.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Pengurangan Bilangan Pecahan",
+    "prompt": "Hasil dari 4 1/3 - 1 2/3 adalah ....",
+    "options": [
+      "3 1/3",
+      "2 1/3",
+      "3 2/3",
+      "2 2/3"
+    ],
+    "correctAnswer": "2 2/3",
+    "hintLevel1": "Karena 1/3 lebih kecil dari 2/3, pinjam 1 dari angka 4.",
+    "hintLevel2": "4 1/3 = 3 + 3/3 + 1/3 = 3 4/3. Lalu hitung 3 4/3 - 1 2/3.",
+    "explanation": "3 4/3 - 1 2/3 = (3 - 1) + (4/3 - 2/3) = 2 2/3.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Pengurangan Bilangan Pecahan",
+    "prompt": "Sebuah botol berisi 1 1/2 liter air minum. Setelah berolahraga, air itu diminum sebanyak 3/4 liter. Sisa air di dalam botol adalah ....",
+    "options": [
+      "1/2 liter",
+      "1 1/4 liter",
+      "3/4 liter",
+      "1/4 liter"
+    ],
+    "correctAnswer": "3/4 liter",
+    "hintLevel1": "Ubah 1 1/2 menjadi pecahan biasa berpenyebut 4.",
+    "hintLevel2": "1 1/2 = 3/2 = 6/4. Lalu kurangkan dengan 3/4.",
+    "explanation": "6/4 - 3/4 = 3/4 liter.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Pengurangan Bilangan Pecahan",
+    "prompt": "Dina mempunyai pita sepanjang 2 3/5 meter. Pita sepanjang 1 1/10 meter digunakan untuk menghias kado. Panjang pita Dina yang tersisa adalah ....",
+    "options": [
+      "1 1/2 meter",
+      "1 2/5 meter",
+      "1 3/10 meter",
+      "1 4/10 meter"
+    ],
+    "correctAnswer": "1 1/2 meter",
+    "hintLevel1": "Samakan penyebut bagian pecahan menjadi 10.",
+    "hintLevel2": "3/5 = 6/10, sehingga 2 6/10 - 1 1/10 = 1 5/10. Sederhanakan 5/10.",
+    "explanation": "2 6/10 - 1 1/10 = 1 5/10 = 1 1/2 meter.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Pengurangan Bilangan Pecahan",
+    "prompt": "Hasil dari 2/3 + 1/4 - 1/2 adalah ....",
+    "options": [
+      "5/12",
+      "7/12",
+      "1/3",
+      "11/12"
+    ],
+    "correctAnswer": "5/12",
+    "hintLevel1": "Samakan ketiga penyebut menggunakan KPK dari 3, 4, dan 2 yaitu 12.",
+    "hintLevel2": "2/3 = 8/12, 1/4 = 3/12, dan 1/2 = 6/12. Hitung (8 + 3 - 6)/12.",
+    "explanation": "8/12 + 3/12 - 6/12 = 5/12.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Apakah Keliling Bangun Datar Itu?",
+    "prompt": "Yang dimaksud dengan keliling suatu bangun datar adalah ....",
+    "options": [
+      "banyak petak satuan yang menutupi seluruh bagian dalam bangun datar",
+      "hasil kali antara panjang dan lebar sebuah bangun datar",
+      "panjang satu sisi terpanjang pada sebuah bangun datar",
+      "jumlah panjang seluruh sisi terluar yang membatasi bangun datar tersebut"
+    ],
+    "correctAnswer": "jumlah panjang seluruh sisi terluar yang membatasi bangun datar tersebut",
+    "hintLevel1": "Bayangkan kamu berjalan mengitari tepi sebuah lapangan dari titik awal kembali ke titik awal.",
+    "hintLevel2": "Keliling hanya mengukur garis tepi (bagian pinggir), bukan isi bagian dalamnya.",
+    "explanation": "Keliling bangun datar adalah jumlah panjang seluruh sisi terluar yang mengelilingi bangun datar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Apakah Keliling Bangun Datar Itu?",
+    "prompt": "Kegiatan di bawah ini yang merupakan penerapan konsep keliling bangun datar adalah ....",
+    "options": [
+      "mengecat seluruh permukaan dinding kamar",
+      "memasang keramik di lantai ruang tamu",
+      "memasang pagar kawat di sekeliling kebun sayur",
+      "menutup permukaan meja dengan taplak kain"
+    ],
+    "correctAnswer": "memasang pagar kawat di sekeliling kebun sayur",
+    "hintLevel1": "Cari kegiatan yang dikerjakan di bagian tepi atau pinggir saja.",
+    "hintLevel2": "Mengecat dinding, memasang keramik, dan menutup permukaan meja berkaitan dengan luas.",
+    "explanation": "Memasang pagar di sekeliling kebun hanya mengikuti sisi terluar sehingga menggunakan konsep keliling.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Apakah Keliling Bangun Datar Itu?",
+    "prompt": "Sebuah persegi panjang digambar pada kertas berpetak dengan ukuran panjang 5 satuan dan lebar 3 satuan. Keliling persegi panjang tersebut adalah ....",
+    "options": [
+      "15 satuan panjang",
+      "16 satuan panjang",
+      "8 satuan panjang",
+      "12 satuan panjang"
+    ],
+    "correctAnswer": "16 satuan panjang",
+    "hintLevel1": "Hitung seluruh garis tepi bangun, bukan jumlah petak di dalamnya.",
+    "hintLevel2": "Sisi atas 5, sisi bawah 5, sisi kiri 3, sisi kanan 3. Jumlahkan keempatnya.",
+    "explanation": "5 + 3 + 5 + 3 = 16 satuan panjang (15 adalah luasnya).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Apakah Keliling Bangun Datar Itu?",
+    "prompt": "Suatu bangun datar tertutup memiliki 6 sisi luar yang berurutan panjangnya: 10 cm, 4 cm, 6 cm, 6 cm, 4 cm, dan 10 cm. Keliling bangun tersebut adalah ....",
+    "options": [
+      "36 cm",
+      "40 cm",
+      "30 cm",
+      "42 cm"
+    ],
+    "correctAnswer": "40 cm",
+    "hintLevel1": "Jumlahkan keenam panjang sisi terluar bangun tersebut.",
+    "hintLevel2": "Kelompokkan agar mudah dihitung: (10 + 10) + (6 + 4) + (6 + 4).",
+    "explanation": "10 + 4 + 6 + 6 + 4 + 10 = 40 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Apakah Keliling Bangun Datar Itu?",
+    "prompt": "Perbedaan yang tepat antara keliling dan luas bangun datar adalah ....",
+    "options": [
+      "keliling hanya berlaku untuk segitiga, sedangkan luas hanya untuk persegi",
+      "keliling dihitung dengan mengalikan semua sisi, sedangkan luas dijumlahkan",
+      "keliling selalu lebih besar nilainya dibandingkan luas",
+      "keliling mengukur panjang garis tepi, sedangkan luas mengukur daerah di dalam garis tepi"
+    ],
+    "correctAnswer": "keliling mengukur panjang garis tepi, sedangkan luas mengukur daerah di dalam garis tepi",
+    "hintLevel1": "Ingat kata kunci \"sekeliling\" untuk keliling dan \"permukaan\" untuk luas.",
+    "hintLevel2": "Pagar di pinggir lapangan = keliling; rumput di seluruh lapangan = luas.",
+    "explanation": "Keliling adalah panjang total batas luar bangun, sedangkan luas adalah besar daerah di bagian dalam.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Apakah Keliling Bangun Datar Itu?",
+    "prompt": "Ibu ingin menghias tepi sebuah taplak meja menggunakan renda merah. Untuk membeli renda dengan panjang yang pas, ukuran yang harus dihitung Ibu adalah ....",
+    "options": [
+      "luas taplak meja",
+      "berat taplak meja",
+      "keliling taplak meja",
+      "tebal taplak meja"
+    ],
+    "correctAnswer": "keliling taplak meja",
+    "hintLevel1": "Renda dipasang hanya pada bagian pinggir atau tepi taplak meja.",
+    "hintLevel2": "Menghitung panjang tepi sebuah bangun datar sama dengan mencari kelilingnya.",
+    "explanation": "Renda dipasang mengelilingi sisi luar taplak, sehingga Ibu perlu menghitung keliling taplak meja.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Apakah Keliling Bangun Datar Itu?",
+    "prompt": "Lutfi berjalan tepat satu putaran mengikuti pinggiran taman segiempat yang sisi-sisinya 12 m, 15 m, 12 m, dan 15 m. Jarak yang ditempuh Lutfi adalah ....",
+    "options": [
+      "54 m",
+      "27 m",
+      "42 m",
+      "180 m"
+    ],
+    "correctAnswer": "54 m",
+    "hintLevel1": "Satu putaran penuh mengikuti pinggir taman sama dengan keliling taman.",
+    "hintLevel2": "Jumlahkan keempat sisi taman: 12 + 15 + 12 + 15.",
+    "explanation": "Keliling = 12 + 15 + 12 + 15 = 54 m.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Apakah Keliling Bangun Datar Itu?",
+    "prompt": "Sebuah bangun berbentuk anak tangga digambar di kertas berpetak dengan panjang sisi-sisi tepi berurutan 4, 2, 2, 2, 2, dan 4 petak satuan. Keliling bangun tersebut adalah ....",
+    "options": [
+      "12 petak satuan",
+      "14 petak satuan",
+      "16 petak satuan",
+      "18 petak satuan"
+    ],
+    "correctAnswer": "16 petak satuan",
+    "hintLevel1": "Untuk menghitung keliling bangun datar apa pun, jumlahkan semua panjang sisi terluarnya.",
+    "hintLevel2": "Tambahkan: 4 + 2 + 2 + 2 + 2 + 4.",
+    "explanation": "4 + 2 + 2 + 2 + 2 + 4 = 16 petak satuan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Apakah Keliling Bangun Datar Itu?",
+    "prompt": "Ani membingkai kartu ucapan berbentuk segitiga dengan tali rami di sepanjang tepinya. Jika panjang ketiga sisi kartu 9 cm, 12 cm, dan 14 cm, panjang tali minimal yang diperlukan adalah ....",
+    "options": [
+      "26 cm",
+      "33 cm",
+      "36 cm",
+      "35 cm"
+    ],
+    "correctAnswer": "35 cm",
+    "hintLevel1": "Panjang tali minimal sama dengan keliling kartu ucapan segitiga tersebut.",
+    "hintLevel2": "Jumlahkan ketiga sisinya: 9 + 12 + 14.",
+    "explanation": "9 + 12 + 14 = 35 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "A. Apakah Keliling Bangun Datar Itu?",
+    "prompt": "Pak Budi akan memagari kebunnya dengan 2 lapis kawat berduri. Jika keliling kebun tersebut adalah 40 meter, total panjang kawat yang dibutuhkan adalah ....",
+    "options": [
+      "42 meter",
+      "60 meter",
+      "80 meter",
+      "120 meter"
+    ],
+    "correctAnswer": "80 meter",
+    "hintLevel1": "Satu lapis kawat mengelilingi kebun membutuhkan panjang sama dengan kelilingnya.",
+    "hintLevel2": "Untuk 2 lapis, kalikan keliling kebun dengan 2.",
+    "explanation": "2 × 40 meter = 80 meter.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Keliling Segitiga",
+    "prompt": "Sebuah segitiga sembarang memiliki panjang sisi 7 cm, 9 cm, dan 11 cm. Keliling segitiga tersebut adalah ....",
+    "options": [
+      "25 cm",
+      "27 cm",
+      "29 cm",
+      "30 cm"
+    ],
+    "correctAnswer": "27 cm",
+    "hintLevel1": "Keliling segitiga adalah jumlah dari panjang ketiga sisinya.",
+    "hintLevel2": "Hitung 7 + 9 + 11.",
+    "explanation": "K = 7 + 9 + 11 = 27 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Keliling Segitiga",
+    "prompt": "Sebuah segitiga sama sisi memiliki panjang sisi 14 cm. Keliling segitiga tersebut adalah ....",
+    "options": [
+      "42 cm",
+      "28 cm",
+      "40 cm",
+      "56 cm"
+    ],
+    "correctAnswer": "42 cm",
+    "hintLevel1": "Segitiga sama sisi memiliki tiga sisi yang sama panjang.",
+    "hintLevel2": "Kalikan panjang sisi dengan 3: 3 × 14.",
+    "explanation": "K = 3 × 14 cm = 42 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Keliling Segitiga",
+    "prompt": "Sebuah segitiga sama kaki memiliki alas 10 cm dan panjang masing-masing sisi miring (kaki) 13 cm. Keliling segitiga tersebut adalah ....",
+    "options": [
+      "23 cm",
+      "33 cm",
+      "36 cm",
+      "39 cm"
+    ],
+    "correctAnswer": "36 cm",
+    "hintLevel1": "Ingat segitiga sama kaki memiliki dua sisi kaki yang sama panjang.",
+    "hintLevel2": "Jumlahkan alas dengan kedua kakinya: 10 + 13 + 13.",
+    "explanation": "K = 10 + 13 + 13 = 36 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Keliling Segitiga",
+    "prompt": "Sebuah segitiga siku-siku memiliki panjang sisi 6 cm, 8 cm, dan 10 cm. Keliling segitiga tersebut adalah ....",
+    "options": [
+      "18 cm",
+      "28 cm",
+      "24 cm",
+      "48 cm"
+    ],
+    "correctAnswer": "24 cm",
+    "hintLevel1": "Jangan tertukar dengan rumus luas! Keliling cukup menjumlahkan ketiga sisinya.",
+    "hintLevel2": "Hitung 6 + 8 + 10.",
+    "explanation": "K = 6 + 8 + 10 = 24 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Keliling Segitiga",
+    "prompt": "Keliling sebuah segitiga sama sisi adalah 54 cm. Panjang setiap sisi segitiga tersebut adalah ....",
+    "options": [
+      "16 cm",
+      "19 cm",
+      "27 cm",
+      "18 cm"
+    ],
+    "correctAnswer": "18 cm",
+    "hintLevel1": "Karena ketiga sisinya sama panjang, bagi keliling dengan 3.",
+    "hintLevel2": "Hitung 54 : 3.",
+    "explanation": "Panjang sisi = 54 cm : 3 = 18 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Keliling Segitiga",
+    "prompt": "Keliling sebuah segitiga sama kaki adalah 40 cm. Jika panjang masing-masing kaki segitiga adalah 12 cm, panjang alasnya adalah ....",
+    "options": [
+      "16 cm",
+      "14 cm",
+      "20 cm",
+      "28 cm"
+    ],
+    "correctAnswer": "16 cm",
+    "hintLevel1": "Kurangkan keliling dengan jumlah panjang kedua kaki segitiga.",
+    "hintLevel2": "Jumlah dua kaki = 12 + 12 = 24 cm. Lalu hitung 40 - 24.",
+    "explanation": "Alas = 40 - (12 + 12) = 40 - 24 = 16 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Keliling Segitiga",
+    "prompt": "Sebuah segitiga memiliki keliling 36 cm. Jika panjang dua sisinya adalah 11 cm dan 14 cm, panjang sisi ketiganya adalah ....",
+    "options": [
+      "9 cm",
+      "11 cm",
+      "12 cm",
+      "25 cm"
+    ],
+    "correctAnswer": "11 cm",
+    "hintLevel1": "Jumlahkan dulu dua sisi yang diketahui, lalu kurangkan dari keliling.",
+    "hintLevel2": "11 + 14 = 25 cm. Hitung 36 - 25.",
+    "explanation": "Sisi ketiga = 36 - (11 + 14) = 36 - 25 = 11 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Keliling Segitiga",
+    "prompt": "Rambu lalu lintas peringatan berbentuk segitiga sama sisi dengan panjang sisi 35 cm. Keliling rambu tersebut adalah ....",
+    "options": [
+      "105 cm",
+      "70 cm",
+      "95 cm",
+      "115 cm"
+    ],
+    "correctAnswer": "105 cm",
+    "hintLevel1": "Kalikan panjang satu sisi dengan banyaknya sisi segitiga.",
+    "hintLevel2": "Hitung 3 × 35.",
+    "explanation": "K = 3 × 35 cm = 105 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Keliling Segitiga",
+    "prompt": "Riko membuat 2 buah bendera segitiga siku-siku yang sama besar berukuran sisi 9 cm, 12 cm, dan 15 cm. Jika seluruh tepi kedua bendera dipasang pita, panjang pita yang diperlukan adalah ....",
+    "options": [
+      "36 cm",
+      "54 cm",
+      "80 cm",
+      "72 cm"
+    ],
+    "correctAnswer": "72 cm",
+    "hintLevel1": "Cari keliling 1 bendera dulu, kemudian kalikan dengan 2.",
+    "hintLevel2": "Keliling 1 bendera = 9 + 12 + 15 = 36 cm.",
+    "explanation": "Total panjang pita = 2 × 36 cm = 72 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "B. Keliling Segitiga",
+    "prompt": "Sebuah segitiga sama kaki memiliki keliling 46 cm dan panjang alas 14 cm. Panjang masing-masing sisi kakinya adalah ....",
+    "options": [
+      "15 cm",
+      "18 cm",
+      "16 cm",
+      "32 cm"
+    ],
+    "correctAnswer": "16 cm",
+    "hintLevel1": "Kurangkan keliling dengan alas, lalu bagi 2 karena ada dua kaki sama panjang.",
+    "hintLevel2": "46 - 14 = 32 cm. Bagi 32 dengan 2.",
+    "explanation": "Panjang tiap kaki = (46 - 14) : 2 = 32 : 2 = 16 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Keliling Segi Empat",
+    "prompt": "Sebuah persegi memiliki panjang sisi 16 cm. Keliling persegi tersebut adalah ....",
+    "options": [
+      "64 cm",
+      "32 cm",
+      "48 cm",
+      "256 cm"
+    ],
+    "correctAnswer": "64 cm",
+    "hintLevel1": "Persegi memiliki 4 sisi yang sama panjang.",
+    "hintLevel2": "Rumus keliling persegi: 4 × sisi. Hitung 4 × 16.",
+    "explanation": "K = 4 × 16 cm = 64 cm (256 adalah luasnya).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Keliling Segi Empat",
+    "prompt": "Sebuah buku gambar berbentuk persegi panjang dengan panjang 18 cm dan lebar 11 cm. Keliling buku gambar tersebut adalah ....",
+    "options": [
+      "29 cm",
+      "58 cm",
+      "47 cm",
+      "198 cm"
+    ],
+    "correctAnswer": "58 cm",
+    "hintLevel1": "Gunakan rumus keliling persegi panjang: 2 × (panjang + lebar).",
+    "hintLevel2": "18 + 11 = 29. Kalikan hasilnya dengan 2.",
+    "explanation": "K = 2 × (18 + 11) = 2 × 29 = 58 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Keliling Segi Empat",
+    "prompt": "Keliling sebuah saputangan berbentuk persegi adalah 72 cm. Panjang sisi saputangan tersebut adalah ....",
+    "options": [
+      "16 cm",
+      "18 cm",
+      "24 cm",
+      "36 cm"
+    ],
+    "correctAnswer": "18 cm",
+    "hintLevel1": "Untuk mencari sisi persegi dari kelilingnya, bagi dengan 4.",
+    "hintLevel2": "Hitung 72 : 4.",
+    "explanation": "Sisi = 72 cm : 4 = 18 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Keliling Segi Empat",
+    "prompt": "Sebuah papan tulis persegi panjang memiliki keliling 64 cm dan panjang 20 cm. Lebar papan tulis tersebut adalah ....",
+    "options": [
+      "12 cm",
+      "22 cm",
+      "24 cm",
+      "44 cm"
+    ],
+    "correctAnswer": "12 cm",
+    "hintLevel1": "Keliling persegi panjang dibagi 2 sama dengan jumlah panjang dan lebar.",
+    "hintLevel2": "64 : 2 = 32 cm. Lalu kurangkan panjangnya: 32 - 20.",
+    "explanation": "Lebar = (64 : 2) - 20 = 32 - 20 = 12 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Keliling Segi Empat",
+    "prompt": "Sebuah jajar genjang memiliki dua pasang sisi sejajar dengan panjang sisi 15 cm dan 9 cm. Keliling jajar genjang tersebut adalah ....",
+    "options": [
+      "24 cm",
+      "39 cm",
+      "135 cm",
+      "48 cm"
+    ],
+    "correctAnswer": "48 cm",
+    "hintLevel1": "Sisi yang berhadapan pada jajar genjang sama panjang.",
+    "hintLevel2": "Jumlahkan keempat sisinya: 15 + 9 + 15 + 9.",
+    "explanation": "K = 2 × (15 + 9) = 2 × 24 = 48 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Keliling Segi Empat",
+    "prompt": "Sebuah ketupat hiasan berbentuk belah ketupat memiliki panjang sisi 13 cm. Keliling belah ketupat tersebut adalah ....",
+    "options": [
+      "26 cm",
+      "39 cm",
+      "65 cm",
+      "52 cm"
+    ],
+    "correctAnswer": "52 cm",
+    "hintLevel1": "Belah ketupat memiliki 4 sisi yang sama panjang seperti persegi.",
+    "hintLevel2": "Hitung 4 × 13.",
+    "explanation": "K = 4 × 13 cm = 52 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Keliling Segi Empat",
+    "prompt": "Sebuah trapesium sama kaki memiliki panjang sisi sejajar 10 cm dan 18 cm. Jika panjang masing-masing sisi miringnya 7 cm, keliling trapesium tersebut adalah ....",
+    "options": [
+      "35 cm",
+      "42 cm",
+      "40 cm",
+      "46 cm"
+    ],
+    "correctAnswer": "42 cm",
+    "hintLevel1": "Trapesium sama kaki memiliki dua sisi miring yang sama panjang.",
+    "hintLevel2": "Jumlahkan: 10 + 18 + 7 + 7.",
+    "explanation": "K = 10 + 18 + 7 + 7 = 42 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Keliling Segi Empat",
+    "prompt": "Layang-layang buatan Lutfi memiliki dua pasang sisi sama panjang yaitu 8 cm dan 14 cm. Keliling layang-layang tersebut adalah ....",
+    "options": [
+      "22 cm",
+      "36 cm",
+      "44 cm",
+      "56 cm"
+    ],
+    "correctAnswer": "44 cm",
+    "hintLevel1": "Layang-layang memiliki dua sisi pendek sama panjang dan dua sisi panjang sama panjang.",
+    "hintLevel2": "Jumlahkan: 8 + 8 + 14 + 14.",
+    "explanation": "K = 2 × (8 + 14) = 2 × 22 = 44 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Keliling Segi Empat",
+    "prompt": "Halaman rumah berbentuk persegi panjang berukuran panjang 25 m dan lebar 15 m. Di sekelilingnya akan dipasang pagar, namun disisakan bagian pintu gerbang selebar 2 m. Panjang pagar yang dibuat adalah ....",
+    "options": [
+      "80 m",
+      "82 m",
+      "78 m",
+      "76 m"
+    ],
+    "correctAnswer": "78 m",
+    "hintLevel1": "Hitung keliling halaman seluruhnya dulu, lalu kurangi dengan lebar pintu gerbang.",
+    "hintLevel2": "Keliling halaman = 2 × (25 + 15) = 80 m. Kurangkan 2 m untuk pintu.",
+    "explanation": "Panjang pagar = 80 m - 2 m = 78 m.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "C. Keliling Segi Empat",
+    "prompt": "Siswa kelas 5 berlari mengelilingi lapangan upacara berbentuk persegi bersisi 24 m sebanyak 3 putaran penuh. Total jarak lari mereka adalah ....",
+    "options": [
+      "96 m",
+      "288 m",
+      "192 m",
+      "312 m"
+    ],
+    "correctAnswer": "288 m",
+    "hintLevel1": "Cari keliling lapangan dalam 1 putaran, lalu kalikan dengan 3.",
+    "hintLevel2": "Keliling 1 putaran = 4 × 24 = 96 m. Kalikan 96 dengan 3.",
+    "explanation": "Total jarak = 3 × 96 m = 288 m.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Keliling Segi Banyak",
+    "prompt": "Keliling sebuah segilima beraturan dengan panjang sisi 9 cm adalah ....",
+    "options": [
+      "36 cm",
+      "54 cm",
+      "81 cm",
+      "45 cm"
+    ],
+    "correctAnswer": "45 cm",
+    "hintLevel1": "Segilima beraturan memiliki 5 sisi yang semuanya sama panjang.",
+    "hintLevel2": "Hitung 5 × 9.",
+    "explanation": "K = 5 × 9 cm = 45 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Keliling Segi Banyak",
+    "prompt": "Sebuah ubin berbentuk segienam beraturan memiliki panjang sisi 12 cm. Keliling ubin tersebut adalah ....",
+    "options": [
+      "60 cm",
+      "72 cm",
+      "84 cm",
+      "48 cm"
+    ],
+    "correctAnswer": "72 cm",
+    "hintLevel1": "Kalikan banyak sisi segienam (6) dengan panjang satu sisinya.",
+    "hintLevel2": "Hitung 6 × 12.",
+    "explanation": "K = 6 × 12 cm = 72 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Keliling Segi Banyak",
+    "prompt": "Sebuah rambu berbentuk segidelapan beraturan memiliki panjang setiap sisi 7 cm. Keliling rambu tersebut adalah ....",
+    "options": [
+      "42 cm",
+      "56 cm",
+      "49 cm",
+      "64 cm"
+    ],
+    "correctAnswer": "56 cm",
+    "hintLevel1": "Segidelapan beraturan memiliki 8 sisi yang sama panjang.",
+    "hintLevel2": "Hitung 8 × 7.",
+    "explanation": "K = 8 × 7 cm = 56 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Keliling Segi Banyak",
+    "prompt": "Keliling sebuah segilima beraturan adalah 85 cm. Panjang setiap sisinya adalah ....",
+    "options": [
+      "15 cm",
+      "19 cm",
+      "17 cm",
+      "21 cm"
+    ],
+    "correctAnswer": "17 cm",
+    "hintLevel1": "Bagi keliling segilima beraturan dengan banyaknya sisi (5).",
+    "hintLevel2": "Hitung 85 : 5.",
+    "explanation": "Panjang sisi = 85 cm : 5 = 17 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Keliling Segi Banyak",
+    "prompt": "Jika keliling sebuah segienam beraturan adalah 96 cm, panjang satu sisinya adalah ....",
+    "options": [
+      "16 cm",
+      "14 cm",
+      "18 cm",
+      "12 cm"
+    ],
+    "correctAnswer": "16 cm",
+    "hintLevel1": "Segienam beraturan memiliki 6 sisi sama panjang.",
+    "hintLevel2": "Hitung 96 : 6.",
+    "explanation": "Panjang sisi = 96 cm : 6 = 16 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Keliling Segi Banyak",
+    "prompt": "Sebuah segilima tidak beraturan memiliki sisi-sisi dengan panjang 6 cm, 8 cm, 10 cm, 7 cm, dan 9 cm. Keliling segilima tersebut adalah ....",
+    "options": [
+      "40 cm",
+      "38 cm",
+      "42 cm",
+      "31 cm"
+    ],
+    "correctAnswer": "40 cm",
+    "hintLevel1": "Jumlahkan kelima sisi yang diketahui karena panjangnya tidak sama.",
+    "hintLevel2": "Kelompokkan pasangan yang mudah: (6 + 9) + (8 + 7) + 10.",
+    "explanation": "6 + 8 + 10 + 7 + 9 = 40 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Keliling Segi Banyak",
+    "prompt": "Keliling sebuah segienam tidak beraturan adalah 50 cm. Jika lima sisinya memiliki panjang 7 cm, 9 cm, 8 cm, 6 cm, dan 11 cm, panjang sisi keenamnya adalah ....",
+    "options": [
+      "9 cm",
+      "8 cm",
+      "10 cm",
+      "11 cm"
+    ],
+    "correctAnswer": "9 cm",
+    "hintLevel1": "Jumlahkan lima sisi yang diketahui, lalu kurangkan dari 50.",
+    "hintLevel2": "7 + 9 + 8 + 6 + 11 = 41 cm. Hitung 50 - 41.",
+    "explanation": "Sisi keenam = 50 - 41 = 9 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Keliling Segi Banyak",
+    "prompt": "Bangun A adalah segilima beraturan bersisi 8 cm, sedangkan bangun B adalah segienam beraturan bersisi 7 cm. Selisih keliling kedua bangun adalah ....",
+    "options": [
+      "1 cm",
+      "2 cm",
+      "4 cm",
+      "8 cm"
+    ],
+    "correctAnswer": "2 cm",
+    "hintLevel1": "Hitung keliling bangun A dan bangun B secara terpisah terlebih dahulu.",
+    "hintLevel2": "Keliling A = 5 × 8 = 40 cm. Keliling B = 6 × 7 = 42 cm.",
+    "explanation": "Selisih keliling = 42 cm - 40 cm = 2 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Keliling Segi Banyak",
+    "prompt": "Sebuah kolam ikan hias berbentuk segienam beraturan dengan panjang setiap sisi 150 cm. Keliling kolam tersebut dalam satuan meter adalah ....",
+    "options": [
+      "6 meter",
+      "90 meter",
+      "9 meter",
+      "12 meter"
+    ],
+    "correctAnswer": "9 meter",
+    "hintLevel1": "Hitung keliling dalam cm dulu, lalu ubah ke meter (1 m = 100 cm).",
+    "hintLevel2": "6 × 150 cm = 900 cm. Bagi dengan 100 untuk mengubah ke meter.",
+    "explanation": "K = 6 × 150 cm = 900 cm = 9 meter.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "D. Keliling Segi Banyak",
+    "prompt": "Suatu segi banyak beraturan memiliki panjang sisi 8 cm dan keliling 56 cm. Bangun tersebut merupakan ....",
+    "options": [
+      "segienam beraturan",
+      "segidelapan beraturan",
+      "segilima beraturan",
+      "segitujuh beraturan"
+    ],
+    "correctAnswer": "segitujuh beraturan",
+    "hintLevel1": "Bagi keliling dengan panjang satu sisi untuk mengetahui banyaknya sisi.",
+    "hintLevel2": "Hitung 56 : 8.",
+    "explanation": "Banyak sisi = 56 : 8 = 7, sehingga bangun tersebut adalah segitujuh beraturan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Keliling Bangun Gabungan",
+    "prompt": "Sebuah persegi bersisi 6 cm ditempelkan tepat pada sisi lebar persegi panjang berukuran panjang 10 cm dan lebar 6 cm sehingga membentuk persegi panjang baru. Keliling bangun gabungan tersebut adalah ....",
+    "options": [
+      "56 cm",
+      "48 cm",
+      "44 cm",
+      "38 cm"
+    ],
+    "correctAnswer": "44 cm",
+    "hintLevel1": "Sisi yang saling berhimpit di bagian dalam tidak ikut dihitung sebagai keliling.",
+    "hintLevel2": "Bangun gabungan menjadi persegi panjang dengan panjang 10 + 6 = 16 cm dan lebar 6 cm.",
+    "explanation": "K = 2 × (16 + 6) = 2 × 22 = 44 cm. (Jika salah menjumlah kedua keliling: 24 + 32 = 56 cm.)",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Keliling Bangun Gabungan",
+    "prompt": "Sebuah bangun berbentuk huruf L dibuat dari kertas persegi panjang 12 cm × 8 cm yang salah satu pojoknya dipotong persegi panjang kecil berukuran 4 cm × 3 cm. Keliling bangun huruf L tersebut adalah ....",
+    "options": [
+      "33 cm",
+      "26 cm",
+      "40 cm",
+      "47 cm"
+    ],
+    "correctAnswer": "40 cm",
+    "hintLevel1": "Sisi-sisi yang menjorok ke dalam tetap sama panjang dengan sisi yang terpotong.",
+    "hintLevel2": "Urutkan semua sisi terluarnya: 12 + 8 + (12 - 4) + 3 + 4 + (8 - 3).",
+    "explanation": "12 + 8 + 8 + 3 + 4 + 5 = 40 cm (sama dengan keliling persegi panjang semula 2 × (12 + 8)).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Keliling Bangun Gabungan",
+    "prompt": "Sebuah bangun berbentuk rumah tersusun dari persegi bersisi 8 cm dan atap segitiga sama sisi bersisi 8 cm yang berhimpit di satu sisi penuh. Keliling bangun gabungan tersebut adalah ....",
+    "options": [
+      "40 cm",
+      "56 cm",
+      "48 cm",
+      "32 cm"
+    ],
+    "correctAnswer": "40 cm",
+    "hintLevel1": "Jangan hitung sisi yang menempel di tengah antara persegi dan segitiga.",
+    "hintLevel2": "Hanya ada 3 sisi luar persegi (bawah, kiri, kanan) dan 2 sisi miring segitiga di atas.",
+    "explanation": "Total ada 5 sisi luar × 8 cm = 40 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Keliling Bangun Gabungan",
+    "prompt": "Sebuah persegi panjang berukuran panjang 14 cm dan lebar 6 cm ditempeli segitiga sama sisi bersisi 6 cm pada salah satu sisi lebarnya. Keliling bangun gabungan tersebut adalah ....",
+    "options": [
+      "46 cm",
+      "58 cm",
+      "52 cm",
+      "40 cm"
+    ],
+    "correctAnswer": "46 cm",
+    "hintLevel1": "Hitung hanya bagian luar: dua sisi panjang persegi panjang, satu sisi lebar, dan dua sisi luar segitiga.",
+    "hintLevel2": "14 + 14 + 6 + 6 + 6.",
+    "explanation": "K = 14 + 14 + 6 + 6 + 6 = 46 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Keliling Bangun Gabungan",
+    "prompt": "Dua buah persegi yang masing-masing bersisi 7 cm ditempelkan berhimpit pada satu sisinya sehingga membentuk persegi panjang. Keliling bangun gabungan tersebut adalah ....",
+    "options": [
+      "56 cm",
+      "42 cm",
+      "49 cm",
+      "35 cm"
+    ],
+    "correctAnswer": "42 cm",
+    "hintLevel1": "Dua sisi 7 cm berada di tengah sehingga tidak termasuk sisi terluar.",
+    "hintLevel2": "Persegi panjang yang terbentuk memiliki panjang 14 cm dan lebar 7 cm.",
+    "explanation": "K = 2 × (14 + 7) = 2 × 21 = 42 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Keliling Bangun Gabungan",
+    "prompt": "Sebuah bangun berbentuk huruf T memiliki lebar palang atas 12 cm, tebal palang 3 cm, lebar tiang tengah 4 cm, dan tinggi tiang dari bawah palang 7 cm (bahu kiri dan kanan masing-masing 4 cm). Keliling bangun huruf T tersebut adalah ....",
+    "options": [
+      "38 cm",
+      "40 cm",
+      "48 cm",
+      "44 cm"
+    ],
+    "correctAnswer": "44 cm",
+    "hintLevel1": "Telusuri seluruh sisi tepinya secara berurutan searah jarum jam.",
+    "hintLevel2": "Sisi-sisinya: 12 (atas) + 3 (kanan atas) + 4 (bahu kanan) + 7 (tiang kanan) + 4 (alas) + 7 (tiang kiri) + 4 (bahu kiri) + 3 (kiri atas).",
+    "explanation": "12 + 3 + 4 + 7 + 4 + 7 + 4 + 3 = 44 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Keliling Bangun Gabungan",
+    "prompt": "Sketsa dinding samping sebuah rumah terdiri dari persegi panjang beralas 10 m dengan tinggi dinding 8 m, dan atap segitiga sama kaki di atasnya dengan masing-masing sisi miring 7 m. Keliling sketsa dinding rumah tersebut adalah ....",
+    "options": [
+      "50 m",
+      "40 m",
+      "33 m",
+      "48 m"
+    ],
+    "correctAnswer": "40 m",
+    "hintLevel1": "Jumlahkan hanya garis luar: alas, dua dinding tegak, dan dua sisi miring atap.",
+    "hintLevel2": "Jangan ikutkan garis batas atap di bagian dalam (10 m). Hitung 10 + 8 + 7 + 7 + 8.",
+    "explanation": "K = 10 + 8 + 7 + 7 + 8 = 40 m.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Keliling Bangun Gabungan",
+    "prompt": "Sebuah bangun berbentuk huruf U simetris memiliki sisi luar bawah 10 cm, dua sisi luar tegak masing-masing 9 cm, ujung atas kiri dan kanan masing-masing 2 cm, dua dinding dalam tegak masing-masing 7 cm, dan dasar dalam 6 cm. Keliling bangun tersebut adalah ....",
+    "options": [
+      "38 cm",
+      "46 cm",
+      "56 cm",
+      "52 cm"
+    ],
+    "correctAnswer": "52 cm",
+    "hintLevel1": "Pastikan kedua dinding tegak di bagian dalam (7 cm) ikut dijumlahkan.",
+    "hintLevel2": "Tambahkan semua 8 sisi: 10 + 9 + 2 + 7 + 6 + 7 + 2 + 9.",
+    "explanation": "K = 10 + 9 + 2 + 7 + 6 + 7 + 2 + 9 = 52 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Keliling Bangun Gabungan",
+    "prompt": "Tiga buah persegi identik dengan panjang sisi 5 cm disusun berjajar lurus sehingga sisi-sisinya saling berhimpit membentuk persegi panjang. Keliling persegi panjang gabungan tersebut adalah ....",
+    "options": [
+      "60 cm",
+      "40 cm",
+      "50 cm",
+      "45 cm"
+    ],
+    "correctAnswer": "40 cm",
+    "hintLevel1": "Cari panjang dan lebar persegi panjang besar yang terbentuk.",
+    "hintLevel2": "Panjang = 5 + 5 + 5 = 15 cm dan lebar = 5 cm.",
+    "explanation": "K = 2 × (15 + 5) = 2 × 20 = 40 cm.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "matematika",
+    "semester": 1,
+    "chapterTag": "E. Keliling Bangun Gabungan",
+    "prompt": "Sebuah taman berbentuk huruf L memiliki enam sisi luar berurutan: 15 m, 10 m, 6 m, 4 m, 9 m, dan 6 m. Keliling taman tersebut adalah ....",
+    "options": [
+      "50 m",
+      "44 m",
+      "48 m",
+      "52 m"
+    ],
+    "correctAnswer": "50 m",
+    "hintLevel1": "Jumlahkan keenam panjang sisi terluar taman secara teliti.",
+    "hintLevel2": "Pasangkan bilangan agar mudah: (15 + 9 + 6) + (10 + 6 + 4).",
+    "explanation": "15 + 10 + 6 + 4 + 9 + 6 = 50 m.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+]

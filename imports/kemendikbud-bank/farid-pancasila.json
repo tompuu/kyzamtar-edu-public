@@ -1,0 +1,1982 @@
+[
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aku, Keluarga, dan Temanku",
+    "prompt": "Saat berkenalan dengan teman baru di sekolah, hal baik apa yang sebaiknya kita lakukan?",
+    "options": [
+      "Menyebutkan nama sambil tersenyum ramah",
+      "Menunduk diam dan tidak mau menjawab",
+      "Langsung pergi menjauh tanpa berbicara",
+      "Berbicara dengan nada tinggi sambil marah"
+    ],
+    "correctAnswer": "Menyebutkan nama sambil tersenyum ramah",
+    "hintLevel1": "Bayangkan cara kamu ingin disapa oleh teman baru.",
+    "hintLevel2": "Perkenalan yang baik selalu diawali sikap sopan dan wajah yang ceria.",
+    "explanation": "Saat berkenalan, kita sebaiknya menyebutkan nama dengan sopan sambil tersenyum ramah agar teman baru merasa senang dan nyaman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aku, Keluarga, dan Temanku",
+    "prompt": "Ibu sedang merapikan buku di ruang tamu. Sikap yang menunjukkan kamu anak penyayang di keluarga adalah ...",
+    "options": [
+      "Berteriak meminta mainan baru",
+      "Pergi tidur tanpa pamit",
+      "Menawarkan diri untuk ikut membantu",
+      "Mengacak-acak buku yang sudah rapi"
+    ],
+    "correctAnswer": "Menawarkan diri untuk ikut membantu",
+    "hintLevel1": "Lihat pekerjaan rumah yang sedang dilakukan Ibu.",
+    "hintLevel2": "Jika anggota keluarga sedang sibuk, tindakan kecil kita bisa meringankan tugasnya.",
+    "explanation": "Membantu orang tua merapikan buku menunjukkan rasa sayang dan kepedulian kepada keluarga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aku, Keluarga, dan Temanku",
+    "prompt": "Raka suka bermain sepak bola, sedangkan Dina suka menggambar. Sikap yang tepat di antara mereka adalah ...",
+    "options": [
+      "Memaksa Dina bermain sepak bola",
+      "Saling menghargai hobi masing-masing",
+      "Mengejek gambar buatan Dina",
+      "Tidak mau berteman lagi"
+    ],
+    "correctAnswer": "Saling menghargai hobi masing-masing",
+    "hintLevel1": "Setiap anak boleh memiliki kesukaan yang berbeda.",
+    "hintLevel2": "Meski berbeda kesukaan, pertemanan tetap rukun bila tidak saling memaksa.",
+    "explanation": "Setiap orang memiliki hobi yang unik. Saling menghargai membuat pertemanan Raka dan Dina tetap rukun.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aku, Keluarga, dan Temanku",
+    "prompt": "Data diri yang biasa ditulis saat memperkenalkan identitas diri adalah ...",
+    "options": [
+      "Harga sepatu yang sedang dipakai",
+      "Daftar mainan milik tetangga",
+      "Jumlah daun di halaman sekolah",
+      "Nama lengkap dan alamat rumah"
+    ],
+    "correctAnswer": "Nama lengkap dan alamat rumah",
+    "hintLevel1": "Pikirkan informasi penting agar orang lain bisa mengenalmu.",
+    "hintLevel2": "Contoh data diri lainnya adalah tempat tanggal lahir dan nama panggilan.",
+    "explanation": "Nama lengkap, nama panggilan, tempat tanggal lahir, dan alamat rumah termasuk identitas diri yang penting untuk dikenal.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aku, Keluarga, dan Temanku",
+    "prompt": "Adik menangis karena pensil warnanya patah. Sebagai kakak yang baik, kamu sebaiknya ...",
+    "options": [
+      "Menertawakan adik yang sedang sedih",
+      "Menyembunyikan semua alat tulis di kamar",
+      "Menenangkan adik dan meminjamkan pensil warna",
+      "Menyuruh adik diam sambil membentak"
+    ],
+    "correctAnswer": "Menenangkan adik dan meminjamkan pensil warna",
+    "hintLevel1": "Coba rasakan bagaimana jika kamu berada di posisi adik.",
+    "hintLevel2": "Kakak yang peduli membantu menenangkan adiknya saat mengalami kesulitan.",
+    "explanation": "Menenangkan adik dan berbagi pensil warna adalah wujud kasih sayang dan kerukunan di dalam keluarga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aku, Keluarga, dan Temanku",
+    "prompt": "Di rumah, Ayah, Ibu, dan anak-anak disebut sebagai keluarga ...",
+    "options": [
+      "Inti",
+      "Tetangga",
+      "Sekolah",
+      "Jauh"
+    ],
+    "correctAnswer": "Inti",
+    "hintLevel1": "Ini adalah keluarga paling kecil yang tinggal bersama di rumah.",
+    "hintLevel2": "Jika ditambah kakek, nenek, paman, dan bibi, itu disebut keluarga besar.",
+    "explanation": "Keluarga inti terdiri atas ayah, ibu, dan anak-anak yang hidup bersama dalam satu rumah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aku, Keluarga, dan Temanku",
+    "prompt": "Siti punya teman bernama Mei yang memiliki rambut lurus, sedangkan rambut Siti keriting. Sikap Siti yang benar adalah ...",
+    "options": [
+      "Malu bermain bersama Mei",
+      "Menarik rambut Mei saat istirahat",
+      "Menghina warna dan bentuk rambut teman",
+      "Tetap berteman baik tanpa membeda-bedakan"
+    ],
+    "correctAnswer": "Tetap berteman baik tanpa membeda-bedakan",
+    "hintLevel1": "Perbedaan ciri fisik bukan alasan untuk menjauhi teman.",
+    "hintLevel2": "Seperti bunga di taman, warna dan bentuk yang berbeda tetap terlihat indah bersama.",
+    "explanation": "Perbedaan ciri fisik adalah anugerah yang membuat kita unik. Kita harus berteman dengan siapa saja tanpa membeda-bedakan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aku, Keluarga, dan Temanku",
+    "prompt": "Saat tidak sengaja menyenggol botol minum teman hingga jatuh, ucapan yang tepat adalah ...",
+    "options": [
+      "Itu salahmu sendiri",
+      "Maaf ya, aku tidak sengaja",
+      "Biarkan saja di lantai",
+      "Aku tidak mau mengambilnya"
+    ],
+    "correctAnswer": "Maaf ya, aku tidak sengaja",
+    "hintLevel1": "Gunakan salah satu kata ajaib ketika berbuat salah.",
+    "hintLevel2": "Tiga kata ajaib adalah terima kasih, tolong, dan kata untuk mengakui kesalahan.",
+    "explanation": "Mengucapkan maaf dan membantu mengambilkan botol yang jatuh menjaga perasaan teman dan kerukunan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aku, Keluarga, dan Temanku",
+    "prompt": "Keluarga besar biasanya terdiri atas keluarga inti ditambah dengan ...",
+    "options": [
+      "Kakek, nenek, paman, dan bibi",
+      "Kepala sekolah dan guru kelas",
+      "Penjual sayur dan sopir angkot",
+      "Petugas taman dan penjaga toko"
+    ],
+    "correctAnswer": "Kakek, nenek, paman, dan bibi",
+    "hintLevel1": "Pikirkan kerabat yang masih memiliki hubungan darah dengan orang tuamu.",
+    "hintLevel2": "Orang tua dari ayah atau ibu kita juga termasuk bagian dari kelompok ini.",
+    "explanation": "Keluarga besar mencakup keluarga inti serta kerabat lain seperti kakek, nenek, paman, bibi, dan sepupu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aku, Keluarga, dan Temanku",
+    "prompt": "Manfaat memiliki sikap ramah dan saling menghargai kepada teman di sekolah adalah ...",
+    "options": [
+      "Suasana belajar menjadi tegang dan sepi",
+      "Teman-teman menjadi sering bertengkar",
+      "Kita tidak punya teman saat istirahat",
+      "Tercipta pertemanan yang rukun dan nyaman"
+    ],
+    "correctAnswer": "Tercipta pertemanan yang rukun dan nyaman",
+    "hintLevel1": "Pikirkan perasaanmu saat bermain di lingkungan yang damai.",
+    "hintLevel2": "Kalau semua anak saling menghormati, kelas menjadi tempat yang menyenangkan.",
+    "explanation": "Sikap ramah dan saling menghargai menumbuhkan kerukunan, sehingga belajar dan bermain bersama terasa nyaman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Tempat Tinggalku Bagian dari NKRI",
+    "prompt": "Budi tinggal di RT 02 RW 05 Kelurahan Melati. Kumpulan beberapa RT di lingkungan rumah akan membentuk satu ...",
+    "options": [
+      "Provinsi",
+      "RW (Rukun Warga)",
+      "Negara",
+      "Kecamatan"
+    ],
+    "correctAnswer": "RW (Rukun Warga)",
+    "hintLevel1": "Tingkat ini berada tepat di atas RT dalam alamat rumah.",
+    "hintLevel2": "Urutan dari kecil ke besar dimulai dari RT, lalu satu tingkat di atasnya sebelum kelurahan.",
+    "explanation": "Beberapa Rukun Tetangga (RT) yang berdekatan bergabung membentuk satu Rukun Warga (RW).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Tempat Tinggalku Bagian dari NKRI",
+    "prompt": "Kepanjangan dari singkatan NKRI adalah ...",
+    "options": [
+      "Negara Kita Rakyat Indonesia",
+      "Negara Kemakmuran Rakyat Indonesia",
+      "Negara Kepentingan Rakyat Indonesia",
+      "Negara Kesatuan Republik Indonesia"
+    ],
+    "correctAnswer": "Negara Kesatuan Republik Indonesia",
+    "hintLevel1": "Kata kedua menunjukkan bahwa seluruh wilayah kita bersatu menjadi satu negara.",
+    "hintLevel2": "Huruf R berarti Republik, dan huruf I adalah nama negara kita.",
+    "explanation": "NKRI merupakan singkatan dari Negara Kesatuan Republik Indonesia, yaitu negara tempat seluruh pulau dan daerah kita bersatu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Tempat Tinggalku Bagian dari NKRI",
+    "prompt": "Saat membaca denah lingkungan rumah, gambar yang menunjukkan arah utara, selatan, timur, dan barat disebut ...",
+    "options": [
+      "Arah mata angin",
+      "Skala gambar",
+      "Judul cerita",
+      "Garis tepi"
+    ],
+    "correctAnswer": "Arah mata angin",
+    "hintLevel1": "Alat ini membantu kita mengetahui arah saat berjalan atau melihat peta.",
+    "hintLevel2": "Huruf U pada panah denah biasanya menunjuk ke arah utara.",
+    "explanation": "Arah mata angin pada denah menunjukkan arah utara, selatan, timur, dan barat agar kita mudah menemukan suatu tempat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Tempat Tinggalku Bagian dari NKRI",
+    "prompt": "Urutan wilayah tempat tinggal dari yang paling kecil sampai yang paling besar adalah ...",
+    "options": [
+      "Provinsi, Kabupaten, Kecamatan, Desa",
+      "Kecamatan, Desa, Provinsi, Kabupaten",
+      "Desa/Kelurahan, Kecamatan, Kabupaten/Kota, Provinsi",
+      "Kabupaten, Provinsi, Desa, Kecamatan"
+    ],
+    "correctAnswer": "Desa/Kelurahan, Kecamatan, Kabupaten/Kota, Provinsi",
+    "hintLevel1": "Mulailah dari wilayah yang paling dekat dengan rumahmu.",
+    "hintLevel2": "Gabungan beberapa desa membentuk kecamatan, lalu kecamatan membentuk kabupaten atau kota.",
+    "explanation": "Dari lingkup terkecil ke terbesar, susunannya adalah desa/kelurahan, kecamatan, kabupaten/kota, lalu provinsi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Tempat Tinggalku Bagian dari NKRI",
+    "prompt": "Menghafal alamat rumah sendiri sangat bermanfaat agar kita bisa meminta bantuan jika suatu saat ...",
+    "options": [
+      "Lupa membawa penghapus",
+      "Tersesat di tempat umum",
+      "Ingin tidur siang",
+      "Selesai makan malam"
+    ],
+    "correctAnswer": "Tersesat di tempat umum",
+    "hintLevel1": "Pikirkan keadaan darurat saat kamu terpisah dari orang tua.",
+    "hintLevel2": "Petugas keamanan bisa mengantarmu pulang bila tahu alamat rumahmu.",
+    "explanation": "Mengetahui alamat lengkap rumah memudahkan orang tua atau petugas membantu kita kembali pulang jika tersesat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Tempat Tinggalku Bagian dari NKRI",
+    "prompt": "Bentuk nyata menjaga kebersihan lingkungan tempat tinggal sebagai bagian dari NKRI adalah ...",
+    "options": [
+      "Membuang bungkus makanan di selokan",
+      "Membiarkan sampah menumpuk di depan rumah",
+      "Mencoret-coret tembok pos ronda",
+      "Ikut kerja bakti membersihkan jalan dan taman"
+    ],
+    "correctAnswer": "Ikut kerja bakti membersihkan jalan dan taman",
+    "hintLevel1": "Pilih kegiatan yang dilakukan bersama warga supaya lingkungan jadi sehat.",
+    "hintLevel2": "Mencintai Indonesia dimulai dari merawat lingkungan sekitar rumah.",
+    "explanation": "Mengikuti kerja bakti menjaga lingkungan tetap bersih, sehat, dan nyaman untuk semua warga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Tempat Tinggalku Bagian dari NKRI",
+    "prompt": "Pemimpin di wilayah kelurahan disebut ...",
+    "options": [
+      "Gubernur",
+      "Bupati",
+      "Lurah",
+      "Camat"
+    ],
+    "correctAnswer": "Lurah",
+    "hintLevel1": "Namanya sangat mirip dengan nama wilayah yang dipimpinnya.",
+    "hintLevel2": "Camat memimpin kecamatan, sedangkan bupati memimpin kabupaten.",
+    "explanation": "Kelurahan dipimpin oleh seorang lurah, sedangkan desa dipimpin oleh seorang kepala desa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Tempat Tinggalku Bagian dari NKRI",
+    "prompt": "Jika di sebelah timur rumah Lani ada masjid dan matahari pagi terbit dari timur, maka masjid berada di arah ...",
+    "options": [
+      "Arah terbitnya matahari",
+      "Arah tenggelamnya matahari",
+      "Arah belakang kompas",
+      "Arah bawah denah"
+    ],
+    "correctAnswer": "Arah terbitnya matahari",
+    "hintLevel1": "Ingat dari mana matahari muncul setiap pagi.",
+    "hintLevel2": "Matahari selalu terbit di timur dan tenggelam di barat.",
+    "explanation": "Karena masjid berada di sebelah timur, maka masjid terletak di arah terbitnya matahari pada pagi hari.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Tempat Tinggalku Bagian dari NKRI",
+    "prompt": "Pulau-pulau di Indonesia seperti Sumatra, Jawa, Kalimantan, Sulawesi, dan Papua bersatu menjadi bagian dari ...",
+    "options": [
+      "Satu desa kecil",
+      "Satu sekolah saja",
+      "NKRI",
+      "Satu rukun tetangga"
+    ],
+    "correctAnswer": "NKRI",
+    "hintLevel1": "Wilayah yang sangat luas dari Sabang sampai Merauke membentuk negara kita.",
+    "hintLevel2": "Singkatan empat huruf ini menggambarkan persatuan seluruh rakyat Indonesia.",
+    "explanation": "Seluruh pulau dari Sabang sampai Merauke merupakan wilayah satu kesatuan dalam Negara Kesatuan Republik Indonesia (NKRI).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Tempat Tinggalku Bagian dari NKRI",
+    "prompt": "Warga yang rumahnya berada di dekat rumah kita disebut ...",
+    "options": [
+      "Penumpang",
+      "Tetangga",
+      "Wisatawan",
+      "Pelanggan"
+    ],
+    "correctAnswer": "Tetangga",
+    "hintLevel1": "Mereka adalah orang yang paling dekat saat kita butuh bantuan cepat di rumah.",
+    "hintLevel2": "Kita biasa menyapa mereka ketika berpapasan di gang atau halaman rumah.",
+    "explanation": "Tetangga adalah orang yang tinggal berdekatan dengan rumah kita, sehingga penting untuk selalu hidup rukun bersama mereka.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aturan Sekolahku",
+    "prompt": "Bel masuk berbunyi pukul 07.00 pagi. Sikap disiplin yang sesuai dengan aturan sekolah adalah ...",
+    "options": [
+      "Berangkat dari rumah pukul 07.30",
+      "Tetap bermain di kantin sampai siang",
+      "Datang sebelum bel masuk berbunyi",
+      "Masuk kelas sambil berlari-lari"
+    ],
+    "correctAnswer": "Datang sebelum bel masuk berbunyi",
+    "hintLevel1": "Anak yang patuh aturan selalu datang tepat waktu.",
+    "hintLevel2": "Tiba sedikit lebih awal membuat kita siap mengikuti pelajaran dengan tenang.",
+    "explanation": "Datang sebelum bel berbunyi merupakan bentuk disiplin dan kepatuhan terhadap aturan waktu di sekolah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aturan Sekolahku",
+    "prompt": "Aturan yang harus kita patuhi saat berada di perpustakaan sekolah adalah ...",
+    "options": [
+      "Menjaga ketenangan agar tidak mengganggu",
+      "Melipat halaman buku yang dibaca",
+      "Makan bakso di dekat rak buku",
+      "Berteriak memanggil teman dari kejauhan"
+    ],
+    "correctAnswer": "Menjaga ketenangan agar tidak mengganggu",
+    "hintLevel1": "Suasana apa yang dibutuhkan orang saat sedang membaca buku?",
+    "hintLevel2": "Di perpustakaan, kita membaca dengan pelan dan mengembalikan buku ke raknya.",
+    "explanation": "Perpustakaan adalah tempat membaca dan belajar, sehingga semua pengunjung wajib menjaga ketenangan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aturan Sekolahku",
+    "prompt": "Jadwal piket hari Selasa tercantum nama Bayu dan Citra. Tugas mereka adalah ...",
+    "options": [
+      "Pulang lebih awal dari teman lain",
+      "Membunyikan bel istirahat sesuka hati",
+      "Mengerjakan ulangan teman sebangku",
+      "Membersihkan kelas sesuai jadwal"
+    ],
+    "correctAnswer": "Membersihkan kelas sesuai jadwal",
+    "hintLevel1": "Ingat tujuan dibentuknya regu piket di setiap kelas.",
+    "hintLevel2": "Tugas piket biasanya meliputi menyapu lantai, menghapus papan tulis, dan merapikan meja.",
+    "explanation": "Regu piket bertanggung jawab menjaga kebersihan dan kerapian ruang kelas sesuai jadwal yang berlaku.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aturan Sekolahku",
+    "prompt": "Mengapa kita perlu memakai seragam sekolah sesuai hari yang telah ditentukan?",
+    "options": [
+      "Supaya tidak perlu belajar di kelas",
+      "Supaya terlihat rapi, tertib, dan sama rata",
+      "Supaya bisa jajan tanpa membayar",
+      "Supaya tas menjadi lebih berat"
+    ],
+    "correctAnswer": "Supaya terlihat rapi, tertib, dan sama rata",
+    "hintLevel1": "Pikirkan suasana sekolah jika semua siswa berpakaian seragam.",
+    "hintLevel2": "Seragam melatih kerapian dan tidak membeda-bedakan siswa di sekolah.",
+    "explanation": "Memakai seragam sesuai aturan melatih kedisiplinan, kerapian, dan menumbuhkan rasa kebersamaan antarsiswa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aturan Sekolahku",
+    "prompt": "Ketika upacara bendera berlangsung di halaman sekolah, sikap yang sesuai aturan adalah ...",
+    "options": [
+      "Berdiri tegak dan khidmat saat bendera dikibarkan",
+      "Mengobrol dengan teman di barisan",
+      "Duduk bermain tanah di belakang barisan",
+      "Makan kue kering secara sembunyi-sembunyi"
+    ],
+    "correctAnswer": "Berdiri tegak dan khidmat saat bendera dikibarkan",
+    "hintLevel1": "Upacara bendera adalah kegiatan untuk menghormati negara.",
+    "hintLevel2": "Sikap tubuh saat lagu Indonesia Raya dinyanyikan adalah sikap sempurna.",
+    "explanation": "Berdiri tegak dan khidmat saat upacara bendera menunjukkan kedisiplinan serta rasa cinta kepada tanah air.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aturan Sekolahku",
+    "prompt": "Contoh aturan tidak tertulis di sekolah yang tetap harus dijalankan adalah ...",
+    "options": [
+      "Jam masuk kelas pukul 07.00 pagi",
+      "Jadwal memakai seragam Pramuka hari Kamis",
+      "Memberi salam dengan sopan saat bertemu guru",
+      "Daftar denda buku perpustakaan yang hilang"
+    ],
+    "correctAnswer": "Memberi salam dengan sopan saat bertemu guru",
+    "hintLevel1": "Aturan tidak tertulis berasal dari kebiasaan sopan santun sehari-hari.",
+    "hintLevel2": "Jadwal jam dan seragam biasanya dicatat di tata tertib sekolah.",
+    "explanation": "Menyapa dan memberi salam kepada guru merupakan aturan tidak tertulis berupa kebiasaan sopan santun yang dijunjung tinggi di sekolah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aturan Sekolahku",
+    "prompt": "Saat istirahat di kantin, ada antrean panjang di depan penjual roti. Tindakan yang benar adalah ...",
+    "options": [
+      "Menerobos ke barisan paling depan",
+      "Ikut mengantre dengan tertib menunggu giliran",
+      "Menarik baju teman supaya mundur",
+      "Berteriak agar segera dilayani duluan"
+    ],
+    "correctAnswer": "Ikut mengantre dengan tertib menunggu giliran",
+    "hintLevel1": "Bagaimana perasaanmu jika seseorang menyerobot barisanmu?",
+    "hintLevel2": "Menunggu giliran di belakang barisan membuat keadaan tetap adil dan aman.",
+    "explanation": "Mengantre dengan tertib merupakan aturan penting agar suasana kantin aman, adil, dan tidak terjadi dorong-dorongan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aturan Sekolahku",
+    "prompt": "Akibat yang bisa terjadi jika siswa tidak mematuhi aturan membuang sampah pada tempatnya adalah ...",
+    "options": [
+      "Belajar di kelas menjadi lebih bersemangat",
+      "Udara di halaman terasa semakin segar",
+      "Sekolah mendapat piala kebersihan",
+      "Lingkungan sekolah menjadi kotor dan tidak sehat"
+    ],
+    "correctAnswer": "Lingkungan sekolah menjadi kotor dan tidak sehat",
+    "hintLevel1": "Bayangkan sampah berserakan di kelas dan halaman.",
+    "hintLevel2": "Sampah yang menumpuk bisa menimbulkan bau tidak sedap dan mendatangkan lalat.",
+    "explanation": "Melanggar aturan kebersihan membuat sekolah menjadi kotor, bau, dan berisiko menimbulkan penyakit.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aturan Sekolahku",
+    "prompt": "Rina sedang sakit demam sehingga tidak bisa berangkat ke sekolah. Menurut aturan sekolah, orang tua Rina sebaiknya ...",
+    "options": [
+      "Membiarkan guru menunggu tanpa kabar",
+      "Mengirimkan surat atau pesan izin kepada guru",
+      "Menyuruh Rina tetap masuk meski pusing",
+      "Melaporkan teman Rina ke kepala sekolah"
+    ],
+    "correctAnswer": "Mengirimkan surat atau pesan izin kepada guru",
+    "hintLevel1": "Guru perlu tahu alasan mengapa seorang siswa tidak hadir di kelas.",
+    "hintLevel2": "Memberi kabar secara resmi membantu guru mencatat kehadiran dengan benar.",
+    "explanation": "Jika berhalangan hadir karena sakit, kita wajib meminta izin kepada guru melalui surat atau pesan dari orang tua.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "A. Aturan Sekolahku",
+    "prompt": "Tujuan utama dibuatnya aturan di sekolah adalah agar seluruh warga sekolah dapat ...",
+    "options": [
+      "Merasa takut datang ke sekolah",
+      "Bermain sesuka hati sepanjang hari",
+      "Belajar dengan tertib, aman, dan nyaman",
+      "Saling menyalahkan saat ada masalah"
+    ],
+    "correctAnswer": "Belajar dengan tertib, aman, dan nyaman",
+    "hintLevel1": "Aturan tidak dibuat untuk menyusahkan, melainkan untuk kebaikan bersama.",
+    "hintLevel2": "Jika semua siswa tertib, kegiatan belajar berjalan lancar tanpa gangguan.",
+    "explanation": "Aturan sekolah dibuat untuk menciptakan ketertiban, keamanan, dan kenyamanan bagi semua warga sekolah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Kesepakatan Sekolahku",
+    "prompt": "Kesepakatan kelas biasanya dibuat bersama oleh ...",
+    "options": [
+      "Orang luar yang lewat di depan sekolah",
+      "Penjaga kantin dan sopir jemputan",
+      "Satu siswa yang paling besar saja",
+      "Guru dan seluruh siswa di kelas"
+    ],
+    "correctAnswer": "Guru dan seluruh siswa di kelas",
+    "hintLevel1": "Siapa saja yang akan menjalankan kesepakatan itu setiap hari di kelas?",
+    "hintLevel2": "Karena berlaku untuk warga kelas, semua anggota kelas ikut berdiskusi membuatnya.",
+    "explanation": "Kesepakatan kelas disusun bersama melalui diskusi antara guru dan seluruh siswa agar semua merasa memiliki dan mau menaatinya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Kesepakatan Sekolahku",
+    "prompt": "Cara yang baik untuk menentukan kesepakatan kelas ketika ada banyak usulan dari teman adalah ...",
+    "options": [
+      "Memilih usulan dengan berteriak paling keras",
+      "Bermusyawarah untuk mencari mufakat bersama",
+      "Menentukan sendiri tanpa bertanya ke teman",
+      "Mengabaikan usulan yang datang dari perempuan"
+    ],
+    "correctAnswer": "Bermusyawarah untuk mencari mufakat bersama",
+    "hintLevel1": "Kita perlu duduk bersama dan mendengarkan setiap pendapat.",
+    "hintLevel2": "Kebiasaan berdiskusi untuk mencapai keputusan bersama disebut musyawarah.",
+    "explanation": "Musyawarah dilakukan agar setiap usulan didengar dan keputusan yang diambil bisa diterima bersama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Kesepakatan Sekolahku",
+    "prompt": "Pendapat Doni tidak terpilih saat diskusi kesepakatan kelas. Sikap Doni yang terpuji adalah ...",
+    "options": [
+      "Menolak menjalankan kesepakatan kelas",
+      "Marah dan keluar meninggalkan kelas",
+      "Menerima hasil keputusan dengan lapang dada",
+      "Merobek kertas kesepakatan yang sudah ditempel"
+    ],
+    "correctAnswer": "Menerima hasil keputusan dengan lapang dada",
+    "hintLevel1": "Dalam diskusi bersama, tidak semua usulan pribadi harus terpilih.",
+    "hintLevel2": "Keputusan bersama harus tetap dihormati dan dijalankan oleh semua anggota.",
+    "explanation": "Menerima keputusan musyawarah dengan lapang dada menunjukkan sikap dewasa, sportif, dan menghargai kebersamaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Kesepakatan Sekolahku",
+    "prompt": "Mengapa kesepakatan kelas yang telah disetujui sering ditulis di kertas besar lalu ditempel di dinding?",
+    "options": [
+      "Agar semua warga kelas selalu ingat dan melaksanakannya",
+      "Hanya untuk menutupi cat dinding yang kusam",
+      "Agar siswa tidak perlu memperhatikan guru",
+      "Untuk dibaca saat musim liburan saja"
+    ],
+    "correctAnswer": "Agar semua warga kelas selalu ingat dan melaksanakannya",
+    "hintLevel1": "Tulisan yang mudah dilihat setiap hari membantu kita mengingat janji bersama.",
+    "hintLevel2": "Setiap kali masuk kelas, poster itu mengingatkan sikap baik yang harus dijaga.",
+    "explanation": "Menempelkan kesepakatan kelas di dinding memudahkan guru dan siswa mengingat serta menjalankan janji bersama setiap hari.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Kesepakatan Sekolahku",
+    "prompt": "Saat teman sedang menyampaikan usulannya dalam diskusi kelas, sikap yang sebaiknya kamu lakukan adalah ...",
+    "options": [
+      "Memotong pembicaraan sebelum ia selesai",
+      "Menertawakan suara teman yang pelan",
+      "Menggambar di buku tanpa mempedulikannya",
+      "Mendengarkan dengan tenang sampai ia selesai"
+    ],
+    "correctAnswer": "Mendengarkan dengan tenang sampai ia selesai",
+    "hintLevel1": "Bayangkan saat giliranmu berbicara, tentu kamu ingin didengarkan.",
+    "hintLevel2": "Menghargai pembicara adalah aturan penting dalam setiap diskusi.",
+    "explanation": "Mendengarkan dengan tenang sampai teman selesai berbicara menunjukkan rasa hormat dan membuat diskusi berjalan tertib.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Kesepakatan Sekolahku",
+    "prompt": "Jika kelas 3A sepakat untuk berkata sopan, tetapi ada teman yang tidak sengaja berkata kasar, sebaiknya kita ...",
+    "options": [
+      "Membalasnya dengan kata yang lebih kasar",
+      "Mengingatkannya dengan lembut dan sopan",
+      "Mengajaknya bertengkar di halaman sekolah",
+      "Langsung memusuhinya sepanjang semester"
+    ],
+    "correctAnswer": "Mengingatkannya dengan lembut dan sopan",
+    "hintLevel1": "Teguran yang disampaikan dengan ramah lebih mudah diterima.",
+    "hintLevel2": "Mengingatkan teman dengan baik membantu semua kembali menaati kesepakatan.",
+    "explanation": "Mengingatkan teman secara lembut membantu menjaga suasana kelas tetap rukun dan sesuai kesepakatan bersama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Kesepakatan Sekolahku",
+    "prompt": "Berikut ini yang merupakan contoh kalimat kesepakatan kelas yang baik dan positif adalah ...",
+    "options": [
+      "Saling menyayangi dan membantu teman yang kesulitan",
+      "Jika teman salah, semua harus menertawakan",
+      "Siswa boleh membuang kertas di bawah meja",
+      "Ketua kelas boleh bermain sepanjang pelajaran"
+    ],
+    "correctAnswer": "Saling menyayangi dan membantu teman yang kesulitan",
+    "hintLevel1": "Pilih kalimat yang berisi ajakan melakukan kebaikan bersama.",
+    "hintLevel2": "Kesepakatan positif biasanya mendorong sikap peduli, jujur, dan disiplin.",
+    "explanation": "Kalimat 'Saling menyayangi dan membantu teman yang kesulitan' adalah contoh kesepakatan positif untuk kebaikan kelas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Kesepakatan Sekolahku",
+    "prompt": "Setelah beberapa bulan, kelas merasa butuh menambah kesepakatan tentang kerapian sepatu. Apa yang bisa dilakukan?",
+    "options": [
+      "Menghapus seluruh kesepakatan yang lama",
+      "Menyuruh satu anak menata sepatu semua kelas",
+      "Mengadakan diskusi lagi untuk memperbarui kesepakatan",
+      "Membiarkan sepatu berserakan di depan pintu"
+    ],
+    "correctAnswer": "Mengadakan diskusi lagi untuk memperbarui kesepakatan",
+    "hintLevel1": "Kesepakatan kelas boleh dievaluasi jika muncul kebutuhan baru.",
+    "hintLevel2": "Seperti saat membuatnya dulu, perubahan juga perlu dibicarakan bersama.",
+    "explanation": "Kesepakatan sekolah atau kelas dapat ditinjau dan diperbarui bersama melalui diskusi sesuai kebutuhan yang ada.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Kesepakatan Sekolahku",
+    "prompt": "Jika usulan dalam musyawarah tidak segera mencapai mufakat setelah berdiskusi lama, langkah yang dapat ditempuh adalah ...",
+    "options": [
+      "Membiarkan masalah tanpa penyelesaian",
+      "Membatalkan semua kegiatan belajar",
+      "Meminta guru menentukan secara rahasia",
+      "Pemungutan suara terbanyak secara jujur"
+    ],
+    "correctAnswer": "Pemungutan suara terbanyak secara jujur",
+    "hintLevel1": "Cara ini menghitung berapa banyak anggota yang setuju pada tiap pilihan.",
+    "hintLevel2": "Istilah lainnya adalah voting, dilakukan hanya bila mufakat belum tercapai.",
+    "explanation": "Apabila musyawarah belum mencapai mufakat, keputusan bersama dapat diambil melalui pemungutan suara terbanyak secara adil.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "B. Kesepakatan Sekolahku",
+    "prompt": "Perbedaan utama antara kesepakatan kelas dan keinginan pribadi adalah ...",
+    "options": [
+      "Kesepakatan kelas diputuskan bersama untuk kepentingan semua",
+      "Keinginan pribadi wajib ditaati seluruh sekolah",
+      "Kesepakatan kelas berlaku hanya untuk ketua kelas",
+      "Kesepakatan kelas tidak boleh diketahui oleh guru"
+    ],
+    "correctAnswer": "Kesepakatan kelas diputuskan bersama untuk kepentingan semua",
+    "hintLevel1": "Ingat siapa yang membuat dan menerima manfaat kesepakatan kelas.",
+    "hintLevel2": "Keinginan pribadi hanya untuk diri sendiri, sedangkan kesepakatan untuk bersama.",
+    "explanation": "Kesepakatan kelas disusun dan diputuskan bersama demi kebaikan seluruh siswa, bukan hanya satu orang saja.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "C. Hak dan Kewajibanku di Rumah",
+    "prompt": "Segala sesuatu yang wajib atau harus kita lakukan dengan penuh tanggung jawab disebut ...",
+    "options": [
+      "Kewajiban",
+      "Hadiah",
+      "Keinginan",
+      "Liburan"
+    ],
+    "correctAnswer": "Kewajiban",
+    "hintLevel1": "Ini adalah pasangan dari kata hak.",
+    "hintLevel2": "Merapikan tempat tidur dan menghormati orang tua termasuk contoh kata ini.",
+    "explanation": "Kewajiban adalah sesuatu yang harus dilaksanakan dengan penuh tanggung jawab sebelum menuntut hak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "C. Hak dan Kewajibanku di Rumah",
+    "prompt": "Contoh hak anak yang seharusnya didapatkan di rumah adalah ...",
+    "options": [
+      "Merapikan mainan sendiri setelah bermain",
+      "Mendapat kasih sayang dan perlindungan dari orang tua",
+      "Mencuci piring makan siang sendiri",
+      "Membuang sampah dapur setiap pagi"
+    ],
+    "correctAnswer": "Mendapat kasih sayang dan perlindungan dari orang tua",
+    "hintLevel1": "Hak adalah sesuatu yang pantas kita terima.",
+    "hintLevel2": "Pilihan lainnya adalah pekerjaan atau tugas yang harus kita lakukan.",
+    "explanation": "Mendapatkan kasih sayang, makan bergizi, tempat tinggal nyaman, dan perlindungan merupakan hak anak di rumah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "C. Hak dan Kewajibanku di Rumah",
+    "prompt": "Setelah selesai bermain balok kayu di ruang keluarga, kewajibanmu adalah ...",
+    "options": [
+      "Membiarkannya agar orang tua tersandung",
+      "Menyuruh tetangga membereskannya",
+      "Menangis sampai adik mau merapikannya",
+      "Merapikan kembali mainan ke tempatnya"
+    ],
+    "correctAnswer": "Merapikan kembali mainan ke tempatnya",
+    "hintLevel1": "Barang yang kita pakai sendiri harus kita jaga dan bereskan.",
+    "hintLevel2": "Merapikan mainan membuat rumah kembali bersih dan aman.",
+    "explanation": "Merapikan mainan setelah selesai bermain adalah kewajiban anak di rumah agar rumah tetap rapi dan aman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "C. Hak dan Kewajibanku di Rumah",
+    "prompt": "Ibu sudah menyiapkan makanan sehat untuk makan malam. Kewajiban yang sesuai saat berada di meja makan adalah ...",
+    "options": [
+      "Menyisakan banyak nasi lalu membuangnya",
+      "Memilih hanya kerupuk sambil merajuk",
+      "Berdoa dan menghabiskan makanan dengan baik",
+      "Makan sambil berlari keliling ruangan"
+    ],
+    "correctAnswer": "Berdoa dan menghabiskan makanan dengan baik",
+    "hintLevel1": "Ingat cara bersyukur atas makanan yang kita terima.",
+    "hintLevel2": "Makanan bergizi adalah hak kita, sehingga kita berkewajiban menghargainya.",
+    "explanation": "Berdoa sebelum makan dan menghabiskan makanan yang diambil adalah kewajiban sebagai bentuk syukur atas hak mendapat makanan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "C. Hak dan Kewajibanku di Rumah",
+    "prompt": "Nadia ingin segera bermain sepeda di sore hari, tetapi PR matematika belum selesai. Agar hak dan kewajiban seimbang, Nadia sebaiknya ...",
+    "options": [
+      "Bermain sampai malam dan melupakan PR",
+      "Mengerjakan PR terlebih dahulu, lalu bermain",
+      "Menyobek buku PR agar tidak terlihat",
+      "Meminta Ibu mengerjakan semua soal PR"
+    ],
+    "correctAnswer": "Mengerjakan PR terlebih dahulu, lalu bermain",
+    "hintLevel1": "Ingat aturan sederhana tentang mana yang didahulukan antara kewajiban dan hak.",
+    "hintLevel2": "Belajar adalah kewajiban utama seorang pelajar sebelum menikmati waktu bermain.",
+    "explanation": "Melaksanakan kewajiban belajar terlebih dahulu sebelum bermain membuat hak dan kewajiban berjalan seimbang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "C. Hak dan Kewajibanku di Rumah",
+    "prompt": "Segala sesuatu yang pantas kita terima atau miliki sejak lahir disebut ...",
+    "options": [
+      "Hak",
+      "Tugas",
+      "Sanksi",
+      "Larangan"
+    ],
+    "correctAnswer": "Hak",
+    "hintLevel1": "Kebalikan dari kewajiban.",
+    "hintLevel2": "Contohnya adalah mendapat waktu istirahat, makan, dan rasa aman di rumah.",
+    "explanation": "Hak adalah sesuatu yang semestinya diterima oleh setiap orang, termasuk anak-anak di lingkungan keluarga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "C. Hak dan Kewajibanku di Rumah",
+    "prompt": "Lampu kamar mandi dibiarkan menyala padahal tidak ada yang memakainya. Kewajiban anak di rumah terhadap listrik adalah ...",
+    "options": [
+      "Menyalakan semua lampu di siang hari",
+      "Membuka kulkas terus-menerus",
+      "Mematikan lampu bila tidak digunakan",
+      "Menonton televisi sambil tertidur pulas"
+    ],
+    "correctAnswer": "Mematikan lampu bila tidak digunakan",
+    "hintLevel1": "Ini adalah bagian dari kewajiban menghemat energi di rumah.",
+    "hintLevel2": "Tindakan kecil ini juga membantu meringankan tagihan listrik orang tua.",
+    "explanation": "Mematikan lampu dan peralatan listrik yang tidak dipakai adalah kewajiban kita untuk menghemat energi di rumah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "C. Hak dan Kewajibanku di Rumah",
+    "prompt": "Ketika ayah memberi nasihat agar tidak tidur terlalu larut malam, sikap yang menunjukkan kewajiban anak adalah ...",
+    "options": [
+      "Menutup telinga sambil berteriak",
+      "Tetap bermain gawai sampai tengah malam",
+      "Menjawab dengan nada marah",
+      "Mendengarkan dan mematuhi nasihat ayah"
+    ],
+    "correctAnswer": "Mendengarkan dan mematuhi nasihat ayah",
+    "hintLevel1": "Nasihat orang tua bertujuan menjaga kesehatan kita.",
+    "hintLevel2": "Menghormati orang tua adalah salah satu kewajiban utama anak di rumah.",
+    "explanation": "Mendengarkan dan mematuhi nasihat baik dari orang tua merupakan kewajiban anak sebagai wujud rasa hormat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "C. Hak dan Kewajibanku di Rumah",
+    "prompt": "Manakah di bawah ini yang termasuk hak anak untuk beristirahat di rumah?",
+    "options": [
+      "Menyapu teras setiap sore",
+      "Mendapat waktu tidur yang cukup di kamar nyaman",
+      "Menyiram tanaman di pot bunga",
+      "Menata sepatu di rak dekat pintu"
+    ],
+    "correctAnswer": "Mendapat waktu tidur yang cukup di kamar nyaman",
+    "hintLevel1": "Pilih hal yang membuat tubuh kita segar kembali setelah lelah belajar.",
+    "hintLevel2": "Pilihan lainnya adalah contoh membantu pekerjaan rumah.",
+    "explanation": "Tidur cukup di ruangan yang aman dan nyaman merupakan hak anak untuk menjaga kesehatan tubuhnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "C. Hak dan Kewajibanku di Rumah",
+    "prompt": "Jika semua anggota keluarga menjalankan kewajiban masing-masing di rumah dengan baik, suasana rumah akan menjadi ...",
+    "options": [
+      "Berantakan dan penuh pertengkaran",
+      "Menegangkan setiap hari",
+      "Rapi, nyaman, dan penuh kehangatan",
+      "Sepi tanpa ada yang peduli"
+    ],
+    "correctAnswer": "Rapi, nyaman, dan penuh kehangatan",
+    "hintLevel1": "Bayangkan semua orang saling membantu merawat rumah.",
+    "hintLevel2": "Saat kewajiban dijalankan, hak setiap anggota keluarga pun terpenuhi.",
+    "explanation": "Pelaksanaan hak dan kewajiban secara seimbang menciptakan rumah yang bersih, nyaman, dan harmonis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "D. Hak dan Kewajibanku di Sekolah",
+    "prompt": "Contoh hak yang diterima setiap siswa ketika berada di sekolah adalah ...",
+    "options": [
+      "Mengerjakan latihan soal dengan jujur",
+      "Membersihkan papan tulis setelah pelajaran",
+      "Mendapat pelajaran dan bimbingan dari guru",
+      "Menjaga kebersihan meja dan kursi kelas"
+    ],
+    "correctAnswer": "Mendapat pelajaran dan bimbingan dari guru",
+    "hintLevel1": "Ingat tujuan utamamu datang ke sekolah setiap pagi.",
+    "hintLevel2": "Hak adalah hal yang kamu terima dari sekolah, bukan tugas yang kamu kerjakan.",
+    "explanation": "Mendapatkan ilmu, pelajaran, dan bimbingan dari guru merupakan hak dasar setiap siswa di sekolah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "D. Hak dan Kewajibanku di Sekolah",
+    "prompt": "Saat guru sedang menjelaskan pelajaran di depan kelas, kewajiban siswa adalah ...",
+    "options": [
+      "Mengobrol dengan teman di bangku belakang",
+      "Bermain pesawat kertas",
+      "Tidur di atas meja belajar",
+      "Mendengarkan dengan sungguh-sungguh"
+    ],
+    "correctAnswer": "Mendengarkan dengan sungguh-sungguh",
+    "hintLevel1": "Supaya paham materi, perhatian kita harus tertuju ke depan.",
+    "hintLevel2": "Ini juga bentuk rasa hormat kepada guru yang sedang mengajar.",
+    "explanation": "Mendengarkan penjelasan guru dengan sungguh-sungguh adalah kewajiban siswa agar dapat memahami pelajaran.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "D. Hak dan Kewajibanku di Sekolah",
+    "prompt": "Kamu sudah meminjam buku cerita dari perpustakaan sekolah. Kewajibanmu terhadap buku tersebut adalah ...",
+    "options": [
+      "Mencoret gambar di halaman buku",
+      "Merawatnya dan mengembalikan tepat waktu",
+      "Menyimpannya terus di rumah selamanya",
+      "Meminjamkannya lagi tanpa izin petugas"
+    ],
+    "correctAnswer": "Merawatnya dan mengembalikan tepat waktu",
+    "hintLevel1": "Buku perpustakaan adalah milik bersama yang juga akan dibaca teman lain.",
+    "hintLevel2": "Menjaga kondisinya tetap utuh membuat siswa lain juga bisa menikmati buku itu.",
+    "explanation": "Merawat buku pinjaman dan mengembalikannya sesuai batas waktu adalah kewajiban siswa terhadap fasilitas sekolah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "D. Hak dan Kewajibanku di Sekolah",
+    "prompt": "Fajar belum mengerti cara mengerjakan soal penjumlahan di kelas. Hak yang boleh dilakukan Fajar adalah ...",
+    "options": [
+      "Mengangkat tangan dan bertanya kepada guru",
+      "Pulang tanpa izin sebelum bel berbunyi",
+      "Menangis lalu merobek lembar tugas",
+      "Menyontek buku milik teman sebangku"
+    ],
+    "correctAnswer": "Mengangkat tangan dan bertanya kepada guru",
+    "hintLevel1": "Siswa berhak mendapat penjelasan ulang jika masih bingung.",
+    "hintLevel2": "Sebelum berbicara, tunjukkan sikap sopan dengan mengangkat tangan.",
+    "explanation": "Setiap siswa berhak bertanya secara sopan kepada guru apabila ada materi pelajaran yang belum dipahami.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "D. Hak dan Kewajibanku di Sekolah",
+    "prompt": "Meja belajar di kelas menjadi tempat kita menulis setiap hari. Kewajiban kita terhadap meja dan kursi tersebut adalah ...",
+    "options": [
+      "Menggambarinya dengan spidol permanen",
+      "Melepas baut kursi dengan penggaris",
+      "Berdiri dan melompat-lompat di atas meja",
+      "Menggunakannya dengan baik dan tidak merusaknya"
+    ],
+    "correctAnswer": "Menggunakannya dengan baik dan tidak merusaknya",
+    "hintLevel1": "Fasilitas sekolah digunakan bersama dan harus tahan lama.",
+    "hintLevel2": "Menjaga barang sekolah tetap bersih membantu adik kelas nanti juga.",
+    "explanation": "Menjaga meja, kursi, dan fasilitas sekolah agar tidak rusak atau kotor adalah kewajiban setiap siswa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "D. Hak dan Kewajibanku di Sekolah",
+    "prompt": "Di sekolah, guru memberikan kesempatan yang sama kepada semua siswa untuk mencoba alat olahraga. Hal ini menunjukkan bahwa siswa memiliki hak untuk ...",
+    "options": [
+      "Melarang teman lain ikut bermain",
+      "Membolos saat pelajaran olahraga",
+      "Diperlakukan secara adil oleh sekolah",
+      "Membawa pulang bola milik sekolah"
+    ],
+    "correctAnswer": "Diperlakukan secara adil oleh sekolah",
+    "hintLevel1": "Semua anak mendapatkan kesempatan yang sama tanpa pilih kasih.",
+    "hintLevel2": "Perlakuan yang setara dan tidak membeda-bedakan disebut adil.",
+    "explanation": "Setiap siswa berhak mendapatkan perlakuan yang adil tanpa membedakan asal, suku, maupun penampilan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "D. Hak dan Kewajibanku di Sekolah",
+    "prompt": "Contoh kewajiban siswa terhadap seluruh warga sekolah termasuk penjaga sekolah dan petugas kebersihan adalah ...",
+    "options": [
+      "Bersikap sopan dan menghormati mereka",
+      "Berbicara kasar karena mereka lebih tua",
+      "Membuang sampah sembarangan di depan mereka",
+      "Mengolok-olok pekerjaan mereka bersama teman"
+    ],
+    "correctAnswer": "Bersikap sopan dan menghormati mereka",
+    "hintLevel1": "Semua warga sekolah berjasa membuat sekolah menjadi tempat yang nyaman.",
+    "hintLevel2": "Ucapan salam dan terima kasih adalah wujud penghargaan sederhana.",
+    "explanation": "Semua warga sekolah, baik guru, teman, maupun petugas kebersihan, wajib kita hormati dengan bersikap sopan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "D. Hak dan Kewajibanku di Sekolah",
+    "prompt": "Agar seluruh siswa dapat menikmati hak belajar di kelas yang bersih, kewajiban yang harus dilakukan bersama adalah ...",
+    "options": [
+      "Menyembunyikan sampah di dalam laci",
+      "Melaksanakan piket dan membuang sampah pada tempatnya",
+      "Menunggu penjaga sekolah menyapu semua kelas",
+      "Membiarkan kertas sobekan di bawah kursi"
+    ],
+    "correctAnswer": "Melaksanakan piket dan membuang sampah pada tempatnya",
+    "hintLevel1": "Kebersihan kelas adalah tanggung jawab bersama seluruh siswa.",
+    "hintLevel2": "Kewajiban dilakukan agar hak belajar di ruang bersih dapat dirasakan semua.",
+    "explanation": "Menjalankan piket kelas dan membuang sampah di tempat sampah adalah kewajiban bersama demi kelas yang nyaman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "D. Hak dan Kewajibanku di Sekolah",
+    "prompt": "Ketika ulangan berlangsung, kewajiban siswa agar memperoleh nilai yang membanggakan adalah ...",
+    "options": [
+      "Mengerjakan soal dengan jujur dan mandiri",
+      "Bertanya jawaban kepada teman sebelah",
+      "Membuka catatan di bawah meja",
+      "Menulis jawaban teman tanpa berpikir"
+    ],
+    "correctAnswer": "Mengerjakan soal dengan jujur dan mandiri",
+    "hintLevel1": "Nilai terbaik berasal dari hasil usaha sendiri.",
+    "hintLevel2": "Kejujuran melatih kita menjadi anak yang dapat dipercaya.",
+    "explanation": "Mengerjakan ulangan secara jujur dan mandiri adalah kewajiban siswa yang mencerminkan tanggung jawab belajar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 1,
+    "chapterTag": "D. Hak dan Kewajibanku di Sekolah",
+    "prompt": "Sebelum menuntut hak untuk mendapat nilai bagus di sekolah, kewajiban yang harus kita lakukan adalah ...",
+    "options": [
+      "Bermain setiap sore tanpa membuka buku",
+      "Menunda pekerjaan rumah sampai terlambat",
+      "Sering tidak masuk kelas tanpa izin",
+      "Rajin belajar dan menyelesaikan tugas sekolah"
+    ],
+    "correctAnswer": "Rajin belajar dan menyelesaikan tugas sekolah",
+    "hintLevel1": "Hasil yang baik selalu dimulai dari usaha yang sungguh-sungguh.",
+    "hintLevel2": "Pikirkan tugas utama siswa setiap hari baik di sekolah maupun di rumah.",
+    "explanation": "Kita perlu mendahulukan kewajiban rajin belajar dan mengerjakan tugas agar pantas meraih hasil yang baik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Kekayaan Suku Bangsaku",
+    "prompt": "Semboyan bangsa Indonesia yang berarti 'berbeda-beda tetapi tetap satu jua' adalah ...",
+    "options": [
+      "Tut Wuri Handayani",
+      "Bhinneka Tunggal Ika",
+      "Ing Ngarsa Sung Tuladha",
+      "Bersatu Kita Teguh"
+    ],
+    "correctAnswer": "Bhinneka Tunggal Ika",
+    "hintLevel1": "Semboyan ini tertulis pada pita yang dicengkeram burung Garuda Pancasila.",
+    "hintLevel2": "Kalimat ini berasal dari bahasa Jawa Kuno yang mengingatkan persatuan.",
+    "explanation": "Bhinneka Tunggal Ika adalah semboyan negara Indonesia yang artinya berbeda-beda tetapi tetap satu jua.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Kekayaan Suku Bangsaku",
+    "prompt": "Suku Batak merupakan salah satu suku bangsa besar di Indonesia yang berasal dari provinsi ...",
+    "options": [
+      "Sumatra Utara",
+      "Bali",
+      "Kalimantan Selatan",
+      "Papua Barat"
+    ],
+    "correctAnswer": "Sumatra Utara",
+    "hintLevel1": "Suku ini banyak tinggal di sekitar Danau Toba.",
+    "hintLevel2": "Provinsi ini berada di bagian utara Pulau Sumatra.",
+    "explanation": "Suku Batak berasal dari Sumatra Utara dan dikenal antara lain dengan kain tenun ulos serta keragaman marganya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Kekayaan Suku Bangsaku",
+    "prompt": "Suku Dayak banyak mendiami wilayah pulau ...",
+    "options": [
+      "Jawa",
+      "Madura",
+      "Kalimantan",
+      "Lombok"
+    ],
+    "correctAnswer": "Kalimantan",
+    "hintLevel1": "Pulau ini dikenal memiliki hutan yang sangat luas di tengah Indonesia.",
+    "hintLevel2": "Pulau ini juga merupakan lokasi Rumah Panjang dan Rumah Lamin.",
+    "explanation": "Suku Dayak adalah suku asli yang banyak tinggal di berbagai wilayah Pulau Kalimantan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Kekayaan Suku Bangsaku",
+    "prompt": "Tono berasal dari suku Jawa, sedangkan Yance berasal dari suku Asmat di Papua. Sikap yang tepat di antara mereka adalah ...",
+    "options": [
+      "Hanya mau berteman dengan suku sendiri",
+      "Mengejek warna kulit dan logat bicara teman",
+      "Berdebat tentang suku mana yang paling hebat",
+      "Saling menghormati dan berteman dengan rukun"
+    ],
+    "correctAnswer": "Saling menghormati dan berteman dengan rukun",
+    "hintLevel1": "Semua suku di Indonesia adalah saudara sebangsa.",
+    "hintLevel2": "Perbedaan asal daerah justru memperkaya persahabatan kita.",
+    "explanation": "Meski berasal dari suku berbeda, kita wajib saling menghormati dan menjaga kerukunan sebagai sesama anak Indonesia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Kekayaan Suku Bangsaku",
+    "prompt": "Suku Minangkabau berasal dari provinsi ...",
+    "options": [
+      "Sumatra Barat",
+      "Sulawesi Utara",
+      "Jawa Timur",
+      "Nusa Tenggara Timur"
+    ],
+    "correctAnswer": "Sumatra Barat",
+    "hintLevel1": "Daerah ini terkenal dengan rumah adat beratap runcing seperti tanduk kerbau.",
+    "hintLevel2": "Makanan terkenal dari daerah ini adalah rendang.",
+    "explanation": "Suku Minangkabau berasal dari Sumatra Barat dan terkenal dengan Rumah Gadang serta masakan rendang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Kekayaan Suku Bangsaku",
+    "prompt": "Suku Betawi merupakan suku bangsa yang menjadi penduduk asli daerah ...",
+    "options": [
+      "Makassar",
+      "Jakarta",
+      "Medan",
+      "Jayapura"
+    ],
+    "correctAnswer": "Jakarta",
+    "hintLevel1": "Suku ini erat dengan kesenian ondel-ondel dan makanan kerak telor.",
+    "hintLevel2": "Kota ini dikenal sebagai kota metropolitan besar di pantai utara Jawa.",
+    "explanation": "Suku Betawi adalah penduduk asli Jakarta yang memiliki budaya khas seperti ondel-ondel dan kerak telor.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Kekayaan Suku Bangsaku",
+    "prompt": "Suku Bugis dan suku Toraja adalah dua contoh suku bangsa yang berasal dari pulau ...",
+    "options": [
+      "Bali",
+      "Bangka",
+      "Sumatra",
+      "Sulawesi"
+    ],
+    "correctAnswer": "Sulawesi",
+    "hintLevel1": "Pulau ini memiliki bentuk yang mirip huruf K di peta Indonesia.",
+    "hintLevel2": "Suku Bugis terkenal sebagai pelaut ulung, dan Toraja punya rumah adat Tongkonan.",
+    "explanation": "Suku Bugis dan suku Toraja berasal dari Pulau Sulawesi, tepatnya banyak mendiami wilayah Sulawesi Selatan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Kekayaan Suku Bangsaku",
+    "prompt": "Mengapa negara kita memiliki sangat banyak suku bangsa yang berbeda?",
+    "options": [
+      "Karena Indonesia hanya punya satu pulau kecil",
+      "Karena semua penduduk Indonesia berasal dari satu kota",
+      "Karena Indonesia terdiri atas banyak pulau yang tersebar luas",
+      "Karena setiap desa dilarang saling mengenal"
+    ],
+    "correctAnswer": "Karena Indonesia terdiri atas banyak pulau yang tersebar luas",
+    "hintLevel1": "Lihat bentuk wilayah Indonesia di peta yang terbentang dari barat ke timur.",
+    "hintLevel2": "Pulau yang berbeda membuat masyarakat mengembangkan kebiasaan yang unik.",
+    "explanation": "Indonesia adalah negara kepulauan yang sangat luas sehingga tumbuh ribuan suku bangsa dengan kekhasan masing-masing.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Kekayaan Suku Bangsaku",
+    "prompt": "Suku Sunda banyak tinggal di wilayah provinsi ...",
+    "options": [
+      "Aceh",
+      "Papua Selatan",
+      "Jawa Barat",
+      "Maluku"
+    ],
+    "correctAnswer": "Jawa Barat",
+    "hintLevel1": "Suku ini dekat dengan kesenian angklung dan tari jaipong.",
+    "hintLevel2": "Provinsi ini berada di bagian barat Pulau Jawa dengan ibu kota Bandung.",
+    "explanation": "Suku Sunda sebagian besar mendiami Provinsi Jawa Barat dan Banten dengan budaya khas seperti angklung.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Kekayaan Suku Bangsaku",
+    "prompt": "Keberagaman suku bangsa di Indonesia harus kita pandang sebagai ...",
+    "options": [
+      "Alasan untuk sering bertengkar",
+      "Kekayaan bangsa yang harus dijaga bersama",
+      "Masalah yang membuat kita terpecah belah",
+      "Beban bagi anak-anak di sekolah"
+    ],
+    "correctAnswer": "Kekayaan bangsa yang harus dijaga bersama",
+    "hintLevel1": "Bayangkan Indonesia seperti pelangi dengan banyak warna indah.",
+    "hintLevel2": "Perbedaan membuat bangsa kita unik dan patut dibanggakan.",
+    "explanation": "Keberagaman suku bangsa adalah anugerah dan kekayaan bangsa Indonesia yang harus disyukuri serta dijaga persatuannya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Kekayaan Budaya Indonesia",
+    "prompt": "Rumah adat khas suku Minangkabau di Sumatra Barat yang atapnya melengkung runcing disebut ...",
+    "options": [
+      "Rumah Joglo",
+      "Rumah Limas",
+      "Rumah Honai",
+      "Rumah Gadang"
+    ],
+    "correctAnswer": "Rumah Gadang",
+    "hintLevel1": "Bentuk atap rumah ini menyerupai tanduk kerbau.",
+    "hintLevel2": "Dalam bahasa setempat, nama rumah ini berarti rumah besar.",
+    "explanation": "Rumah Gadang adalah rumah adat masyarakat Minangkabau di Sumatra Barat yang terkenal dengan atap gonjongnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Kekayaan Budaya Indonesia",
+    "prompt": "Alat musik tradisional dari Jawa Barat yang terbuat dari bambu dan dimainkan dengan cara digoyangkan adalah ...",
+    "options": [
+      "Tifa",
+      "Sasando",
+      "Angklung",
+      "Kolintang"
+    ],
+    "correctAnswer": "Angklung",
+    "hintLevel1": "Alat musik ini menghasilkan bunyi indah bila dimainkan bersama-sama oleh banyak orang.",
+    "hintLevel2": "Tifa dipukul, sedangkan sasando dipetik.",
+    "explanation": "Angklung adalah alat musik bambu khas Jawa Barat yang menghasilkan nada ketika digoyangkan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Kekayaan Budaya Indonesia",
+    "prompt": "Rumah adat Honai yang berbentuk bulat dengan atap jerami untuk menahan udara dingin berasal dari ...",
+    "options": [
+      "Papua",
+      "Riau",
+      "Jawa Tengah",
+      "Bali"
+    ],
+    "correctAnswer": "Papua",
+    "hintLevel1": "Rumah adat ini banyak dijumpai di daerah pegunungan di bagian timur Indonesia.",
+    "hintLevel2": "Dinding kayu dan atap jeraminya membantu menghangatkan tubuh di malam hari.",
+    "explanation": "Honai adalah rumah adat khas Papua, terutama di wilayah pegunungan seperti Wamena, yang dirancang agar terasa hangat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Kekayaan Budaya Indonesia",
+    "prompt": "Tarian tradisional dari Aceh yang ditarikan dengan gerakan tangan cepat, kompak, dan posisi duduk berbaris adalah ...",
+    "options": [
+      "Tari Kecak",
+      "Tari Saman",
+      "Tari Pendet",
+      "Tari Piring"
+    ],
+    "correctAnswer": "Tari Saman",
+    "hintLevel1": "Para penari bertepuk tangan dan menepuk dada secara serempak.",
+    "hintLevel2": "Tari Kecak dan Pendet berasal dari Bali, sedangkan Tari Piring dari Sumatra Barat.",
+    "explanation": "Tari Saman berasal dari Aceh dan terkenal dengan kekompakan gerakan duduk serta tepukan tangan penarinya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Kekayaan Budaya Indonesia",
+    "prompt": "Makanan khas Palembang, Sumatra Selatan, yang terbuat dari olahan ikan dan disajikan dengan kuah cuko adalah ...",
+    "options": [
+      "Gudeg",
+      "Papeda",
+      "Pempek",
+      "Rawon"
+    ],
+    "correctAnswer": "Pempek",
+    "hintLevel1": "Makanan ini sering dilengkapi potongan timun dan mi kuning.",
+    "hintLevel2": "Gudeg khas Yogyakarta, sedangkan papeda khas Papua dan Maluku.",
+    "explanation": "Pempek adalah makanan khas Palembang yang disajikan bersama kuah cuko bercita rasa asam, manis, dan sedikit pedas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Kekayaan Budaya Indonesia",
+    "prompt": "Kain tradisional khas suku Batak di Sumatra Utara yang sering dipakai dalam acara adat disebut ...",
+    "options": [
+      "Beskap",
+      "Baju Bodo",
+      "Kebaya Encim",
+      "Kain Ulos"
+    ],
+    "correctAnswer": "Kain Ulos",
+    "hintLevel1": "Kain tenun ini biasanya diselempangkan di bahu sebagai lambang kasih sayang.",
+    "hintLevel2": "Baju Bodo merupakan pakaian adat dari Sulawesi Selatan.",
+    "explanation": "Ulos adalah kain tenun khas Batak dari Sumatra Utara yang bernilai tinggi dalam berbagai upacara adat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Kekayaan Budaya Indonesia",
+    "prompt": "Sikap yang dapat kita lakukan di sekolah untuk ikut melestarikan budaya Indonesia adalah ...",
+    "options": [
+      "Mengejek tarian daerah yang berbeda",
+      "Senang belajar tari daerah dan memakai batik",
+      "Merasa malu memakai baju batik",
+      "Menolak menonton pertunjukan wayang"
+    ],
+    "correctAnswer": "Senang belajar tari daerah dan memakai batik",
+    "hintLevel1": "Budaya akan tetap hidup jika generasi muda mau mengenalnya.",
+    "hintLevel2": "Memakai pakaian tradisional saat hari tertentu adalah contoh bangga berbudaya.",
+    "explanation": "Mempelajari kesenian daerah dan bangga memakai batik merupakan cara sederhana melestarikan budaya Indonesia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Kekayaan Budaya Indonesia",
+    "prompt": "Rumah Joglo merupakan rumah adat yang berasal dari daerah ...",
+    "options": [
+      "Jawa Tengah dan Yogyakarta",
+      "Aceh dan Sumatra Utara",
+      "Sulawesi Tenggara",
+      "Kalimantan Barat"
+    ],
+    "correctAnswer": "Jawa Tengah dan Yogyakarta",
+    "hintLevel1": "Rumah adat ini mempunyai empat tiang penyangga utama yang disebut soko guru.",
+    "hintLevel2": "Daerah asalnya juga terkenal dengan makanan gudeg dan kesenian wayang kulit.",
+    "explanation": "Rumah Joglo adalah rumah adat khas masyarakat Jawa di Jawa Tengah dan Yogyakarta.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Kekayaan Budaya Indonesia",
+    "prompt": "Alat musik tradisional Sasando yang menggunakan daun lontar sebagai bagian wadah bunyi berasal dari ...",
+    "options": [
+      "Lampung",
+      "Jambi",
+      "Banten",
+      "Nusa Tenggara Timur"
+    ],
+    "correctAnswer": "Nusa Tenggara Timur",
+    "hintLevel1": "Alat musik petik ini berasal dari Pulau Rote.",
+    "hintLevel2": "Pulau Rote terletak di provinsi di bagian timur kepulauan Nusa Tenggara.",
+    "explanation": "Sasando adalah alat musik petik tradisional khas Pulau Rote di Provinsi Nusa Tenggara Timur (NTT).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Kekayaan Budaya Indonesia",
+    "prompt": "Temanmu membawakan makanan khas dari daerah asalnya saat acara kelas. Sikap yang menunjukkan menghargai budaya adalah ...",
+    "options": [
+      "Menghargainya dan mengucapkan terima kasih bila mencoba",
+      "Menolak dengan wajah cemberut",
+      "Menyuruh teman membuang makanan itu",
+      "Menutup hidung dan menghina baunya"
+    ],
+    "correctAnswer": "Menghargainya dan mengucapkan terima kasih bila mencoba",
+    "hintLevel1": "Setiap daerah memiliki cita rasa masakan tradisional yang berbeda.",
+    "hintLevel2": "Menghargai usaha teman membuat acara kebersamaan terasa hangat.",
+    "explanation": "Menghargai makanan khas daerah lain dan berterima kasih atas kebaikan teman menunjukkan sikap toleran terhadap keberagaman budaya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "C. Bahasa Persatuanku",
+    "prompt": "Bahasa persatuan yang menyatukan seluruh masyarakat dari berbagai suku di Indonesia adalah ...",
+    "options": [
+      "Bahasa Indonesia",
+      "Bahasa Jawa",
+      "Bahasa Sunda",
+      "Bahasa Bali"
+    ],
+    "correctAnswer": "Bahasa Indonesia",
+    "hintLevel1": "Bahasa ini digunakan di buku pelajaran dan upacara resmi di seluruh nusantara.",
+    "hintLevel2": "Bahasa ini juga dijunjung dalam ikrar Sumpah Pemuda.",
+    "explanation": "Bahasa Indonesia adalah bahasa persatuan dan bahasa nasional yang memudahkan seluruh rakyat Indonesia saling berkomunikasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "C. Bahasa Persatuanku",
+    "prompt": "Ikrar Sumpah Pemuda yang menjunjung tinggi bahasa persatuan diperingati setiap tanggal ...",
+    "options": [
+      "17 Agustus",
+      "2 Mei",
+      "10 November",
+      "28 Oktober"
+    ],
+    "correctAnswer": "28 Oktober",
+    "hintLevel1": "Hari ini jatuh pada akhir bulan kesepuluh setiap tahun.",
+    "hintLevel2": "17 Agustus adalah Hari Kemerdekaan, sedangkan 10 November Hari Pahlawan.",
+    "explanation": "Sumpah Pemuda diikrarkan pada tanggal 28 Oktober 1928 oleh para pemuda dari berbagai daerah di Indonesia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "C. Bahasa Persatuanku",
+    "prompt": "Siti berasal dari Yogyakarta, sedangkan Ucok berasal dari Medan. Agar mereka saling mengerti saat mengobrol, sebaiknya menggunakan ...",
+    "options": [
+      "Bahasa daerah masing-masing saja",
+      "Bahasa Indonesia",
+      "Isyarat marah sambil berteriak",
+      "Diam saja tanpa berbicara"
+    ],
+    "correctAnswer": "Bahasa Indonesia",
+    "hintLevel1": "Bahasa apa yang pasti dipahami oleh anak sekolah dari Yogyakarta dan Medan?",
+    "hintLevel2": "Bahasa persatuan membantu menjembatani perbedaan bahasa daerah.",
+    "explanation": "Ketika berbicara dengan teman yang berbeda daerah, kita menggunakan Bahasa Indonesia agar pesan dipahami dengan jelas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "C. Bahasa Persatuanku",
+    "prompt": "Meski memiliki bahasa persatuan, bagaimana sikap kita yang benar terhadap bahasa daerah?",
+    "options": [
+      "Melarang semua orang memakai bahasa daerah",
+      "Menertawakan teman yang bisa berbahasa daerah",
+      "Tetap menghormati dan ikut melestarikannya",
+      "Menghapus bahasa daerah dari rumah"
+    ],
+    "correctAnswer": "Tetap menghormati dan ikut melestarikannya",
+    "hintLevel1": "Bahasa daerah adalah warisan berharga dari nenek moyang setiap suku.",
+    "hintLevel2": "Kita bisa bangga berbahasa Indonesia sekaligus menjaga bahasa daerah.",
+    "explanation": "Bahasa daerah merupakan kekayaan budaya Indonesia yang harus dihormati dan dilestarikan bersama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "C. Bahasa Persatuanku",
+    "prompt": "Salah satu manfaat besar adanya Bahasa Indonesia sebagai bahasa persatuan adalah ...",
+    "options": [
+      "Membuat setiap daerah tidak bisa bekerja sama",
+      "Menghilangkan semua budaya daerah di nusantara",
+      "Menyulitkan siswa belajar membaca di sekolah",
+      "Membuat komunikasi antarwarga berbeda suku menjadi mudah"
+    ],
+    "correctAnswer": "Membuat komunikasi antarwarga berbeda suku menjadi mudah",
+    "hintLevel1": "Bayangkan jika setiap provinsi hanya mengerti bahasanya sendiri.",
+    "hintLevel2": "Bahasa yang sama memudahkan kita berteman dan bekerja sama.",
+    "explanation": "Bahasa Indonesia mempermudah komunikasi, mempererat persatuan, dan membantu kerja sama antarsuku di Indonesia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "C. Bahasa Persatuanku",
+    "prompt": "Contoh sikap bangga menggunakan Bahasa Indonesia di kehidupan sehari-hari adalah ...",
+    "options": [
+      "Berbicara menggunakan Bahasa Indonesia yang baik dan sopan",
+      "Menulis surat untuk teman dengan kata-kata kasar",
+      "Mencampur ucapan dengan ejekan",
+      "Enggan berbicara Bahasa Indonesia saat di sekolah"
+    ],
+    "correctAnswer": "Berbicara menggunakan Bahasa Indonesia yang baik dan sopan",
+    "hintLevel1": "Pilih cara berbahasa yang menunjukkan rasa hormat kepada lawan bicara.",
+    "hintLevel2": "Kata yang baik dan santun membuat orang lain senang mendengar kita.",
+    "explanation": "Berbicara dan menulis dengan Bahasa Indonesia yang baik, benar, dan sopan merupakan wujud kebanggaan terhadap bahasa persatuan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "C. Bahasa Persatuanku",
+    "prompt": "Bunyi ketiga dalam ikrar Sumpah Pemuda berbunyi menjunjung bahasa persatuan, yaitu ...",
+    "options": [
+      "Bahasa Daerah",
+      "Bahasa Melayu Kuno",
+      "Bahasa Indonesia",
+      "Bahasa Asing"
+    ],
+    "correctAnswer": "Bahasa Indonesia",
+    "hintLevel1": "Kalimat lengkapnya dimulai dengan 'Kami putra dan putri Indonesia menjunjung bahasa persatuan ...'",
+    "hintLevel2": "Ini adalah nama bahasa nasional negara kita sekarang.",
+    "explanation": "Bunyi ketiga Sumpah Pemuda menyatakan: 'Kami putra dan putri Indonesia menjunjung bahasa persatuan, bahasa Indonesia.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "C. Bahasa Persatuanku",
+    "prompt": "Saat kakek berkunjung ke rumah dan mengajak mengobrol memakai bahasa daerah setempat, sebaiknya kita ...",
+    "options": [
+      "Memarahinya agar diam",
+      "Menanggapi dengan sopan dan senang belajar kata baru",
+      "Pergi meninggalkannya sendirian",
+      "Menertawakan logat bicara kakek"
+    ],
+    "correctAnswer": "Menanggapi dengan sopan dan senang belajar kata baru",
+    "hintLevel1": "Berbicara dengan orang yang lebih tua harus selalu santun.",
+    "hintLevel2": "Belajar bahasa daerah dari kakek juga membantu melestarikan budaya.",
+    "explanation": "Menanggapi kakek dengan sopan dan ikut belajar bahasa daerah menunjukkan rasa hormat sekaligus kepedulian pada budaya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "C. Bahasa Persatuanku",
+    "prompt": "Ketika berdiskusi dalam kelompok yang anggotanya berasal dari berbagai pulau, Bahasa Indonesia berperan sebagai ...",
+    "options": [
+      "Pemisah antara teman satu dan lainnya",
+      "Jembatan yang menyatukan pemahaman semua anggota",
+      "Penghambat pekerjaan kelompok",
+      "Alasan untuk tidak ikut berdiskusi"
+    ],
+    "correctAnswer": "Jembatan yang menyatukan pemahaman semua anggota",
+    "hintLevel1": "Pikirkan fungsi jembatan yang menghubungkan dua tempat.",
+    "hintLevel2": "Dengan bahasa yang dimengerti semua orang, ide setiap anggota tersampaikan.",
+    "explanation": "Bahasa Indonesia menjadi jembatan komunikasi agar setiap anggota kelompok dapat memahami satu sama lain dengan baik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "C. Bahasa Persatuanku",
+    "prompt": "Kata 'Horas!' merupakan sapaan khas daerah yang sering diucapkan masyarakat suku ...",
+    "options": [
+      "Sunda",
+      "Jawa",
+      "Batak",
+      "Bali"
+    ],
+    "correctAnswer": "Batak",
+    "hintLevel1": "Sapaan ini berasal dari provinsi Sumatra Utara.",
+    "hintLevel2": "Di Jawa sapaannya seperti 'sugeng rawuh', di Sunda 'sampurasun'.",
+    "explanation": "Kata 'Horas!' adalah ungkapan salam khas suku Batak di Sumatra Utara yang berarti semoga sehat dan bahagia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Aku Pelajar Pancasila",
+    "prompt": "Lambang sila pertama Pancasila, yaitu Ketuhanan Yang Maha Esa, adalah ...",
+    "options": [
+      "Pohon Beringin",
+      "Rantai",
+      "Bintang",
+      "Kepala Banteng"
+    ],
+    "correctAnswer": "Bintang",
+    "hintLevel1": "Simbol ini terletak tepat di bagian tengah perisai burung Garuda.",
+    "hintLevel2": "Cahayanya melambangkan petunjuk dari Tuhan Yang Maha Esa.",
+    "explanation": "Sila pertama Pancasila dilambangkan dengan gambar bintang emas di tengah perisai Garuda Pancasila.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Aku Pelajar Pancasila",
+    "prompt": "Raka selalu merapikan tas, sepatu, dan menyiapkan buku pelajarannya sendiri setiap malam. Ia menerapkan nilai Pelajar Pancasila yaitu ...",
+    "options": [
+      "Bergantung pada orang lain",
+      "Mandiri",
+      "Acuh tak acuh",
+      "Suka menunda"
+    ],
+    "correctAnswer": "Mandiri",
+    "hintLevel1": "Anak yang mengerjakan tugas pribadinya sendiri tanpa harus selalu disuruh.",
+    "hintLevel2": "Sifat ini merupakan salah satu ciri penting Pelajar Pancasila.",
+    "explanation": "Menyiapkan perlengkapan sekolah sendiri menunjukkan sifat mandiri dan bertanggung jawab terhadap diri sendiri.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Aku Pelajar Pancasila",
+    "prompt": "Lambang sila keempat Pancasila yang berkaitan dengan musyawarah adalah ...",
+    "options": [
+      "Kepala Banteng",
+      "Rantai",
+      "Padi dan Kapas",
+      "Pohon Beringin"
+    ],
+    "correctAnswer": "Kepala Banteng",
+    "hintLevel1": "Hewan ini dikenal sebagai hewan sosial yang suka berkumpul bersama.",
+    "hintLevel2": "Padi dan Kapas adalah lambang sila kelima, sedangkan Pohon Beringin sila ketiga.",
+    "explanation": "Sila keempat Pancasila dilambangkan dengan Kepala Banteng yang menggambarkan semangat bermusyawarah dan berkumpul bersama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Aku Pelajar Pancasila",
+    "prompt": "Berdoa sebelum mulai belajar dan menghormati teman yang berbeda agama merupakan pengamalan Pancasila sila ke-...",
+    "options": [
+      "Kedua",
+      "Ketiga",
+      "Keempat",
+      "Pertama"
+    ],
+    "correctAnswer": "Pertama",
+    "hintLevel1": "Kegiatan berdoa berhubungan langsung dengan iman kepada Tuhan.",
+    "hintLevel2": "Sila yang membahas Ketuhanan berada di urutan paling awal.",
+    "explanation": "Berdoa dan saling menghormati antarumat beragama adalah contoh pengamalan sila pertama, Ketuhanan Yang Maha Esa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Aku Pelajar Pancasila",
+    "prompt": "Seluruh siswa kelas 3 bekerja sama membersihkan halaman sekolah sehingga cepat selesai. Sikap ini mencerminkan sifat Pelajar Pancasila yaitu ...",
+    "options": [
+      "Berpikir sendiri saja",
+      "Gotong royong",
+      "Suka menyendiri",
+      "Cepat menyerah"
+    ],
+    "correctAnswer": "Gotong royong",
+    "hintLevel1": "Kebiasaan bekerja bersama-sama supaya tugas berat menjadi ringan.",
+    "hintLevel2": "Ini adalah ciri khas kerja sama bangsa Indonesia.",
+    "explanation": "Gotong royong adalah bekerja sama secara sukarela agar pekerjaan terasa ringan dan cepat selesai.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Aku Pelajar Pancasila",
+    "prompt": "Lambang Padi dan Kapas pada perisai Garuda Pancasila mewakili sila ke-...",
+    "options": [
+      "Tiga",
+      "Dua",
+      "Lima",
+      "Satu"
+    ],
+    "correctAnswer": "Lima",
+    "hintLevel1": "Padi melambangkan pangan, sedangkan kapas melambangkan sandang.",
+    "hintLevel2": "Sila ini berbunyi Keadilan Sosial bagi Seluruh Rakyat Indonesia.",
+    "explanation": "Padi dan Kapas melambangkan sila kelima Pancasila karena mencerminkan kebutuhan pokok rakyat menuju keadilan sosial.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Aku Pelajar Pancasila",
+    "prompt": "Lani memanfaatkan botol plastik bekas menjadi tempat pensil warna yang cantik. Sikap Lani menunjukkan ciri Pelajar Pancasila yang ...",
+    "options": [
+      "Kreatif",
+      "Pemalas",
+      "Sombong",
+      "Boros"
+    ],
+    "correctAnswer": "Kreatif",
+    "hintLevel1": "Lani mampu menghasilkan karya baru yang bermanfaat dari barang bekas.",
+    "hintLevel2": "Orang yang punya banyak ide baru yang unik disebut memiliki sifat ini.",
+    "explanation": "Mengubah barang bekas menjadi barang berguna merupakan contoh sikap kreatif seorang Pelajar Pancasila.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Aku Pelajar Pancasila",
+    "prompt": "Contoh pengamalan sila ketiga Pancasila, Persatuan Indonesia, di lingkungan sekolah adalah ...",
+    "options": [
+      "Memilih teman hanya dari satu suku saja",
+      "Menertawakan teman yang logatnya berbeda",
+      "Memaksakan kehendak pribadi saat kerja kelompok",
+      "Mengutamakan kepentingan bersama dan rukun dengan semua teman"
+    ],
+    "correctAnswer": "Mengutamakan kepentingan bersama dan rukun dengan semua teman",
+    "hintLevel1": "Ingat kata kunci sila ketiga yaitu persatuan.",
+    "hintLevel2": "Sila ini dilambangkan dengan pohon beringin yang menaungi semua.",
+    "explanation": "Menjaga kerukunan tanpa membeda-bedakan suku dan mengutamakan kepentingan bersama merupakan wujud sila ketiga Pancasila.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Aku Pelajar Pancasila",
+    "prompt": "Lambang sila kedua Pancasila, Kemanusiaan yang Adil dan Beradab, adalah ...",
+    "options": [
+      "Rantai",
+      "Pohon Beringin",
+      "Padi dan Kapas",
+      "Bintang"
+    ],
+    "correctAnswer": "Rantai",
+    "hintLevel1": "Simbol ini terdiri atas kepingan emas yang saling terhubung dan melambangkan manusia yang saling membantu.",
+    "hintLevel2": "Bentuk kepingannya terdiri atas persegi dan lingkaran yang berkaitan melingkar.",
+    "explanation": "Sila kedua Pancasila dilambangkan dengan rantai emas yang menggambarkan hubungan saling tolong-menolong antarsesama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "A. Aku Pelajar Pancasila",
+    "prompt": "Saat membaca berita atau cerita, Dafa suka bertanya alasan suatu peristiwa terjadi agar tidak mudah tertipu. Dafa menerapkan sikap ...",
+    "options": [
+      "Ceroboh",
+      "Bernalar kritis",
+      "Mudah marah",
+      "Pendiam"
+    ],
+    "correctAnswer": "Bernalar kritis",
+    "hintLevel1": "Sifat ini membuat kita berpikir teliti sebelum percaya suatu informasi.",
+    "hintLevel2": "Suka mencari tahu fakta dan bertanya dengan sopan adalah bagian dari sikap ini.",
+    "explanation": "Bernalar kritis berarti mampu berpikir jernih, mencari tahu fakta, dan tidak langsung percaya informasi sebelum diperiksa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Teladan Perumus Pancasila",
+    "prompt": "Hari Lahir Pancasila yang berasal dari pidato Ir. Soekarno diperingati setiap tanggal ...",
+    "options": [
+      "10 November",
+      "1 Juni",
+      "21 April",
+      "20 Mei"
+    ],
+    "correctAnswer": "1 Juni",
+    "hintLevel1": "Peristiwa ini terjadi pada awal bulan keenam tahun 1945.",
+    "hintLevel2": "21 April adalah Hari Kartini, sedangkan 10 November Hari Pahlawan.",
+    "explanation": "Pidato Ir. Soekarno yang mengusulkan nama Pancasila pada 1 Juni 1945 diperingati setiap tahun sebagai Hari Lahir Pancasila.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Teladan Perumus Pancasila",
+    "prompt": "Tokoh yang menyampaikan usulan dasar negara secara langsung dan mengusulkan nama 'Pancasila' pada sidang BPUPK tanggal 1 Juni 1945 adalah ...",
+    "options": [
+      "Ki Hajar Dewantara",
+      "Cut Nyak Dien",
+      "Ir. Soekarno",
+      "Pangeran Diponegoro"
+    ],
+    "correctAnswer": "Ir. Soekarno",
+    "hintLevel1": "Beliau kelak menjadi Presiden pertama Republik Indonesia.",
+    "hintLevel2": "Bersama Drs. Moh. Hatta, beliau memproklamasikan kemerdekaan Indonesia.",
+    "explanation": "Ir. Soekarno adalah tokoh perumus yang mengusulkan nama Pancasila sebagai dasar negara pada 1 Juni 1945.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Teladan Perumus Pancasila",
+    "prompt": "Selain Ir. Soekarno, dua tokoh lain yang turut mengusulkan rumusan dasar negara pada sidang pertama BPUPK adalah ...",
+    "options": [
+      "R.A. Kartini dan Dewi Sartika",
+      "Tuanku Imam Bonjol dan Pattimura",
+      "Sultan Hasanuddin dan Antasari",
+      "Mohammad Yamin dan Soepomo"
+    ],
+    "correctAnswer": "Mohammad Yamin dan Soepomo",
+    "hintLevel1": "Mereka adalah cendekiawan hukum yang berpidato pada tanggal 29 Mei dan 31 Mei 1945.",
+    "hintLevel2": "Keduanya juga termasuk dalam tokoh perumus dasar negara di gedung sidang BPUPK.",
+    "explanation": "Mr. Mohammad Yamin, Prof. Dr. Soepomo, dan Ir. Soekarno adalah tiga tokoh utama yang menyampaikan gagasan dasar negara dalam sidang BPUPK.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Teladan Perumus Pancasila",
+    "prompt": "Saat berdiskusi merumuskan Pancasila, para tokoh memiliki pendapat yang berbeda-beda tetapi tetap saling menghormati. Sikap teladan tersebut adalah ...",
+    "options": [
+      "Toleransi dan menghargai pendapat",
+      "Acuh terhadap negara",
+      "Suka memaksa teman",
+      "Egois dan keras kepala"
+    ],
+    "correctAnswer": "Toleransi dan menghargai pendapat",
+    "hintLevel1": "Sikap ini membuat perbedaan usulan bisa dipadukan menjadi keputusan terbaik.",
+    "hintLevel2": "Mendengarkan pendapat orang lain dengan lapang dada adalah contoh sikap ini.",
+    "explanation": "Para perumus Pancasila meneladankan sikap toleransi, saling menghormati, dan mengutamakan musyawarah meskipun berbeda pandangan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Teladan Perumus Pancasila",
+    "prompt": "Badan yang dibentuk untuk menyelidiki dan mempersiapkan hal-hal penting kemerdekaan Indonesia termasuk merumuskan dasar negara adalah ...",
+    "options": [
+      "UKS",
+      "Pramuka",
+      "BPUPK",
+      "Posyandu"
+    ],
+    "correctAnswer": "BPUPK",
+    "hintLevel1": "Singkatan ini berkaitan dengan usaha persiapan kemerdekaan.",
+    "hintLevel2": "Dalam sidang badan inilah Ir. Soekarno menyampaikan pidato 1 Juni 1945.",
+    "explanation": "BPUPK (Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan) menjadi tempat para tokoh bangsa merumuskan dasar negara Indonesia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Teladan Perumus Pancasila",
+    "prompt": "Drs. Moh. Hatta turut berperan besar mengajak perubahan tujuh kata pada sila pertama demi persatuan seluruh bangsa. Sikap yang patut ditiru dari beliau adalah ...",
+    "options": [
+      "Mementingkan kelompok sendiri",
+      "Mengutamakan persatuan dan kesatuan bangsa",
+      "Menolak berdialog dengan siapa pun",
+      "Menyerah saat menghadapi perbedaan"
+    ],
+    "correctAnswer": "Mengutamakan persatuan dan kesatuan bangsa",
+    "hintLevel1": "Langkah itu dilakukan agar seluruh rakyat dari berbagai daerah merasa bersatu.",
+    "hintLevel2": "Persatuan bangsa dinilai lebih penting daripada keinginan satu golongan saja.",
+    "explanation": "Drs. Moh. Hatta meneladankan sikap berjiwa besar dan mengutamakan persatuan Indonesia di atas kepentingan golongan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Teladan Perumus Pancasila",
+    "prompt": "Contoh meniru teladan rela berkorban para perumus Pancasila dalam kehidupan anak kelas 3 SD adalah ...",
+    "options": [
+      "Merebut mainan milik adik sendiri",
+      "Menolak piket kelas karena malas",
+      "Menyimpan semua makanan enak sendiri",
+      "Membantu teman yang membutuhkan meski sedang lelah"
+    ],
+    "correctAnswer": "Membantu teman yang membutuhkan meski sedang lelah",
+    "hintLevel1": "Rela berkorban berarti bersedia menyisihkan waktu atau tenaga demi kebaikan orang lain.",
+    "hintLevel2": "Tindakan kecil yang tulus sudah mencerminkan nilai kepahlawanan.",
+    "explanation": "Membantu teman dengan tulus meski sedang lelah adalah wujud sederhana sikap rela berkorban seperti para pahlawan bangsa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Teladan Perumus Pancasila",
+    "prompt": "Panitia kecil beranggotakan sembilan tokoh yang menghasilkan Piagam Jakarta pada 22 Juni 1945 disebut ...",
+    "options": [
+      "Panitia Sembilan",
+      "Regu Piket",
+      "Kelompok Belajar",
+      "Panitia Pramuka"
+    ],
+    "correctAnswer": "Panitia Sembilan",
+    "hintLevel1": "Nama panitia ini diambil dari jumlah tokoh yang ada di dalamnya.",
+    "hintLevel2": "Ir. Soekarno menjadi ketua dan Drs. Moh. Hatta menjadi wakil ketua panitia ini.",
+    "explanation": "Panitia Sembilan adalah panitia beranggotakan sembilan tokoh bangsa yang merumuskan Piagam Jakarta pada 22 Juni 1945.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Teladan Perumus Pancasila",
+    "prompt": "Pancasila resmi disahkan sebagai dasar negara Republik Indonesia sehari setelah proklamasi, yaitu pada tanggal ...",
+    "options": [
+      "28 Oktober 1928",
+      "1 Juni 1945",
+      "18 Agustus 1945",
+      "17 Agustus 1946"
+    ],
+    "correctAnswer": "18 Agustus 1945",
+    "hintLevel1": "Hitung satu hari setelah tanggal proklamasi kemerdekaan 17 Agustus 1945.",
+    "hintLevel2": "Pada hari itu, UUD 1945 juga disahkan oleh PPKI.",
+    "explanation": "Pada tanggal 18 Agustus 1945, PPKI mengesahkan UUD 1945 sekaligus menetapkan Pancasila sebagai dasar negara Indonesia.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "farid",
+    "subjectCode": "pancasila",
+    "semester": 2,
+    "chapterTag": "B. Teladan Perumus Pancasila",
+    "prompt": "Mengapa para perumus Pancasila tidak mudah menyerah meski harus berdiskusi keras berhari-hari?",
+    "options": [
+      "Karena ingin mendapat hadiah uang",
+      "Karena ingin menjadi terkenal saja",
+      "Karena tidak punya kegiatan lain di rumah",
+      "Karena rasa cinta yang besar kepada tanah air Indonesia"
+    ],
+    "correctAnswer": "Karena rasa cinta yang besar kepada tanah air Indonesia",
+    "hintLevel1": "Pikirkan alasan tulus mengapa para pahlawan berjuang untuk kemerdekaan.",
+    "hintLevel2": "Semangat nasionalisme mendorong mereka bekerja keras demi masa depan bangsa.",
+    "explanation": "Rasa cinta tanah air yang besar membuat para perumus Pancasila bekerja keras dan rela berkorban demi Indonesia merdeka dan bersatu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+]

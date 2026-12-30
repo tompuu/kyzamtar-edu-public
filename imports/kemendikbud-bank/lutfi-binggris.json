@@ -1,0 +1,2162 @@
+[
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Two Kilos of Mangoes",
+    "prompt": "Rani goes to the fruit stall with her mother. She wants to buy 2 kilograms of sweet mangoes. What should she say to the seller?",
+    "options": [
+      "Can I have two kilos of mangoes, please?",
+      "Can I have two liters of mangoes, please?",
+      "Can I have two bunches of mangoes, please?",
+      "Can I have two glasses of mangoes, please?"
+    ],
+    "correctAnswer": "Can I have two kilos of mangoes, please?",
+    "hintLevel1": "Perhatikan satuan berat yang biasa dipakai saat membeli buah dalam jumlah kilogram.",
+    "hintLevel2": "Liter dipakai untuk cairan seperti air atau susu, sedangkan untuk berat 1 kg kita memakai kata 'kilo'.",
+    "explanation": "Untuk membeli 2 kilogram mangga, ungkapan yang tepat dan sopan adalah 'Can I have two kilos of mangoes, please?' karena 'kilo' merupakan satuan berat untuk buah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Two Kilos of Mangoes",
+    "prompt": "Complete the dialogue below:\nSeller: Good morning. Can I help you?\nDito: Yes, I need ___ of bananas for my family.",
+    "options": [
+      "a bottle",
+      "a hand",
+      "a cup",
+      "a plate"
+    ],
+    "correctAnswer": "a hand",
+    "hintLevel1": "Ingat satuan yang dipakai untuk satu sisir pisang dalam bahasa Inggris.",
+    "hintLevel2": "Botol dipakai untuk cairan, cangkir untuk teh atau kopi. Pisang biasanya dijual per sisir.",
+    "explanation": "Dalam bahasa Inggris, satu sisir pisang disebut 'a hand of bananas' atau kadang 'a bunch of bananas'. Dari pilihan yang ada, hanya 'a hand' yang tepat untuk pisang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Two Kilos of Mangoes",
+    "prompt": "Mother asks Beni to buy 0.5 kilogram of grapes. In English, 0.5 kilogram is read as ___.",
+    "options": [
+      "a quarter of a kilo",
+      "two kilos",
+      "half a kilo",
+      "a dozen kilos"
+    ],
+    "correctAnswer": "half a kilo",
+    "hintLevel1": "Angka 0,5 berarti setengah dari satu kilogram.",
+    "hintLevel2": "'A quarter' artinya seperempat (0,25), sedangkan 'a dozen' artinya dua belas buah.",
+    "explanation": "Angka 0,5 kg berarti setengah kilogram, yang dalam bahasa Inggris disebut 'half a kilo'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Two Kilos of Mangoes",
+    "prompt": "Look at the question: '___ oranges do you want to buy?' Which question word correctly completes the sentence?",
+    "options": [
+      "How long",
+      "How old",
+      "How much",
+      "How many"
+    ],
+    "correctAnswer": "How many",
+    "hintLevel1": "Kata 'oranges' (jeruk) adalah benda yang bisa dihitung satu per satu dan berbentuk jamak.",
+    "hintLevel2": "Untuk menanyakan jumlah benda yang bisa dihitung (countable plural nouns), kita tidak memakai 'how old' atau 'how long'.",
+    "explanation": "Karena 'oranges' adalah benda yang dapat dihitung (countable noun), kata tanya jumlah yang benar adalah 'How many'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Two Kilos of Mangoes",
+    "prompt": "Read the shopping list: '1 kilo of apples, 3 kilos of mangoes, and 1 kilo of pears.' How many kilos of fruit are on the list altogether?",
+    "options": [
+      "Five kilos of fruit",
+      "Four kilos of fruit",
+      "Six kilos of fruit",
+      "Three kilos of fruit"
+    ],
+    "correctAnswer": "Five kilos of fruit",
+    "hintLevel1": "Jumlahkan semua angka berat buah yang tertulis pada daftar belanja.",
+    "hintLevel2": "Tambahkan berat apel (1 kg), mangga (3 kg), dan pir (1 kg) secara berurutan.",
+    "explanation": "Total berat buah adalah 1 + 3 + 1 = 5 kilogram, atau dalam bahasa Inggris 'Five kilos of fruit'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Two Kilos of Mangoes",
+    "prompt": "A fruit basket has 12 red apples inside. We can also say the basket has ___ of red apples.",
+    "options": [
+      "a pair",
+      "a dozen",
+      "a loaf",
+      "a jar"
+    ],
+    "correctAnswer": "a dozen",
+    "hintLevel1": "Cari istilah bahasa Inggris yang artinya sama dengan satu lusin (12 buah).",
+    "hintLevel2": "'A pair' berarti sepasang (2 buah), 'a loaf' untuk roti tawar utuh, dan 'a jar' untuk toples.",
+    "explanation": "Satu lusin atau 12 buah benda dalam bahasa Inggris disebut 'a dozen', sehingga 12 apel merah adalah 'a dozen of red apples' (atau 'a dozen red apples').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Two Kilos of Mangoes",
+    "prompt": "Choose the correct sentence using the right singular or plural noun.",
+    "options": [
+      "I want to buy two kilo of mango.",
+      "I want to buy two kilos of mango.",
+      "I want to buy two kilos of mangoes.",
+      "I want to buy two kilo of mangoes."
+    ],
+    "correctAnswer": "I want to buy two kilos of mangoes.",
+    "hintLevel1": "Jika jumlahnya lebih dari satu ('two'), kata satuan dan nama buah yang bisa dihitung perlu memakai akhiran jamak.",
+    "hintLevel2": "Kata 'kilo' ditambah '-s' menjadi 'kilos', dan 'mango' ditambah '-es' menjadi 'mangoes'.",
+    "explanation": "Setelah kata 'two', bentuk jamak yang tepat adalah 'kilos' dan 'mangoes'. Jadi kalimat yang benar adalah 'I want to buy two kilos of mangoes.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Two Kilos of Mangoes",
+    "prompt": "Read the short note:\n'Dear Lutfi, please buy one big watermelon and three kilos of rambutans at the market. Thanks, Mom.'\nWhat fruit should Lutfi buy by the kilo?",
+    "options": [
+      "Watermelon",
+      "Mangoes",
+      "Bananas",
+      "Rambutans"
+    ],
+    "correctAnswer": "Rambutans",
+    "hintLevel1": "Baca kembali bagian pesan yang menggunakan kata 'kilos'.",
+    "hintLevel2": "Semangka dibeli satu buah besar ('one big'), bukan per kilogram.",
+    "explanation": "Dalam pesan Ibu tertulis 'three kilos of rambutans', sehingga buah yang harus dibeli per kilogram adalah rambutan (rambutans).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Two Kilos of Mangoes",
+    "prompt": "Seller: 'Do you want anything else?'\nSiti: 'No, thank you. ___.'\nWhich reply is the most polite to end the shopping conversation?",
+    "options": [
+      "That is all",
+      "Give me more now",
+      "Go away please",
+      "I do not know you"
+    ],
+    "correctAnswer": "That is all",
+    "hintLevel1": "Pilih ungkapan sopan yang artinya 'Itu saja, tidak ada tambahan lagi'.",
+    "hintLevel2": "Ketika penjual bertanya apakah masih mau membeli barang lain dan kita menjawab tidak, kita menutupnya dengan sopan.",
+    "explanation": "Kalimat 'No, thank you. That is all.' adalah ungkapan yang sopan untuk memberi tahu penjual bahwa belanjaan sudah cukup.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Two Kilos of Mangoes",
+    "prompt": "In the sentence 'She bought a piece of melon for breakfast,' what does 'a piece of' mean in Indonesian?",
+    "options": [
+      "Sekilo",
+      "Sepotong",
+      "Seikat",
+      "Sebungkus"
+    ],
+    "correctAnswer": "Sepotong",
+    "hintLevel1": "Bayangkan buah melon besar yang dibelah menjadi bagian kecil untuk dimakan saat sarapan.",
+    "hintLevel2": "Sekilo adalah 'a kilo', seikat adalah 'a bunch', dan sebungkus adalah 'a pack'.",
+    "explanation": "'A piece of' berarti sepotong atau sekerat, cocok digunakan untuk potongan buah besar seperti melon atau semangka.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Bunch of Spinach",
+    "prompt": "Nadia helps her father buy fresh green spinach at the traditional market. Which phrase describes spinach properly?",
+    "options": [
+      "A loaf of spinach",
+      "A glass of spinach",
+      "A bunch of spinach",
+      "A bar of spinach"
+    ],
+    "correctAnswer": "A bunch of spinach",
+    "hintLevel1": "Bayam biasanya diikat bersama menjadi satu ikat di pasar.",
+    "hintLevel2": "'A loaf' dipakai untuk roti tawar dan 'a bar' dipakai untuk cokelat batangan atau sabun.",
+    "explanation": "Sayuran berdaun seperti bayam yang dijual terikat disebut 'a bunch of spinach' (seikat bayam).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Bunch of Spinach",
+    "prompt": "Every morning, Bayu drinks ___ of milk before going to school.",
+    "options": [
+      "a bunch",
+      "a slice",
+      "a pack",
+      "a glass"
+    ],
+    "correctAnswer": "a glass",
+    "hintLevel1": "Susu adalah minuman cair. Wadah mana yang paling cocok untuk meminumnya di pagi hari?",
+    "hintLevel2": "'A slice' artinya seiris (untuk roti atau kue), dan 'a pack' artinya sebungkus.",
+    "explanation": "Untuk minuman seperti susu yang langsung diminum saat sarapan, satuan wadah yang tepat adalah 'a glass of milk' (segelas susu).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Bunch of Spinach",
+    "prompt": "Mother needs ___ of bread to make sandwiches for the picnic.",
+    "options": [
+      "a loaf",
+      "a bottle",
+      "a bowl",
+      "a spoon"
+    ],
+    "correctAnswer": "a loaf",
+    "hintLevel1": "Roti tawar utuh yang belum dihabiskan punya kata satuan khusus dalam bahasa Inggris.",
+    "hintLevel2": "Botol dipakai untuk cairan, mangkuk untuk sup, dan sendok untuk takaran kecil seperti gula.",
+    "explanation": "Satu buah roti tawar utuh disebut 'a loaf of bread'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Bunch of Spinach",
+    "prompt": "Match the food with its correct container: '___ of strawberry jam'.",
+    "options": [
+      "A slice",
+      "A jar",
+      "A bar",
+      "A sack"
+    ],
+    "correctAnswer": "A jar",
+    "hintLevel1": "Selai stroberi biasanya disimpan di dalam wadah kaca atau plastik bertutup ulir.",
+    "hintLevel2": "'A sack' adalah karung besar untuk beras atau tepung, sedangkan 'a bar' adalah batangan.",
+    "explanation": "Selai biasanya dikemas dalam toples, yang dalam bahasa Inggris disebut 'a jar of strawberry jam'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Bunch of Spinach",
+    "prompt": "Lina bought ___ of chocolate at the mini market to share with her sister.",
+    "options": [
+      "a bunch",
+      "a bottle",
+      "a bar",
+      "a bowl"
+    ],
+    "correctAnswer": "a bar",
+    "hintLevel1": "Cokelat yang dijual di minimarket umumnya berbentuk batang persegi panjang.",
+    "hintLevel2": "Kata bahasa Inggris untuk satu batang cokelat mirip dengan kata 'batang' yang pendek.",
+    "explanation": "Cokelat batangan disebut 'a bar of chocolate'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Bunch of Spinach",
+    "prompt": "It is raining outside, so Andi eats ___ of warm chicken soup.",
+    "options": [
+      "a jar",
+      "a bunch",
+      "a bar",
+      "a bowl"
+    ],
+    "correctAnswer": "a bowl",
+    "hintLevel1": "Sup ayam berkuah panas paling cocok disajikan di dalam wadah cekung.",
+    "hintLevel2": "'A jar' adalah toples, 'a bunch' adalah seikat, dan 'a bar' adalah sebatang.",
+    "explanation": "Makanan berkuah seperti sup disajikan di dalam mangkuk, sehingga tepat disebut 'a bowl of warm chicken soup'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Bunch of Spinach",
+    "prompt": "Father brought home ___ of instant noodles and two bottles of cooking oil.",
+    "options": [
+      "a pack",
+      "a cup",
+      "a slice",
+      "a loaf"
+    ],
+    "correctAnswer": "a pack",
+    "hintLevel1": "Mi instan biasanya dibeli dalam kemasan bungkus plastik.",
+    "hintLevel2": "Cangkir dipakai untuk teh, iris untuk kue atau pizza, dan loaf untuk roti tawar utuh.",
+    "explanation": "Mi instan dikemas dalam bungkus, sehingga disebut 'a pack of instant noodles'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Bunch of Spinach",
+    "prompt": "Look at the question: '___ rice do we have in the kitchen?' Choose the correct words to ask about an uncountable food.",
+    "options": [
+      "How many",
+      "How much",
+      "How tall",
+      "How often"
+    ],
+    "correctAnswer": "How much",
+    "hintLevel1": "Kata 'rice' (beras/nasi) tidak bisa dihitung satu butir demi satu butir dalam percakapan sehari-hari.",
+    "hintLevel2": "Untuk benda yang tidak bisa dihitung (uncountable noun), kita tidak memakai 'How many'.",
+    "explanation": "Karena 'rice' adalah uncountable noun (benda tak terhitung), pertanyaan jumlah yang benar adalah 'How much rice do we have in the kitchen?'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Bunch of Spinach",
+    "prompt": "Read the text:\n'Today, Tari buys two bunches of spinach, a bag of carrots, and a bottle of soy sauce.'\nWhich item is a liquid?",
+    "options": [
+      "Spinach",
+      "Carrots",
+      "Soy sauce",
+      "Bunches"
+    ],
+    "correctAnswer": "Soy sauce",
+    "hintLevel1": "Cari bahan belanjaan yang dibungkus dalam botol ('a bottle of').",
+    "hintLevel2": "Bayam dan wortel adalah sayuran padat, sedangkan barang yang dituang ke botol biasanya cair.",
+    "explanation": "'Soy sauce' berarti kecap, yang merupakan benda cair sehingga dijual dalam botol ('a bottle of soy sauce').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Bunch of Spinach",
+    "prompt": "Which shopping phrase is NOT correct?",
+    "options": [
+      "A cup of hot tea",
+      "A slice of pizza",
+      "A bottle of water",
+      "A loaf of spinach"
+    ],
+    "correctAnswer": "A loaf of spinach",
+    "hintLevel1": "Periksa satu per satu pasangan wadah dan makanan yang terasa aneh.",
+    "hintLevel2": "Secangkir teh, sepotong pizza, dan sebotol air semuanya masuk akal. Bagaimana dengan 'loaf' untuk bayam?",
+    "explanation": "'A loaf' hanya digunakan untuk roti tawar utuh, bukan bayam. Seharusnya 'a bunch of spinach' (seikat bayam).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Helping in the Kitchen",
+    "prompt": "Mother is cutting carrots on the kitchen counter. Which tool does she use to protect the table from the knife?",
+    "options": [
+      "A cutting board",
+      "A teapot",
+      "A plate",
+      "A spoon"
+    ],
+    "correctAnswer": "A cutting board",
+    "hintLevel1": "Pikirkan nama bahasa Inggris untuk talenan.",
+    "hintLevel2": "Alat ini berupa papan datar tempat memotong sayur atau buah agar meja tidak tergores pisau.",
+    "explanation": "Talenan dalam bahasa Inggris disebut 'a cutting board', yaitu alas saat memotong sayuran dengan pisau.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Helping in the Kitchen",
+    "prompt": "After dinner, the plates and glasses are dirty in the sink. What should Budi do to help his parents?",
+    "options": [
+      "Sweep the yard",
+      "Water the flowers",
+      "Wash the dishes",
+      "Read a comic"
+    ],
+    "correctAnswer": "Wash the dishes",
+    "hintLevel1": "Piring dan gelas yang kotor berada di wastafel dapur ('sink').",
+    "hintLevel2": "Tugas rumah tangga untuk membersihkan piring dan gelas kotor disebut mencuci piring.",
+    "explanation": "Ketika piring dan gelas kotor menumpuk di wastafel, kegiatan membantu yang tepat adalah 'wash the dishes' (mencuci piring).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Helping in the Kitchen",
+    "prompt": "Look at the sentence: 'Sinta is ___ the eggs in a big bowl.' She uses a fork to mix them quickly.",
+    "options": [
+      "peeling",
+      "beating",
+      "sweeping",
+      "folding"
+    ],
+    "correctAnswer": "beating",
+    "hintLevel1": "Kegiatan mengocok telur dengan garpu atau pengocok dalam mangkuk punya kata kerja khusus.",
+    "hintLevel2": "'Peeling' artinya mengupas kulit buah, 'sweeping' artinya menyapu, dan 'folding' artinya melipat.",
+    "explanation": "Mengocok telur dengan garpu di mangkuk dalam bahasa Inggris disebut 'beating the eggs'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Helping in the Kitchen",
+    "prompt": "Which kitchen utensil do you use to turn over fried eggs or pancakes in a hot frying pan?",
+    "options": [
+      "A cup",
+      "A knife",
+      "A strainer",
+      "A spatula"
+    ],
+    "correctAnswer": "A spatula",
+    "hintLevel1": "Alat dapur ini tipis dan lebar, sering disebut sutil atau sodet.",
+    "hintLevel2": "Pisau dipakai untuk memotong dan saringan dipakai untuk menyaring air atau teh.",
+    "explanation": "Untuk membalik telur goreng atau panekuk di atas wajan panas, kita menggunakan 'a spatula' (sutil).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Helping in the Kitchen",
+    "prompt": "Complete the polite request in the kitchen:\n'___ you pass me the salt, please?'",
+    "options": [
+      "Does",
+      "Are",
+      "Could",
+      "Am"
+    ],
+    "correctAnswer": "Could",
+    "hintLevel1": "Untuk meminta tolong dengan sopan kepada seseorang, kita menggunakan modal verb sebelum kata 'you'.",
+    "hintLevel2": "Pola kalimat meminta tolong sopan mirip dengan 'Can you...?' namun terdengar lebih santun.",
+    "explanation": "'Could you pass me the salt, please?' adalah ungkapan sopan untuk meminta seseorang mengoperkan garam.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Helping in the Kitchen",
+    "prompt": "Before boiling potatoes, Rani removes the brown skin with a peeler. What is Rani doing?",
+    "options": [
+      "She is peeling the potatoes.",
+      "She is frying the potatoes.",
+      "She is baking the potatoes.",
+      "She is serving the potatoes."
+    ],
+    "correctAnswer": "She is peeling the potatoes.",
+    "hintLevel1": "Perhatikan kata benda 'peeler' (alat pengupas) pada kalimat soal.",
+    "hintLevel2": "'Frying' artinya menggoreng, 'baking' artinya memanggang di oven, dan 'serving' artinya menyajikan.",
+    "explanation": "Menghilangkan kulit kentang menggunakan alat pengupas (peeler) disebut 'peeling the potatoes'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Helping in the Kitchen",
+    "prompt": "It is unsafe to touch the hot ___ on the stove without an oven mitt or cloth.",
+    "options": [
+      "napkin",
+      "towel",
+      "plate mat",
+      "frying pan"
+    ],
+    "correctAnswer": "frying pan",
+    "hintLevel1": "Cari benda masak yang diletakkan langsung di atas api kompor.",
+    "hintLevel2": "Serbet ('napkin'), handuk ('towel'), dan alas piring bukan alat memasak di atas kompor.",
+    "explanation": "Wajan penggorengan ('frying pan') diletakkan di atas kompor sehingga menjadi sangat panas saat memasak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Helping in the Kitchen",
+    "prompt": "Read the mini dialogue:\nMom: 'Tono, what are you doing?'\nTono: 'I am ___ the water into the kettle to make tea.'",
+    "options": [
+      "chopping",
+      "pouring",
+      "frying",
+      "peeling"
+    ],
+    "correctAnswer": "pouring",
+    "hintLevel1": "Air adalah benda cair yang dimasukkan dari satu wadah ke dalam teko.",
+    "hintLevel2": "Sayuran dicincang ('chopping'), tetapi cairan seperti air atau susu dituang.",
+    "explanation": "Menuangkan air ke dalam teko dalam bahasa Inggris disebut 'pouring the water into the kettle'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Helping in the Kitchen",
+    "prompt": "When you finish helping cook in the kitchen, what should you do to keep the floor clean from dropped vegetables?",
+    "options": [
+      "Sweep the kitchen floor",
+      "Leave the stove turned on",
+      "Spill more cooking oil",
+      "Hide the dirty plates"
+    ],
+    "correctAnswer": "Sweep the kitchen floor",
+    "hintLevel1": "Pilih kebiasaan baik dan aman agar lantai dapur tidak kotor atau licin.",
+    "hintLevel2": "Membiarkan kompor menyala berbahaya, dan menumpahkan minyak membuat lantai licin.",
+    "explanation": "Setelah selesai memasak, menyapu lantai dapur ('sweep the kitchen floor') menjaga dapur tetap bersih dan aman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Helping in the Kitchen",
+    "prompt": "Choose the word that means 'memasak dengan merebus dalam air panas'.",
+    "options": [
+      "Fry",
+      "Slice",
+      "Boil",
+      "Grate"
+    ],
+    "correctAnswer": "Boil",
+    "hintLevel1": "Cara memasak mi instan atau telur dalam panci berisi air mendidih.",
+    "hintLevel2": "'Fry' berarti menggoreng, 'slice' berarti mengiris tipis, dan 'grate' berarti memarut.",
+    "explanation": "'Boil' berarti merebus makanan di dalam air panas yang mendidih.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Special Recipe",
+    "prompt": "Read the recipe part:\n'You need: 2 ripe bananas, 3 tablespoons of flour, a pinch of salt, and water.'\nWhat is this part of a recipe called?",
+    "options": [
+      "Steps",
+      "Ingredients",
+      "Conclusion",
+      "Directions"
+    ],
+    "correctAnswer": "Ingredients",
+    "hintLevel1": "Bagian ini menyebutkan bahan-bahan yang diperlukan sebelum mulai memasak.",
+    "hintLevel2": "'Steps' artinya langkah-langkah memasak, sedangkan 'directions' artinya petunjuk arah atau cara.",
+    "explanation": "Daftar bahan-bahan yang dibutuhkan dalam sebuah resep disebut 'Ingredients'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Special Recipe",
+    "prompt": "Put these steps for making sweet iced tea in order:\n1. Add two teaspoons of sugar and stir.\n2. Put a tea bag into a cup of hot water.\n3. Add ice cubes and serve.\nWhat is the correct order?",
+    "options": [
+      "1 - 2 - 3",
+      "3 - 2 - 1",
+      "2 - 3 - 1",
+      "2 - 1 - 3"
+    ],
+    "correctAnswer": "2 - 1 - 3",
+    "hintLevel1": "Langkah pertama pasti menyeduh teh dengan air panas agar gula mudah larut.",
+    "hintLevel2": "Es batu ditambahkan paling akhir setelah teh dan gula teraduk rata.",
+    "explanation": "Urutan membuat es teh manis yang benar adalah menyeduh kantong teh di air panas (2), menambahkan gula lalu mengaduk (1), kemudian memberi es batu dan menyajikan (3).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Special Recipe",
+    "prompt": "Which sequence word is best for the very LAST step of a recipe?",
+    "options": [
+      "Finally",
+      "First",
+      "Second",
+      "Next"
+    ],
+    "correctAnswer": "Finally",
+    "hintLevel1": "Cari kata hubung urutan yang berarti 'akhirnya' atau 'terakhir'.",
+    "hintLevel2": "'First' berarti pertama, 'second' kedua, dan 'next' selanjutnya.",
+    "explanation": "'Finally' digunakan pada langkah terakhir dalam resep atau teks prosedur.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Special Recipe",
+    "prompt": "Read the instruction: 'Add a pinch of salt to the soup.' How much salt should you add?",
+    "options": [
+      "A full bowl of salt",
+      "One kilo of salt",
+      "A very small amount held between two fingers",
+      "Three glasses of salt"
+    ],
+    "correctAnswer": "A very small amount held between two fingers",
+    "hintLevel1": "'A pinch' artinya sejumput.",
+    "hintLevel2": "Saat memasak sup, kita hanya menambahkan sedikit garam memakai ujung jari agar tidak terlalu asin.",
+    "explanation": "'A pinch of salt' berarti sejumput garam, yaitu jumlah sangat sedikit yang diambil di antara ibu jari dan jari telunjuk.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Special Recipe",
+    "prompt": "Which sentence is a clear cooking instruction (imperative sentence) in a recipe?",
+    "options": [
+      "Do you like fried rice?",
+      "Yesterday I ate fried rice.",
+      "Fried rice is very delicious.",
+      "Stir the rice and egg for two minutes."
+    ],
+    "correctAnswer": "Stir the rice and egg for two minutes.",
+    "hintLevel1": "Kalimat perintah dalam resep biasanya langsung diawali kata kerja dasar (verb 1).",
+    "hintLevel2": "Kalimat tanya atau cerita tentang kemarin bukan merupakan instruksi memasak.",
+    "explanation": "'Stir the rice and egg for two minutes.' adalah kalimat imperatif (perintah) yang diawali kata kerja 'Stir' (aduk).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Special Recipe",
+    "prompt": "In a pancake recipe, the step says: '___ the flour, milk, and eggs together until smooth.' Which verb fits best?",
+    "options": [
+      "Cut",
+      "Mix",
+      "Slice",
+      "Peel"
+    ],
+    "correctAnswer": "Mix",
+    "hintLevel1": "Agar tepung, susu, dan telur menyatu menjadi adonan halus, ketiga bahan harus disatukan.",
+    "hintLevel2": "'Cut' artinya memotong, 'slice' mengiris tipis, dan 'peel' mengupas.",
+    "explanation": "Menggabungkan tepung, susu, dan telur menjadi satu adonan halus disebut 'Mix' (campurkan/aduk rata).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Special Recipe",
+    "prompt": "Look at the difference between two spoons in recipes: 'a tablespoon' is ___ than 'a teaspoon'.",
+    "options": [
+      "smaller",
+      "shorter",
+      "bigger",
+      "thinner"
+    ],
+    "correctAnswer": "bigger",
+    "hintLevel1": "Bandingkan ukuran sendok makan ('tablespoon') dengan sendok teh ('teaspoon').",
+    "hintLevel2": "Sendok makan menampung lebih banyak bahan dibanding sendok teh.",
+    "explanation": "'A tablespoon' (sendok makan) memiliki ukuran yang lebih besar ('bigger') dibandingkan 'a teaspoon' (sendok teh).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Special Recipe",
+    "prompt": "Read the recipe title: 'Crispy Banana Fritters'. What is the popular Indonesian name for this snack?",
+    "options": [
+      "Pisang goreng",
+      "Sate ayam",
+      "Gado-gado",
+      "Nasi uduk"
+    ],
+    "correctAnswer": "Pisang goreng",
+    "hintLevel1": "Perhatikan kata 'banana' (pisang) dan 'fritters' (makanan berlapis tepung yang digoreng).",
+    "hintLevel2": "Kata 'crispy' artinya renyah, ciri khas camilan manis berlapis tepung yang digoreng di minyak panas.",
+    "explanation": "'Crispy Banana Fritters' adalah nama bahasa Inggris untuk pisang goreng renyah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Special Recipe",
+    "prompt": "When frying food in a recipe, the step says: 'Wait until the oil is ___ before putting the bananas in.'",
+    "options": [
+      "cold",
+      "hot",
+      "frozen",
+      "empty"
+    ],
+    "correctAnswer": "hot",
+    "hintLevel1": "Bagaimana kondisi minyak goreng yang siap dipakai untuk menggoreng agar makanan matang renyah?",
+    "hintLevel2": "Minyak yang dingin ('cold') atau beku ('frozen') tidak bisa menggoreng pisang.",
+    "explanation": "Sebelum memasukkan bahan yang akan digoreng, kita harus menunggu hingga minyak menjadi panas ('hot').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. A Special Recipe",
+    "prompt": "Read the short recipe for fruit salad:\n'First, wash the apples, melon, and grapes. Next, cut them into small pieces. Then, put them in a bowl. Finally, add yogurt and honey on top.'\nWhen do you add the yogurt and honey?",
+    "options": [
+      "Before washing the fruits",
+      "Before cutting the fruits",
+      "In the very first step",
+      "After putting the fruits in a bowl"
+    ],
+    "correctAnswer": "After putting the fruits in a bowl",
+    "hintLevel1": "Baca kembali kalimat terakhir yang diawali kata 'Finally'.",
+    "hintLevel2": "Kalimat sebelum 'Finally' berbunyi 'Then, put them in a bowl.'",
+    "explanation": "Berdasarkan langkah dalam teks, yogurt dan madu ditambahkan pada langkah terakhir setelah semua potongan buah dimasukkan ke dalam mangkuk.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Turn Right!",
+    "prompt": "You are standing in front of the school and a tourist asks where the post office is. Which sentence asks for directions politely?",
+    "options": [
+      "Tell me post office now!",
+      "Post office, where?",
+      "Go to the post office!",
+      "Excuse me, could you tell me the way to the post office?"
+    ],
+    "correctAnswer": "Excuse me, could you tell me the way to the post office?",
+    "hintLevel1": "Kalimat meminta arah yang sopan biasanya diawali dengan 'Excuse me'.",
+    "hintLevel2": "Gunakan pertanyaan sopan seperti 'Could you tell me...?' bukan kalimat perintah kasar.",
+    "explanation": "'Excuse me, could you tell me the way to the post office?' adalah ungkapan yang paling sopan untuk menanyakan arah jalan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Turn Right!",
+    "prompt": "If a sign shows an arrow pointing straight upward (↑), what instruction does it mean?",
+    "options": [
+      "Go straight ahead.",
+      "Turn right.",
+      "Turn left.",
+      "Turn around."
+    ],
+    "correctAnswer": "Go straight ahead.",
+    "hintLevel1": "Panah menunjuk lurus ke depan tanpa berbelok ke kiri atau ke kanan.",
+    "hintLevel2": "'Turn right' adalah belok kanan dan 'turn left' adalah belok kiri.",
+    "explanation": "Tanda panah lurus ke depan artinya berjalan atau berkendara lurus terus ('Go straight ahead.').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Turn Right!",
+    "prompt": "Read the direction to Bara's house:\n'Walk along Jalan Mawar. When you reach the T-junction, turn right. Bara's house is the second house on the left.'\nWhere do you turn right?",
+    "options": [
+      "Inside Bara's house",
+      "At the end of Jalan Melati",
+      "At the T-junction",
+      "At the second house"
+    ],
+    "correctAnswer": "At the T-junction",
+    "hintLevel1": "Cari kalimat yang memuat perintah 'turn right'.",
+    "hintLevel2": "'T-junction' berarti pertigaan jalan yang bentuknya seperti huruf T.",
+    "explanation": "Sesuai petunjuk, kita harus belok kanan tepat di pertigaan ('When you reach the T-junction, turn right.').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Turn Right!",
+    "prompt": "You see an arrow pointing to the right (→). What should you tell your friend who is riding a bicycle?",
+    "options": [
+      "Turn left!",
+      "Turn right!",
+      "Stop here!",
+      "Cross back!"
+    ],
+    "correctAnswer": "Turn right!",
+    "hintLevel1": "Lihat arah panah yang menghadap ke sisi kanan.",
+    "hintLevel2": "Bahasa Inggris untuk 'kanan' adalah 'right', sedangkan 'kiri' adalah 'left'.",
+    "explanation": "Panah ke kanan artinya belok kanan, dalam bahasa Inggris 'Turn right!'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Turn Right!",
+    "prompt": "To get to the bakery on the other side of the road safely, you should ___ the street at the zebra crossing.",
+    "options": [
+      "cross",
+      "cook",
+      "climb",
+      "paint"
+    ],
+    "correctAnswer": "cross",
+    "hintLevel1": "Zebra crossing dipakai pejalan kaki untuk pindah ke sisi jalan seberang.",
+    "hintLevel2": "Kata kerja yang artinya 'menyeberang' dimulai dengan huruf 'c' dan berakhiran '-ss'.",
+    "explanation": "Menyeberang jalan di zebra crossing dalam bahasa Inggris disebut 'cross the street'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Turn Right!",
+    "prompt": "What do we call a place where four roads meet and cross each other like a plus sign (+)?",
+    "options": [
+      "A garden",
+      "A sidewalk",
+      "A dead end",
+      "An intersection"
+    ],
+    "correctAnswer": "An intersection",
+    "hintLevel1": "Perempatan adalah tempat bertemunya dua jalan yang saling bersilangan.",
+    "hintLevel2": "'Sidewalk' adalah trotoar, dan 'dead end' adalah jalan buntu.",
+    "explanation": "Persimpangan empat atau perempatan disebut 'an intersection' (atau 'crossroads').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Turn Right!",
+    "prompt": "Look at the sentence: 'The blue house is on the ___ of Jalan Kenanga and Jalan Anggrek.' Which word fits best for where two streets meet?",
+    "options": [
+      "roof",
+      "corner",
+      "window",
+      "floor"
+    ],
+    "correctAnswer": "corner",
+    "hintLevel1": "Rumah itu terletak tepat di sudut pertemuan dua jalan.",
+    "hintLevel2": "'Roof' artinya atap, 'window' jendela, dan 'floor' lantai.",
+    "explanation": "Lokasi di sudut atau pojok pertemuan dua jalan disebut 'on the corner of...'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Turn Right!",
+    "prompt": "Raka is facing North. He turns right once. Which direction is he facing now?",
+    "options": [
+      "South",
+      "West",
+      "East",
+      "North"
+    ],
+    "correctAnswer": "East",
+    "hintLevel1": "Bayangkan kompas: Utara (North) ada di atas. Di sebelah kanan atas ada arah mana?",
+    "hintLevel2": "Arah Timur berada di sisi kanan saat kita menghadap Utara.",
+    "explanation": "Jika seseorang menghadap ke Utara (North) lalu belok kanan satu kali (90 derajat), ia akan menghadap ke Timur (East).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Turn Right!",
+    "prompt": "Read the directions: 'Go straight for two blocks, then turn left at the traffic lights. My house is next to the mini market.'\nWhat should you do when you see the traffic lights?",
+    "options": [
+      "Go straight for two more blocks",
+      "Go back home",
+      "Cross the river",
+      "Turn left"
+    ],
+    "correctAnswer": "Turn left",
+    "hintLevel1": "Perhatikan bagian kalimat yang menyebut 'traffic lights' (lampu lalu lintas).",
+    "hintLevel2": "Di lampu lalu lintas, petunjuknya menyuruh kita berbelok ke kiri.",
+    "explanation": "Pada teks tertulis 'then turn left at the traffic lights', artinya belok kiri saat tiba di lampu lalu lintas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "A. Turn Right!",
+    "prompt": "After someone gives you clear directions to Bara's house, what is the polite thing to say?",
+    "options": [
+      "Thank you very much for your help.",
+      "Why is it so far?",
+      "I do not care.",
+      "Wait for me here forever."
+    ],
+    "correctAnswer": "Thank you very much for your help.",
+    "hintLevel1": "Selalu ucapkan terima kasih setelah dibantu oleh orang lain.",
+    "hintLevel2": "Cari kalimat yang menunjukkan rasa syukur atau terima kasih dengan sopan.",
+    "explanation": "Mengucapkan 'Thank you very much for your help.' adalah sikap sopan setelah menerima petunjuk arah dari orang lain.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Neighborhood",
+    "prompt": "Read the description: 'The bank is between the bakery and the post office.' Where is the bank?",
+    "options": [
+      "Behind the post office",
+      "In the middle of the bakery and the post office",
+      "Across the street from the bakery",
+      "Far away from the bakery"
+    ],
+    "correctAnswer": "In the middle of the bakery and the post office",
+    "hintLevel1": "Ingat arti kata depan 'between'.",
+    "hintLevel2": "'Between' digunakan ketika suatu tempat berada di antara dua tempat lainnya.",
+    "explanation": "Kata 'between' berarti di antara, sehingga bank berada di tengah-tengah antara toko roti (bakery) dan kantor pos (post office).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Neighborhood",
+    "prompt": "A sick neighbor needs medicine and help from a doctor. Which place in the neighborhood should they visit?",
+    "options": [
+      "A bakery",
+      "A playground",
+      "A hospital",
+      "A post office"
+    ],
+    "correctAnswer": "A hospital",
+    "hintLevel1": "Dokter dan perawat bekerja di tempat ini untuk merawat orang sakit.",
+    "hintLevel2": "'Bakery' menjual roti, 'playground' tempat bermain, dan 'post office' untuk mengirim surat.",
+    "explanation": "Ketika seseorang sakit dan membutuhkan dokter serta obat, tempat yang dikunjungi adalah rumah sakit ('a hospital').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Neighborhood",
+    "prompt": "Look at the mini map description: 'On the north side of Jalan Melati, there is a mosque. Directly across the street on the south side, there is a park.'\nThe mosque is ___ the park.",
+    "options": [
+      "inside",
+      "under",
+      "above",
+      "opposite"
+    ],
+    "correctAnswer": "opposite",
+    "hintLevel1": "Masjid dan taman dipisahkan oleh jalan dan saling berhadapan di sisi seberang.",
+    "hintLevel2": "'Inside' artinya di dalam, 'under' di bawah, dan 'above' di atas.",
+    "explanation": "Kata 'opposite' (atau 'across from') berarti di seberang atau berhadapan langsung.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Neighborhood",
+    "prompt": "Where can you go in your neighborhood to send a letter or a package to your cousin in another city?",
+    "options": [
+      "The post office",
+      "The swimming pool",
+      "The bookstore",
+      "The barber shop"
+    ],
+    "correctAnswer": "The post office",
+    "hintLevel1": "Tempat ini memiliki perangko dan petugas yang mengantar surat serta paket.",
+    "hintLevel2": "Bahasa Inggris dari kantor pos terdiri atas kata 'post' dan 'office'.",
+    "explanation": "Untuk mengirim surat atau paket ke kota lain, kita pergi ke kantor pos ('the post office').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Neighborhood",
+    "prompt": "In the sentence 'My school is next to the town library,' what does 'next to' mean?",
+    "options": [
+      "Jauh sekali dari",
+      "Di sebelah",
+      "Di bawah",
+      "Di belakang"
+    ],
+    "correctAnswer": "Di sebelah",
+    "hintLevel1": "Dua bangunan yang bersebelahan persis satu sama lain.",
+    "hintLevel2": "'Behind' berarti di belakang dan 'under' berarti di bawah.",
+    "explanation": "Ungkapan 'next to' berarti di sebelah atau tepat di samping.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Neighborhood",
+    "prompt": "Every Sunday morning, children like to play football, jog, and ride bikes under the big trees in the ___.",
+    "options": [
+      "police station",
+      "bank",
+      "park",
+      "pharmacy"
+    ],
+    "correctAnswer": "park",
+    "hintLevel1": "Cari area terbuka hijau yang punya pohon besar untuk bermain dan berolahraga.",
+    "hintLevel2": "Kantor polisi, bank, dan apotek bukan tempat untuk bermain sepak bola.",
+    "explanation": "Taman ('park') adalah ruang terbuka hijau tempat anak-anak bisa bermain bola, joging, dan bersepeda.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Neighborhood",
+    "prompt": "Read the sentence: 'The parking lot is ___ the supermarket, so you have to walk past the main building to get your bike.'\nWhich preposition fits best?",
+    "options": [
+      "behind",
+      "inside",
+      "on top of",
+      "between"
+    ],
+    "correctAnswer": "behind",
+    "hintLevel1": "Kamu harus berjalan melewati gedung utama terlebih dahulu untuk sampai ke tempat parkir.",
+    "hintLevel2": "Berarti tempat parkir berada di bagian belakang gedung supermarket.",
+    "explanation": "Kata depan 'behind' berarti di belakang, sesuai dengan petunjuk bahwa kita harus berjalan melewati gedung utama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Neighborhood",
+    "prompt": "My mother buys fresh bread, croissants, and birthday cakes at the ___ near our house.",
+    "options": [
+      "garage",
+      "clinic",
+      "library",
+      "bakery"
+    ],
+    "correctAnswer": "bakery",
+    "hintLevel1": "Tempat ini menjual roti dan kue yang baru dipanggang.",
+    "hintLevel2": "Kata ini berhubungan dengan kata kerja 'bake' (memanggang roti atau kue).",
+    "explanation": "'Bakery' adalah toko roti dan kue.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Neighborhood",
+    "prompt": "Read the text:\n'My neighborhood is clean and peaceful. There is a small playground in front of my house. Neighbors greet each other warmly every morning.'\nHow does the writer feel about the neighborhood?",
+    "options": [
+      "Angry and noisy",
+      "Happy and comfortable",
+      "Scared and lonely",
+      "Bored and tired"
+    ],
+    "correctAnswer": "Happy and comfortable",
+    "hintLevel1": "Perhatikan kata sifat 'clean' (bersih), 'peaceful' (tenang/damai), dan 'warmly' (dengan hangat).",
+    "hintLevel2": "Lingkungan yang bersih, tenang, dan ramah membuat penghuninya merasa senang dan nyaman.",
+    "explanation": "Karena penulis menggambarkan lingkungannya bersih, damai, dan tetangganya ramah, suasana hatinya pasti senang dan nyaman ('happy and comfortable').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 1,
+    "chapterTag": "B. My Neighborhood",
+    "prompt": "If you want to keep your neighborhood clean and friendly, what is a good thing to do?",
+    "options": [
+      "Throw trash in the street",
+      "Write on your neighbor's fence",
+      "Put garbage in the trash bin and greet neighbors",
+      "Play loud music late at night"
+    ],
+    "correctAnswer": "Put garbage in the trash bin and greet neighbors",
+    "hintLevel1": "Pilih tindakan yang menjaga kebersihan dan kerukunan antarwarga.",
+    "hintLevel2": "Membuang sampah sembarangan, mencoret pagar, dan menyalakan musik keras malam hari mengganggu tetangga.",
+    "explanation": "Membuang sampah di tempat sampah dan menyapa tetangga membuat lingkungan sekitar tetap bersih dan ramah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. A 5.000 Rupiah Pencil Case",
+    "prompt": "Raka wants to know the price of a pencil case at Market Day. What question should he ask the seller?",
+    "options": [
+      "How much is this pencil case?",
+      "How old is this pencil case?",
+      "Where is this pencil case?",
+      "Who made this pencil case?"
+    ],
+    "correctAnswer": "How much is this pencil case?",
+    "hintLevel1": "Gunakan kata tanya bahasa Inggris untuk menanyakan harga suatu benda tunggal.",
+    "hintLevel2": "'How old' menanyakan umur, 'where' menanyakan tempat, dan 'who' menanyakan orang.",
+    "explanation": "Untuk menanyakan harga sebuah benda, ungkapan yang tepat adalah 'How much is this pencil case?'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. A 5.000 Rupiah Pencil Case",
+    "prompt": "A small notebook costs Rp5,000. How do you write 5,000 rupiah in English words?",
+    "options": [
+      "Five hundred rupiah",
+      "Fifteen thousand rupiah",
+      "Fifty thousand rupiah",
+      "Five thousand rupiah"
+    ],
+    "correctAnswer": "Five thousand rupiah",
+    "hintLevel1": "Angka 5 diikuti tiga angka nol menunjukkan nilai ribuan.",
+    "hintLevel2": "'Hundred' artinya ratus, 'fifteen' artinya lima belas, dan 'fifty' artinya lima puluh.",
+    "explanation": "Angka 5.000 dalam bahasa Inggris dibaca 'five thousand', jadi Rp5.000 adalah 'five thousand rupiah'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. A 5.000 Rupiah Pencil Case",
+    "prompt": "Look at the price tag on a box of crayons: 'Rp12,000'. It is read as ___.",
+    "options": [
+      "twenty thousand rupiah",
+      "twelve thousand rupiah",
+      "two thousand rupiah",
+      "twelve hundred rupiah"
+    ],
+    "correctAnswer": "twelve thousand rupiah",
+    "hintLevel1": "Fokus pada angka '12' sebelum kata ribu ('thousand').",
+    "hintLevel2": "'Twenty' adalah 20, dan 'two' adalah 2.",
+    "explanation": "Angka 12 dalam bahasa Inggris adalah 'twelve', sehingga Rp12.000 dibaca 'twelve thousand rupiah'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. A 5.000 Rupiah Pencil Case",
+    "prompt": "Dina buys one ruler for Rp3,000 and one eraser for Rp2,000. She pays with a Rp10,000 note. How much change does she get?",
+    "options": [
+      "Two thousand rupiah",
+      "Three thousand rupiah",
+      "Five thousand rupiah",
+      "Seven thousand rupiah"
+    ],
+    "correctAnswer": "Five thousand rupiah",
+    "hintLevel1": "Hitung dulu total belanja Dina, lalu kurangkan dari uang Rp10.000.",
+    "hintLevel2": "3.000 + 2.000 = 5.000. Berapa sisa uang dari 10.000 dikurangi 5.000?",
+    "explanation": "Total belanja Rp3.000 + Rp2.000 = Rp5.000. Uang kembalian dari Rp10.000 adalah Rp10.000 - Rp5.000 = Rp5.000 ('five thousand rupiah').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. A 5.000 Rupiah Pencil Case",
+    "prompt": "Choose the correct sentence when asking the price of TWO pencils (plural noun).",
+    "options": [
+      "How much are these two pencils?",
+      "How much is these two pencils?",
+      "How much am these two pencils?",
+      "How much do these two pencils?"
+    ],
+    "correctAnswer": "How much are these two pencils?",
+    "hintLevel1": "Karena jumlah pensilnya lebih dari satu ('two pencils'), perhatikan kata kerja to be yang cocok.",
+    "hintLevel2": "'Is' dipakai untuk satu benda, sedangkan untuk benda jamak kita memakai bentuk jamak dari to be.",
+    "explanation": "Untuk menanyakan harga benda jamak (lebih dari satu), gunakan 'How much are...?' sehingga kalimat yang benar adalah 'How much are these two pencils?'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. A 5.000 Rupiah Pencil Case",
+    "prompt": "Seller: 'The school bag is twenty-five thousand rupiah.'\nWhich price matches the seller's words?",
+    "options": [
+      "Rp2,500",
+      "Rp20,500",
+      "Rp25,000",
+      "Rp52,000"
+    ],
+    "correctAnswer": "Rp25,000",
+    "hintLevel1": "Terjemahkan kata 'twenty-five' lalu tambahkan tiga angka nol di belakangnya.",
+    "hintLevel2": "'Twenty' adalah 20 dan 'five' adalah 5, jadi 'twenty-five' artinya 25.",
+    "explanation": "'Twenty-five thousand rupiah' berarti Rp25.000.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. A 5.000 Rupiah Pencil Case",
+    "prompt": "Read the mini menu at School Market Day:\n- Banana cake: Rp4,000\n- Orange juice: Rp6,000\n- Fried noodle: Rp8,000\nBeni buys one banana cake and one orange juice. How much must he pay?",
+    "options": [
+      "Eight thousand rupiah",
+      "Fourteen thousand rupiah",
+      "Twelve thousand rupiah",
+      "Ten thousand rupiah"
+    ],
+    "correctAnswer": "Ten thousand rupiah",
+    "hintLevel1": "Lihat harga kue pisang dan jus jeruk saja, abaikan mi goreng.",
+    "hintLevel2": "Jumlahkan 4.000 dan 6.000 lalu tulis hasilnya dalam bahasa Inggris.",
+    "explanation": "Harga banana cake Rp4.000 + orange juice Rp6.000 = Rp10.000, yang dibaca 'ten thousand rupiah'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. A 5.000 Rupiah Pencil Case",
+    "prompt": "A student gives the seller a Rp20,000 note to buy a Rp15,000 bookmark set. The seller says: '___'",
+    "options": [
+      "Sorry, you need to pay more money.",
+      "Here is your five thousand rupiah change.",
+      "Here is your ten thousand rupiah change.",
+      "Please come back tomorrow morning."
+    ],
+    "correctAnswer": "Here is your five thousand rupiah change.",
+    "hintLevel1": "Uang yang diberikan (20.000) lebih besar daripada harganya (15.000), jadi penjual harus memberi kembalian.",
+    "hintLevel2": "Hitung selisih 20.000 dikurangi 15.000.",
+    "explanation": "Kembaliannya adalah Rp20.000 - Rp15.000 = Rp5.000, sehingga penjual berkata 'Here is your five thousand rupiah change.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. A 5.000 Rupiah Pencil Case",
+    "prompt": "If one pen costs Rp2,500, how much do two pens cost?",
+    "options": [
+      "Five thousand rupiah",
+      "Four thousand rupiah",
+      "Seven thousand five hundred rupiah",
+      "Three thousand rupiah"
+    ],
+    "correctAnswer": "Five thousand rupiah",
+    "hintLevel1": "Kalikan harga satu pulpen dengan 2.",
+    "hintLevel2": "2.500 + 2.500 = 5.000.",
+    "explanation": "Dua pulpen seharga Rp2.500 x 2 = Rp5.000 ('five thousand rupiah').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. A 5.000 Rupiah Pencil Case",
+    "prompt": "In a polite market conversation, when you hand money to the seller, what is the best sentence to say?",
+    "options": [
+      "Take it quickly!",
+      "I will never pay.",
+      "Why is it so ugly?",
+      "Here is the money, thank you."
+    ],
+    "correctAnswer": "Here is the money, thank you.",
+    "hintLevel1": "Pilih kalimat yang ramah dan sopan saat menyerahkan uang kepada penjual.",
+    "hintLevel2": "Kalimat sopan biasanya menyertakan ucapan terima kasih ('thank you').",
+    "explanation": "'Here is the money, thank you.' adalah kalimat sopan ketika menyerahkan uang pembayaran kepada penjual.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. An Expensive Book",
+    "prompt": "A hardcover storybook costs Rp95,000, while a small comic book costs Rp15,000. The hardcover storybook is ___ than the comic book.",
+    "options": [
+      "cheaper",
+      "shorter",
+      "more expensive",
+      "smaller"
+    ],
+    "correctAnswer": "more expensive",
+    "hintLevel1": "Bandingkan harga Rp95.000 dengan Rp15.000. Mana yang harganya lebih mahal?",
+    "hintLevel2": "Untuk kata sifat panjang seperti 'expensive', bentuk 'lebih' menggunakan kata 'more' di depannya.",
+    "explanation": "Karena Rp95.000 lebih tinggi dari Rp15.000, buku cerita bersampul keras lebih mahal ('more expensive') daripada komik kecil.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. An Expensive Book",
+    "prompt": "What is the opposite meaning of the adjective 'expensive'?",
+    "options": [
+      "Heavy",
+      "Cheap",
+      "Thick",
+      "Tall"
+    ],
+    "correctAnswer": "Cheap",
+    "hintLevel1": "'Expensive' berarti mahal. Apa lawan kata mahal dalam bahasa Inggris?",
+    "hintLevel2": "'Heavy' artinya berat, 'thick' artinya tebal, dan 'tall' artinya tinggi.",
+    "explanation": "Lawan kata dari 'expensive' (mahal) adalah 'cheap' (murah).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. An Expensive Book",
+    "prompt": "Look at three items at the school bazaar:\n- Sticker: Rp2,000\n- Ruler: Rp5,000\n- Encyclopedia: Rp80,000\nWhich item is the cheapest?",
+    "options": [
+      "The sticker",
+      "The ruler",
+      "The encyclopedia",
+      "All of them cost the same"
+    ],
+    "correctAnswer": "The sticker",
+    "hintLevel1": "'The cheapest' artinya yang paling murah.",
+    "hintLevel2": "Bandingkan ketiga angka harga: Rp2.000, Rp5.000, dan Rp80.000.",
+    "explanation": "Stiker berharga Rp2.000, yang merupakan harga paling rendah di antara ketiga barang tersebut, jadi stiker adalah 'the cheapest'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. An Expensive Book",
+    "prompt": "Choose the correct article ('a' or 'an') in the sentence: 'Sari bought ___ expensive dictionary at the book fair.'",
+    "options": [
+      "the two",
+      "a",
+      "some",
+      "an"
+    ],
+    "correctAnswer": "an",
+    "hintLevel1": "Perhatikan bunyi awal kata 'expensive' (/ik-spen-siv/), yang diawali bunyi vokal.",
+    "hintLevel2": "Untuk kata benda tunggal yang diikuti bunyi vokal (a, i, u, e, o), kita memakai artikel berbeda dari 'a'.",
+    "explanation": "Karena 'expensive' diawali bunyi huruf vokal, artikel yang benar untuk satu kamus mahal adalah 'an' ('an expensive dictionary').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. An Expensive Book",
+    "prompt": "A science book has 450 pages, while a thin magazine has 30 pages. Which sentence correctly describes the science book?",
+    "options": [
+      "The science book is thinner than the magazine.",
+      "The science book is thicker than the magazine.",
+      "The science book is cheaper than a pencil.",
+      "The science book is shorter than the magazine."
+    ],
+    "correctAnswer": "The science book is thicker than the magazine.",
+    "hintLevel1": "Buku dengan 450 halaman pasti jauh lebih tebal dibanding majalah dengan 30 halaman.",
+    "hintLevel2": "Kata bahasa Inggris untuk tebal adalah 'thick', sehingga lebih tebal menjadi 'thicker'.",
+    "explanation": "Dengan 450 halaman, buku IPA tersebut lebih tebal ('thicker') dibandingkan majalah yang hanya 30 halaman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. An Expensive Book",
+    "prompt": "Complete the superlative sentence:\n'Out of all the books in the stall, the big atlas is ___ book.'",
+    "options": [
+      "expensive",
+      "more expensive",
+      "the most expensive",
+      "expensiver"
+    ],
+    "correctAnswer": "the most expensive",
+    "hintLevel1": "Kalimat membandingkan satu atlas besar dengan SEMUA buku di kios (superlative).",
+    "hintLevel2": "Untuk kata sifat panjang seperti 'expensive', bentuk 'paling' memakai 'the most' di depannya.",
+    "explanation": "Bentuk superlative (paling mahal) untuk kata sifat panjang 'expensive' adalah 'the most expensive'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. An Expensive Book",
+    "prompt": "Bima only has Rp10,000 in his pocket. Book A is Rp18,000 and Book B is Rp9,000. Which book is affordable for Bima?",
+    "options": [
+      "Book B",
+      "Book A",
+      "Both books together",
+      "Neither book"
+    ],
+    "correctAnswer": "Book B",
+    "hintLevel1": "'Affordable' berarti terjangkau atau cukup dengan uang yang dimiliki.",
+    "hintLevel2": "Uang Bima Rp10.000. Cek mana harga buku yang tidak melebihi Rp10.000.",
+    "explanation": "Harga Book B adalah Rp9.000, lebih kecil dari uang Bima (Rp10.000), sehingga Book B terjangkau ('affordable').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. An Expensive Book",
+    "prompt": "Read the comparison: 'Pencil A costs Rp2,000. Pencil B costs Rp3,500.' Which sentence is TRUE?",
+    "options": [
+      "Pencil B is cheaper than Pencil A.",
+      "Pencil A is more expensive than Pencil B.",
+      "Pencil A and Pencil B are free.",
+      "Pencil A is cheaper than Pencil B."
+    ],
+    "correctAnswer": "Pencil A is cheaper than Pencil B.",
+    "hintLevel1": "Bandingkan harga Rp2.000 dengan Rp3.500 secara teliti.",
+    "hintLevel2": "Pensil dengan harga angka lebih kecil berarti lebih murah ('cheaper').",
+    "explanation": "Pensil A (Rp2.000) lebih murah dibandingkan Pensil B (Rp3.500), jadi 'Pencil A is cheaper than Pencil B.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. An Expensive Book",
+    "prompt": "Lina sees a brand-new book with shiny pages and bright colors. Its opposite is an ___ book with torn pages.",
+    "options": [
+      "expensive",
+      "affordable",
+      "old",
+      "interesting"
+    ],
+    "correctAnswer": "old",
+    "hintLevel1": "Cari lawan kata dari 'brand-new' (masih baru sekali).",
+    "hintLevel2": "Buku yang halamannya sudah sobek dan usang merupakan buku lama atau tua.",
+    "explanation": "Lawan kata dari 'new' (baru) adalah 'old' (lama/usang).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. An Expensive Book",
+    "prompt": "Why does a wise student compare prices before buying a book at Market Day?",
+    "options": [
+      "To spend all their money on one sticker",
+      "To choose good quality at a fair price",
+      "To lose their library card",
+      "To make the book more expensive"
+    ],
+    "correctAnswer": "To choose good quality at a fair price",
+    "hintLevel1": "Pikirkan manfaat membandingkan harga sebelum berbelanja.",
+    "hintLevel2": "Pembeli yang bijak tidak asal menghabiskan uang, tetapi mencari kualitas bagus dengan harga yang wajar.",
+    "explanation": "Membandingkan harga membantu siswa memilih buku berkualitas baik dengan harga yang sesuai anggaran ('good quality at a fair price').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Borrowing a Book",
+    "prompt": "Who is the helpful person working at the school library desk who records the books you borrow?",
+    "options": [
+      "A pilot",
+      "A chef",
+      "A doctor",
+      "A librarian"
+    ],
+    "correctAnswer": "A librarian",
+    "hintLevel1": "Nama profesi ini berasal dari kata 'library' (perpustakaan).",
+    "hintLevel2": "Pilot menerbangkan pesawat, koki memasak, dan dokter mengobati orang sakit.",
+    "explanation": "Petugas yang bekerja mengelola perpustakaan dan membantu peminjaman buku disebut pustakawan ('a librarian').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Borrowing a Book",
+    "prompt": "Rani wants to take a storybook home from the school library. What polite sentence should she say to the librarian?",
+    "options": [
+      "Give me this book right now!",
+      "May I borrow this book, please?",
+      "I will hide this book in my bag.",
+      "Do not look at me!"
+    ],
+    "correctAnswer": "May I borrow this book, please?",
+    "hintLevel1": "Gunakan ungkapan izin sopan yang diawali kata 'May I...?'",
+    "hintLevel2": "Kata kerja untuk meminjam buku dalam bahasa Inggris adalah 'borrow'.",
+    "explanation": "'May I borrow this book, please?' adalah ungkapan yang paling sopan saat ingin meminjam buku di perpustakaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Borrowing a Book",
+    "prompt": "What card do students usually need to show when borrowing books from the library?",
+    "options": [
+      "A birthday card",
+      "A game ticket",
+      "A library card",
+      "A postcard"
+    ],
+    "correctAnswer": "A library card",
+    "hintLevel1": "Kartu ini membuktikan bahwa kamu adalah anggota perpustakaan.",
+    "hintLevel2": "'Birthday card' adalah kartu ulang tahun dan 'postcard' adalah kartu pos.",
+    "explanation": "Untuk meminjam buku di perpustakaan, siswa perlu menunjukkan kartu anggota perpustakaan ('a library card').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Borrowing a Book",
+    "prompt": "Look at the sign inside the school library: 'KEEP QUIET'. What should students do?",
+    "options": [
+      "Speak softly or stay silent",
+      "Shout to their friends",
+      "Run between the shelves",
+      "Play loud music"
+    ],
+    "correctAnswer": "Speak softly or stay silent",
+    "hintLevel1": "'Quiet' berarti tenang atau tidak berisik.",
+    "hintLevel2": "Di perpustakaan, pengunjung sedang membaca dengan fokus sehingga membutuhkan suasana tenang.",
+    "explanation": "Tanda 'KEEP QUIET' mengingatkan siswa untuk berbicara pelan atau diam agar tidak mengganggu pembaca lain.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Borrowing a Book",
+    "prompt": "The due date stamp in your borrowed book says 'June 10'. What does 'due date' mean?",
+    "options": [
+      "The day the author was born",
+      "The day the library was built",
+      "The day you can rip the pages",
+      "The last day to return the book"
+    ],
+    "correctAnswer": "The last day to return the book",
+    "hintLevel1": "Pustakawan menempelkan stempel tanggal di halaman belakang buku agar kamu tidak terlambat mengembalikannya.",
+    "hintLevel2": "'Return' artinya mengembalikan buku yang sudah selesai dipinjam.",
+    "explanation": "'Due date' adalah tanggal batas terakhir untuk mengembalikan buku yang dipinjam ke perpustakaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Borrowing a Book",
+    "prompt": "Which sentence shows a GOOD habit when taking care of a borrowed library book?",
+    "options": [
+      "Keep the book clean and do not fold the pages.",
+      "Draw cartoons inside the pages with a marker.",
+      "Eat oily snacks right over the open book.",
+      "Leave the book outside in the rain."
+    ],
+    "correctAnswer": "Keep the book clean and do not fold the pages.",
+    "hintLevel1": "Pilih kebiasaan yang menjaga buku tetap rapi agar bisa dibaca siswa lain.",
+    "hintLevel2": "Mencoret buku, menumpahkan minyak, atau membiarkannya kehujanan akan merusak buku.",
+    "explanation": "Menjaga buku tetap bersih dan tidak melipat halamannya adalah cara bertanggung jawab merawat buku perpustakaan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Borrowing a Book",
+    "prompt": "Where are the books neatly arranged in rows inside the library?",
+    "options": [
+      "In the refrigerator",
+      "Under the bed",
+      "On the bookshelves",
+      "Inside the oven"
+    ],
+    "correctAnswer": "On the bookshelves",
+    "hintLevel1": "Di perpustakaan, buku-buku ditata berdiri rapi di atas rak.",
+    "hintLevel2": "Kata bahasa Inggris untuk rak buku menggabungkan 'book' dan 'shelves'.",
+    "explanation": "Buku-buku di perpustakaan disimpan rapi di atas rak buku ('on the bookshelves').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Borrowing a Book",
+    "prompt": "Read the notice:\n'School Library Hours:\nMonday to Friday: 08:00 - 15:00\nSaturday and Sunday: Closed.'\nWhen can Lutfi borrow a book?",
+    "options": [
+      "On Sunday at 10:00",
+      "On Wednesday at 10:00",
+      "On Saturday at 11:00",
+      "On Monday at 19:00"
+    ],
+    "correctAnswer": "On Wednesday at 10:00",
+    "hintLevel1": "Perhatikan hari buka (Senin sampai Jumat) dan jam buka (08.00 sampai 15.00).",
+    "hintLevel2": "Hari Sabtu dan Minggu tutup ('Closed'), dan jam 19.00 sudah lewat dari jam tutup.",
+    "explanation": "Hari Rabu ('Wednesday') termasuk hari buka Senin-Jumat, dan jam 10:00 berada di antara 08:00 sampai 15:00.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Borrowing a Book",
+    "prompt": "In the sentence 'Dito will return the book tomorrow,' what is the opposite of 'return' in this library context?",
+    "options": [
+      "Forget",
+      "Tear",
+      "Write",
+      "Borrow"
+    ],
+    "correctAnswer": "Borrow",
+    "hintLevel1": "Sebelum mengembalikan buku ke perpustakaan, tindakan apa yang pertama kali kamu lakukan?",
+    "hintLevel2": "'Return' artinya mengembalikan; lawan katanya adalah meminjam.",
+    "explanation": "Lawan kata 'return' (mengembalikan) dalam konteks perpustakaan adalah 'borrow' (meminjam).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. Borrowing a Book",
+    "prompt": "Complete the dialogue:\nLibrarian: 'Remember, you can only borrow two books for one week.'\nSiti: '___'",
+    "options": [
+      "Thank you, I will return them on time.",
+      "No, I want to take twenty books today.",
+      "I do not like reading any books.",
+      "Where is the swimming pool?"
+    ],
+    "correctAnswer": "Thank you, I will return them on time.",
+    "hintLevel1": "Pilih balasan siswa yang sopan dan mematuhi aturan perpustakaan.",
+    "hintLevel2": "'On time' artinya tepat waktu.",
+    "explanation": "Menjawab 'Thank you, I will return them on time.' menunjukkan sikap sopan dan patuh terhadap aturan peminjaman.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Favorite Book",
+    "prompt": "Fajar loves reading books filled with funny drawings, speech bubbles, and short dialogues. What kind of book is his favorite?",
+    "options": [
+      "A dictionary",
+      "A comic book",
+      "An atlas",
+      "A textbook"
+    ],
+    "correctAnswer": "A comic book",
+    "hintLevel1": "Ciri khas buku ini adalah gambar lucu dan balon percakapan ('speech bubbles').",
+    "hintLevel2": "'Dictionary' berisi arti kata, 'atlas' berisi peta, dan 'textbook' adalah buku pelajaran.",
+    "explanation": "Buku dengan gambar lucu, balon kata, dan dialog singkat adalah komik ('a comic book').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Favorite Book",
+    "prompt": "If you do not know the meaning of an English word, which book should you open?",
+    "options": [
+      "A dictionary",
+      "A fairy tale",
+      "A recipe book",
+      "A coloring book"
+    ],
+    "correctAnswer": "A dictionary",
+    "hintLevel1": "Buku referensi ini berisi daftar kosakata secara berurutan menurut abjad beserta artinya.",
+    "hintLevel2": "Bahasa Inggris dari 'kamus' adalah kata yang berawalan 'dic-'.",
+    "explanation": "Untuk mencari arti kata bahasa Inggris, kita menggunakan kamus ('a dictionary').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Favorite Book",
+    "prompt": "What do we call the person who writes a book?",
+    "options": [
+      "The driver",
+      "The librarian",
+      "The buyer",
+      "The author"
+    ],
+    "correctAnswer": "The author",
+    "hintLevel1": "Nama orang ini biasanya tertulis besar di sampul depan buku di bawah judulnya.",
+    "hintLevel2": "Kata bahasa Inggris untuk penulis atau pengarang buku dimulai dengan huruf 'a'.",
+    "explanation": "Penulis atau pengarang sebuah buku disebut 'the author' (atau 'writer').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Favorite Book",
+    "prompt": "Complete the sentence explaining why you like a book:\n'My favorite book is about space ___ I want to learn about planets and stars.'",
+    "options": [
+      "but",
+      "or",
+      "because",
+      "under"
+    ],
+    "correctAnswer": "because",
+    "hintLevel1": "Gunakan kata penghubung untuk menyebutkan alasan ('karena').",
+    "hintLevel2": "'But' artinya tetapi, dan 'or' artinya atau.",
+    "explanation": "Untuk menjelaskan alasan di balik buku kesukaan kita, kata penghubung yang tepat adalah 'because' (karena).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Favorite Book",
+    "prompt": "Read the book part description: 'This is the hard or soft outside part of a book that protects the pages and shows the title.' What is it called?",
+    "options": [
+      "The chapter",
+      "The cover",
+      "The pencil",
+      "The sentence"
+    ],
+    "correctAnswer": "The cover",
+    "hintLevel1": "Bagian paling luar sebuah buku yang melindungi halaman-halamannya.",
+    "hintLevel2": "Dalam bahasa Indonesia disebut sampul buku.",
+    "explanation": "Bagian luar buku yang melindungi halaman dan memuat judul disebut sampul ('the cover').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Favorite Book",
+    "prompt": "A story book about talking animals that teaches a moral lesson is called a ___.",
+    "options": [
+      "newspaper",
+      "schedule",
+      "price list",
+      "fable"
+    ],
+    "correctAnswer": "fable",
+    "hintLevel1": "Contohnya adalah kisah Kancil dan Buaya atau Kelinci dan Kura-kura.",
+    "hintLevel2": "Dalam bahasa Indonesia cerita hewan yang memiliki pesan moral disebut fabel.",
+    "explanation": "Cerita dengan tokoh hewan yang dapat berbicara dan mengandung pesan moral disebut fabel ('a fable').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Favorite Book",
+    "prompt": "Read the short text:\n'Hi, I am Nisa. My favorite book is an encyclopedia about sea animals. It has real photos of dolphins, sharks, and coral reefs. I love reading it every afternoon.'\nWhat is true about Nisa's favorite book?",
+    "options": [
+      "It gives real information about sea animals.",
+      "It is a comic about flying cars.",
+      "It teaches how to bake a cake.",
+      "It only has blank pages."
+    ],
+    "correctAnswer": "It gives real information about sea animals.",
+    "hintLevel1": "Perhatikan kata 'encyclopedia' dan 'real photos of dolphins, sharks, and coral reefs'.",
+    "hintLevel2": "Ensiklopedia adalah buku nonfiksi yang berisi fakta dan informasi nyata.",
+    "explanation": "Buku favorit Nisa adalah ensiklopedia tentang hewan laut yang berisi foto dan informasi nyata ('real information about sea animals').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Favorite Book",
+    "prompt": "The name of a book printed at the front, such as 'The Jungle Adventure', is called the ___.",
+    "options": [
+      "index",
+      "page number",
+      "title",
+      "eraser"
+    ],
+    "correctAnswer": "title",
+    "hintLevel1": "Nama utama sebuah buku atau cerita yang membuat pembaca penasaran.",
+    "hintLevel2": "Dalam bahasa Indonesia disebut judul.",
+    "explanation": "Nama sebuah buku yang tercetak di sampul depan disebut judul ('the title').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Favorite Book",
+    "prompt": "Which sentence properly asks a classmate about their favorite book?",
+    "options": [
+      "What time is breakfast?",
+      "What is your favorite book?",
+      "How tall is that mountain?",
+      "Where is my yellow ruler?"
+    ],
+    "correctAnswer": "What is your favorite book?",
+    "hintLevel1": "Cari pertanyaan yang mengandung kata 'favorite' dan 'book'.",
+    "hintLevel2": "Pilihan lain menanyakan waktu sarapan, tinggi gunung, dan lokasi penggaris.",
+    "explanation": "Untuk menanyakan buku kesukaan teman sekelas, gunakan 'What is your favorite book?'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. My Favorite Book",
+    "prompt": "Books made up from imagination, such as fairy tales and fantasy stories, are called ___.",
+    "options": [
+      "dictionaries",
+      "timetables",
+      "fiction books",
+      "maps"
+    ],
+    "correctAnswer": "fiction books",
+    "hintLevel1": "Lawan kata dari nonfiksi (fakta nyata) adalah buku cerita rekaan atau imajinasi.",
+    "hintLevel2": "Dongeng dan cerita fantasi tidak terjadi di dunia nyata.",
+    "explanation": "Buku yang berasal dari imajinasi penulis seperti dongeng dan cerita fantasi disebut buku fiksi ('fiction books').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. The Mouse Deer and the Crocodiles",
+    "prompt": "Read the story opening:\n'One sunny day, a clever mouse deer wanted to cross a wide river to eat fresh fruits on the other side. Suddenly, he saw many hungry crocodiles swimming in the water.'\nWhy did the mouse deer want to cross the river?",
+    "options": [
+      "To eat fresh fruits on the other side",
+      "To sleep inside a crocodile's mouth",
+      "To learn how to swim like a fish",
+      "To build a bridge out of stones"
+    ],
+    "correctAnswer": "To eat fresh fruits on the other side",
+    "hintLevel1": "Baca kembali bagian kalimat 'wanted to cross a wide river to...'",
+    "hintLevel2": "Di seberang sungai terdapat sesuatu yang ingin dimakan oleh sang Kancil.",
+    "explanation": "Berdasarkan teks, Kancil ingin menyeberangi sungai untuk makan buah-buahan segar di sisi seberang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. The Mouse Deer and the Crocodiles",
+    "prompt": "In the fable, what trick did the mouse deer use to make the crocodiles line up across the river?",
+    "options": [
+      "He gave them all birthday cakes.",
+      "He shouted that a tiger was coming.",
+      "He said the king wanted to count them for a feast.",
+      "He told them to play hide and seek."
+    ],
+    "correctAnswer": "He said the king wanted to count them for a feast.",
+    "hintLevel1": "Ingat alasan pintar yang dipakai Kancil agar buaya-buaya mau berbaris rapi dari tepi ke tepi.",
+    "hintLevel2": "Kancil mengaku diutus oleh raja untuk menghitung jumlah buaya guna sebuah pesta.",
+    "explanation": "Dalam cerita fabel Kancil dan Buaya, Kancil menipu buaya dengan berkata bahwa raja ingin menghitung mereka untuk pesta makan besar.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. The Mouse Deer and the Crocodiles",
+    "prompt": "Choose the correct simple past tense verb to complete the sentence:\n'Yesterday, the mouse deer ___ onto the crocodiles' backs one by one.'",
+    "options": [
+      "jump",
+      "jumped",
+      "jumping",
+      "jumps"
+    ],
+    "correctAnswer": "jumped",
+    "hintLevel1": "Cerita dongeng dan fabel menggunakan bentuk lampau (simple past tense / Verb 2).",
+    "hintLevel2": "Kata kerja beraturan (regular verb) 'jump' ditambah akhiran '-ed'.",
+    "explanation": "Karena peristiwa terjadi di masa lampau ('Yesterday'), bentuk kata kerja yang benar adalah 'jumped'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. The Mouse Deer and the Crocodiles",
+    "prompt": "Which adjective best describes the mouse deer's character in the story?",
+    "options": [
+      "Lazy",
+      "Rude",
+      "Sleepy",
+      "Clever"
+    ],
+    "correctAnswer": "Clever",
+    "hintLevel1": "Kancil berhasil melewati buaya yang jauh lebih besar dan kuat hanya dengan menggunakan akalnya.",
+    "hintLevel2": "'Lazy' artinya malas, 'rude' artinya kasar, dan 'sleepy' artinya mengantuk.",
+    "explanation": "Kancil dikenal cerdik atau pintar ('clever') karena mampu menggunakan akalnya untuk menyelamatkan diri.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. The Mouse Deer and the Crocodiles",
+    "prompt": "What is the past tense (Verb 2) of the irregular verb 'see' in the sentence: 'The mouse deer ___ five big crocodiles in the river.'?",
+    "options": [
+      "saw",
+      "seed",
+      "seeing",
+      "sees"
+    ],
+    "correctAnswer": "saw",
+    "hintLevel1": "'See' adalah kata kerja tidak beraturan (irregular verb), jadi tidak cukup ditambah '-ed'.",
+    "hintLevel2": "Bentuk lampau dari 'see' terdiri dari 3 huruf: diawali 's' dan diakhiri 'w'.",
+    "explanation": "Bentuk simple past tense (Verb 2) dari 'see' (melihat) adalah 'saw'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. The Mouse Deer and the Crocodiles",
+    "prompt": "Where does the story 'The Mouse Deer and the Crocodiles' take place (the setting)?",
+    "options": [
+      "In a big shopping mall",
+      "On a snowy mountain",
+      "At a river in the forest",
+      "Inside an airplane"
+    ],
+    "correctAnswer": "At a river in the forest",
+    "hintLevel1": "Pikirkan habitat alami kancil dan buaya.",
+    "hintLevel2": "Buaya berenang di sungai, sedangkan kancil tinggal di hutan.",
+    "explanation": "Latar tempat (setting) cerita Kancil dan Buaya adalah di sungai di dalam hutan ('at a river in the forest').",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. The Mouse Deer and the Crocodiles",
+    "prompt": "How did the crocodiles feel at the end when the mouse deer laughed safely from the other bank?",
+    "options": [
+      "Sleepy and proud",
+      "Angry and tricked",
+      "Happy and thankful",
+      "Calm and generous"
+    ],
+    "correctAnswer": "Angry and tricked",
+    "hintLevel1": "Bayangkan perasaan buaya ketika menyadari Kancil hanya memanfaatkan punggung mereka sebagai jembatan.",
+    "hintLevel2": "Mereka tidak mendapat hadiah makanan seperti yang dijanjikan Kancil.",
+    "explanation": "Di akhir cerita, para buaya merasa marah dan tertipu ('angry and tricked') karena Kancil berhasil menyeberang tanpa menjadi santapan mereka.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. The Mouse Deer and the Crocodiles",
+    "prompt": "Read the sentence: 'One, two, three, four! The mouse deer counted every crocodile carefully.' What does 'counted' mean in Indonesian?",
+    "options": [
+      "Memasak",
+      "Menggambar",
+      "Menyapu",
+      "Menghitung"
+    ],
+    "correctAnswer": "Menghitung",
+    "hintLevel1": "Lihat kata 'One, two, three, four!' sebelum kalimat tersebut.",
+    "hintLevel2": "Sang Kancil melompat sambil menyebut urutan angka dari satu sampai jumlah terakhir buaya.",
+    "explanation": "'Counted' adalah bentuk lampau dari 'count', yang artinya menghitung.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. The Mouse Deer and the Crocodiles",
+    "prompt": "Put the events from 'The Mouse Deer and the Crocodiles' in the right order:\n1. He jumped across the crocodiles' backs and thanked them.\n2. He wanted to eat fruits across the river.\n3. He asked the crocodiles to make a straight line.\nWhich order is correct?",
+    "options": [
+      "1 - 2 - 3",
+      "3 - 2 - 1",
+      "2 - 3 - 1",
+      "2 - 1 - 3"
+    ],
+    "correctAnswer": "2 - 3 - 1",
+    "hintLevel1": "Cerita dimulai dari keinginan Kancil memakan buah di seberang sungai.",
+    "hintLevel2": "Setelah buaya berbaris (3), barulah Kancil melompat di atas punggung mereka (1).",
+    "explanation": "Urutan kejadiannya adalah: Kancil ingin makan buah di seberang (2), meminta buaya berbaris lurus (3), lalu melompati punggung mereka dan mengucapkan terima kasih (1).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "A. The Mouse Deer and the Crocodiles",
+    "prompt": "What is one important moral lesson we can learn from 'The Mouse Deer and the Crocodiles'?",
+    "options": [
+      "Think carefully and stay calm when facing a difficult problem.",
+      "Always sleep in the middle of a river.",
+      "Never eat fresh fruits from trees.",
+      "Being angry helps you solve every problem."
+    ],
+    "correctAnswer": "Think carefully and stay calm when facing a difficult problem.",
+    "hintLevel1": "Pikirkan bagaimana Kancil bisa selamat padahal ia dikelilingi banyak buaya.",
+    "hintLevel2": "Kancil tidak panik, melainkan berpikir tenang dan mencari ide cerdas.",
+    "explanation": "Pesan moral dari cerita ini adalah kita harus tetap tenang dan berpikir cerdas saat menghadapi masalah sulit.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. The Boy who Cried Wolf",
+    "prompt": "In the story 'The Boy who Cried Wolf', what was the boy's job on the hill?",
+    "options": [
+      "Baking bread in the village",
+      "Watching over a flock of sheep",
+      "Sailing a wooden boat",
+      "Teaching children at school"
+    ],
+    "correctAnswer": "Watching over a flock of sheep",
+    "hintLevel1": "Bocah itu adalah seorang penggembala ('shepherd boy').",
+    "hintLevel2": "Di padang rumput di bukit, hewan apa yang biasanya dijaga penggembala?",
+    "explanation": "Pekerjaan anak laki-laki itu adalah menjaga kawanan domba ('watching over a flock of sheep') di atas bukit.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. The Boy who Cried Wolf",
+    "prompt": "Why did the shepherd boy shout 'Wolf! Wolf!' the first two times when there was NO wolf?",
+    "options": [
+      "He saw a friendly rabbit.",
+      "He needed drinking water.",
+      "He lost his favorite hat.",
+      "He felt bored and wanted to play a trick."
+    ],
+    "correctAnswer": "He felt bored and wanted to play a trick.",
+    "hintLevel1": "Ia merasa sendirian di bukit sehingga ingin mencari hiburan dengan membohongi warga.",
+    "hintLevel2": "Kata sifat bahasa Inggris untuk 'merasa bosan' adalah 'bored'.",
+    "explanation": "Anak gembala itu merasa bosan ('bored') lalu berteriak bohong agar para warga desa berlari naik ke bukit.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. The Boy who Cried Wolf",
+    "prompt": "Choose the correct past tense verb:\n'When the boy first shouted for help, the villagers ___ up the hill to save the sheep.'",
+    "options": [
+      "ran",
+      "run",
+      "running",
+      "runs"
+    ],
+    "correctAnswer": "ran",
+    "hintLevel1": "Gunakan bentuk lampau (Verb 2) dari kata kerja 'run' (berlari).",
+    "hintLevel2": "'Run' adalah irregular verb yang huruf vokalnya berubah dari 'u' menjadi 'a'.",
+    "explanation": "Bentuk simple past tense (Verb 2) dari 'run' adalah 'ran'.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. The Boy who Cried Wolf",
+    "prompt": "What happened on the third day when a REAL wolf actually came to attack the sheep?",
+    "options": [
+      "The wolf helped the boy watch the sheep.",
+      "All the villagers arrived immediately with nets.",
+      "Nobody believed the boy, so no one came to help.",
+      "The boy laughed happily with the wolf."
+    ],
+    "correctAnswer": "Nobody believed the boy, so no one came to help.",
+    "hintLevel1": "Karena sebelumnya sudah dua kali dibohongi, bagaimana reaksi warga desa saat ia berteriak ketiga kalinya?",
+    "hintLevel2": "Warga mengira bocah itu kembali bergurau sehingga mereka tidak memercayainya.",
+    "explanation": "Ketika serigala sungguhan datang, tidak ada warga yang percaya dan datang menolong ('Nobody believed the boy') karena ia sudah sering berbohong.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. The Boy who Cried Wolf",
+    "prompt": "In the sentence 'The boy cried loudly, but no one listened,' which word is the past tense verb meaning 'berteriak/menangis'?",
+    "options": [
+      "loudly",
+      "boy",
+      "no one",
+      "cried"
+    ],
+    "correctAnswer": "cried",
+    "hintLevel1": "Cari kata kerja berakhiran '-ed' yang bentuk dasarnya adalah 'cry'.",
+    "hintLevel2": "'Loudly' adalah kata keterangan (dengan keras), dan 'boy' adalah kata benda.",
+    "explanation": "'Cried' adalah bentuk lampau dari 'cry', yang dalam cerita ini berarti berteriak atau menangis.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. The Boy who Cried Wolf",
+    "prompt": "How did the villagers feel after climbing the hill twice only to see the boy laughing at them?",
+    "options": [
+      "Excited and proud",
+      "Angry and disappointed",
+      "Sleepy and hungry",
+      "Brave and funny"
+    ],
+    "correctAnswer": "Angry and disappointed",
+    "hintLevel1": "Warga sudah capek berlari mendaki bukit, ternyata hanya dikerjai.",
+    "hintLevel2": "Mereka tentu merasa kesal/marah dan kecewa terhadap kebohongan anak itu.",
+    "explanation": "Para warga merasa marah dan kecewa ('angry and disappointed') karena sudah ditipu dua kali oleh sang penggembala.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. The Boy who Cried Wolf",
+    "prompt": "Which word means 'always saying what is true and never lying'?",
+    "options": [
+      "Honest",
+      "Dishonest",
+      "Bored",
+      "Scared"
+    ],
+    "correctAnswer": "Honest",
+    "hintLevel1": "Sifat baik yang seharusnya dimiliki anak gembala agar dipercaya orang lain.",
+    "hintLevel2": "Awalan 'dis-' membuat arti kata menjadi negatif (tidak jujur).",
+    "explanation": "'Honest' berarti jujur, yaitu sifat selalu berkata benar dan tidak berbohong.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. The Boy who Cried Wolf",
+    "prompt": "Read the closing lines:\n'That evening, the boy sat crying on the grass. He realized his big mistake and promised never to lie again.'\nWhy was the boy crying?",
+    "options": [
+      "He won a gold medal from the village.",
+      "He wanted to tell another joke.",
+      "He lost his sheep because no one believed him.",
+      "He could not find his pillow."
+    ],
+    "correctAnswer": "He lost his sheep because no one believed him.",
+    "hintLevel1": "Pikirkan akibat dari tidak adanya warga desa yang datang saat serigala sungguhan menyerang.",
+    "hintLevel2": "Kawanan domba yang seharusnya ia jaga dimangsa atau lari karena serigala.",
+    "explanation": "Bocah itu menangis menyesali kesalahannya karena kehilangan domba-dombanya akibat kebohongannya sendiri.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. The Boy who Cried Wolf",
+    "prompt": "Choose the negative past tense sentence that correctly describes what happened on the third day.",
+    "options": [
+      "The villagers do not come to the hill.",
+      "The villagers did not came to the hill.",
+      "The villagers are not coming yesterday.",
+      "The villagers did not come to the hill."
+    ],
+    "correctAnswer": "The villagers did not come to the hill.",
+    "hintLevel1": "Pada kalimat negatif lampau ('did not'), kata kerja kembali ke bentuk dasar (Verb 1).",
+    "hintLevel2": "Setelah 'did not', gunakan 'come', bukan 'came'.",
+    "explanation": "Pola simple past tense negatif adalah 'did not + Verb 1'. Jadi kalimat yang tepat adalah 'The villagers did not come to the hill.'",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "lutfi",
+    "subjectCode": "binggris",
+    "semester": 2,
+    "chapterTag": "B. The Boy who Cried Wolf",
+    "prompt": "What is the main moral lesson of 'The Boy who Cried Wolf'?",
+    "options": [
+      "Playing tricks on kind neighbors is a great hobby.",
+      "People will not believe a liar, even when telling the truth.",
+      "Shouting loudly on a hill makes you stronger.",
+      "Wolves are always friendly to sheep."
+    ],
+    "correctAnswer": "People will not believe a liar, even when telling the truth.",
+    "hintLevel1": "Ingat alasan mengapa warga desa tidak datang menolong di saat yang benar-benar genting.",
+    "hintLevel2": "Sekali kamu suka berbohong, orang lain menjadi sulit percaya bahkan saat kamu berkata jujur.",
+    "explanation": "Pesan moral utama dari fabel 'The Boy who Cried Wolf' adalah orang tidak akan memercayai pembohong, bahkan ketika ia sedang berkata jujur.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+]

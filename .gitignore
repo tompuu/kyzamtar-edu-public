@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+dist/
+data/*.db
+data/*.db-shm
+data/*.db-wal
+.env
+.env.local
+.env.*.local
+*.tsbuildinfo
+next-env.d.ts
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+.DS_Store

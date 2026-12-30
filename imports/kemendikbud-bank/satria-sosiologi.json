@@ -1,0 +1,1622 @@
+[
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Masalah Sosial",
+    "prompt": "Di sebuah kota industri, meningkatnya jumlah pengangguran pasca-otomatisasi pabrik mulai memicu kerawanan sosial, tetapi sebagian masyarakat menganggap hal itu semata-mata akibat kemalasan pekerja. Menurut perspektif sosiologis (Soerjono Soekanto), mengapa fenomena tersebut tetap dikategorikan sebagai masalah sosial?",
+    "options": [
+      "Karena adanya ketidaksesuaian antara unsur kebudayaan atau nilai masyarakat dengan realitas yang membahayakan kehidupan kelompok",
+      "Karena seluruh warga kota memiliki tingkat pendapatan di bawah upah minimum provinsi selama lebih dari tiga tahun",
+      "Karena permasalahan tersebut hanya merugikan pemilik modal pabrik dan mengganggu stabilitas laba tahunan perusahaan",
+      "Karena masyarakat kota industri pada umumnya menolak segala bentuk perubahan teknologi dalam sistem produksi"
+    ],
+    "correctAnswer": "Karena adanya ketidaksesuaian antara unsur kebudayaan atau nilai masyarakat dengan realitas yang membahayakan kehidupan kelompok",
+    "hintLevel1": "Ingat kembali definisi masalah sosial menurut Soerjono Soekanto yang menekankan aspek nilai dan kehidupan kelompok.",
+    "hintLevel2": "Bandingkan antara sudut pandang yang menyalahkan individu dengan sudut pandang yang melihat kesenjangan antara harapan nilai sosial dan kondisi nyata di masyarakat.",
+    "explanation": "Soerjono Soekanto mendefinisikan masalah sosial sebagai ketidaksesuaian unsur-unsur kebudayaan atau masyarakat yang membahayakan kehidupan kelompok sosial. Otomatisasi pabrik dan pengangguran struktural merupakan gejala kolektif yang melampaui sekadar kemalasan individu.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Masalah Sosial",
+    "prompt": "Ketika pemerintah kota merelokasi pedagang kaki lima ke gedung pasar baru, tingkat kriminalitas jalanan menurun, tetapi pendapatan pedagang justru merosot drastis karena lokasi pasar sepi pengunjung. Berdasarkan analisis Robert K. Merton, dampak merosotnya pendapatan pedagang termasuk dalam kategori apa?",
+    "options": [
+      "Fungsi manifes yang dirancang secara sengaja oleh pemerintah kota",
+      "Disfungsi laten karena merupakan dampak tidak disengaja yang merugikan kelompok terdampak",
+      "Masalah sosial laten yang muncul akibat tidak adanya kesepakatan nilai",
+      "Penyimpangan primer yang dilakukan secara sadar oleh para pedagang pasar"
+    ],
+    "correctAnswer": "Disfungsi laten karena merupakan dampak tidak disengaja yang merugikan kelompok terdampak",
+    "hintLevel1": "Bedakan antara fungsi manifes (disadari dan diinginkan) dengan konsekuensi yang tidak direncanakan.",
+    "hintLevel2": "Jika sebuah kebijakan menimbulkan akibat negatif yang tidak dimaksudkan sejak awal, konsep fungsionalisme Merton menyebutnya sebagai apa?",
+    "explanation": "Dalam teori fungsionalisme Robert K. Merton, disfungsi laten adalah konsekuensi negatif yang tidak disengaja dan tidak diantisipasi dari suatu tindakan atau kebijakan sosial. Penurunan omzet pedagang bukanlah tujuan relokasi, melainkan dampak sampingan yang merugikan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Masalah Sosial",
+    "prompt": "C. Wright Mills memperkenalkan konsep imajinasi sosiologis untuk membedakan antara 'personal troubles' dan 'public issues'. Manakah pernyataan berikut yang paling tepat menerapkan konsep tersebut dalam kasus meningkatnya pinjaman daring ilegal di kalangan generasi muda?",
+    "options": [
+      "Kasus itu murni persoalan pribadi karena setiap anak muda bebas memilih cara membelanjakan uang sakunya",
+      "Masalah sosial hanya terjadi jika seluruh peminjam merupakan anggota kelas ekonomi menengah ke atas di kota besar",
+      "Ketika ratusan ribu anak muda terjerat bunga tinggi akibat literasi keuangan rendah dan lemahnya regulasi, hal itu berubah menjadi isu publik",
+      "Pinjaman daring ilegal baru disebut isu publik apabila telah dibahas di media cetak nasional selama satu bulan penuh"
+    ],
+    "correctAnswer": "Ketika ratusan ribu anak muda terjerat bunga tinggi akibat literasi keuangan rendah dan lemahnya regulasi, hal itu berubah menjadi isu publik",
+    "hintLevel1": "Perhatikan kapan masalah satu orang berubah menjadi masalah struktural yang melibatkan masyarakat luas.",
+    "hintLevel2": "C. Wright Mills menekankan keterkaitan antara biografi individu dan struktur sosial yang lebih besar.",
+    "explanation": "Menurut C. Wright Mills, apabila kesulitan yang dialami individu terjadi secara massal dan berakar pada struktur sosial seperti regulasi yang lemah, akses kerja terbatas, serta literasi keuangan yang rendah, maka ia bukan lagi personal trouble melainkan public issue (masalah sosial).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Masalah Sosial",
+    "prompt": "Sebuah penelitian menunjukkan bahwa angka putus sekolah di kawasan pesisir tetap tinggi selama satu dekade, meskipun bantuan biaya pendidikan telah disalurkan. Peneliti menemukan bahwa anak-anak tetap berhenti sekolah karena ikut melaut guna membantu ekonomi keluarga. Faktor penyebab masalah sosial yang paling dominan pada kasus tersebut adalah ...",
+    "options": [
+      "Faktor biologis yang berkaitan dengan ketahanan fisik masyarakat pesisir",
+      "Faktor psikologis berupa rendahnya rasa percaya diri remaja terhadap masa depan",
+      "Faktor geografis semata karena jarak permukiman jauh dari garis pantai",
+      "Faktor ekonomi dan budaya yang saling berkelindan dalam struktur rumah tangga nelayan"
+    ],
+    "correctAnswer": "Faktor ekonomi dan budaya yang saling berkelindan dalam struktur rumah tangga nelayan",
+    "hintLevel1": "Cermati alasan mengapa bantuan biaya sekolah saja belum cukup membuat anak tetap bersekolah.",
+    "hintLevel2": "Selain uang sekolah, ada kebiasaan kerja keluarga nelayan yang memandang anak sebagai tenaga bantu ekonomi.",
+    "explanation": "Bantuan biaya pendidikan tidak menyelesaikan masalah apabila pendapatan keluarga masih bergantung pada tenaga anak (faktor ekonomi) dan norma keluarga mewajarkan anak bekerja sejak dini (faktor budaya). Hal ini menunjukkan masalah sosial bersifat multifaktor.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Masalah Sosial",
+    "prompt": "Sejumlah komunitas adat di daerah pedalaman tidak memandang penggunaan obat tradisional sebagai masalah kesehatan, sedangkan pemerintah menilai rendahnya akses fasilitas medis modern sebagai masalah sosial serius. Perbedaan pandangan tersebut membuktikan bahwa ukuran masalah sosial dipengaruhi oleh ...",
+    "options": [
+      "Tingkat kepadatan penduduk di wilayah perkotaan yang berbatasan langsung dengan desa adat",
+      "Perhatian publik, nilai budaya, serta siapa pihak yang memiliki kewenangan mendefinisikan masalah",
+      "Kesepakatan internasional yang melarang seluruh masyarakat adat mempertahankan tradisi lokal",
+      "Jumlah anggaran belanja daerah yang dialokasikan khusus untuk pembangunan jalan tol"
+    ],
+    "correctAnswer": "Perhatian publik, nilai budaya, serta siapa pihak yang memiliki kewenangan mendefinisikan masalah",
+    "hintLevel1": "Mengapa suatu kondisi dianggap masalah oleh kelompok A tetapi tidak oleh kelompok B?",
+    "hintLevel2": "Dalam perspektif konstruksionisme sosial, masalah sosial sangat bergantung pada nilai yang dianut dan definisi pihak tertentu.",
+    "explanation": "Masalah sosial bersifat subjektif dan dikonstruksi secara sosial. Perbedaan definisi antara komunitas adat dan pemerintah menunjukkan bahwa identifikasi masalah sosial sangat dipengaruhi oleh nilai budaya dan otoritas pihak yang menilai.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Masalah Sosial",
+    "prompt": "Dalam perspektif teori konflik yang berakar dari pemikiran Karl Marx, mengapa masalah sosial seperti ketimpangan akses pendidikan dan kesehatan terus berulang di masyarakat modern?",
+    "options": [
+      "Karena masyarakat gagal menyepakati bahasa nasional yang dapat digunakan di semua daerah",
+      "Karena setiap sistem sosial selalu berjalan menuju keseimbangan sempurna tanpa adanya pertentangan kelas",
+      "Karena kelompok dominan memanfaatkan struktur sosial dan kebijakan untuk mempertahankan kekuasaan serta kepentingan ekonominya",
+      "Karena individu dari kelompok miskin secara alami tidak memiliki motivasi untuk bersaing di dunia kerja"
+    ],
+    "correctAnswer": "Karena kelompok dominan memanfaatkan struktur sosial dan kebijakan untuk mempertahankan kekuasaan serta kepentingan ekonominya",
+    "hintLevel1": "Fokus pada kata kunci teori konflik: kekuasaan, sumber daya, dan kepentingan antar-kelompok.",
+    "hintLevel2": "Teori ini tidak melihat masalah sosial sebagai sekadar gangguan keseimbangan, melainkan akibat ketimpangan distribusi sumber daya.",
+    "explanation": "Teori konflik memandang masalah sosial lahir dari pertentangan kepentingan dan ketimpangan kekuasaan. Kelompok yang menguasai sumber daya cenderung membentuk aturan dan akses yang menguntungkan posisinya, sehingga ketimpangan bereproduksi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Masalah Sosial",
+    "prompt": "Pendekatan interaksionisme simbolik menjelaskan bahwa remaja yang pernah diberi cap 'nakal' oleh guru dan tetangga cenderung semakin sering melanggar aturan sekolah. Analisis sosiologis yang paling tepat untuk gejala tersebut adalah ...",
+    "options": [
+      "Terjadinya disorganisasi sosial karena lembaga pendidikan formal telah kehilangan seluruh fungsinya",
+      "Munculnya anomie akibat ketidakhadiran norma hukum tertulis di lingkungan tempat tinggal remaja",
+      "Berlakunya hukum seleksi alamiah dalam kelompok sebaya yang menyingkirkan individu lemah",
+      "Proses pelabelan (labeling) memengaruhi konsep diri individu sehingga mendorongnya bertindak sesuai stigma masyarakat"
+    ],
+    "correctAnswer": "Proses pelabelan (labeling) memengaruhi konsep diri individu sehingga mendorongnya bertindak sesuai stigma masyarakat",
+    "hintLevel1": "Perhatikan dampak pemberian julukan negatif terhadap cara seseorang memandang dirinya sendiri.",
+    "hintLevel2": "Howard Becker mengemukakan teori yang menyoroti bagaimana reaksi dan cap dari lingkungan membentuk perilaku menyimpang.",
+    "explanation": "Teori labeling dalam interaksionisme simbolik menjelaskan bahwa stigma atau cap negatif dari lingkungan dapat terinternalisasi ke dalam identitas individu (self-fulfilling prophecy), sehingga ia justru mengulang perilaku yang dicapkan kepadanya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Masalah Sosial",
+    "prompt": "Sebuah wilayah mengalami urbanisasi sangat cepat sehingga norma gotong royong desa memudar, sementara aturan sosial kota belum sepenuhnya dipatuhi warga baru. Akibatnya, sampah menumpuk di sungai dan sengketa antarwarga meningkat. Menurut konsep Emile Durkheim, kondisi tanpa kejelasan norma pengatur tersebut disebut ...",
+    "options": [
+      "Anomie",
+      "Segregasi sosial",
+      "Asimilasi budaya",
+      "Stratifikasi tertutup"
+    ],
+    "correctAnswer": "Anomie",
+    "hintLevel1": "Cari istilah sosiologi Durkheim untuk menggambarkan situasi memudarnya pegangan norma di masyarakat.",
+    "hintLevel2": "Kondisi ini sering muncul ketika perubahan sosial terjadi terlalu cepat sehingga aturan lama tidak lagi berlaku dan aturan baru belum mengakar.",
+    "explanation": "Anomie adalah kondisi ketiadaan atau melemahnya norma sosial yang memandu perilaku individu. Perubahan cepat akibat urbanisasi dapat memicu anomie sehingga koordinasi dan pengendalian sosial menurun.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Masalah Sosial",
+    "prompt": "Mengapa seorang sosiolog perlu membedakan antara 'masalah sosial manifes' dan 'masalah sosial laten' sebelum merumuskan rekomendasi kebijakan publik?",
+    "options": [
+      "Agar kebijakan hanya berfokus pada masalah yang viral di media sosial tanpa menelusuri akar persoalan",
+      "Agar peneliti dapat mengabaikan gejala yang belum menimbulkan unjuk rasa besar di jalan raya",
+      "Agar penanganan tidak berhenti pada gejala yang tampak di permukaan, melainkan mengantisipasi masalah tersembunyi yang berpotensi membesar",
+      "Agar pemerintah bisa menyamakan seluruh bentuk pelanggaran hukum sebagai akibat kemiskinan semata"
+    ],
+    "correctAnswer": "Agar penanganan tidak berhenti pada gejala yang tampak di permukaan, melainkan mengantisipasi masalah tersembunyi yang berpotensi membesar",
+    "hintLevel1": "Ingat arti kata manifes (nyata/tampak) dan laten (tersembunyi/belum disadari).",
+    "hintLevel2": "Kebijakan yang efektif harus mampu melihat masalah saat ini sekaligus mencegah dampak tersembunyi di masa depan.",
+    "explanation": "Masalah sosial manifes mudah dikenali dan diakui publik, sedangkan masalah sosial laten tersembunyi namun bisa berdampak serius jika dibiarkan. Mengenali keduanya membuat intervensi kebijakan lebih preventif dan tepat sasaran.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "A. Mengenal Masalah Sosial",
+    "prompt": "Dua kelompok warga berdiskusi mengenai banjir tahunan di kampungnya. Kelompok pertama mengusulkan pembuatan sumur resapan di halaman rumah, sedangkan kelompok kedua menuntut penertiban bangunan di daerah resapan air hulu. Dari sudut pandang pemetaan masalah sosial, langkah analitis awal yang paling tepat dilakukan peneliti adalah ...",
+    "options": [
+      "Menetapkan pihak mana yang paling salah agar tuntutan warga cepat selesai di pengadilan",
+      "Menyusun laporan hanya berdasarkan pendapat kelompok yang jumlah anggotanya lebih banyak",
+      "Menolak kedua usulan tersebut karena banjir dianggap murni sebagai peristiwa alam tanpa kaitan sosial",
+      "Mengidentifikasi sumber masalah secara menyeluruh dari aspek struktur tata ruang, perilaku warga, dan kebijakan pengelolaan lingkungan"
+    ],
+    "correctAnswer": "Mengidentifikasi sumber masalah secara menyeluruh dari aspek struktur tata ruang, perilaku warga, dan kebijakan pengelolaan lingkungan",
+    "hintLevel1": "Masalah lingkungan seperti banjir kota jarang disebabkan oleh satu faktor tunggal.",
+    "hintLevel2": "Peneliti sosiologi bersikap objektif dengan menggabungkan berbagai sudut pandang untuk menemukan akar masalah struktural maupun perilaku.",
+    "explanation": "Pemetaan masalah sosial secara objektif dan komprehensif mensyaratkan identifikasi berbagai dimensi penyebab, baik perilaku lokal masyarakat maupun kebijakan tata ruang di wilayah hulu, bukan menyederhanakan atau memihak salah satu pihak.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "B. Ragam Masalah Sosial",
+    "prompt": "Perhatikan kasus berikut: Seorang buruh tani bekerja keras setiap hari dari pagi hingga sore, tetapi ia tetap sulit keluar dari kemiskinan karena tidak memiliki lahan sendiri, terbatasnya akses kredit bank, dan rendahnya harga jual hasil panen di tingkat tengkulak. Kasus tersebut paling tepat dianalisis sebagai ...",
+    "options": [
+      "Kemiskinan kultural akibat etos kerja masyarakat pedesaan yang rendah",
+      "Kemiskinan struktural yang lahir dari tatanan ekonomi dan kelembagaan yang tidak adil",
+      "Kemiskinan relatif yang hanya terasa ketika dibandingkan dengan gaya hidup kota",
+      "Kemiskinan insidental yang terjadi akibat bencana alam musiman"
+    ],
+    "correctAnswer": "Kemiskinan struktural yang lahir dari tatanan ekonomi dan kelembagaan yang tidak adil",
+    "hintLevel1": "Perhatikan apakah penyebab kemiskinan berasal dari sikap individu atau dari sistem penguasaan aset dan pasar.",
+    "hintLevel2": "Ketika seseorang rajin bekerja tetapi tetap miskin karena tidak punya akses lahan dan permodalan, konsep kemiskinan apa yang relevan?",
+    "explanation": "Kemiskinan struktural terjadi akibat sistem sosial, ekonomi, dan kelembagaan yang menghambat akses kelompok tertentu terhadap sumber daya seperti lahan, modal, pendidikan, dan pasar yang adil.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "B. Ragam Masalah Sosial",
+    "prompt": "Pada era pembelajaran digital, sekolah di kota besar dengan mudah memanfaatkan platform daring dan gawai canggih, sedangkan banyak siswa di daerah terpencil berbagi satu ponsel untuk sekeluarga dengan sinyal terbatas. Dampak jangka panjang yang paling mengkhawatirkan dari kesenjangan digital tersebut adalah ...",
+    "options": [
+      "Meningkatnya keseragaman kurikulum di seluruh provinsi tanpa adanya variasi lokal",
+      "Tersingkirnya penggunaan buku teks cetak di perpustakaan kota besar",
+      "Terjadinya reproduksi ketimpangan sosial karena perbedaan akses informasi dan peluang mobilitas sosial vertikal",
+      "Menurunnya minat masyarakat kota untuk menggunakan jaringan internet cepat"
+    ],
+    "correctAnswer": "Terjadinya reproduksi ketimpangan sosial karena perbedaan akses informasi dan peluang mobilitas sosial vertikal",
+    "hintLevel1": "Hubungkan akses teknologi pendidikan dengan peluang kerja dan prestasi di masa depan.",
+    "hintLevel2": "Jika kelompok yang sudah unggul mendapat akses lebih baik dan yang tertinggal makin sulit mengejar, apa akibatnya bagi struktur sosial?",
+    "explanation": "Kesenjangan digital bukan sekadar beda fasilitas gawai, tetapi memperlebar ketimpangan pendidikan, literasi, dan peluang ekonomi sehingga menghambat mobilitas sosial vertikal bagi siswa di wilayah kurang terjangkau.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "B. Ragam Masalah Sosial",
+    "prompt": "Data kepolisian di sebuah daerah menunjukkan peningkatan tajam kasus pencurian kendaraan bermotor (blue-collar crime), sementara kasus penggelapan dana perusahaan oleh pejabat eksekutif (white-collar crime) jarang terungkap ke publik. Mengapa sosiolog menilai kejahatan kerah putih sering lebih merusak struktur sosial?",
+    "options": [
+      "Karena pelaku kejahatan kerah putih selalu menggunakan kekerasan fisik di ruang publik",
+      "Karena kejahatan jalanan sama sekali tidak berdampak pada rasa aman warga sekitar",
+      "Karena hukum pidana di Indonesia hanya mengatur sanksi bagi pelaku pencurian kecil",
+      "Karena kejahatan tersebut menggerogoti kepercayaan publik terhadap institusi dan menimbulkan kerugian ekonomi berskala besar"
+    ],
+    "correctAnswer": "Karena kejahatan tersebut menggerogoti kepercayaan publik terhadap institusi dan menimbulkan kerugian ekonomi berskala besar",
+    "hintLevel1": "Bandingkan skala kerugian materiil dan dampak kepercayaan masyarakat terhadap negara/lembaga.",
+    "hintLevel2": "Edwin Sutherland memperkenalkan istilah white-collar crime untuk menyoroti kejahatan orang berstatus sosial tinggi yang sulit terdeteksi.",
+    "explanation": "Menurut kajian kriminologi sosiologis, kejahatan kerah putih melibatkan penyalahgunaan wewenang dan kepercayaan. Dampaknya bukan hanya kerugian finansial masif, tetapi juga merusak legitimasi hukum serta menurunkan kepercayaan sosial masyarakat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "B. Ragam Masalah Sosial",
+    "prompt": "Seorang siswa SMA mulai menoleransi praktik menyontek dan perundungan verbal setelah ia bergabung dalam kelompok pertemanan yang terbiasa meremehkan aturan sekolah. Menurut teori asosiasi diferensial Edwin Sutherland, perilaku menyimpang tersebut terbentuk melalui ...",
+    "options": [
+      "Proses interaksi dan pembelajaran nilai di dalam kelompok pergaulan yang intim",
+      "Warisan genetik yang diturunkan dari orang tua kepada anak",
+      "Tekanan ekonomi global yang memengaruhi daya beli pelajar",
+      "Perubahan iklim yang memicu kelelahan emosional di ruang kelas"
+    ],
+    "correctAnswer": "Proses interaksi dan pembelajaran nilai di dalam kelompok pergaulan yang intim",
+    "hintLevel1": "Kata kunci teori Edwin Sutherland adalah 'asosiasi' dan 'pembelajaran sosial'.",
+    "hintLevel2": "Perilaku menyimpang dipelajari sama seperti perilaku patuh, yaitu melalui komunikasi dengan orang terdekat.",
+    "explanation": "Teori asosiasi diferensial menyatakan bahwa perilaku menyimpang dipelajari melalui interaksi sosial dengan kelompok intim yang memiliki definisi menguntungkan terhadap pelanggaran norma dibandingkan kepatuhan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "B. Ragam Masalah Sosial",
+    "prompt": "Sebuah unggahan viral menuduh kelompok pendatang tertentu merampas pekerjaan warga lokal tanpa disertai data resmi. Akibatnya, sentimen kebencian menyebar cepat di kolom komentar dan memicu boikot usaha kecil milik pendatang. Masalah sosial baru yang menonjol dalam dinamika masyarakat digital tersebut adalah ...",
+    "options": [
+      "Mobilitas sosial horizontal antargenerasi di lingkungan pedesaan",
+      "Akulturasi budaya yang menghasilkan inovasi kuliner khas daerah",
+      "Polarisasi sosial dan intoleransi yang dipercepat oleh penyebaran disinformasi daring",
+      "Integrasi fungsional antara kelompok pekerja lokal dan pendatang"
+    ],
+    "correctAnswer": "Polarisasi sosial dan intoleransi yang dipercepat oleh penyebaran disinformasi daring",
+    "hintLevel1": "Amati peran informasi tidak terverifikasi dalam membentuk sikap 'kita lawan mereka'.",
+    "hintLevel2": "Algoritma dan cepatnya arus media sosial sering memperkuat prasangka sosial yang sebelumnya terpendam.",
+    "explanation": "Disinformasi dan ujaran kebencian di ruang digital memicu polarisasi sosial serta prasangka terhadap kelompok minoritas atau pendatang, bahkan berujung pada diskriminasi ekonomi di dunia nyata.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "B. Ragam Masalah Sosial",
+    "prompt": "Sebuah perusahaan perkebunan mengubah lahan resapan dan kebun warga menjadi kawasan monokultur skala besar. Pendapatan perusahaan meningkat pesat, tetapi warga hilir mulai kekurangan air bersih saat kemarau dan mengalami gagal panen. Dalam perspektif keadilan ekologis, gejala tersebut mencerminkan ...",
+    "options": [
+      "Pemerataan kesejahteraan akibat ekspansi industri pertanian modern",
+      "Adaptasi biologis masyarakat hilir terhadap perubahan musim tahunan",
+      "Keberhasilan inovasi sosial dalam mengurangi jumlah limbah domestik",
+      "Ketimpangan distribusi manfaat ekonomi dan beban kerusakan lingkungan"
+    ],
+    "correctAnswer": "Ketimpangan distribusi manfaat ekonomi dan beban kerusakan lingkungan",
+    "hintLevel1": "Siapa yang memperoleh keuntungan terbesar dan siapa yang menanggung dampak kerusakannya?",
+    "hintLevel2": "Masalah lingkungan selalu memiliki dimensi sosial ketika dampak ekologis menimpa kelompok rentan secara tidak proporsional.",
+    "explanation": "Masalah sosial ekologis sering memunculkan ketidakadilan lingkungan, yakni ketika keuntungan ekonomi terkonsentrasi pada segelintir aktor, sementara biaya kerusakan alam dan krisis air ditanggung masyarakat luas di sekitar lokasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "B. Ragam Masalah Sosial",
+    "prompt": "Meskipun undang-undang menjamin hak setara bagi penyandang disabilitas, sejumlah gedung fasilitas umum masih belum menyediakan jalur landai, papan informasi huruf braille, atau juru bahasa isyarat. Bentuk masalah sosial yang dialami penyandang disabilitas dalam situasi tersebut adalah ...",
+    "options": [
+      "Eksklusi sosial akibat hambatan struktural dalam ruang dan layanan publik",
+      "Akomodasi sosial yang terlalu berlebihan terhadap kelompok rentan",
+      "Kriminalitas terselubung yang muncul dari kesadaran hukum masyarakat",
+      "Disorganisasi keluarga akibat perbedaan usia antaranggota masyarakat"
+    ],
+    "correctAnswer": "Eksklusi sosial akibat hambatan struktural dalam ruang dan layanan publik",
+    "hintLevel1": "Perhatikan bagaimana desain fasilitas umum membatasi partisipasi penuh kelompok tertentu.",
+    "hintLevel2": "Konsep ini menjelaskan proses tersingkirnya seseorang atau kelompok dari akses dan partisipasi aktif dalam kehidupan masyarakat.",
+    "explanation": "Eksklusi sosial terjadi ketika lingkungan fisik, aturan, atau layanan publik gagal mengakomodasi kebutuhan beragam warga, sehingga menghambat penyandang disabilitas berpartisipasi setara dalam kehidupan bermasyarakat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "B. Ragam Masalah Sosial",
+    "prompt": "Dalam teori ketimpangan global dan domestik, sebuah daerah yang kaya sumber daya tambang justru memiliki indeks pembangunan manusia rendah dan angka kemiskinan tinggi dibandingkan daerah lain yang minim tambang. Analis sosiologi cenderung mengaitkan paradoks tersebut dengan ...",
+    "options": [
+      "Tingginya kesadaran lingkungan masyarakat lokal sehingga menolak seluruh bentuk lapangan pekerjaan",
+      "Lemahnya tata kelola, konsentrasi kepemilikan sumber daya pada elite tertentu, serta kurangnya investasi pada pendidikan dan kesehatan warga lokal",
+      "Ketiadaan sistem transportasi laut di seluruh wilayah kepulauan Indonesia",
+      "Rendahnya curah hujan tahunan yang menghambat pertumbuhan tanaman hias kota"
+    ],
+    "correctAnswer": "Lemahnya tata kelola, konsentrasi kepemilikan sumber daya pada elite tertentu, serta kurangnya investasi pada pendidikan dan kesehatan warga lokal",
+    "hintLevel1": "Pikirkan mengapa kekayaan alam tidak otomatis berubah menjadi kesejahteraan warga di sekitarnya.",
+    "hintLevel2": "Perhatikan aspek distribusi hasil, kebijakan daerah, dan penguatan kualitas sumber daya manusia.",
+    "explanation": "Paradoks sumber daya alam muncul ketika nilai tambah ekonomi hanya dinikmati kelompok elite atau mengalir ke luar daerah, sementara tata kelola lemah dan investasi layanan dasar bagi warga setempat terabaikan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "B. Ragam Masalah Sosial",
+    "prompt": "Seorang pegawai perempuan berprestasi kerap tidak dipilih untuk menduduki posisi manajer puncak karena adanya anggapan lama bahwa pemimpin harus tegas dan tidak memiliki tanggung jawab domestik. Di bidang sosiologi, hambatan tidak terlihat yang membatasi mobilitas karier perempuan tersebut dikenal dengan istilah ...",
+    "options": [
+      "Stratifikasi sosial terbuka",
+      "Diferensiasi fungsional",
+      "Mobilitas intragenerasi naik",
+      "Glass ceiling (langit-langit kaca)"
+    ],
+    "correctAnswer": "Glass ceiling (langit-langit kaca)",
+    "hintLevel1": "Istilah ini menggunakan metafora penghalang transparan dalam dunia kerja.",
+    "hintLevel2": "Tidak ada larangan tertulis, tetapi stereotip gender membuat perempuan sulit menembus posisi kepemimpinan puncak.",
+    "explanation": "Glass ceiling merujuk pada hambatan struktural dan kultural yang tidak kasat mata, seperti stereotip gender dan bias organisasi, yang menghalangi perempuan atau kelompok minoritas mencapai jabatan tertinggi meski kompeten.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "B. Ragam Masalah Sosial",
+    "prompt": "Penerapan kebijakan subsidi yang hanya diberikan secara seragam kepada seluruh warga tanpa membedakan tingkat kemampuan ekonomi justru dinilai berpotensi memperlebar ketimpangan. Mengapa demikian?",
+    "options": [
+      "Karena kelompok mampu dengan daya konsumsi lebih besar ikut menikmati porsi manfaat subsidi yang seharusnya diprioritaskan bagi kelompok rentan",
+      "Karena kelompok miskin sama sekali tidak menggunakan kebutuhan pokok dalam kehidupan sehari-hari",
+      "Karena kebijakan subsidi seragam bertentangan dengan prinsip dasar konstitusi mengenai gotong royong",
+      "Karena subsidi seragam secara otomatis menghilangkan perbedaan profesi di dalam masyarakat"
+    ],
+    "correctAnswer": "Karena kelompok mampu dengan daya konsumsi lebih besar ikut menikmati porsi manfaat subsidi yang seharusnya diprioritaskan bagi kelompok rentan",
+    "hintLevel1": "Bandingkan antara kesamaan perlakuan (equality) dan keadilan proporsional (equity).",
+    "hintLevel2": "Jika subsidi BBM atau barang tertentu tidak tepat sasaran, siapa yang memiliki konsumsi lebih banyak?",
+    "explanation": "Subsidi yang tidak tepat sasaran bersifat regresif karena kelompok berpenghasilan tinggi cenderung mengonsumsi lebih banyak komoditas bersubsidi sehingga menikmati porsi anggaran lebih besar dibanding kelompok miskin.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Masalah Sosial",
+    "prompt": "Sekelompok siswa kelas XI ingin meneliti penyebab tingginya jumlah sampah plastik di kantin sekolah untuk merancang program pengurangan sampah yang nyata. Urutan langkah sistematis yang paling tepat dalam penelitian berbasis pemecahan masalah sosial adalah ...",
+    "options": [
+      "Merancang kampanye poster, membagikan kuesioner, lalu menentukan topik masalah di akhir kegiatan",
+      "Menentukan rekomendasi solusi sebelum turun ke lapangan, lalu memilih responden yang mendukung solusi tersebut",
+      "Identifikasi dan perumusan masalah, studi pustaka dan pengumpulan data lapangan, analisis akar masalah, perumusan rekomendasi solusi, hingga pelaporan",
+      "Melakukan wawancara singkat dengan satu teman, menyimpulkan hasil penelitian, dan langsung menghentikan kantin menjual makanan"
+    ],
+    "correctAnswer": "Identifikasi dan perumusan masalah, studi pustaka dan pengumpulan data lapangan, analisis akar masalah, perumusan rekomendasi solusi, hingga pelaporan",
+    "hintLevel1": "Penelitian selalu dimulai dari memahami masalah sebelum mengusulkan solusi.",
+    "hintLevel2": "Periksa urutan logis: apa dulu yang dikumpulkan agar solusi didasarkan pada bukti lapangan, bukan asumsi?",
+    "explanation": "Penelitian sosial berbasis pemecahan masalah mengikuti alur ilmiah: identifikasi masalah, kajian teori/pustaka, pengumpulan dan analisis data empiris, perumusan intervensi/rekomendasi berbasis bukti, lalu penyusunan laporan atau aksi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Masalah Sosial",
+    "prompt": "Sebuah tim peneliti ingin memahami alasan emosional dan tekanan kelompok sebaya yang membuat sebagian remaja menghindari konseling kesehatan mental di sekolah. Mengapa pendekatan kualitatif dengan wawancara mendalam lebih tepat digunakan dibandingkan survei kuesioner tertutup semata?",
+    "options": [
+      "Karena pendekatan kualitatif tidak membutuhkan pedoman wawancara maupun etika penelitian terhadap informan",
+      "Karena survei kuesioner dilarang digunakan pada responden yang berusia di bawah dua puluh tahun",
+      "Karena wawancara mendalam selalu menghasilkan angka statistik yang dapat digeneralisasi ke seluruh dunia",
+      "Karena pendekatan kualitatif dapat menggali makna subjektif, pengalaman hidup, dan konteks sosial secara kaya dan mendalam"
+    ],
+    "correctAnswer": "Karena pendekatan kualitatif dapat menggali makna subjektif, pengalaman hidup, dan konteks sosial secara kaya dan mendalam",
+    "hintLevel1": "Cocokkan tujuan penelitian (memahami alasan mendalam dan pengalaman) dengan keunggulan metode penelitian.",
+    "hintLevel2": "Data angka cocok untuk mengetahui 'berapa banyak', sedangkan pertanyaan 'mengapa' yang sensitif membutuhkan narasi terbuka.",
+    "explanation": "Metode kualitatif unggul dalam menggali persepsi, stigma, dan makna di balik tindakan sosial yang kompleks serta sensitif seperti konseling kesehatan mental, yang sulit ditangkap oleh pilihan jawaban tertutup.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Masalah Sosial",
+    "prompt": "Dalam penelitian tentang literasi digital di sebuah kelurahan, peneliti membagikan tautan kuesioner daring hanya di grup aplikasi pesan komunitas pengguna gawai pintar. Kritik metodologis paling tepat terhadap teknik pengambilan data tersebut adalah ...",
+    "options": [
+      "Terjadi bias seleksi karena warga yang tidak memiliki akses internet atau gawai pintar otomatis terpinggirkan dari sampel",
+      "Data yang terkumpul terlalu banyak sehingga tidak mungkin dianalisis dengan perangkat lunak statistik",
+      "Kuesioner daring tidak pernah dapat digunakan dalam penelitian sosiologi kontemporer",
+      "Peneliti seharusnya mengganti seluruh topik penelitian menjadi studi sejarah lokal kelurahan"
+    ],
+    "correctAnswer": "Terjadi bias seleksi karena warga yang tidak memiliki akses internet atau gawai pintar otomatis terpinggirkan dari sampel",
+    "hintLevel1": "Siapa yang tidak akan pernah menerima tautan kuesioner tersebut?",
+    "hintLevel2": "Dalam meneliti literasi digital, kelompok yang paling minim akses digital justru wajib terwakili agar temuan tidak menyesatkan.",
+    "explanation": "Bias seleksi (selection bias) terjadi ketika metode survei hanya menjangkau responden tertentu yang sudah melek teknologi, sehingga hasil survei melebih-lebihkan tingkat literasi digital dan mengabaikan kelompok rentan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Masalah Sosial",
+    "prompt": "Ketika meneliti perilaku perundungan di sekolah, seorang peneliti menyamarkan nama seluruh siswa informan, meminta persetujuan orang tua/siswa, serta menjamin rekaman wawancara tidak disebarkan ke pihak lain. Tindakan peneliti tersebut menerapkan prinsip etika penelitian berupa ...",
+    "options": [
+      "Plagiarisme akademik dan manipulasi data lapangan",
+      "Informed consent (persetujuan sadar) dan kerahasiaan identitas (confidentiality/anonimitas)",
+      "Generalisasi statistik terhadap populasi siswa nasional",
+      "Verifikasi hipotesis melalui eksperimen sosial tertutup"
+    ],
+    "correctAnswer": "Informed consent (persetujuan sadar) dan kerahasiaan identitas (confidentiality/anonimitas)",
+    "hintLevel1": "Perhatikan dua tindakan utama: meminta izin secara sukarela dan menyamarkan nama informan.",
+    "hintLevel2": "Dalam topik sensitif seperti perundungan, perlindungan psikologis dan sosial informan adalah prioritas etika peneliti.",
+    "explanation": "Etika penelitian sosial mewajibkan peneliti memperoleh informed consent sebelum pengumpulan data serta menjaga kerahasiaan dan anonimitas informan agar mereka terlindung dari risiko stigma atau balasan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Masalah Sosial",
+    "prompt": "Untuk meminimalkan subjektivitas dalam penelitian pemecahan masalah permukiman kumuh, peneliti memadukan observasi langsung, wawancara mendalam dengan warga serta ketua RT, dan data sekunder dari Badan Pusat Statistik (BPS). Teknik peningkatan keabsahan data yang digunakan peneliti tersebut adalah ...",
+    "options": [
+      "Pengumpulan data seragam agar tidak terjadi perbedaan pendapat",
+      "Reduksi sampel ekstrem supaya data tampak rapi",
+      "Ekstrapolasi proyeksi penduduk tanpa pengecekan lapangan",
+      "Triangulasi sumber dan triangulasi teknik pengumpulan data"
+    ],
+    "correctAnswer": "Triangulasi sumber dan triangulasi teknik pengumpulan data",
+    "hintLevel1": "Apa nama teknik validasi yang membandingkan berbagai sumber dan berbagai metode sekaligus?",
+    "hintLevel2": "Bayangkan konsep memeriksa sebuah objek dari tiga sudut berbeda agar gambarnya akurat.",
+    "explanation": "Triangulasi adalah pemeriksaan keabsahan data dengan membandingkan temuan dari berbagai teknik (observasi, wawancara, dokumentasi) maupun berbagai sumber informan sehingga hasil penelitian lebih kredibel dan objektif.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Masalah Sosial",
+    "prompt": "Manakah rumusan masalah penelitian yang paling tepat dan fokus untuk mengkaji masalah kemacetan di kawasan gerbang sekolah pada pagi hari?",
+    "options": [
+      "Bagaimana pola interaksi antara pengemudi antar-jemput, siswa, dan petugas keamanan membentuk kemacetan di gerbang sekolah serta strategi penataan yang efektif?",
+      "Siapa sebenarnya pihak yang paling patut disalahkan atas kemacetan lalu lintas di kota kita?",
+      "Mengapa semua pelajar Indonesia malas menggunakan sepeda ketika pergi ke sekolah setiap pagi?",
+      "Apakah kemacetan itu menyenangkan atau menyebalkan bagi guru yang datang tepat waktu?"
+    ],
+    "correctAnswer": "Bagaimana pola interaksi antara pengemudi antar-jemput, siswa, dan petugas keamanan membentuk kemacetan di gerbang sekolah serta strategi penataan yang efektif?",
+    "hintLevel1": "Rumusan masalah yang baik bersifat netral, spesifik, dapat diteliti secara empiris, dan mengarah pada pemecahan masalah.",
+    "hintLevel2": "Hindari kalimat yang menyudutkan, mengandung generalisasi berlebihan, atau hanya meminta jawaban ya/tidak.",
+    "explanation": "Rumusan masalah ilmiah harus netral, operasional, dan berorientasi analisis proses sekaligus solusi. Pilihan tersebut spesifik memetakan aktor yang terlibat dan membuka jalan bagi strategi penataan yang terukur.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Masalah Sosial",
+    "prompt": "Dalam metode Participatory Action Research (PAR) untuk mengatasi rendahnya pengelolaan sampah di kampung, warga tidak hanya dijadikan objek wawancara, tetapi ikut memetakan titik sampah, merancang jadwal bank sampah, dan mengevaluasi hasilnya bersama peneliti. Mengapa model ini efektif untuk pemecahan masalah sosial?",
+    "options": [
+      "Karena peneliti dapat menghemat seluruh biaya pencetakan laporan akhir penelitian",
+      "Karena keterlibatan aktif membangun rasa kepemilikan, menyesuaikan solusi dengan konteks lokal, dan menjaga keberlanjutan program",
+      "Karena warga dilarang mengkritik rancangan program yang telah dibuat oleh akademisi",
+      "Karena data lapangan tidak perlu lagi dianalisis apabila warga sudah menyetujui satu kegiatan"
+    ],
+    "correctAnswer": "Karena keterlibatan aktif membangun rasa kepemilikan, menyesuaikan solusi dengan konteks lokal, dan menjaga keberlanjutan program",
+    "hintLevel1": "Bandingkan program yang dijatuhkan dari atas (top-down) dengan program yang dirancang bersama warga (partisipatif).",
+    "hintLevel2": "Masyarakat cenderung menjaga sebuah inovasi jika mereka ikut merancang dan memahami manfaatnya secara langsung.",
+    "explanation": "Participatory Action Research menempatkan masyarakat sebagai subjek perubahan. Keterlibatan mereka sejak pemetaan hingga evaluasi membuat solusi lebih kontekstual dan berkelanjutan setelah peneliti selesai bertugas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Masalah Sosial",
+    "prompt": "Dalam sebuah survei, ditemukan bahwa daerah dengan jumlah kedai kopi terbanyak juga memiliki tingkat kepadatan penduduk tinggi dan akses transportasi umum yang baik. Kesalahan penalaran analisis data yang harus dihindari peneliti pemula saat membaca temuan tersebut adalah ...",
+    "options": [
+      "Membandingkan data jumlah kedai kopi dengan data kepadatan penduduk dari instansi resmi",
+      "Menjelaskan keterbatasan cakupan wilayah penelitian pada bagian metode laporan",
+      "Menyimpulkan langsung bahwa keberadaan kedai kopi secara tunggal menyebabkan pertumbuhan penduduk tanpa memeriksa faktor lain (korelasi dianggap kausalitas)",
+      "Menggunakan wawancara lanjutan untuk mengetahui fungsi kedai kopi sebagai ruang publik warga"
+    ],
+    "correctAnswer": "Menyimpulkan langsung bahwa keberadaan kedai kopi secara tunggal menyebabkan pertumbuhan penduduk tanpa memeriksa faktor lain (korelasi dianggap kausalitas)",
+    "hintLevel1": "Dua hal yang muncul bersamaan tidak selalu berarti hal pertama menyebabkan hal kedua.",
+    "hintLevel2": "Dalam metodologi penelitian, ingat prinsip penting: korelasi tidak sama dengan sebab-akibat.",
+    "explanation": "Kekeliruan menyamakan korelasi dengan kausalitas dapat menghasilkan rekomendasi kebijakan yang keliru. Peneliti perlu memeriksa variabel perantara atau konteks struktural lain seperti tata ruang dan pusat ekonomi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Masalah Sosial",
+    "prompt": "Setelah mengolah data penelitian mengenai rendahnya minat baca remaja, seorang peneliti harus merumuskan rekomendasi kebijakan. Manakah kriteria rekomendasi solusi yang paling berkualitas dalam penelitian berbasis pemecahan masalah?",
+    "options": [
+      "Berbasis temuan data lapangan, realistis diterapkan, melibatkan pemangku kepentingan terkait, dan memiliki indikator evaluasi yang terukur",
+      "Bersifat idealistis meskipun anggaran sekolah tidak mungkin membiayainya selama sepuluh tahun ke depan",
+      "Mengambil mentah-mentah program dari negara lain tanpa menyesuaikan budaya membaca siswa setempat",
+      "Hanya menyarankan penambahan sanksi denda uang tanpa menyediakan akses bahan bacaan menarik"
+    ],
+    "correctAnswer": "Berbasis temuan data lapangan, realistis diterapkan, melibatkan pemangku kepentingan terkait, dan memiliki indikator evaluasi yang terukur",
+    "hintLevel1": "Solusi penelitian yang baik harus bisa dijalankan, bukan sekadar tulisan indah.",
+    "hintLevel2": "Periksa empat unsur: didukung bukti data, layak secara sumber daya, kolaboratif, dan bisa dievaluasi keberhasilannya.",
+    "explanation": "Rekomendasi kebijakan yang baik harus evidence-based (berbasis data), aplikatif sesuai kapasitas lokal, melibatkan aktor yang tepat, serta dilengkapi indikator keberhasilan agar dampaknya bisa diukur.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 1,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Masalah Sosial",
+    "prompt": "Saat melakukan analisis data kualitatif dari transkrip wawancara warga mengenai banjir, peneliti memberi label tema seperti 'kurangnya drainase', 'kebiasaan buang sampah', dan 'minimnya sosialisasi'. Tahapan pengolahan data kualitatif yang sedang dilakukan peneliti tersebut menurut model Miles dan Huberman adalah ...",
+    "options": [
+      "Penarikan kesimpulan akhir tanpa melakukan pemeriksaan ulang",
+      "Reduksi data dan pengodean (coding) untuk mengelompokkan informasi sesuai fokus penelitian",
+      "Penentuan ukuran sampel acak sederhana berdasarkan rumus statistik",
+      "Distribusi kuesioner ulang kepada responden yang belum terwawancarai"
+    ],
+    "correctAnswer": "Reduksi data dan pengodean (coding) untuk mengelompokkan informasi sesuai fokus penelitian",
+    "hintLevel1": "Ingat tiga alur utama analisis kualitatif Miles dan Huberman: reduksi data, penyajian data, dan penarikan kesimpulan.",
+    "hintLevel2": "Proses memilih bagian penting dari transkrip panjang dan memberinya kategori tematik disebut apa?",
+    "explanation": "Pada tahap reduksi data dan pengodean (coding), peneliti menyederhanakan, memfokuskan, serta mengelompokkan data mentah dari catatan lapangan ke dalam tema-tema konseptual agar pola masalah mudah dibaca dan disajikan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Konflik Sosial",
+    "prompt": "Dalam perspektif Lewis Coser, konflik tidak selalu bersifat destruktif bagi masyarakat. Manakah contoh berikut yang menunjukkan fungsi positif konflik (katup penyelamat atau penguat kohesi internal) di lingkungan sekolah atau komunitas?",
+    "options": [
+      "Aksi pengerusakan fasilitas umum oleh dua kelompok remaja yang menimbulkan trauma dan kerugian materiil",
+      "Penyebaran rumor anonim di media sosial yang memutus komunikasi antartetangga selama bertahun-tahun",
+      "Pemboikotan siswa dari kelompok minoritas sehingga mereka enggan mengikuti kegiatan ekstrakurikuler",
+      "Perdebatan terbuka antara pengurus OSIS dan warga sekolah yang justru mendorong revisi aturan sehingga lebih adil dan diterima bersama"
+    ],
+    "correctAnswer": "Perdebatan terbuka antara pengurus OSIS dan warga sekolah yang justru mendorong revisi aturan sehingga lebih adil dan diterima bersama",
+    "hintLevel1": "Lewis Coser menekankan bahwa konflik yang dikelola secara sehat dapat menjadi 'safety valve' dan memperbarui norma.",
+    "hintLevel2": "Cari situasi di mana ketidakpuasan disalurkan secara terbuka dan menghasilkan perbaikan aturan atau solidaritas.",
+    "explanation": "Menurut Lewis Coser, konflik fungsional dapat bertindak sebagai katup penyelamat (safety valve), memperjelas batas kelompok, dan membuka ruang pembaruan aturan agar sistem sosial tetap adaptif.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Konflik Sosial",
+    "prompt": "Ralf Dahrendorf mengembangkan analisis konflik dalam masyarakat industri modern. Berbeda dengan Karl Marx yang memfokuskan konflik pada kepemilikan alat produksi semata, Dahrendorf menekankan bahwa sumber utama konflik sosial terletak pada ...",
+    "options": [
+      "Ketimpangan distribusi otoritas atau wewenang antara pihak yang berkuasa dan pihak yang diperintah dalam organisasi sosial",
+      "Perbedaan bahasa daerah dan kesenian tradisional antarwilayah",
+      "Ketidakcocokan selera musik dan gaya berpakaian antara generasi tua dan muda",
+      "Perubahan curah hujan musiman yang menurunkan hasil panen pertanian nasional"
+    ],
+    "correctAnswer": "Ketimpangan distribusi otoritas atau wewenang antara pihak yang berkuasa dan pihak yang diperintah dalam organisasi sosial",
+    "hintLevel1": "Bandingkan fokus Karl Marx (kepemilikan modal/ekonomi) dengan fokus Dahrendorf dalam organisasi modern.",
+    "hintLevel2": "Dalam asosiasi yang terkoordinasi secara imperatif (imperatively coordinated associations), siapa yang bertentangan?",
+    "explanation": "Ralf Dahrendorf menegaskan bahwa konflik sosial modern berakar pada distribusi otoritas (authority) yang tidak merata di dalam berbagai institusi, sehingga melahirkan kelompok superordinat (pemegang wewenang) dan subordinat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Konflik Sosial",
+    "prompt": "Serangkaian aksi unjuk rasa buruh menuntut kenaikan upah layak dan jaminan keselamatan kerja melawan manajemen perusahaan merupakan contoh konflik ...",
+    "options": [
+      "Konflik horizontal karena melibatkan sesama warga negara Indonesia",
+      "Konflik vertikal karena terjadi antara kelompok dengan posisi kekuasaan dan struktur ekonomi yang tidak sejajar",
+      "Konflik intrapersonal karena berkaitan dengan kecemasan finansial pekerja",
+      "Konflik laten karena tidak pernah diketahui oleh pihak manajemen maupun publik"
+    ],
+    "correctAnswer": "Konflik vertikal karena terjadi antara kelompok dengan posisi kekuasaan dan struktur ekonomi yang tidak sejajar",
+    "hintLevel1": "Perhatikan arah hubungan kekuasaan antara pihak-pihak yang berkonflik (setara atau bertingkat).",
+    "hintLevel2": "Buruh dan manajemen berada pada posisi hierarki organisasi dan akses keputusan yang berbeda.",
+    "explanation": "Konflik vertikal berlangsung antara kelompok yang menempati lapisan struktur sosial, otoritas, atau kekuasaan yang tidak setara, seperti pekerja melawan perusahaan atau warga melawan kebijakan pemerintah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Konflik Sosial",
+    "prompt": "Sebuah wilayah mengalami ketegangan berkepanjangan antara dua desa yang berbeda kelompok etnis akibat perebutan batas lahan pertanian. Meskipun belum terjadi bentrokan fisik, masing-masing warga mulai membangun pos ronda ketat dan melarang pernikahan lintas desa. Berdasarkan tahapannya, situasi tersebut menunjukkan ...",
+    "options": [
+      "Tahap rekonsiliasi pascakonflik yang sudah menghasilkan perjanjian damai permanen",
+      "Akomodasi melalui asimilasi budaya yang berhasil menghapus batas identitas etnis",
+      "Konflik laten atau ketegangan yang belum meledak menjadi kekerasan terbuka tetapi sangat rentan tereskalasi",
+      "Konflik realistis yang telah selesai secara hukum di pengadilan negeri"
+    ],
+    "correctAnswer": "Konflik laten atau ketegangan yang belum meledak menjadi kekerasan terbuka tetapi sangat rentan tereskalasi",
+    "hintLevel1": "Perhatikan apakah kekerasan fisik sudah terjadi atau ketegangan masih terpendam namun menguat.",
+    "hintLevel2": "Tanda seperti pemisahan sosial ketat dan kewaspadaan berlebihan menunjukkan konflik yang berada pada fase apa?",
+    "explanation": "Konflik laten adalah kondisi ketidakcocokan kepentingan, prasangka, atau ketegangan yang terpendam di bawah permukaan. Tanpa penanganan dini, satu pemicu kecil dapat membuatnya berubah menjadi konflik manifes.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Konflik Sosial",
+    "prompt": "Johan Galtung membedakan kekerasan menjadi kekerasan langsung, kekerasan struktural, dan kekerasan kultural. Sebuah sistem upah murah tanpa perlindungan kesehatan yang secara sistematis membuat keluarga pekerja sulit memenuhi gizi layak tergolong dalam ...",
+    "options": [
+      "Kekerasan struktural karena tertanam dalam tatanan sistem ekonomi dan kebijakan yang merugikan kelompok tertentu",
+      "Kekerasan langsung yang dilakukan secara fisik antarindividu",
+      "Kekerasan kultural karena menggunakan simbol bahasa daerah",
+      "Kekerasan ekologis karena mencemari sumber air bersih masyarakat"
+    ],
+    "correctAnswer": "Kekerasan struktural karena tertanam dalam tatanan sistem ekonomi dan kebijakan yang merugikan kelompok tertentu",
+    "hintLevel1": "Apakah kekerasan tersebut dilakukan oleh satu pemukul tertentu, atau oleh sistem/aturan yang tidak adil?",
+    "hintLevel2": "Konsep Galtung ini sering disebut kekerasan tidak langsung yang menghalangi pemenuhan kebutuhan dasar manusia.",
+    "explanation": "Kekerasan struktural menurut Johan Galtung tertanam di dalam institusi, kebijakan, atau struktur sosial-ekonomi yang menghasilkan ketimpangan dan menghambat manusia memenuhi hak dasarnya secara bermartabat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Konflik Sosial",
+    "prompt": "Seorang analis sosial mengamati bahwa konflik di sebuah daerah dipicu oleh unggahan video hoaks di media sosial yang menghina simbol keagamaan. Namun, hasil investigasi menemukan bahwa sebelumnya sudah ada kecemburuan ekonomi dan ketimpangan akses pekerjaan selama bertahun-tahun. Dalam analisis konflik, fungsi ketimpangan ekonomi dan video hoaks berturut-turut adalah ...",
+    "options": [
+      "Keduanya merupakan bentuk kekerasan kultural tanpa dimensi ekonomi",
+      "Akar masalah struktural (root cause) dan faktor pemicu (trigger)",
+      "Faktor pemicu (trigger) dan akibat jangka panjang konflik (impact)",
+      "Strategi rekonsiliasi dan upaya arbitrase yang gagal diterapkan"
+    ],
+    "correctAnswer": "Akar masalah struktural (root cause) dan faktor pemicu (trigger)",
+    "hintLevel1": "Bedakan masalah lama yang memendam ketegangan dengan peristiwa sesaat yang menyulut ledakan konflik.",
+    "hintLevel2": "Seperti api dan bensin: mana yang sudah menumpuk lama dan mana percikan kecil yang menyalakannya?",
+    "explanation": "Ketimpangan ekonomi jangka panjang bertindak sebagai akar masalah struktural yang menciptakan kerentanan konflik, sedangkan video hoaks menjadi pemicu (trigger) yang mengubah ketegangan terpendam menjadi konflik terbuka.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Konflik Sosial",
+    "prompt": "Mengapa perbedaan antara 'konflik' dan 'kekerasan' sangat penting dipahami dalam kajian sosiologi?",
+    "options": [
+      "Karena setiap konflik pasti selalu berakhir dengan pertumpahan darah dan kehancuran masyarakat",
+      "Karena kekerasan dianggap sah secara sosiologis apabila dilakukan oleh kelompok yang jumlahnya lebih besar",
+      "Karena konflik merupakan bagian wajar interaksi sosial akibat perbedaan kepentingan yang dapat dikelola damai, sedangkan kekerasan merupakan tindakan destruktif yang melukai pihak lain",
+      "Karena kekerasan hanya terjadi dalam lingkup internasional sedangkan konflik hanya terjadi di dalam keluarga"
+    ],
+    "correctAnswer": "Karena konflik merupakan bagian wajar interaksi sosial akibat perbedaan kepentingan yang dapat dikelola damai, sedangkan kekerasan merupakan tindakan destruktif yang melukai pihak lain",
+    "hintLevel1": "Apakah setiap perbedaan pendapat atau pertentangan kepentingan harus selalu menggunakan tindakan melukai?",
+    "hintLevel2": "Konflik bisa bersifat konstruktif bila dikelola lewat dialog, sedangkan kekerasan mencederai fisik, psikis, maupun struktural.",
+    "explanation": "Konflik tidak identik dengan kekerasan. Konflik adalah perbedaan kepentingan atau tujuan yang alamiah dan bisa menghasilkan solusi inovatif, sedangkan kekerasan adalah cara destruktif yang merusak dan menimbulkan korban.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Konflik Sosial",
+    "prompt": "Dalam konsep segitiga SPK (Sikap, Perilaku, Kontradiksi) atau ABC Triangle milik Johan Galtung, seorang siswa terus menyindir teman sekelasnya karena merasa cemburu dan takut tersisih dari kelompok. Unsur 'Sikap' (Attitude) dan 'Perilaku' (Behavior) pada kasus tersebut tampak pada ...",
+    "options": [
+      "Aturan tata tertib sekolah sebagai sikap, dan nilai ujian semester sebagai perilaku",
+      "Persaingan merebut posisi ketua kelas sebagai sikap, dan rasa takut tersisih sebagai perilaku",
+      "Tindakan menyindir sebagai kontradiksi, dan nasihat guru BK sebagai sikap",
+      "Rasa cemburu/prasangka sebagai sikap, dan tindakan terus menyindir sebagai perilaku"
+    ],
+    "correctAnswer": "Rasa cemburu/prasangka sebagai sikap, dan tindakan terus menyindir sebagai perilaku",
+    "hintLevel1": "Attitude berada di pikiran/emosi, sedangkan Behavior terlihat melalui tindakan nyata.",
+    "hintLevel2": "Contradiction adalah ketidaksesuaian kepentingan atau tujuan yang mendasari keduanya.",
+    "explanation": "Segitiga ABC Galtung membedakan Attitude (prasangka, stereotip, emosi internal), Behavior (tindakan tampak seperti menyindir atau menyerang), dan Contradiction (benturan kepentingan atau posisi yang menjadi inti masalah).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Konflik Sosial",
+    "prompt": "Perhatikan dinamika polarisasi di ruang publik: ketika perbedaan pendapat politik diperkuat oleh prasangka identitas, seseorang cenderung menilai kelompoknya selalu bermoral benar sementara kelompok lawan dianggap sepenuhnya jahat. Dalam sosiologi, fenomena 'kita lawan mereka' tersebut disebut ...",
+    "options": [
+      "Stratifikasi sosial campuran",
+      "Bias in-group dan out-group (etnosentrisme/favoritisme kelompok)",
+      "Akulturasi timbal balik",
+      "Mobilitas sosial antargenerasi"
+    ],
+    "correctAnswer": "Bias in-group dan out-group (etnosentrisme/favoritisme kelompok)",
+    "hintLevel1": "Ingat pembedaan antara kelompok tempat seseorang merasa memiliki (in-group) dan kelompok luar (out-group).",
+    "hintLevel2": "Ketika solidaritas dalam kelompok berubah menjadi kebencian atau prasangka terhadap pihak luar, apa istilahnya?",
+    "explanation": "Polarisasi 'in-group versus out-group' memicu bias favoritisme terhadap kelompok sendiri dan dehumanisasi atau stereotip terhadap kelompok lain, sehingga ruang dialog dan kompromi semakin menyempit.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Mengenal Konflik Sosial",
+    "prompt": "Lewis Coser membedakan konflik realistis dan konflik nonrealistis. Manakah pernyataan berikut yang menggambarkan konflik nonrealistis?",
+    "options": [
+      "Warga desa bernegosiasi dengan perusahaan air minum mengenai besaran kompensasi pemanfaatan mata air",
+      "Tim debat sekolah menyampaikan argumen tajam untuk mempertahankan posisi mereka sesuai aturan lomba",
+      "Pengemudi yang frustrasi karena macet berkepanjangan melampiaskan kemarahan dengan membentak penjaga parkir yang tidak bersalah",
+      "Karyawan mengajukan petisi resmi kepada direksi untuk meminta penyesuaian jam kerja lembur"
+    ],
+    "correctAnswer": "Pengemudi yang frustrasi karena macet berkepanjangan melampiaskan kemarahan dengan membentak penjaga parkir yang tidak bersalah",
+    "hintLevel1": "Konflik realistis punya tujuan konkret untuk menyelesaikan tuntutan, sedangkan nonrealistis berfungsi sebagai pelampiasan emosi.",
+    "hintLevel2": "Cari kasus di mana sasaran kemarahan bukan penyebab sebenarnya dari masalah (mencari kambing hitam).",
+    "explanation": "Konflik nonrealistis menurut Lewis Coser tidak berorientasi pada pencapaian hasil rasional dari sumber masalah, melainkan sekadar melepaskan ketegangan atau frustrasi terhadap sasaran pengganti.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Penanganan Konflik Sosial untuk Menciptakan Perdamaian",
+    "prompt": "Dua kelompok nelayan berselisih mengenai batas wilayah tangkap tradisional. Seorang tokoh adat yang dihormati kedua pihak memfasilitasi pertemuan tanpa memihak dan tidak menjatuhkan keputusan sepihak, sehingga kedua kelompok akhirnya merumuskan sendiri kesepakatan zonasi bersama. Bentuk akomodasi yang terjadi adalah ...",
+    "options": [
+      "Mediasi karena pihak ketiga bersikap netral dan hanya memfasilitasi pencapaian kesepakatan bersama",
+      "Arbitrase karena tokoh adat berhak memaksa kedua pihak menerima vonis",
+      "Ajudikasi karena sengketa diselesaikan melalui pengadilan negeri",
+      "Koersi karena salah satu kelompok mengalah di bawah ancaman kekerasan"
+    ],
+    "correctAnswer": "Mediasi karena pihak ketiga bersikap netral dan hanya memfasilitasi pencapaian kesepakatan bersama",
+    "hintLevel1": "Fokus pada peran pihak ketiga: apakah ia penentu putusan akhir atau sekadar fasilitator netral?",
+    "hintLevel2": "Bandingkan antara mediasi (mediator tidak memutus), arbitrase (arbiter memutus), dan ajudikasi (jalur pengadilan).",
+    "explanation": "Mediasi melibatkan pihak ketiga netral yang membantu komunikasi dan perundingan para pihak agar menemukan solusi win-win sendiri, tanpa memiliki kewenangan memaksakan keputusan mengikat seperti arbiter atau hakim.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Penanganan Konflik Sosial untuk Menciptakan Perdamaian",
+    "prompt": "Perhatikan kasus sengketa lahan antara masyarakat adat dan perusahaan perkebunan yang berlarut-larut. Ketika proses negosiasi langsung mengalami kebuntuan, kedua belah pihak sepakat menunjuk lembaga penyelesaian sengketa resmi dan berkomitmen mematuhi keputusan akhir lembaga tersebut. Bentuk penanganan konflik ini disebut ...",
+    "options": [
+      "Segregasi sosial",
+      "Stalemate",
+      "Arbitrase",
+      "Eliminasi"
+    ],
+    "correctAnswer": "Arbitrase",
+    "hintLevel1": "Pihak ketiga dipilih bersama dan keputusannya bersifat mengikat di luar jalur pengadilan formal.",
+    "hintLevel2": "Istilah ini berasal dari kata 'arbiter' atau wasit yang berwenang mengambil putusan akhir.",
+    "explanation": "Arbitrase adalah penyelesaian konflik melalui pihak ketiga yang berwenang menjatuhkan keputusan mengikat yang wajib ditaati oleh kedua pihak yang bersengketa.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Penanganan Konflik Sosial untuk Menciptakan Perdamaian",
+    "prompt": "Mengapa 'perdamaian negatif' (negative peace) menurut Johan Galtung dianggap belum cukup untuk mencegah terulangnya konflik di wilayah pascabentrokan?",
+    "options": [
+      "Karena perdamaian negatif selalu melibatkan pasukan perdamaian dari seluruh benua",
+      "Karena perdamaian negatif hanya berarti berhentinya kekerasan terbuka tanpa menyelesaikan ketimpangan struktural dan akar ketidakadilan",
+      "Karena perdamaian negatif melarang masyarakat membangun sekolah dan rumah sakit baru",
+      "Karena perdamaian negatif mewajibkan penghapusan identitas budaya seluruh kelompok lokal"
+    ],
+    "correctAnswer": "Karena perdamaian negatif hanya berarti berhentinya kekerasan terbuka tanpa menyelesaikan ketimpangan struktural dan akar ketidakadilan",
+    "hintLevel1": "Bandingkan 'tidak adanya perang/bentrokan' dengan 'terwujudnya keadilan dan pemulihan relasi'.",
+    "hintLevel2": "Johan Galtung mengontraskan perdamaian negatif dengan perdamaian positif (positive peace).",
+    "explanation": "Perdamaian negatif sebatas absennya kekerasan langsung (fisik). Selama ketidakadilan struktural, trauma, dan prasangka belum ditangani untuk mencapai perdamaian positif, potensi ledakan konflik ulang tetap tinggi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Penanganan Konflik Sosial untuk Menciptakan Perdamaian",
+    "prompt": "Setelah konflik antar-kampung berakhir melalui penandatanganan perjanjian damai, pemerintah daerah bersama tokoh masyarakat menjalankan program trauma healing, membuka akses ekonomi bersama, serta mendirikan forum dialog rutin lintas kampung. Rangkaian upaya jangka panjang pascakonflik tersebut termasuk tahapan ...",
+    "options": [
+      "Peacekeeping (penjaga perdamaian darurat)",
+      "Koersi struktural",
+      "Eskalasi konflik laten",
+      "Peacebuilding (pembangunan perdamaian berkelanjutan)"
+    ],
+    "correctAnswer": "Peacebuilding (pembangunan perdamaian berkelanjutan)",
+    "hintLevel1": "Bedakan tiga konsep: peacekeeping (menghentikan kekerasan), peacemaking (perundingan), dan peacebuilding (membangun ulang fondasi sosial).",
+    "hintLevel2": "Trauma healing dan penguatan ekonomi lintas kampung bertujuan mencegah konflik muncul kembali di masa depan.",
+    "explanation": "Peacebuilding berfokus pada pembangunan kembali relasi sosial, institusi yang adil, pemulihan trauma, serta pemberdayaan ekonomi agar tercipta perdamaian positif yang berkelanjutan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Penanganan Konflik Sosial untuk Menciptakan Perdamaian",
+    "prompt": "Dalam konteks masyarakat Indonesia yang majemuk, mengapa kearifan lokal seperti tradisi Pela Gandong di Maluku atau musyawarah adat sering lebih berhasil meredam konflik dibanding pendekatan hukum formal semata?",
+    "options": [
+      "Karena hukum nasional tidak pernah berlaku bagi masyarakat yang tinggal di luar Pulau Jawa",
+      "Karena tradisi lokal memaksa salah satu pihak meninggalkan daerah asal secara permanen",
+      "Karena kearifan lokal menghapus seluruh bukti fakta dan menolak pertanggungjawaban pelaku kekerasan",
+      "Karena pendekatan kearifan lokal berakar pada ikatan emosional, rasa kekerabatan, dan legitimasi kultural sehingga mendorong pemulihan hubungan, bukan sekadar menghukum"
+    ],
+    "correctAnswer": "Karena pendekatan kearifan lokal berakar pada ikatan emosional, rasa kekerabatan, dan legitimasi kultural sehingga mendorong pemulihan hubungan, bukan sekadar menghukum",
+    "hintLevel1": "Bandingkan logika menang-kalah (retributif) pada persidangan dengan logika pemulihan hubungan (restoratif) pada tradisi lokal.",
+    "hintLevel2": "Legitimasi budaya membuat warga menaati kesepakatan dengan kesadaran moral sendiri.",
+    "explanation": "Mekanisme kearifan lokal seperti Pela Gandong mengusung nilai keadilan restoratif, solidaritas historis, dan legitimasi adat yang efektif memulihkan kepercayaan sosial yang retak, melengkapi proses hukum formal.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Penanganan Konflik Sosial untuk Menciptakan Perdamaian",
+    "prompt": "Manakah perbedaan paling tepat antara 'resolusi konflik' dan 'transformasi konflik' menurut pendekatan John Paul Lederach?",
+    "options": [
+      "Resolusi konflik hanya diterapkan oleh PBB, sedangkan transformasi konflik hanya terjadi di ruang kelas SMA",
+      "Resolusi konflik berupaya mengakhiri sengketa yang ada saat ini, sedangkan transformasi konflik menata ulang hubungan sosial dan struktur kekuasaan jangka panjang agar konflik tidak berulang",
+      "Resolusi konflik menggunakan kekerasan fisik terukur, sedangkan transformasi konflik mengabaikan seluruh tuntutan korban",
+      "Transformasi konflik bertujuan memperlama sengketa agar kedua belah pihak mengalami kelelahan ekonomi"
+    ],
+    "correctAnswer": "Resolusi konflik berupaya mengakhiri sengketa yang ada saat ini, sedangkan transformasi konflik menata ulang hubungan sosial dan struktur kekuasaan jangka panjang agar konflik tidak berulang",
+    "hintLevel1": "Kata kunci 'transformasi' berarti mengubah sesuatu secara mendalam, bukan sekadar menutup masalah di permukaan.",
+    "hintLevel2": "Lederach melihat konflik sebagai peluang untuk memperbaiki kualitas relasi sosial, komunikasi, dan keadilan struktural.",
+    "explanation": "Transformasi konflik melampaui resolusi konflik jangka pendek: ia tidak hanya menyelesaikan isu saat ini, melainkan mengubah pola interaksi, persepsi, serta struktur sosial yang melahirkan konflik agar tercipta perubahan konstruktif.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Penanganan Konflik Sosial untuk Menciptakan Perdamaian",
+    "prompt": "Seorang mediator dalam konflik warga dan pengembang perumahan menyadari adanya ketimpangan daya tawar: pihak pengembang didampingi tim pengacara berpengalaman, sedangkan warga belum memahami dokumen legal tata ruang. Langkah strategis yang paling etis dan efektif bagi mediator agar kesepakatan benar-benar adil adalah ...",
+    "options": [
+      "Mempercepat penandatanganan kontrak sebelum warga sempat membaca seluruh pasal perjanjian",
+      "Membatalkan seluruh dialog dan langsung meminta aparat keamanan membubarkan pertemuan warga",
+      "Memastikan kesetaraan akses informasi dan memfasilitasi pendampingan ahli independen agar kedua pihak berunding secara setara",
+      "Mengabaikan dokumen tata ruang karena dianggap terlalu teknis bagi masyarakat umum"
+    ],
+    "correctAnswer": "Memastikan kesetaraan akses informasi dan memfasilitasi pendampingan ahli independen agar kedua pihak berunding secara setara",
+    "hintLevel1": "Negosiasi yang timpang secara informasi biasanya menghasilkan kesepakatan semu yang mudah pecah lagi.",
+    "hintLevel2": "Mediator tetap netral, namun wajib menjaga agar proses dialog memenuhi asas kesetaraan dan transparansi.",
+    "explanation": "Kesepakatan damai yang berkelanjutan menuntut proses negosiasi yang adil dan setara. Memberikan akses informasi yang transparan kepada pihak lemah mencegah ketimpangan struktural berlanjut dalam bentuk perjanjian yang merugikan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Penanganan Konflik Sosial untuk Menciptakan Perdamaian",
+    "prompt": "Dalam matriks penanganan konflik Thomas-Kilmann, dua pihak sepakat mengesampingkan sementara perdebatan mengenai rencana pembangunan jalan tol saat musim panen tiba, namun kemudian masing-masing menahan diri karena kekuatan keduanya sama-sama kuat sehingga tidak ada pihak yang bisa maju ataupun mundur. Situasi terhentinya konflik akibat keseimbangan kekuatan ini disebut ...",
+    "options": [
+      "Stalemate",
+      "Ajudikasi",
+      "Dominasi",
+      "Integrasi koersif"
+    ],
+    "correctAnswer": "Stalemate",
+    "hintLevel1": "Istilah ini dipinjam dari permainan catur ketika kedua sisi tidak dapat bergerak maju secara menentukan.",
+    "hintLevel2": "Stalemate berbeda dengan kompromi karena tidak ada kesepakatan solusi baru yang disetujui.",
+    "explanation": "Stalemate terjadi ketika kedua pihak yang berkonflik memiliki kekuatan seimbang sehingga pertikaian berhenti sementara tanpa menghasilkan kemenangan atau kesepakatan penyelesaian permanen.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Penanganan Konflik Sosial untuk Menciptakan Perdamaian",
+    "prompt": "Pendekatan keadilan restoratif (restorative justice) semakin banyak diterapkan untuk menangani konflik ringan atau perundungan di sekolah. Fokus utama dari pendekatan keadilan restoratif adalah ...",
+    "options": [
+      "Memberikan hukuman skorsing terlama agar pelaku merasa terisolasi dari seluruh komunitas sekolah",
+      "Menyembunyikan kejadian konflik dari pengetahuan orang tua supaya nama baik sekolah tetap terjaga",
+      "Memulihkan luka korban, menumbuhkan tanggung jawab sadar pada pelaku, dan memperbaiki kembali relasi sosial di komunitas",
+      "Membiarkan korban dan pelaku menyelesaikan perselisihan melalui adu argumen tanpa pendampingan"
+    ],
+    "correctAnswer": "Memulihkan luka korban, menumbuhkan tanggung jawab sadar pada pelaku, dan memperbaiki kembali relasi sosial di komunitas",
+    "hintLevel1": "Kata 'restoratif' berarti memulihkan keadaan atau hubungan yang rusak.",
+    "hintLevel2": "Pendekatan ini berbeda dari keadilan retributif yang hanya menitikberatkan pembalasan hukuman.",
+    "explanation": "Keadilan restoratif menekankan pemulihan dampak konflik bagi korban, pertanggungjawaban konstruktif pelaku, serta reintegrasi sosial melalui dialog yang difasilitasi agar kejadian serupa tidak terulang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Penanganan Konflik Sosial untuk Menciptakan Perdamaian",
+    "prompt": "Di sebuah sekolah multikultural, terjadi kesalahpahaman akibat candaan yang menyinggung adat siswa tertentu. Guru sosiologi menyarankan strategi kolaborasi (win-win solution) dibandingkan kompetisi (win-lose) atau penghindaran (avoiding). Apa keunggulan utama strategi kolaborasi dalam jangka panjang?",
+    "options": [
+      "Menyelesaikan masalah secara cepat dalam hitungan menit tanpa perlu mendengarkan perasaan korban",
+      "Membuat pihak yang lebih vokal otomatis memperoleh seluruh keinginannya tanpa kompromi",
+      "Menyembunyikan isu sensitif agar seolah-olah tidak pernah terjadi ketegangan di kelas",
+      "Memenuhi kebutuhan dasar kedua pihak secara mendalam sekaligus meningkatkan pemahaman lintas budaya dan kepercayaan sosial"
+    ],
+    "correctAnswer": "Memenuhi kebutuhan dasar kedua pihak secara mendalam sekaligus meningkatkan pemahaman lintas budaya dan kepercayaan sosial",
+    "hintLevel1": "Mengapa menghindari masalah (avoiding) sering membuat konflik meledak lebih besar di kemudian hari?",
+    "hintLevel2": "Kolaborasi membutuhkan waktu dan empati, namun hasilnya membangun relasi yang lebih kokoh.",
+    "explanation": "Strategi kolaborasi mencari akar kebutuhan bersama agar kedua pihak merasa dihargai dan didengar, sehingga konflik tidak sekadar mereda sesaat melainkan memperkuat literasi antarbudaya dan kohesi kelas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Konflik",
+    "prompt": "Dalam penelitian berbasis pemecahan konflik, peneliti sering memanfaatkan instrumen 'Pohon Konflik' (Conflict Tree). Komponen batang, akar, dan ranting/daun pada instrumen visual tersebut secara berurutan melambangkan ...",
+    "options": [
+      "Aktor konflik, anggaran mediasi, dan jadwal rekonsiliasi",
+      "Masalah inti (core problem), penyebab utama (root causes), dan dampak/akibat konflik (effects)",
+      "Dampak konflik, nama mediator, dan solusi akhir yang diusulkan",
+      "Regulasi pemerintah, kekuatan militer, dan tekanan media internasional"
+    ],
+    "correctAnswer": "Masalah inti (core problem), penyebab utama (root causes), dan dampak/akibat konflik (effects)",
+    "hintLevel1": "Bayangkan anatomi pohon: akar tersembunyi di bawah tanah, batang menopang bagian tengah, daun/cabang tampak di atas.",
+    "hintLevel2": "Penyebab mendasar selalu berada di bagian akar yang menumbuhkan masalah utama.",
+    "explanation": "Pohon konflik memetakan penyebab struktural/kultural di bagian akar, masalah inti di bagian batang, serta gejala atau dampak yang tampak di permukaan pada ranting dan daun.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Konflik",
+    "prompt": "Seorang peneliti menggunakan instrumen 'Pemetaan Konflik' (Conflict Mapping) untuk menganalisis sengketa pembangunan pelabuhan. Informasi utama yang digambarkan melalui garis lurus, garis putus-putus, atau garis zig-zag dalam peta konflik adalah ...",
+    "options": [
+      "Jarak tempuh geografis dalam kilometer antara pelabuhan dan kantor kecamatan",
+      "Perkiraan jumlah penduduk yang lahir setiap tahun di wilayah pesisir",
+      "Rincian harga material bangunan yang dibutuhkan untuk proyek infrastruktur tersebut",
+      "Pola dan kualitas relasi antaraktor, seperti aliansi erat, hubungan lemah, atau hubungan yang sedang berkonflik"
+    ],
+    "correctAnswer": "Pola dan kualitas relasi antaraktor, seperti aliansi erat, hubungan lemah, atau hubungan yang sedang berkonflik",
+    "hintLevel1": "Peta konflik bukan peta jalan geografis, melainkan peta jaringan sosial antar-aktor.",
+    "hintLevel2": "Lingkaran biasanya mewakili ukuran pengaruh aktor, sedangkan jenis garis mewakili hubungan di antara mereka.",
+    "explanation": "Pemetaan konflik memvisualisasikan aktor-aktor terkait, tingkat pengaruhnya, serta dinamika hubungan (kooperatif, renggang, putus, atau konfliktual) sehingga peneliti mudah menemukan titik masuk mediasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Konflik",
+    "prompt": "Saat menganalisis konflik antar-kelompok pendukung olahraga melalui 'Model Bawang' (Conflict Onion), peneliti mencatat pernyataan keras 'tutup stadion itu!', alasan bahwa warga terganggu keributan malam hari, serta keinginan agar ada jaminan rasa aman dan ketertiban lingkungan. Secara berurutan, ketiga lapisan tersebut mewakili ...",
+    "options": [
+      "Posisi (positions), kepentingan (interests), dan kebutuhan dasar (needs)",
+      "Kebutuhan dasar, kekerasan kultural, dan pemicu konflik",
+      "Arbitrase, mediasi, dan kompromi hukum",
+      "Akar masalah, sikap emosional, dan akibat sosial"
+    ],
+    "correctAnswer": "Posisi (positions), kepentingan (interests), dan kebutuhan dasar (needs)",
+    "hintLevel1": "Lapisan paling luar adalah tuntutan keras yang mudah diucapkan; lapisan terdalam adalah hal esensial yang dibutuhkan manusia.",
+    "hintLevel2": "Memahami lapisan terdalam membantu mediator menemukan solusi kreatif di luar sekadar tuntutan 'tutup atau buka'.",
+    "explanation": "Model Bawang membagi aspirasi aktor menjadi lapisan luar (posisi/tuntutan), lapisan tengah (kepentingan di balik tuntutan), dan inti terdalam (kebutuhan dasar seperti keamanan, martabat, dan identitas).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Konflik",
+    "prompt": "Mengapa seorang peneliti konflik wajib menerapkan prinsip netralitas dan 'Do No Harm' (tidak memperburuk keadaan) selama proses pengumpulan data di lokasi sengketa?",
+    "options": [
+      "Agar laporan penelitian dapat terjual dengan harga tinggi kepada perusahaan media asing",
+      "Karena peneliti dilarang mewawancarai korban maupun saksi mata dari pihak mana pun",
+      "Karena kehadiran peneliti yang memihak atau menyebarkan informasi sensitif secara ceroboh dapat memicu kembali kecurigaan dan eskalasi kekerasan",
+      "Agar peneliti tidak perlu menuliskan analisis penyebab konflik di dalam bab kesimpulan"
+    ],
+    "correctAnswer": "Karena kehadiran peneliti yang memihak atau menyebarkan informasi sensitif secara ceroboh dapat memicu kembali kecurigaan dan eskalasi kekerasan",
+    "hintLevel1": "Dalam situasi rawan konflik, ucapan atau tindakan kecil peneliti bisa berdampak nyata di masyarakat.",
+    "hintLevel2": "Prinsip Do No Harm berarti intervensi atau riset tidak boleh menambah luka, stigma, atau ketegangan baru.",
+    "explanation": "Prinsip Do No Harm dan netralitas melindungi keselamatan informan maupun komunitas. Keberpihakan peneliti berisiko memanipulasi kepercayaan warga dan memperparah polarisasi di lapangan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Konflik",
+    "prompt": "Dalam penelitian pemecahan konflik tata kelola sampah antarkelurahan, peneliti mewawancarai perwakilan warga kedua kelurahan secara seimbang, tetapi mendapati kesaksian mereka saling bertentangan mengenai asal mula pembuangan sampah liar. Langkah metodologis paling tepat yang harus dilakukan peneliti adalah ...",
+    "options": [
+      "Memilih kesaksian dari kelurahan yang warganya lebih ramah saat menerima peneliti",
+      "Menghapus seluruh hasil wawancara dari laporan agar tidak terlihat adanya perbedaan fakta",
+      "Melakukan verifikasi silang melalui observasi lapangan, penelusuran arsip/dokumentasi, serta wawancara informan kunci lintas pihak (triangulasi)",
+      "Meminta kepala kelurahan menentukan satu versi cerita tunggal yang wajib disetujui peneliti"
+    ],
+    "correctAnswer": "Melakukan verifikasi silang melalui observasi lapangan, penelusuran arsip/dokumentasi, serta wawancara informan kunci lintas pihak (triangulasi)",
+    "hintLevel1": "Perbedaan narasi adalah hal wajar dalam situasi konflik karena masing-masing pihak memiliki sudut pandang.",
+    "hintLevel2": "Bagaimana cara peneliti menguji validitas informasi tanpa mengabaikan perspektif siapa pun?",
+    "explanation": "Triangulasi data (membandingkan hasil wawancara berbagai pihak, observasi langsung, dan dokumen resmi) memungkinkan peneliti menangkap fakta objektif sekaligus memahami konstruksi persepsi tiap pihak yang berkonflik.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Konflik",
+    "prompt": "Apa kegunaan utama instrumen 'Garis Waktu Konflik' (Conflict Timeline) dalam penelitian sosial berbasis pemecahan konflik?",
+    "options": [
+      "Melihat urutan peristiwa penting dari perspektif berbagai pihak guna mengenali pola eskalasi dan titik balik meredanya konflik",
+      "Mengukur besaran denda pidana yang harus dibayarkan oleh pelaku kekerasan fisik",
+      "Menentukan jadwal pemilihan umum kepala daerah di wilayah yang bersengketa",
+      "Menghitung rata-rata pendapatan per kapita warga sebelum terjadi krisis ekonomi"
+    ],
+    "correctAnswer": "Melihat urutan peristiwa penting dari perspektif berbagai pihak guna mengenali pola eskalasi dan titik balik meredanya konflik",
+    "hintLevel1": "Sesuai namanya, instrumen ini menyusun kejadian penting secara kronologis.",
+    "hintLevel2": "Bila dua pihak mengingat sejarah konflik secara berbeda, garis waktu membantu membuka diskusi tentang persepsi masa lalu.",
+    "explanation": "Garis waktu konflik mendokumentasikan rangkaian kejadian kunci secara historis menurut sudut pandang masing-masing pihak, sehingga terlihat siklus pemicu, eskalasi, serta momentum perdamaian.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Konflik",
+    "prompt": "Dalam penelitian pemecahan konflik, peneliti sering mengidentifikasi 'konektor' (connectors) dan 'pemisah' (dividers) dalam kerangka analisis sensitivitas konflik. Manakah contoh 'konektor' yang berpotensi memperkuat rekonsiliasi di sebuah desa multietnis?",
+    "options": [
+      "Akun media sosial anonim yang rutin mengunggah provokasi sejarah bentrokan lama",
+      "Ketiadaan pasar bersama akibat segregasi permukiman yang semakin ketat",
+      "Ujaran prasangka dari elite lokal untuk memobilisasi dukungan politik saat pemilu",
+      "Pasar tradisional bersama, irigasi pertanian yang dikelola kolektif, serta tim olahraga lintas etnis"
+    ],
+    "correctAnswer": "Pasar tradisional bersama, irigasi pertanian yang dikelola kolektif, serta tim olahraga lintas etnis",
+    "hintLevel1": "Konektor adalah institusi, kepentingan, atau nilai bersama yang mempertemukan pihak-pihak berbeda.",
+    "hintLevel2": "Carilah ruang interaksi nyata di mana warga saling bergantung secara positif.",
+    "explanation": "Konektor (kapasitas perdamaian lokal) merupakan ruang, sistem, atau tradisi bersama yang menjaga relasi lintas kelompok. Memperkuat konektor membantu meredam pengaruh dividers atau pemecah belah.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Konflik",
+    "prompt": "Perhatikan rancangan pertanyaan wawancara berikut: 'Bukankah kepala desa sengaja memihak perusahaan tambang karena mengabaikan nasib petani?' Mengapa pertanyaan tersebut dianggap buruk secara metodologis dalam riset konflik?",
+    "options": [
+      "Karena menggunakan kalimat bahasa Indonesia baku yang terlalu sulit dipahami oleh kepala desa",
+      "Karena bersifat mengarahkan (leading question), memuat prasangka, dan berpotensi memicu defensif maupun ketegangan baru",
+      "Karena tidak mencantumkan jumlah angka kerugian petani dalam satuan rupiah",
+      "Karena pertanyaan mengenai konflik lingkungan hanya boleh diajukan melalui kuesioner tertutup"
+    ],
+    "correctAnswer": "Karena bersifat mengarahkan (leading question), memuat prasangka, dan berpotensi memicu defensif maupun ketegangan baru",
+    "hintLevel1": "Periksa nada kalimatnya: apakah netral atau sudah mengandung tuduhan tersembunyi?",
+    "hintLevel2": "Pertanyaan terbuka yang baik memberi ruang informan menjelaskan sudut pandangnya tanpa merasa disudutkan.",
+    "explanation": "Pertanyaan penelitian yang menggiring (leading question) merusak objektivitas data dan melanggar etika riset konflik. Peneliti seharusnya bertanya secara netral dan terbuka, misalnya menanyakan bagaimana proses komunikasi dan pengambilan keputusan berlangsung.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Konflik",
+    "prompt": "Setelah selesai menyusun laporan penelitian berbasis pemecahan konflik di lingkungan sekolah, seorang siswa membuat rekomendasi berupa pembentukan tim mediasi sebaya (peer mediation), workshop komunikasi non-kekerasan, serta perbaikan kanal pengaduan aman. Apa langkah lanjutan yang menunjukkan bahwa riset tersebut benar-benar berorientasi pemecahan masalah?",
+    "options": [
+      "Mempresentasikan temuan kepada pemangku kepentingan sekolah, menjalankan uji coba aksi bersama, dan memantau perubahan tingkat konflik secara berkala",
+      "Menyimpan laporan di rak perpustakaan pribadi tanpa mengomunikasikan hasilnya kepada warga sekolah",
+      "Menyebarkan rekaman rahasia wawancara ke grup publik sebagai bukti transparansi mutlak",
+      "Menuntut sekolah membubarkan seluruh organisasi siswa yang pernah berbeda pendapat"
+    ],
+    "correctAnswer": "Mempresentasikan temuan kepada pemangku kepentingan sekolah, menjalankan uji coba aksi bersama, dan memantau perubahan tingkat konflik secara berkala",
+    "hintLevel1": "Penelitian pemecahan konflik tidak berhenti pada tumpukan kertas laporan.",
+    "hintLevel2": "Diseminasi, kolaborasi aksi, dan evaluasi dampak adalah bagian penting agar rekomendasi terwujud nyata.",
+    "explanation": "Diseminasi hasil secara etis kepada pemangku kepentingan, implementasi program kolaboratif, serta evaluasi berkala memastikan temuan riset berkontribusi langsung pada penurunan konflik dan perbaikan iklim sosial.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Penelitian Berbasis Pemecahan Konflik",
+    "prompt": "Dalam analisis pemangku kepentingan (stakeholder analysis) konflik ruang terbuka hijau, peneliti membedakan antara 'aktor primer', 'aktor sekunder', dan 'aktor tersier'. Warga sekitar yang langsung kehilangan tempat bermain anak serta pengembang yang menguasai izin proyek termasuk dalam kategori ...",
+    "options": [
+      "Aktor tersier karena tidak tinggal di wilayah ibu kota provinsi",
+      "Aktor primer karena terdampak langsung dan memiliki kepentingan utama terhadap hasil konflik",
+      "Aktor sekunder karena hanya membaca berita proyek melalui media daring",
+      "Pihak eksternal netral yang tidak berhubungan dengan sengketa lahan"
+    ],
+    "correctAnswer": "Aktor primer karena terdampak langsung dan memiliki kepentingan utama terhadap hasil konflik",
+    "hintLevel1": "Siapa yang secara langsung merasakan untung atau rugi dari keputusan konflik tersebut?",
+    "hintLevel2": "Aktor sekunder biasanya berperan perantara/pendukung, sedangkan aktor tersier terlibat secara tidak langsung dari luar.",
+    "explanation": "Aktor primer adalah pihak yang terlibat langsung dan menanggung dampak utama dari konflik. Pemetaan kategori aktor membantu peneliti merancang strategi dialog yang tepat sasaran.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Prinsip-Prinsip Membangun Harmoni Sosial",
+    "prompt": "Sebuah komunitas permukiman terdiri atas warga dengan beragam suku, agama, dan tingkat penghasilan. Mengapa dalam sosiologi harmoni sosial tidak dapat dimaknai sebagai penyeragaman identitas seluruh warga (asimilasi paksa)?",
+    "options": [
+      "Karena masyarakat modern tidak memerlukan aturan hukum bersama selama warga memiliki budaya masing-masing",
+      "Karena perbedaan identitas hanya dapat diterima apabila setiap kelompok tinggal di kota yang berbeda",
+      "Karena harmoni sosial justru tumbuh dari pengakuan kesetaraan, saling menghormati perbedaan, serta kerja sama adil di dalam masyarakat yang majemuk",
+      "Karena nilai budaya lokal selalu bertentangan dengan nilai kemanusiaan universal"
+    ],
+    "correctAnswer": "Karena harmoni sosial justru tumbuh dari pengakuan kesetaraan, saling menghormati perbedaan, serta kerja sama adil di dalam masyarakat yang majemuk",
+    "hintLevel1": "Bedakan harmoni dalam orkestra (banyak nada berbeda namun selaras) dengan bunyi satu nada seragam.",
+    "hintLevel2": "Asimilasi paksa justru menghilangkan identitas kelompok minoritas dan menanam potensi konflik laten.",
+    "explanation": "Harmoni sosial dalam masyarakat multikultural bukan keseragaman tanpa perbedaan, melainkan keselarasan hidup bersama yang berlandaskan prinsip kesetaraan, inklusi, toleransi aktif, dan keadilan sosial.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Prinsip-Prinsip Membangun Harmoni Sosial",
+    "prompt": "Perhatikan perbedaan konsep 'equality' (kesamaan perlakuan) dan 'equity' (keadilan proporsional) berikut: Di sebuah sekolah, seluruh siswa diberi tangga setinggi sama untuk memetik buah meskipun tinggi badan dan kondisi fisik mereka berbeda. Menurut prinsip harmoni sosial berbasis keadilan, pendekatan 'equity' menuntut sekolah untuk ...",
+    "options": [
+      "Menyediakan dukungan yang disesuaikan dengan kebutuhan spesifik masing-masing siswa sehingga semua memiliki peluang setara untuk berpartisipasi",
+      "Melarang seluruh siswa mendekati pohon buah agar tidak terjadi persaingan",
+      "Hanya memilih siswa yang paling tinggi untuk menikmati seluruh hasil buah yang dipetik",
+      "Menyamakan ukuran sepatu dan seragam olahraga seluruh siswa di sekolah"
+    ],
+    "correctAnswer": "Menyediakan dukungan yang disesuaikan dengan kebutuhan spesifik masing-masing siswa sehingga semua memiliki peluang setara untuk berpartisipasi",
+    "hintLevel1": "Apakah perlakuan yang persis sama selalu menghasilkan keadilan bagi orang dengan titik awal berbeda?",
+    "hintLevel2": "Equity berfokus pada pemerataan peluang dan pemenuhan kebutuhan khusus kelompok rentan.",
+    "explanation": "Prinsip equity (keadilan proporsional) memastikan setiap individu atau kelompok memperoleh dukungan sesuai kondisinya agar kesetaraan hasil dan partisipasi sosial benar-benar dapat tercapai.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Prinsip-Prinsip Membangun Harmoni Sosial",
+    "prompt": "Dalam kajian kohesi sosial, Robert Putnam membedakan antara modal sosial pengikat (bonding social capital) dan modal sosial penjembatan (bridging social capital). Mengapa terlalu kuatnya 'bonding' tanpa disertai 'bridging' dapat menghambat harmoni sosial dalam masyarakat majemuk?",
+    "options": [
+      "Karena modal sosial penjembatan mewajibkan setiap orang menghapus hubungan dengan keluarganya sendiri",
+      "Karena bonding social capital hanya berkembang di kota metropolitan yang tidak memiliki organisasi warga",
+      "Karena modal sosial tidak memiliki pengaruh apa pun terhadap tingkat kepercayaan masyarakat",
+      "Karena solidaritas internal yang terlalu eksklusif cenderung memperkuat prasangka terhadap kelompok luar dan memicu segregasi sosial"
+    ],
+    "correctAnswer": "Karena solidaritas internal yang terlalu eksklusif cenderung memperkuat prasangka terhadap kelompok luar dan memicu segregasi sosial",
+    "hintLevel1": "Bandingkan ikatan di dalam kelompok yang sama (bonding) dengan jaringan lintas kelompok berbeda (bridging).",
+    "hintLevel2": "Solidaritas dalam kelompok itu baik, tetapi apa risikonya jika berubah menjadi sikap tertutup terhadap pihak luar?",
+    "explanation": "Bonding membangun dukungan erat di dalam kelompok homogen, namun bila tidak diimbangi bridging (relasi lintas identitas), ia dapat melahirkan eksklusivisme, polarisasi, dan menghambat kohesi masyarakat luas.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Prinsip-Prinsip Membangun Harmoni Sosial",
+    "prompt": "Sebuah RT menerima warga baru yang berbeda latar belakang agama dan profesi. Alih-alih sekadar membiarkan mereka tinggal tanpa saling mengganggu (toleransi pasif), warga mengundang mereka dalam kerja bakti, musyawarah kampung, dan arisan bersama. Sikap tersebut mencerminkan prinsip ...",
+    "options": [
+      "Segregasi spasial yang terencana",
+      "Toleransi aktif dan inklusi sosial",
+      "Etnosentrisme terselubung",
+      "Konsolidasi konflik vertikal"
+    ],
+    "correctAnswer": "Toleransi aktif dan inklusi sosial",
+    "hintLevel1": "Perhatikan langkah nyata warga yang bukan sekadar 'membiarkan', melainkan 'melibatkan'.",
+    "hintLevel2": "Inklusi sosial membuka ruang partisipasi setara dalam kehidupan bermasyarakat.",
+    "explanation": "Toleransi aktif melampaui sikap tidak mengganggu; ia diwujudkan melalui dialog, keterbukaan, dan pelibatan nyata seluruh warga dalam kegiatan sosial sehingga tercipta inklusi dan rasa memiliki bersama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Prinsip-Prinsip Membangun Harmoni Sosial",
+    "prompt": "Menurut konsep 'interseksi' (struktur sosial bersilangan) yang membantu membangun integrasi, manakah situasi berikut yang paling efektif mengurangi risiko polarisasi identitas di sebuah kota?",
+    "options": [
+      "Warga dari suku A semuanya berprofesi sama dan tinggal terpisah di satu kelurahan khusus tanpa interaksi dengan suku B",
+      "Seorang warga dari suku A bekerja bersama warga suku B di kantor yang sama, tergabung dalam komunitas sepeda lintas agama, dan menyekolahkan anak di sekolah umum",
+      "Setiap kelompok agama hanya diperbolehkan menggunakan fasilitas rumah sakit dan pasar yang berbeda",
+      "Media lokal secara khusus memisahkan berita politik berdasarkan asal daerah pembaca"
+    ],
+    "correctAnswer": "Seorang warga dari suku A bekerja bersama warga suku B di kantor yang sama, tergabung dalam komunitas sepeda lintas agama, dan menyekolahkan anak di sekolah umum",
+    "hintLevel1": "Bedakan 'konsolidasi' (perbedaan identitas saling bertumpuk) dengan 'interseksi' (keanggotaan kelompok saling bersilangan).",
+    "hintLevel2": "Ketika seseorang bertemu identitas berbeda di banyak peran sosial, prasangka cenderung menurun.",
+    "explanation": "Interseksi sosial (cross-cutting affiliations) memperkuat harmoni karena individu memiliki banyak identitas dan jaringan yang saling bersilangan, sehingga loyalitas kelompok tidak membelah masyarakat secara kaku.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Prinsip-Prinsip Membangun Harmoni Sosial",
+    "prompt": "Dalam membangun harmoni sosial, prinsip 'anti-diskriminasi' tidak hanya menuntut individu bersikap ramah, tetapi juga menuntut evaluasi terhadap aturan kelembagaan. Contoh penghapusan diskriminasi struktural di lingkungan publik adalah ...",
+    "options": [
+      "Menempelkan poster tentang persahabatan di dinding kantor tanpa mengubah prosedur layanan yang eksklusif",
+      "Meminta kelompok minoritas menerima ketimpangan fasilitas umum demi menjaga ketenangan",
+      "Membatasi waktu penggunaan perpustakaan kota khusus bagi warga berpenghasilan tinggi",
+      "Menghapus persyaratan tinggi badan atau status sosial tertentu yang tidak relevan dengan kompetensi dalam seleksi pekerjaan"
+    ],
+    "correctAnswer": "Menghapus persyaratan tinggi badan atau status sosial tertentu yang tidak relevan dengan kompetensi dalam seleksi pekerjaan",
+    "hintLevel1": "Perbedaan antara slogan pribadi dan perubahan aturan/prosedur institusi sangat penting di sini.",
+    "hintLevel2": "Diskriminasi struktural sering bersembunyi di dalam syarat administratif yang tidak berhubungan dengan kemampuan kerja.",
+    "explanation": "Prinsip anti-diskriminasi struktural terwujud ketika kebijakan, regulasi, dan prosedur kelembagaan dibersihkan dari bias yang tidak relevan sehingga seluruh warga mendapat peluang setara berdasarkan kompetensi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Prinsip-Prinsip Membangun Harmoni Sosial",
+    "prompt": "Dalam teori solidaritas sosial Emile Durkheim, masyarakat kota modern yang memiliki pembagian kerja sangat beragam dan terspesialisasi tetap dapat menjaga harmoni sosial melalui ...",
+    "options": [
+      "Solidaritas organik karena tingginya ketergantungan fungsional antarprofesi yang saling membutuhkan",
+      "Solidaritas mekanik karena setiap warga melakukan jenis pekerjaan yang persis sama",
+      "Hukuman pidana represif yang menghilangkan seluruh perbedaan pendapat di ruang publik",
+      "Isolasi ekonomi agar setiap keluarga memproduksi kebutuhan hidupnya sendiri"
+    ],
+    "correctAnswer": "Solidaritas organik karena tingginya ketergantungan fungsional antarprofesi yang saling membutuhkan",
+    "hintLevel1": "Bayangkan tubuh manusia: jantung, paru-paru, dan otak punya fungsi berbeda tetapi saling bergantung agar tubuh hidup.",
+    "hintLevel2": "Durkheim membedakan solidaritas masyarakat tradisional (mekanik) dan masyarakat modern (organik).",
+    "explanation": "Solidaritas organik tumbuh pada masyarakat modern yang kompleks karena spesialisasi pekerjaan membuat individu dan kelompok saling bergantung satu sama lain, mendorong kerja sama demi kelangsungan bersama.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Prinsip-Prinsip Membangun Harmoni Sosial",
+    "prompt": "Mengapa 'empati sosial' dan 'dialog lintas budaya' menjadi prasyarat penting dalam meredam stereotip antar-kelompok?",
+    "options": [
+      "Karena keduanya memaksa salah satu kelompok mengakui bahwa budayanya lebih rendah",
+      "Karena dialog lintas budaya bertujuan menentukan satu adat daerah sebagai adat wajib nasional",
+      "Karena melalui empati dan dialog langsung, seseorang menguji asumsi berdasarkan pengalaman nyata manusia, bukan sekadar prasangka kelompok",
+      "Karena empati sosial dapat menghapus seluruh perbedaan pendapatan masyarakat dalam sehari"
+    ],
+    "correctAnswer": "Karena melalui empati dan dialog langsung, seseorang menguji asumsi berdasarkan pengalaman nyata manusia, bukan sekadar prasangka kelompok",
+    "hintLevel1": "Mengapa kita sering salah paham terhadap kelompok yang belum pernah kita ajak bicara langsung?",
+    "hintLevel2": "Dalam hipotesis kontak (contact hypothesis), interaksi setara dan empati mengurangi stereotip negatif.",
+    "explanation": "Stereotip bertahan akibat jarak sosial dan kurangnya informasi langsung. Dialog lintas budaya dan empati mendorong individu memahami perspektif liyan secara manusiawi sehingga prasangka berkurang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Prinsip-Prinsip Membangun Harmoni Sosial",
+    "prompt": "Prinsip partisipasi bermakna (meaningful participation) dalam pembangunan harmoni sosial di desa menuntut pemerintah desa untuk ...",
+    "options": [
+      "Mengundang warga hanya saat acara peresmian setelah seluruh anggaran dan proyek selesai diputuskan",
+      "Menyerahkan seluruh keputusan pembangunan desa kepada kontraktor swasta dari luar daerah",
+      "Membatasi peserta musyawarah desa hanya bagi pemilik lahan terluas di wilayah tersebut",
+      "Melibatkan kelompok rentan, perempuan, pemuda, dan tokoh lokal sejak tahap perencanaan, pelaksanaan, hingga evaluasi program"
+    ],
+    "correctAnswer": "Melibatkan kelompok rentan, perempuan, pemuda, dan tokoh lokal sejak tahap perencanaan, pelaksanaan, hingga evaluasi program",
+    "hintLevel1": "Bandingkan keterlibatan simbolis (formalitas) dengan keterlibatan yang benar-benar memengaruhi keputusan.",
+    "hintLevel2": "Siapa yang sering terlewatkan dalam forum musyawarah jika tidak ada upaya inklusi yang disengaja?",
+    "explanation": "Partisipasi bermakna menjamin seluruh lapisan masyarakat, termasuk kelompok rentan dan generasi muda, memiliki suara nyata dalam pengambilan keputusan sehingga kebijakan lebih adil dan memperkuat harmoni.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "A. Prinsip-Prinsip Membangun Harmoni Sosial",
+    "prompt": "Penerapan nilai Bhinneka Tunggal Ika dalam kehidupan bernegara sering terancam oleh sikap eksklusivisme dan primordialisme berlebihan. Dampak sosiologis utama apabila primordialisme ekstrem dibiarkan berkembang di ruang publik adalah ...",
+    "options": [
+      "Melemahnya rasa kebangsaan bersama karena loyalitas sempit kelompok asal ditempatkan di atas kepentingan publik",
+      "Meningkatnya kerja sama internasional di bidang perdagangan bebas",
+      "Menguatnya partisipasi pemuda dalam kegiatan relawan lintas daerah",
+      "Terbentuknya solidaritas organik yang merata di seluruh wilayah kepulauan"
+    ],
+    "correctAnswer": "Melemahnya rasa kebangsaan bersama karena loyalitas sempit kelompok asal ditempatkan di atas kepentingan publik",
+    "hintLevel1": "Primordialisme adalah ikatan kuat pada identitas asal (suku, daerah, agama, kekerabatan).",
+    "hintLevel2": "Apa yang terjadi bila loyalitas kelompok sempit dijadikan satu-satunya ukuran dalam menilai orang lain atau kebijakan publik?",
+    "explanation": "Primordialisme yang berlebihan memicu favoritisme sempit dan sikap menolak kelompok lain (eksklusivisme), sehingga merusak keadilan publik dan mengancam integrasi nasional.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Upaya Membangun Harmoni Sosial",
+    "prompt": "Untuk mengurangi kesenjangan ekonomi dan membangun harmoni sosial, sekelompok anak muda mendirikan koperasi digital bersama petani kopi lokal sehingga petani dapat menjual langsung kepada konsumen tanpa rantai tengkulak yang merugikan. Upaya yang dilakukan tersebut mencerminkan ...",
+    "options": [
+      "Filantropi karitatif jangka pendek berupa pembagian paket sembako sekali waktu",
+      "Segregasi ekonomi untuk memisahkan petani dari pasar modern",
+      "Dominasi struktural oleh generasi muda terhadap tradisi pertanian desa",
+      "Pemberdayaan masyarakat (social empowerment) dan kewirausahaan sosial yang memperkuat kemandirian"
+    ],
+    "correctAnswer": "Pemberdayaan masyarakat (social empowerment) dan kewirausahaan sosial yang memperkuat kemandirian",
+    "hintLevel1": "Bandingkan 'memberi ikan' (bantuan karitatif sesaat) dengan 'memberi kail dan memperbaiki akses pasar' (pemberdayaan).",
+    "hintLevel2": "Koperasi digital meningkatkan posisi tawar ekonomi warga secara berkelanjutan.",
+    "explanation": "Kewirausahaan sosial dan pemberdayaan masyarakat membangun kapasitas serta akses ekonomi jangka panjang, sehingga tidak menciptakan ketergantungan sebagaimana bantuan karitatif sesaat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Upaya Membangun Harmoni Sosial",
+    "prompt": "Manakah analisis yang paling tepat mengenai perbedaan antara pendekatan filantropi karitatif dan pendekatan filantropi transformatif (berorientasi pemberdayaan) dalam mengatasi kemiskinan?",
+    "options": [
+      "Filantropi karitatif selalu dilakukan oleh pemerintah, sedangkan transformatif hanya dilakukan oleh perusahaan asing",
+      "Filantropi karitatif membantu kebutuhan darurat sesaat, sedangkan filantropi transformatif membenahi kapasitas, akses pendidikan, dan sistem agar penerima manfaat berdaya mandiri",
+      "Filantropi transformatif melarang pemberian bantuan kemanusiaan pada saat terjadi bencana alam",
+      "Filantropi karitatif lebih mahal dan selalu menghapus akar ketimpangan struktural dalam sebulan"
+    ],
+    "correctAnswer": "Filantropi karitatif membantu kebutuhan darurat sesaat, sedangkan filantropi transformatif membenahi kapasitas, akses pendidikan, dan sistem agar penerima manfaat berdaya mandiri",
+    "hintLevel1": "Keduanya bisa bermanfaat, namun berbeda pada tujuan jangka pendek versus jangka panjang.",
+    "hintLevel2": "Dalam kondisi darurat bencana, bantuan langsung dibutuhkan; namun untuk keluar dari kemiskinan kronis, apa yang diperlukan?",
+    "explanation": "Filantropi karitatif bersifat responsif untuk meringankan beban mendesak, sedangkan filantropi transformatif menginvestasikan sumber daya pada pendidikan, keterampilan, dan perbaikan akses struktural untuk perubahan berkelanjutan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Upaya Membangun Harmoni Sosial",
+    "prompt": "Pemerintah kota merevitalisasi taman publik dengan menambahkan jalur ramah kursi roda, lapangan bermain gratis, panggung seni rakyat, dan pencahayaan yang aman pada malam hari. Dari sudut pandang sosiologi perkotaan, mengapa ruang publik inklusif berperan besar dalam membangun harmoni sosial?",
+    "options": [
+      "Karena taman publik menurunkan kebutuhan warga akan sekolah dasar dan puskesmas",
+      "Karena ruang publik membuat seluruh warga kota meninggalkan tradisi daerah asalnya",
+      "Karena ruang publik mempertemukan warga dari berbagai lapisan kelas dan identitas dalam interaksi setara tanpa syarat biaya konsumsi tinggi",
+      "Karena ruang publik hanya dapat diakses oleh komunitas olahraga profesional"
+    ],
+    "correctAnswer": "Karena ruang publik mempertemukan warga dari berbagai lapisan kelas dan identitas dalam interaksi setara tanpa syarat biaya konsumsi tinggi",
+    "hintLevel1": "Bandingkan ruang komersial (mal/kafe mahal) dengan taman kota yang gratis dan ramah semua kelompok.",
+    "hintLevel2": "Ruang ketiga (third place) berfungsi mengurangi jarak sosial antarkelompok.",
+    "explanation": "Ruang publik yang inklusif dan aksesibel menciptakan titik temu lintas kelas, usia, dan identitas. Interaksi santai yang setara membantu mengikis prasangka dan memperkuat rasa memiliki terhadap kota.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Upaya Membangun Harmoni Sosial",
+    "prompt": "Pendidikan multikultural di sekolah SMA dapat menjadi benteng pencegahan intoleransi. Praktik pembelajaran berikut yang paling tepat mencerminkan pendidikan multikultural adalah ...",
+    "options": [
+      "Mengintegrasikan perspektif beragam budaya dalam diskusi kelas, membiasakan berpikir kritis terhadap stereotip, serta mendorong kolaborasi proyek lintas kelompok",
+      "Menyampaikan materi bahwa seluruh keragaman adat daerah sebaiknya disederhanakan agar mudah dihafal",
+      "Meminta siswa hanya berteman dengan teman yang memiliki latar belakang bahasa daerah yang sama",
+      "Menghindari seluruh pembahasan mengenai sejarah keberagaman Indonesia agar kelas tetap sunyi"
+    ],
+    "correctAnswer": "Mengintegrasikan perspektif beragam budaya dalam diskusi kelas, membiasakan berpikir kritis terhadap stereotip, serta mendorong kolaborasi proyek lintas kelompok",
+    "hintLevel1": "Pendidikan multikultural tidak cukup hanya memakai baju adat setahun sekali.",
+    "hintLevel2": "Ia menyentuh cara berpikir, kurikulum, pembiasaan dialog, dan interaksi setara setiap hari di kelas.",
+    "explanation": "Pendidikan multikultural membekali siswa dengan kompetensi antarbudaya, kesadaran kritis terhadap bias, dan pengalaman kolaborasi setara sehingga perbedaan dipandang sebagai kekayaan sosial.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Upaya Membangun Harmoni Sosial",
+    "prompt": "Sekelompok masyarakat sipil melakukan kampanye literasi digital untuk melatih warga mengenali berita bohong (hoaks), memeriksa sumber informasi, dan menolak penyebaran ujaran kebencian sebelum pemilu. Peran strategis upaya tersebut dalam harmoni sosial adalah ...",
+    "options": [
+      "Memperkuat ketahanan masyarakat (social resilience) terhadap provokasi yang dapat memecah belah ruang publik",
+      "Menghentikan seluruh penggunaan internet oleh pelajar dan orang tua",
+      "Membatasi kebebasan warga untuk mendiskusikan kebijakan publik secara damai",
+      "Meningkatkan ketergantungan warga pada satu sumber media tanpa pengecekan fakta"
+    ],
+    "correctAnswer": "Memperkuat ketahanan masyarakat (social resilience) terhadap provokasi yang dapat memecah belah ruang publik",
+    "hintLevel1": "Mengapa literasi digital sering disebut 'vaksin sosial' di era media sosial?",
+    "hintLevel2": "Warga yang kritis tidak mudah terprovokasi atau menjadi penyebar konflik tanpa sadar.",
+    "explanation": "Literasi digital meningkatkan daya tahan kritis warga terhadap disinformasi dan propaganda kebencian, sehingga mengurangi risiko polarisasi serta konflik horizontal di dunia maya maupun nyata.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Upaya Membangun Harmoni Sosial",
+    "prompt": "Dalam konsep 'kolaborasi pentahelix' untuk membangun harmoni sosial dan pemulihan ekonomi daerah, lima unsur pemangku kepentingan yang bersinergi secara ideal adalah ...",
+    "options": [
+      "Kepolisian, pengadilan, kejaksaan, lembaga pemasyarakatan, dan badan pajak",
+      "Orang tua, siswa, kepala sekolah, petugas kebersihan, dan pedagang kantin",
+      "Pemerintah, akademisi, pelaku usaha (bisnis), komunitas/masyarakat sipil, dan media massa",
+      "Eksportir, importir, perbankan, bursa saham, dan perusahaan asuransi"
+    ],
+    "correctAnswer": "Pemerintah, akademisi, pelaku usaha (bisnis), komunitas/masyarakat sipil, dan media massa",
+    "hintLevel1": "Istilah 'penta' berarti lima aktor utama lintas sektor dalam pembangunan modern.",
+    "hintLevel2": "Siapa yang membuat regulasi, melakukan riset, menyediakan pendanaan/usaha, menggerakkan warga, dan menyebarkan informasi?",
+    "explanation": "Model pentahelix menggabungkan peran pemerintah (kebijakan), akademisi (kajian ilmiah), dunia usaha (inovasi dan sumber daya), komunitas (partisipasi lokal), serta media (edukasi dan amplifikasi informasi).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Upaya Membangun Harmoni Sosial",
+    "prompt": "Mengapa program kebijakan afirmatif (affirmative action), seperti kuota beasiswa khusus bagi siswa dari daerah tertinggal atau keluarga kurang mampu, dinilai sejalan dengan upaya membangun harmoni sosial?",
+    "options": [
+      "Karena kebijakan tersebut menguntungkan kelompok ekonomi kuat yang sudah memiliki akses pendidikan terbaik",
+      "Karena kebijakan tersebut mempersempit jurang ketimpangan historis sehingga kelompok yang selama ini terpinggirkan memperoleh kesempatan berkembang yang setara",
+      "Karena kebijakan tersebut secara otomatis menghapus perbedaan bahasa daerah di Nusantara",
+      "Karena kebijakan tersebut menggantikan sistem penilaian akademik dengan undian acak"
+    ],
+    "correctAnswer": "Karena kebijakan tersebut mempersempit jurang ketimpangan historis sehingga kelompok yang selama ini terpinggirkan memperoleh kesempatan berkembang yang setara",
+    "hintLevel1": "Hubungkan kembali dengan konsep keadilan proporsional (equity).",
+    "hintLevel2": "Ketika ketimpangan struktural sudah berlangsung lama, dibutuhkan langkah korektif sementara untuk menyeimbangkan peluang.",
+    "explanation": "Kebijakan afirmatif merupakan bentuk keadilan korektif untuk membuka akses bagi kelompok yang mengalami hambatan struktural, sehingga memperkuat rasa keadilan dan kohesi sosial jangka panjang.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Upaya Membangun Harmoni Sosial",
+    "prompt": "Sebuah desa berhasil mempertahankan tradisi gotong royong bersih desa dan lumbung pangan bersama meskipun banyak pemudanya merantau ke kota. Dalam sosiologi, revitalisasi tradisi tersebut berfungsi sebagai ...",
+    "options": [
+      "Bentuk penolakan total terhadap kemajuan ilmu pengetahuan dan teknologi pertanian",
+      "Mekanisme pembatasan hak penduduk asli agar tidak boleh bekerja di luar desa",
+      "Simbol stratifikasi tertutup yang memisahkan warga kaya dan warga miskin",
+      "Jaring pengaman sosial berbasis kearifan lokal yang memperkuat solidaritas dan ketangguhan menghadapi krisis"
+    ],
+    "correctAnswer": "Jaring pengaman sosial berbasis kearifan lokal yang memperkuat solidaritas dan ketangguhan menghadapi krisis",
+    "hintLevel1": "Apa manfaat lumbung pangan bersama dan gotong royong ketika terjadi bencana atau kesulitan ekonomi?",
+    "hintLevel2": "Kearifan lokal yang diadaptasi dengan zaman modern menjadi modal sosial berharga.",
+    "explanation": "Tradisi gotong royong dan lumbung pangan berfungsi sebagai jaring pengaman sosial berbasis komunitas yang menjaga saling percaya, meringankan beban kelompok rentan, serta memperkuat harmoni warga.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Upaya Membangun Harmoni Sosial",
+    "prompt": "Media massa arus utama berperan penting dalam membangun harmoni sosial melalui praktik 'jurnalisme damai' (peace journalism). Manakah ciri pemberitaan yang menerapkan jurnalisme damai saat melaporkan ketegangan antarwarga?",
+    "options": [
+      "Memilih judul provokatif yang menonjolkan emosi kemarahan untuk meningkatkan jumlah klik pembaca",
+      "Menyoroti akar persoalan secara berimbang, menghindari pelabelan identitas SARA yang stereotipikal, serta mengangkat upaya dialog dan solusi damai",
+      "Hanya mewawancarai salah satu pihak yang paling keras menyuarakan ancaman",
+      "Menyebarkan rumor media sosial tanpa konfirmasi agar berita terbit lebih cepat daripada pesaing"
+    ],
+    "correctAnswer": "Menyoroti akar persoalan secara berimbang, menghindari pelabelan identitas SARA yang stereotipikal, serta mengangkat upaya dialog dan solusi damai",
+    "hintLevel1": "Bandingkan jurnalisme perang (yang memicu sensasi dan polarisasi) dengan jurnalisme damai.",
+    "hintLevel2": "Cara media membingkai (framing) sebuah peristiwa dapat memperkeruh atau meredakan ketegangan publik.",
+    "explanation": "Jurnalisme damai menjaga akurasi, keberimbangan, dan sensitivitas sosial dengan memfokuskan liputan pada konteks penyebab, suara korban yang manusiawi, serta inisiatif rekonsiliasi alih-alih sensasi kebencian.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "B. Upaya Membangun Harmoni Sosial",
+    "prompt": "Sebuah komunitas relawan di kota besar mengelola program 'kakak asuh' untuk mendampingi belajar anak-anak pemulung setiap akhir pekan, sekaligus bekerja sama dengan kelurahan untuk membantu akses akta kelahiran agar mereka bisa bersekolah formal. Mengapa kombinasi aksi langsung dan advokasi akses administratif ini sangat strategis?",
+    "options": [
+      "Karena relawan dapat menggantikan sepenuhnya peran sekolah negeri dan kementerian pendidikan",
+      "Karena advokasi dokumen kependudukan membuat anak-anak tidak perlu lagi belajar membaca dan berhitung",
+      "Karena kegiatan tersebut menggabungkan dukungan personal dengan pembukaan akses hak struktural sehingga dampak sosialnya lebih berkelanjutan",
+      "Karena program ini bertujuan memindahkan seluruh warga kelurahan ke daerah pedesaan"
+    ],
+    "correctAnswer": "Karena kegiatan tersebut menggabungkan dukungan personal dengan pembukaan akses hak struktural sehingga dampak sosialnya lebih berkelanjutan",
+    "hintLevel1": "Apa gunanya anak rajin belajar jika ia tidak punya dokumen dasar untuk mendaftar sekolah formal?",
+    "hintLevel2": "Intervensi mikro (pendampingan) menjadi jauh lebih kuat bila disertai perbaikan hambatan makro/administratif.",
+    "explanation": "Mengombinasikan pendampingan belajar langsung dengan advokasi hak sipil (akta kelahiran) mengatasi hambatan personal sekaligus struktural, sehingga anak benar-benar dapat mengakses pendidikan formal dan mobilitas sosial.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Merancang Aksi untuk Membangun Harmoni Sosial",
+    "prompt": "Siswa kelas XI hendak merancang proyek aksi sosial untuk meningkatkan kepekaan inklusi terhadap teman penyandang disabilitas di sekolah. Langkah pertama yang paling tepat agar program tepat sasaran dan tidak bersifat paternalistik (merasa paling tahu) adalah ...",
+    "options": [
+      "Melakukan asesmen kebutuhan dan berdialog langsung dengan teman penyandang disabilitas serta pihak sekolah sebagai subjek utama program",
+      "Langsung membeli peralatan mahal sesuai selera panitia tanpa bertanya kepada pihak terkait",
+      "Menyusun poster bertema motivasi umum lalu memasangnya di ruang guru saja",
+      "Meniru mentah-mentah program dari luar negeri tanpa meninjau kondisi bangunan sekolah sendiri"
+    ],
+    "correctAnswer": "Melakukan asesmen kebutuhan dan berdialog langsung dengan teman penyandang disabilitas serta pihak sekolah sebagai subjek utama program",
+    "hintLevel1": "Ingat semboyan gerakan inklusi global: 'Nothing about us without us' (tidak ada kebijakan tentang kami tanpa kami).",
+    "hintLevel2": "Program yang dirancang tanpa mendengarkan suara kelompok sasaran berisiko tidak sesuai kebutuhan nyata.",
+    "explanation": "Asesmen kebutuhan yang partisipatif memastikan rancangan aksi menjawab hambatan nyata yang dirasakan penerima manfaat serta menghormati martabat mereka sebagai mitra setara.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Merancang Aksi untuk Membangun Harmoni Sosial",
+    "prompt": "Dalam merumuskan tujuan proyek aksi harmoni sosial, prinsip SMART sering digunakan. Manakah rumusan tujuan aksi anti-perundungan di sekolah yang paling memenuhi kriteria SMART?",
+    "options": [
+      "Menciptakan suasana sekolah yang sangat ramah dan penuh cinta kasih sepanjang masa",
+      "Mengajak semua siswa di seluruh Indonesia agar berhenti saling mengejek",
+      "Membuat sekolah menjadi tempat belajar yang tidak pernah memiliki perbedaan pendapat",
+      "Menurunkan kasus perundungan verbal di kelas XI sebesar 50% dalam satu semester melalui workshop komunikasi empatik dan pembentukan kanal lapor aman"
+    ],
+    "correctAnswer": "Menurunkan kasus perundungan verbal di kelas XI sebesar 50% dalam satu semester melalui workshop komunikasi empatik dan pembentukan kanal lapor aman",
+    "hintLevel1": "SMART berarti Specific (spesifik), Measurable (terukur), Achievable (tercapai), Relevant (relevan), dan Time-bound (berbatas waktu).",
+    "hintLevel2": "Cari rumusan yang mencantumkan angka target jelas, sasaran konkret, strategi nyata, dan durasi waktu.",
+    "explanation": "Tujuan tersebut spesifik (perundungan verbal kelas XI), terukur (turun 50%), realistis dicapai lewat dua intervensi nyata, relevan dengan isu harmoni sosial, serta berbatas waktu (satu semester).",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Merancang Aksi untuk Membangun Harmoni Sosial",
+    "prompt": "Dalam analisis SWOT untuk merancang aksi bakti sosial literasi di taman baca kampung, fakta bahwa 'kampung memiliki banyak pemuda kreatif yang siap menjadi sukarelawan' dan 'musim hujan sering mengganggu kegiatan baca di ruang terbuka' secara berurutan termasuk komponen ...",
+    "options": [
+      "Peluang (Opportunity) dan Kelemahan internal (Weakness)",
+      "Kelemahan (Weakness) dan Kekuatan (Strength)",
+      "Kekuatan (Strength) dan Ancaman (Threat)",
+      "Ancaman (Threat) dan Peluang (Opportunity)"
+    ],
+    "correctAnswer": "Kekuatan (Strength) dan Ancaman (Threat)",
+    "hintLevel1": "Strength dan Weakness berasal dari kondisi internal komunitas/tim; Opportunity dan Threat berasal dari faktor eksternal.",
+    "hintLevel2": "Apakah cuaca musim hujan bisa dikendalikan oleh tim pelaksana dari dalam?",
+    "explanation": "Potensi pemuda kreatif merupakan kekuatan internal (Strength), sedangkan faktor cuaca musim hujan yang menghambat acara ruang terbuka merupakan ancaman eksternal (Threat) yang perlu diantisipasi dalam rencana mitigasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Merancang Aksi untuk Membangun Harmoni Sosial",
+    "prompt": "Dalam perencanaan proyek sosial berbasis dampak, tim perlu membedakan antara 'output' (keluaran) dan 'outcome' (hasil/dampak perubahan). Jika sebuah aksi melaksanakan kampanye literasi digital di sekolah, manakah yang merupakan 'outcome'?",
+    "options": [
+      "Tercetaknya 100 lembar brosur panduan cek fakta dan terunggahnya 5 video pendek",
+      "Meningkatnya kemampuan siswa memverifikasi kebenaran berita sebelum membagikan ulang di grup kelas serta menurunnya komentar ujaran kebencian",
+      "Hadirnya 80 siswa kelas XI di aula sekolah selama acara sosialisasi berlangsung",
+      "Terselesaikannya laporan keuangan dan dokumentasi foto kegiatan panitia"
+    ],
+    "correctAnswer": "Meningkatnya kemampuan siswa memverifikasi kebenaran berita sebelum membagikan ulang di grup kelas serta menurunnya komentar ujaran kebencian",
+    "hintLevel1": "Output adalah produk atau aktivitas langsung yang bisa dihitung panitia, sedangkan outcome adalah perubahan nyata pada perilaku atau kondisi sasaran.",
+    "hintLevel2": "Setelah acara selesai dan brosur dibagikan, perubahan apa yang diharapkan terjadi pada kebiasaan siswa?",
+    "explanation": "Output berupa jumlah brosur, video, atau peserta. Outcome adalah perubahan nyata pengetahuan, sikap, dan perilaku kelompok sasaran sebagai hasil dari kegiatan tersebut.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Merancang Aksi untuk Membangun Harmoni Sosial",
+    "prompt": "Mengapa seorang perancang aksi sosial perlu menyusun 'rencana mitigasi risiko' sebelum turun menjalankan kegiatan di tengah masyarakat yang beragam?",
+    "options": [
+      "Untuk membuktikan kepada guru bahwa kegiatan pasti gagal sehingga sebaiknya dibatalkan saja",
+      "Untuk mengantisipasi potensi hambatan seperti salah paham budaya, keterbatasan dana, atau penolakan warga agar aksi tetap aman dan efektif",
+      "Untuk menyembunyikan masalah yang mungkin muncul agar tidak pernah diketahui pihak sekolah",
+      "Untuk menggantikan seluruh tahapan evaluasi pasca-kegiatan"
+    ],
+    "correctAnswer": "Untuk mengantisipasi potensi hambatan seperti salah paham budaya, keterbatasan dana, atau penolakan warga agar aksi tetap aman dan efektif",
+    "hintLevel1": "Pelaksanaan di lapangan jarang berjalan seratus persen mulus tanpa kejutan.",
+    "hintLevel2": "Menyiapkan rencana cadangan (plan B) dan kepekaan etis membantu tim merespons kendala dengan tenang.",
+    "explanation": "Mitigasi risiko membantu tim mengenali potensi kendala teknis, sosial, maupun etis sejak awal serta menyiapkan langkah pencegahan dan respons agar program tetap memberi manfaat tanpa menimbulkan kerugian.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Merancang Aksi untuk Membangun Harmoni Sosial",
+    "prompt": "Sebuah proyek aksi 'Pasar Berbagi Pakaian Layak Pakai' sempat mendapat kritik karena penerima manfaat merasa malu saat harus mengantre panjang di depan kamera untuk dokumentasi sponsor. Perbaikan etika pelaksanaan yang paling tepat berdasarkan prinsip penghormatan martabat manusia adalah ...",
+    "options": [
+      "Mengubah mekanisme distribusi menjadi lebih privat dan bermartabat, serta mengutamakan persetujuan sadar sebelum mempublikasikan wajah siapa pun",
+      "Memaksa penerima menandatangani surat persetujuan wajib tampil di media sosial jika ingin mendapat bantuan",
+      "Membatalkan seluruh kegiatan berbagi karena kritik dianggap mengganggu citra baik panitia",
+      "Memindahkan lokasi pengambilan foto agar antrean terlihat lebih padat di layar kamera"
+    ],
+    "correctAnswer": "Mengubah mekanisme distribusi menjadi lebih privat dan bermartabat, serta mengutamakan persetujuan sadar sebelum mempublikasikan wajah siapa pun",
+    "hintLevel1": "Dalam aksi sosial, jangan sampai penerima manfaat dijadikan objek pencitraan atau konten.",
+    "hintLevel2": "Hormati privasi dan martabat (human dignity) dalam setiap proses pendampingan maupun dokumentasi.",
+    "explanation": "Aksi harmoni sosial wajib menjunjung martabat manusia dan etika dokumentasi. Eksploitasi visual terhadap kondisi rentan justru menciptakan stigma baru dan melukai rasa hormat penerima manfaat.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Merancang Aksi untuk Membangun Harmoni Sosial",
+    "prompt": "Untuk menjamin agar proyek 'Kebun Komunitas Lintas Generasi' tetap berjalan meskipun siswa kelas XI telah lulus tahun depan, strategi keberlanjutan (sustainability) yang paling efektif adalah ...",
+    "options": [
+      "Menyimpan seluruh kunci gerbang kebun di rumah ketua panitia agar tidak disentuh orang lain",
+      "Mengandalkan seluruh biaya operasional hanya dari sumbangan pribadi satu guru pembimbing",
+      "Merencanakan kebun hanya untuk satu kali panen lalu membongkarnya kembali setelah dinilai",
+      "Membentuk kaderisasi pengurus dari adik kelas serta melibatkan warga setempat dan karang taruna dalam pengelolaan serta tata kelola dana secara transparan"
+    ],
+    "correctAnswer": "Membentuk kaderisasi pengurus dari adik kelas serta melibatkan warga setempat dan karang taruna dalam pengelolaan serta tata kelola dana secara transparan",
+    "hintLevel1": "Apa yang menyebabkan banyak proyek sosial siswa berhenti begitu acara seremonial selesai?",
+    "hintLevel2": "Kuncinya adalah kaderisasi, rasa kepemilikan komunitas lokal, dan transparansi pengelolaan.",
+    "explanation": "Keberlanjutan program bertumpu pada transfer kepemimpinan (kaderisasi), kelembagaan lokal yang kuat, dan kemandirian sumber daya yang akuntabel.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Merancang Aksi untuk Membangun Harmoni Sosial",
+    "prompt": "Dalam tahap pemantauan dan evaluasi (monitoring & evaluation) aksi harmoni sosial, mengapa tim tidak cukup hanya mengandalkan kuesioner kepuasan dari panitia sendiri?",
+    "options": [
+      "Karena panitia tidak diperbolehkan ikut menyusun laporan akhir proyek",
+      "Karena kuesioner hanya dapat digunakan untuk menghitung keuntungan finansial perusahaan",
+      "Karena evaluasi internal semata rentan bias konfirmasi; umpan balik objektif dari penerima manfaat, mitra komunitas, dan indikator perubahan nyata sangat diperlukan",
+      "Karena proyek sosial di tingkat sekolah tidak memerlukan umpan balik apa pun"
+    ],
+    "correctAnswer": "Karena evaluasi internal semata rentan bias konfirmasi; umpan balik objektif dari penerima manfaat, mitra komunitas, dan indikator perubahan nyata sangat diperlukan",
+    "hintLevel1": "Apakah seseorang cenderung menilai karyanya sendiri sudah baik jika tidak bertanya pada orang yang merasakan dampaknya?",
+    "hintLevel2": "Evaluasi yang jujur menggabungkan sudut pandang penerima manfaat dan data perubahan sebelum-sesudah.",
+    "explanation": "Melibatkan penerima manfaat dan mitra dalam evaluasi mencegah bias penilaian diri panitia, mengungkap kekurangan yang terlewat, serta menjadi dasar pembelajaran untuk aksi berikutnya.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Merancang Aksi untuk Membangun Harmoni Sosial",
+    "prompt": "Saat menyusun proposal aksi harmoni sosial untuk memperoleh dukungan kepala sekolah dan mitra lokal, unsur mana yang saling terkait membentuk logika program yang kuat?",
+    "options": [
+      "Latar belakang berbasis data masalah nyata, tujuan spesifik, rancangan kegiatan yang relevan, pembagian peran, rencana anggaran transparan, serta indikator evaluasi",
+      "Hiasan sampul proposal berwarna mencolok dan daftar panjang nama sponsor tanpa rincian kegiatan",
+      "Opini pribadi penulis mengenai keadaan dunia tanpa dukungan fakta lokal",
+      "Rincian anggaran belanja yang sengaja dirahasiakan agar tidak dipertanyakan mitra"
+    ],
+    "correctAnswer": "Latar belakang berbasis data masalah nyata, tujuan spesifik, rancangan kegiatan yang relevan, pembagian peran, rencana anggaran transparan, serta indikator evaluasi",
+    "hintLevel1": "Sebuah proposal meyakinkan mitra karena keterkaitan logis antara masalah, solusi, biaya, dan pengukuran hasil.",
+    "hintLevel2": "Cermati unsur akuntabilitas (anggaran transparan dan pembagian peran yang jelas).",
+    "explanation": "Proposal aksi yang profesional memadukan basis bukti lapangan, tujuan terukur, strategi realistis, pembagian tanggung jawab, transparansi anggaran, serta mekanisme evaluasi.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  },
+  {
+    "childSlug": "satria",
+    "subjectCode": "sosiologi",
+    "semester": 2,
+    "chapterTag": "C. Merancang Aksi untuk Membangun Harmoni Sosial",
+    "prompt": "Seorang siswa merancang kampanye publik di media sosial tentang pentingnya menghargai pekerja sektor informal (petugas kebersihan, pengemudi ojek daring, pedagang keliling). Agar pesan tersebut tidak berhenti menjadi sensasi sesaat, langkah integrasi kampanye yang paling kuat adalah ...",
+    "options": [
+      "Membatasi kampanye hanya pada satu unggahan video dengan musik sedih tanpa ajakan aksi nyata",
+      "Menggunakan bahasa yang menyalahkan seluruh pembaca media sosial karena dianggap tidak punya empati",
+      "Mengaitkan cerita bermartabat pekerja dengan ajakan perilaku sehari-hari yang konkret (seperti membuang sampah terpilah dan bersikap sopan) serta evaluasi tanggapan audiens",
+      "Membagikan data pribadi alamat rumah pekerja tanpa izin agar publik dapat mengunjunginya"
+    ],
+    "correctAnswer": "Mengaitkan cerita bermartabat pekerja dengan ajakan perilaku sehari-hari yang konkret (seperti membuang sampah terpilah dan bersikap sopan) serta evaluasi tanggapan audiens",
+    "hintLevel1": "Kampanye sosial yang efektif menjembatani kesadaran emosional (empati) menuju perubahan tindakan konkret (call to action).",
+    "hintLevel2": "Hindari narasi menyalahkan atau melanggar privasi narasumber.",
+    "explanation": "Kampanye perubahan sosial membutuhkan narasi yang menghormati martabat subjek, pesan ajakan bertindak (call to action) yang konkret dan mudah dilakukan, serta pemantauan respons untuk mengukur resonansi pesan.",
+    "sourceLabel": "Kurikulum Merdeka (Buku Kemendikdasmen)"
+  }
+]
